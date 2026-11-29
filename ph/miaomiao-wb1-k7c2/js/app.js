@@ -28,24 +28,28 @@
     $toast.textContent = t; $toast.hidden = false;
     clearTimeout(toast._t); toast._t = setTimeout(function () { $toast.hidden = true; }, ms || 2600);
   }
+  /* Nov 29, 2026 (Pilot Packet 1): when data.json has a 'packet', home and Page ◀ ▶ walk only the packet's pages and
+     every label shows the PRINTED packet page number (p.pn); the URL hash stays #p<WB1 n> (what the QR codes open). */
+  function VIS() { return DATA.packet ? DATA.packet.pages.map(function (x) { return pageByN(x.n); }) : DATA.pages; }
+  function PN(p) { return p.pn || p.n; }
   function pageByN(n) { for (var i = 0; i < DATA.pages.length; i++) if (DATA.pages[i].n === n) return DATA.pages[i]; return null; }
   function starsHTML(n) { var s = ''; for (var i = 1; i <= 5; i++) s += '<span class="' + (i <= n ? 'on' : '') + '">★</span>'; return s; }
 
   /* ---------- groups (days) ---------- */
   function groups() {
     var g = [], map = {};
-    DATA.pages.forEach(function (p) {
+    VIS().forEach(function (p) {
       var key, label;
       if (!p.unit) { key = 'front'; label = 'Start here'; }
       else if (p.type === 'READ' || p.type === 'STORY' || p.type === 'WRITE') { var d = /Day (\d)/.exec(p.day)[1]; key = 'u' + p.unit + 'd' + d; label = 'Day ' + d; }
-      else if (p.type === 'CHECK') { key = 'u' + p.unit + 'c'; label = 'Check'; }
+      else if (p.type === 'CHECK') { key = 'u' + p.unit + 'c'; label = DATA.packet ? 'Day 4 · Check' : 'Check'; }
       else { key = 'u' + p.unit + 'r'; label = 'Try again'; }
       if (!map[key]) { map[key] = { key: key, unit: p.unit, label: label, pages: [] }; g.push(map[key]); }
       map[key].pages.push(p);
     });
     return g;
   }
-  function groupOf(p) { var G = groups(); for (var i = 0; i < G.length; i++) if (G[i].pages.indexOf(p) >= 0) return G[i]; }
+  function groupOf(p) { var G = groups(); for (var i = 0; i < G.length; i++) if (G[i].pages.indexOf(p) >= 0) return G[i]; return { pages: [p], unit: p.unit }; }
   function groupItems(gr) { var it = []; gr.pages.forEach(function (p) { p.items.forEach(function (x) { if (it.indexOf(x) < 0) it.push(x); }); }); return it; }
   function itemKey(x) { return x.indexOf('w:') === 0 ? x : x; }
   function countDone(items) { return items.filter(function (x) { return mastered(itemKey(x)); }).length; }
@@ -53,7 +57,8 @@
     return { COVER: 'Cover', 'HOW_TO_USE (grown-up)': 'How to use', MY_PATH: 'My Path', READ: 'Read', STORY: 'Story', WRITE: 'Write', CHECK: 'Check', RETAKE_PRACTICE: 'Try again', RETAKE_CHECK: 'Try again check' }[p.type] || p.type;
   }
   function pageTitle(p) {
-    if (!p.unit) return 'Workbook 1 · ' + tabName(p);
+    if (!p.unit) return (DATA.packet ? 'Packet 1 · ' : 'Workbook 1 · ') + tabName(p);
+    if (DATA.packet) return p.type === 'CHECK' ? 'Day 4 · Check' : p.day.replace(/^Unit \d+ · /, '');   // REVIEW_packet1 T3: no "Unit 1" in the packet
     return p.day.replace(' · ', ' · ');
   }
 
@@ -370,14 +375,14 @@
   /* ---------- views ---------- */
   function setAcc(u) { document.documentElement.style.setProperty('--acc', UNITC[u] || '#f28c28'); }
   function home() {
-    stopAudio(); setAcc(1); document.title = 'Miao Miao · Phonics & Spelling · Workbook 1';
+    stopAudio(); setAcc(1); document.title = 'Miao Miao · ' + (DATA.packet ? DATA.packet.title : 'Phonics & Spelling · Workbook 1');
     var w = el('div', { class: 'wrap' });
     $app.innerHTML = '';
-    $app.appendChild(el('div', { class: 'top' }, [el('h1', { text: 'Phonics & Spelling · Workbook 1' })]));
+    $app.appendChild(el('div', { class: 'top' }, [el('h1', { text: DATA.packet ? DATA.packet.title : 'Phonics & Spelling · Workbook 1' })]));
     w.appendChild(el('div', { class: 'hero' }, [el('h1', { text: 'Hello, Miao Miao!' }), el('p', { text: 'Listen, read, and get 5 stars. CourseCraft English' })]));
     var ol = el('ol');
-    ['Scan the QR code on a workbook page, or tap a day below. The same page opens here.',
-      'Tap any part of the page to hear it: the sound, the words, the sentences and the instructions. On a Story page, tap the story box to open the story.',
+    [(DATA.packet ? 'Scan the QR code on a page of the packet, or tap a day below.' : 'Scan the QR code on a page of the book, or tap a day below.') + ' The same page opens here.',
+      'Tap any part of the page to hear it: the sound, the words, the sentences, and the instructions. On a Story page, tap the story box to open the story.',
       'Tap a word or a sentence. Listen, then tap 🎤 My turn and read it out loud. The first time, My turn downloads about 52 MB (once only), so use Wi-Fi.',
       '5 stars = mastered (a green ✓ on the page). Fewer stars? Listen again and try again until the bar is full.',
       'If the microphone does not work in WeChat, tap ··· (top right) and choose “Open in browser”. Then allow the microphone.'
@@ -387,11 +392,11 @@
     G.forEach(function (g) { var u = g.unit || 0; (units[u] = units[u] || []).push(g); });
     Object.keys(units).sort().forEach(function (u) {
       u = +u; var card = el('div', { class: 'unit' });
-      card.appendChild(el('h2', { text: u ? UNITN[u] : 'Start here', style: 'background:' + (UNITC[u] || '#f28c28') }));
+      card.appendChild(el('h2', { text: u ? (DATA.packet ? 'Packet 1 · c says /k/' : UNITN[u]) : 'Start here', style: 'background:' + (UNITC[u] || '#f28c28') }));
       var grid = el('div', { class: 'grid' });
       units[u].forEach(function (g) {
         if (!u) {
-          g.pages.forEach(function (p) { grid.appendChild(el('a', { class: 'day', href: '#p' + p.n }, [el('b', { text: tabName(p) }), el('small', { text: 'page ' + p.n })])); });
+          g.pages.forEach(function (p) { grid.appendChild(el('a', { class: 'day', href: '#p' + p.n }, [el('b', { text: tabName(p) }), el('small', { text: 'page ' + PN(p) })])); });
           return;
         }
         var it = groupItems(g), done = countDone(it);
@@ -417,7 +422,7 @@
     $app.innerHTML = '';
     $app.appendChild(el('div', { class: 'top' }, [
       el('button', { class: 'btn-home', text: '⌂ Home', onclick: function () { location.hash = ''; } }),
-      el('h1', { text: p.unit ? pageTitle(p) : 'Workbook 1' })
+      el('h1', { text: p.unit ? pageTitle(p) : (DATA.packet ? 'Packet 1' : 'Workbook 1') })
     ]));
     var w = el('div', { class: 'wrap' });
     if (g.pages.length > 1) {
@@ -430,7 +435,7 @@
     function upd() { var d = countDone(it); barI.style.width = (it.length ? d / it.length * 100 : 0) + '%'; barT.textContent = d + ' of ' + it.length + ' mastered'; }
     if (it.length) { w.appendChild(el('div', { class: 'mast' }, [el('span', { text: 'Today:' }), el('div', { class: 'bar' }, [barI]), barT])); upd(); }
     var box = el('div', { class: 'pagebox' });
-    var img = el('img', { src: 'img/p' + p.n + '.jpg?v=1', alt: 'Workbook page ' + p.n });
+    var img = el('img', { src: 'img/p' + p.n + '.jpg?v=1', alt: 'Page ' + PN(p) });
     box.appendChild(img);
     var pageList = p.items.filter(function (x) { return x.indexOf('st:') !== 0; });
     var hsEls = [];
@@ -462,10 +467,10 @@
     if (p.big) w.appendChild(bigBlock(p));
     if (p.lines) w.appendChild(linesBlock(p));
     if (p.dict) w.appendChild(grownBlock(p));
-    var idx = DATA.pages.indexOf(p), prev = DATA.pages[idx - 1], next = DATA.pages[idx + 1];
+    var V = VIS(), idx = V.indexOf(p), prev = idx >= 0 ? V[idx - 1] : null, next = idx >= 0 ? V[idx + 1] : null;
     w.appendChild(el('div', { class: 'nav' }, [
-      prev ? el('a', { href: '#p' + prev.n, text: '◀ Page ' + prev.n }) : el('span'),
-      next ? el('a', { href: '#p' + next.n, text: 'Page ' + next.n + ' ▶' }) : el('span')
+      prev ? el('a', { href: '#p' + prev.n, text: '◀ Page ' + PN(prev) }) : el('span'),
+      next ? el('a', { href: '#p' + next.n, text: 'Page ' + PN(next) + ' ▶' }) : el('span')
     ]));
     $app.appendChild(w);
     growTargets(box, hsEls);
@@ -594,6 +599,7 @@
   loadProg();
   fetch('data.json?v=2').then(function (r) { return r.json(); }).then(function (d) {
     DATA = d; window.__phData = d;
+    if (d.packet) d.packet.pages.forEach(function (x) { var p = pageByN(x.n); if (p) p.pn = x.pn; });
     window.addEventListener('hashchange', route);
     route();
   }).catch(function () { $app.textContent = 'Could not load the page. Check the internet and reload.'; });
