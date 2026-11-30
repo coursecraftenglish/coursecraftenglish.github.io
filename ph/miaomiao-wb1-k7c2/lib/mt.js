@@ -4,7 +4,7 @@
   'use strict';
   var SOT = 50257, NOTS = 50362, EOT = 50256, PREFIX = [SOT, NOTS];
   var BASE = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/lib\/mt\.js.*$/, '') : './';
-  var VER = 'mt-v1';
+  var VER = 'mt-v1';   // Cache API bucket (model files unchanged; the engine file has a new name)
   var enc = null, dec = null, MEL = null, loading = null;
   var COS = null, SIN = null, WIN = null;
 
@@ -27,7 +27,8 @@
         if (!r.ok) throw new Error(url);
         return readAll(r, onBytes).then(function (ab) {
           if (!c) return ab;
-          return c.put(full, new Response(ab.slice(0))).catch(function () {}).then(function () { return ab; });
+          // new Response() copies the bytes itself (no extra ab.slice copy: less memory on iPhone/iPad)
+          return Promise.resolve().then(function () { return c.put(full, new Response(ab)); }).catch(function () {}).then(function () { return ab; });
         });
       });
     }
@@ -40,28 +41,42 @@
     }, function () { return net(null); });
   }
 
+  /* Nov 30, 2026 (iPad report): the engine is onnxruntime-web 1.18.0, NON-threaded build (lib/ort118.min.js +
+     ort-wasm-simd.wasm, or ort-wasm.wasm when the device has no wasm SIMD). The 1.20.1 build it replaces only exists as
+     "simd-threaded": it imports a SHARED WebAssembly memory with a 4 GiB maximum, which iOS/iPadOS WebKit refuses
+     ("RangeError: Out of memory", onnxruntime issue #22086) or which pushes the tab over its memory limit. The non-threaded
+     build uses a normal growable memory, needs no SharedArrayBuffer and no cross-origin isolation. One thread, no proxy. */
+  var SIMD = (function () {
+    try { return WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11])); } catch (e) { return false; }
+  })();
+  var WASM = SIMD ? ['lib/ort-wasm-simd.wasm', 10595041, 'ort-wasm-simd.wasm'] : ['lib/ort-wasm.wasm', 9758086, 'ort-wasm.wasm'];
   // sizes of the files downloaded the first time (for the progress message); the real bytes are counted as they arrive
-  var FILES = [['m/enc.onnx', 10124993], ['m/dec.1', 16000000], ['m/dec.2', 14718858], ['m/mel.bin', 64320], ['lib/ort-wasm-simd-threaded.wasm', 11246032]];
+  var FILES = [['m/enc.onnx', 10124993], ['m/dec.1', 16000000], ['m/dec.2', 14718858], ['m/mel.bin', 64320], [WASM[0], WASM[1]]];
   var TOTAL = FILES.reduce(function (a, f) { return a + f[1]; }, 0);
+  function tag(stage) { return function (e) { var x = e instanceof Error ? e : new Error(String(e)); x.stage = x.stage || stage; throw x; }; }
   function load(progress) {
     if (loading) return loading;
-    ort.env.wasm.numThreads = 1;
-    ort.env.wasm.wasmPaths = BASE + 'lib/';
+    if (typeof WebAssembly !== 'object' || typeof ort === 'undefined') return Promise.reject(Object.assign(new Error('no wasm'), { stage: 'engine' }));
+    ort.env.wasm.numThreads = 1; ort.env.wasm.simd = SIMD; ort.env.wasm.proxy = false;
     var got = 0, last = 0;
     function onBytes(k) {
       got += k; var now = Date.now();
       if (progress && (now - last > 150 || got >= TOTAL)) { last = now; progress(Math.min(1, got / TOTAL), Math.min(got, TOTAL), TOTAL); }
     }
-    loading = Promise.all(FILES.map(function (f) { return fetchCached(f[0], onBytes); })).then(function (b) {
+    loading = Promise.all(FILES.map(function (f) { return fetchCached(f[0], onBytes); })).catch(tag('download')).then(function (b) {
       var d = new Uint8Array(b[1].byteLength + b[2].byteLength);
       d.set(new Uint8Array(b[1]), 0); d.set(new Uint8Array(b[2]), b[1].byteLength);
+      b[1] = b[2] = null;   // let the two halves go before the engine starts (peak memory)
       MEL = new Float32Array(b[3]);
-      ort.env.wasm.wasmBinary = b[4];   // the 11 MB engine is counted in the progress and cached like the model
+      // the engine binary was downloaded, counted and cached above: hand it to onnxruntime as a blob URL
+      var wurl = URL.createObjectURL(new Blob([b[4]], { type: 'application/wasm' })); b[4] = null;
+      var paths = {}; paths[WASM[2]] = wurl; ort.env.wasm.wasmPaths = paths;
       var opt = { executionProviders: ['wasm'], graphOptimizationLevel: 'all' };
-      return ort.InferenceSession.create(new Uint8Array(b[0]), opt).then(function (e) {
-        enc = e;
+      var e0 = new Uint8Array(b[0]); b[0] = null;
+      return ort.InferenceSession.create(e0, opt).then(function (e) {
+        enc = e; e0 = null; try { URL.revokeObjectURL(wurl); } catch (x) {}
         return ort.InferenceSession.create(d, opt);
-      }).then(function (s) { dec = s; return true; });
+      }).then(function (s) { dec = s; d = null; return true; }).catch(tag('engine'));
     });
     loading.catch(function () { loading = null; });
     return loading;
@@ -246,5 +261,5 @@
     var src = oc.createBufferSource(); src.buffer = buf; src.connect(oc.destination); src.start();
     return oc.startRendering().then(function (r) { return r.getChannelData(0).slice(); });
   }
-  window.MT = { load: load, scoreWord: scoreWord, scoreSent: scoreSent, to16k: to16k, logmel: logmel, trim: trim, ready: function () { return !!dec; } };
+  window.MT = { load: load, scoreWord: scoreWord, scoreSent: scoreSent, to16k: to16k, logmel: logmel, trim: trim, ready: function () { return !!dec; }, engine: 'ort-1.18.0/' + WASM[2] };
 })();

@@ -129,74 +129,179 @@
     }).then(clearHL);
   }
 
-  /* ---------- recorder ---------- */
+  /* ---------- recorder ----------
+     Nov 30, 2026 (iPad/iPhone report "My turn does nothing"):
+     - getUserMedia and the AudioContext unlock happen INSIDE the tap (iOS needs the user gesture); one shared
+       AudioContext, resumed in every tap, is used for recording and for Hear me.
+     - The first tap only checks the microphone and downloads the listening helper; then it says "Ready! Tap My turn".
+       (Before, it recorded automatically after a long download, outside the tap.)
+     - Every way it can fail shows a message: no microphone API, blocked, no microphone, busy, no answer from the
+       microphone (WeChat on iPhone can leave getUserMedia hanging), download failed, engine failed, no sound.
+     - If the speech engine cannot run on this device (or the tab died while it was starting), My turn still records
+       and plays her voice back so she can compare, with a note that stars need Safari or Chrome.
+     - A MediaRecorder (audio/mp4 on iOS, webm/ogg elsewhere, picked by isTypeSupported) records in parallel as a
+       backup when the AudioContext gives no samples. */
+  var UA = navigator.userAgent || '';
+  var IN_WECHAT = /MicroMessenger/i.test(UA);
+  var IS_IOS = /iPad|iPhone|iPod/.test(UA) || (/Macintosh/.test(UA) && (navigator.maxTouchPoints || 0) > 1);
+  var OPEN_IN_BROWSER = IS_IOS ? 'Tap ··· (top right) and choose “Open in Safari”.' : 'Tap ··· (top right) and choose “Open in browser”.';
+  var MT_VER = 'ort-1.18.0';   // engine version: a crash/failure mark only counts for this version
+  var K_TRY = 'ph-mt-try', K_BAD = 'ph-mt-bad';
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+  // the tab died while the engine was STARTING last time (the few seconds after the download, when iOS may kill a tab
+  // that uses too much memory): use record-and-compare instead. The mark is only set while the page is visible and is
+  // dropped on a normal close (pagehide) or when the page goes to the background; it expires after 7 days.
+  (function () { var t = lsGet(K_TRY); if (t && t.indexOf(MT_VER) === 0) lsSet(K_BAD, MT_VER + ' crash ' + Date.now()); lsSet(K_TRY, null); })();
+  window.addEventListener('pagehide', function () { lsSet(K_TRY, null); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) lsSet(K_TRY, null); });
+  function scorerOff() {
+    var b = lsGet(K_BAD);
+    if (b && b.indexOf(MT_VER) === 0) {
+      var m = / (crash|engine) (\d+)/.exec(b);   // review M3: both marks expire (crash 7 days, engine error 1 day)
+      if (m && Date.now() - +m[2] < (m[1] === 'crash' ? 7 : 1) * 864e5) return true;
+      lsSet(K_BAD, null);
+    }
+    return !(typeof WebAssembly === 'object' && window.MT && typeof ort !== 'undefined');
+  }
+  function hasGUM() { return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia); }
+  function starsNote() { return IN_WECHAT ? 'Stars need Safari or Chrome: tap ··· (top right) and choose “Open in ' + (IS_IOS ? 'Safari' : 'browser') + '”.' : 'Stars need Safari or Chrome on a newer phone or iPad.'; }
+
+  var AC0 = null;   // shared AudioContext, created/resumed inside a tap
+  function unlockAudio() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    try { if (!AC0 || AC0.state === 'closed') AC0 = new AC(); if (AC0.state !== 'running' && AC0.resume) AC0.resume().catch(function () {}); } catch (e) { AC0 = null; }
+    return AC0;
+  }
+  function recType() {
+    if (typeof MediaRecorder === 'undefined' || !MediaRecorder.isTypeSupported) return null;
+    var T = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus'];
+    for (var i = 0; i < T.length; i++) { try { if (MediaRecorder.isTypeSupported(T[i])) return T[i]; } catch (e) {} }
+    return null;
+  }
+  function rms(buf) { var x = buf.getChannelData(0), s = 0, n = 0; for (var i = 0; i < x.length; i += 8) { s += x[i] * x[i]; n++; } return n ? Math.sqrt(s / n) : 0; }
+
   var rec = null;
-  function record(kind, onStop) {
+  /* record from an open stream; auto-stop after speech + silence; onStop(AudioBuffer, heardSpeech) */
+  function record(stream, kind, onStop) {
     var maxS = kind === 'word' ? 5 : 16, tail = kind === 'word' ? 1.0 : 1.6;
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return Promise.reject(new Error('nomic'));
-    return navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(function (stream) {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      var ctx = new AC();
-      try { if (ctx.resume) ctx.resume(); } catch (e) {}   // iOS / WeChat may start the context suspended
-      var src = ctx.createMediaStreamSource(stream);
-      var proc = ctx.createScriptProcessor(4096, 1, 1);
-      var chunks = [], t0 = ctx.currentTime, speech = false, lastLoud = 0, floor = 0.01, n = 0, stopped = false;
-      proc.onaudioprocess = function (e) {
-        if (stopped) return;
-        var x = e.inputBuffer.getChannelData(0); chunks.push(new Float32Array(x));
-        var s = 0; for (var i = 0; i < x.length; i++) s += x[i] * x[i]; var r = Math.sqrt(s / x.length);
-        var t = ctx.currentTime - t0; n++;
-        if (t < 0.3) { floor = Math.max(floor, r); return; }
-        if (r > Math.max(0.02, floor * 2.5)) { speech = true; lastLoud = t; }
-        if ((speech && t - lastLoud > tail) || t > maxS || (!speech && t > 6)) stop();
-      };
-      src.connect(proc); proc.connect(ctx.destination);
-      function stop() {
-        if (stopped) return; stopped = true;
-        try { proc.disconnect(); src.disconnect(); } catch (e) {}
-        stream.getTracks().forEach(function (t) { t.stop(); });
-        var len = chunks.reduce(function (a, c) { return a + c.length; }, 0), all = new Float32Array(len), o = 0;
+    var ctx = AC0 || unlockAudio();
+    try { if (ctx && ctx.state !== 'running' && ctx.resume) ctx.resume().catch(function () {}); } catch (e) {}   // iOS may 'interrupt' it when the mic opens
+    var chunks = [], speech = false, lastLoud = 0, floor = 0.01, stopped = false, frames = 0, t0 = Date.now();
+    var src = null, proc = null;
+    if (ctx) {
+      try {
+        src = ctx.createMediaStreamSource(stream);
+        proc = ctx.createScriptProcessor(4096, 1, 1);
+        proc.onaudioprocess = function (e) {
+          if (stopped) return;
+          var x = e.inputBuffer.getChannelData(0); chunks.push(new Float32Array(x)); frames++;
+          var s = 0; for (var i = 0; i < x.length; i++) s += x[i] * x[i]; var r = Math.sqrt(s / x.length);
+          var t = (Date.now() - t0) / 1000;
+          if (t < 0.3) { floor = Math.max(floor, r); return; }
+          if (r > Math.max(0.02, floor * 2.5)) { speech = true; lastLoud = t; }
+          if (speech && t - lastLoud > tail) stop();
+        };
+        src.connect(proc); proc.connect(ctx.destination);
+      } catch (e) { src = proc = null; }
+    }
+    // backup recorder (plays back even when the AudioContext gives no samples)
+    var mr = null, mrParts = [], type = recType();
+    if (type) { try { mr = new MediaRecorder(stream, { mimeType: type }); mr.ondataavailable = function (e) { if (e.data && e.data.size) mrParts.push(e.data); }; mr.start(); } catch (e) { mr = null; } }
+    var timer = setInterval(function () {
+      var t = (Date.now() - t0) / 1000;
+      if (t > maxS || (!speech && t > 6)) stop();
+    }, 200);
+    function finish(buf, heard) { rec = null; onStop(buf, heard); }
+    function stop() {
+      if (stopped) return; stopped = true; clearInterval(timer);
+      try { if (proc) proc.disconnect(); if (src) src.disconnect(); } catch (e) {}
+      var len = chunks.reduce(function (a, c) { return a + c.length; }, 0);
+      var pcm = null;
+      if (len && ctx) {
+        var all = new Float32Array(len), o = 0;
         chunks.forEach(function (c) { all.set(c, o); o += c.length; });
-        var buf = ctx.createBuffer(1, Math.max(1, len), ctx.sampleRate); buf.copyToChannel ? buf.copyToChannel(all, 0) : buf.getChannelData(0).set(all);
-        rec = null;
-        try { ctx.close(); } catch (e) {}
-        onStop(buf, speech);
+        pcm = ctx.createBuffer(1, len, ctx.sampleRate); if (pcm.copyToChannel) pcm.copyToChannel(all, 0); else pcm.getChannelData(0).set(all);
       }
-      rec = { stop: stop };
-      return rec;
-    });
+      function end() { stream.getTracks().forEach(function (t) { t.stop(); }); }
+      if ((pcm && (speech || !mr)) || !mr) { if (mr) try { mr.stop(); } catch (e) {} end(); return finish(pcm, speech); }
+      // no samples (or only silence) from the AudioContext: use the MediaRecorder copy
+      mr.onstop = function () {
+        end();
+        var blob = new Blob(mrParts, { type: type });
+        blob.arrayBuffer().then(function (ab) {
+          return new Promise(function (res, rej) { var p = ctx.decodeAudioData(ab, res, rej); if (p && p.then) p.then(res, rej); });
+        }).then(function (b) { finish(b, rms(b) > 0.01); }, function () { finish(pcm, speech); });
+      };
+      try { mr.stop(); } catch (e) { end(); finish(pcm, speech); }
+    }
+    rec = { stop: stop, frames: function () { return frames; } };
+    return rec;
   }
   var lastRec = null;
   function hearMe() {
     if (!lastRec) return;
     stopAudio();
-    var AC = window.AudioContext || window.webkitAudioContext, ctx = new AC();
-    try { if (ctx.resume) ctx.resume(); } catch (e) {}
+    var ctx = unlockAudio(); if (!ctx) return;
     var s = ctx.createBufferSource(); s.buffer = lastRec; s.connect(ctx.destination); s.start();
-    s.onended = function () { try { ctx.close(); } catch (e) {} };
   }
-  function ensureModel(msgEl) {
+  /* review M1/M2: one download, shown in EVERY card where My turn was tapped while it runs (the old card may be closed) */
+  var DL = { on: false, text: '', frac: 0, subs: [] };
+  function dlShow(text, frac) {
+    DL.text = text; DL.frac = frac;
+    DL.subs = DL.subs.filter(function (o) { return o.load.isConnected; });
+    DL.subs.forEach(function (o) { setLoad1(o.load, text, frac); });
+  }
+  function dlJoin(o) {
+    if (DL.subs.indexOf(o) < 0) DL.subs.push(o);
+    setLoad1(o.load, DL.text, DL.frac);
+    try { o.load.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+  }
+  function setLoad(loadEl, text, frac) { dlShow(text, frac); }
+  function setLoad1(loadEl, text, frac) {
+    if (!loadEl) return;
+    loadEl.innerHTML = '';
+    if (!text) return;
+    loadEl.appendChild(el('div', { text: text }));
+    if (frac != null) loadEl.appendChild(el('div', { class: 'dl' }, [el('i', { style: 'width:' + Math.round(frac * 100) + '%' })]));
+  }
+  function ensureModel(loadEl) {
     if (window.MT.ready()) return Promise.resolve();
-    if (msgEl) msgEl.textContent = 'Getting the listening helper ready (first time only, about 52 MB)…';
+    DL.on = true;
+    setLoad(loadEl, 'Getting the listening helper ready (first time only, about 52 MB). Please wait…', 0);
     var failed = false;   // after one file fails, the other files still report progress: ignore it
     return window.MT.load(function (f, got, total) {
-      if (!msgEl || failed) return;
-      msgEl.textContent = got != null ?
+      if (failed) return;
+      setLoad(loadEl, got != null ?
         'Getting the listening helper ready (first time only): ' + (got / 1e6).toFixed(1) + ' of ' + Math.round(total / 1e6) + ' MB' :
-        'Getting the listening helper ready… ' + Math.round(f * 100) + '%';
-    }).then(function () { if (msgEl) msgEl.textContent = ''; })
-      .catch(function (e) { failed = true; var x = new Error('model'); x.kind = 'model'; x.cause = e; throw x; });
+        'Getting the listening helper ready… ' + Math.round(f * 100) + '%', f);
+      if (f >= 1) {   // all bytes in: the engine starts now
+        setLoad(loadEl, 'Starting the listening helper…', 1);
+        if (!document.hidden) lsSet(K_TRY, MT_VER + ' ' + Date.now());
+      }
+    }).then(function () { lsSet(K_TRY, null); setLoad(loadEl, ''); DL.on = false; })
+      .catch(function (e) {
+        failed = true; lsSet(K_TRY, null); setLoad(loadEl, ''); DL.on = false;
+        var x = new Error('model'); x.kind = (e && e.stage === 'download') ? 'model' : 'engine'; x.cause = e;
+        if (x.kind === 'engine') {
+          lsSet(K_BAD, MT_VER + ' engine ' + Date.now() + ' ' + String(e && e.message || e).replace(/\d{10,}/g, '').slice(0, 80));
+          try { if (window.caches) caches.delete('mt-v1'); } catch (z) {}   // a damaged cached file is downloaded fresh next time
+        }
+        throw x;
+      });
   }
-  var IN_WECHAT = /MicroMessenger/i.test(navigator.userAgent || '');
-  var OPEN_IN_BROWSER = 'In WeChat, tap ··· (top right) and choose “Open in browser”.';
   /* the right message for each way the microphone or the listening helper can fail */
   function micMessage(e) {
     if (e && e.kind === 'model') return 'The listening helper could not download. Check the internet (Wi-Fi is best) and tap My turn again.';
-    var n = e ? (e.message === 'nomic' ? 'nomic' : (e.name || e.message || '')) : '';
-    if (n === 'nomic') return IN_WECHAT ? 'WeChat’s browser cannot use the microphone. ' + OPEN_IN_BROWSER + ' Then allow the microphone.' :
-      'This browser cannot use the microphone. Open this page in Safari or Chrome.';
+    var n = e ? (e.message === 'nomic' ? 'nomic' : e.message === 'timeout' ? 'timeout' : (e.name || e.message || '')) : '';
+    if (n === 'nomic') return IN_WECHAT ? 'The microphone isn’t available in this app. ' + OPEN_IN_BROWSER :
+      'This browser can’t use the microphone. Open this page in Safari or Chrome.';
+    if (n === 'timeout') return IN_WECHAT ? 'The microphone didn’t start in WeChat. ' + OPEN_IN_BROWSER :
+      'The microphone didn’t start. If a question about the microphone is showing, tap “Allow”. Then tap My turn again.';
     if (n === 'NotAllowedError' || n === 'SecurityError' || n === 'PermissionDeniedError')
       return IN_WECHAT ? 'The microphone is blocked in WeChat. ' + OPEN_IN_BROWSER + ' Then tap “Allow”.' :
+        IS_IOS ? 'The microphone is blocked. Open Settings > ' + (/CriOS/.test(UA) ? 'Chrome' : 'Safari') + ' > Microphone and choose Allow. Then tap My turn again.' :
         'The microphone is blocked. Allow the microphone for this page in the browser settings, then tap My turn again.';
     if (n === 'NotFoundError' || n === 'DevicesNotFoundError' || n === 'OverconstrainedError')
       return 'No microphone was found on this device.';
@@ -206,26 +311,66 @@
   }
   function micError(e, msgEl) {
     var t = micMessage(e);
-    if (msgEl) msgEl.textContent = t; else toast(t, 6000);
+    if (msgEl) { msgEl.textContent = t; msgEl.className = msgEl.className.replace(/\s*good/, ''); } else toast(t, 6000);
   }
-  /* My turn: 1) is there a microphone API, 2) may we use the microphone, 3) only then download the 52 MB helper, 4) record */
-  var micOK = false;
-  function checkMic() {
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return Promise.reject(new Error('nomic'));
-    if (micOK) return Promise.resolve();
-    return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (s) {
-      s.getTracks().forEach(function (t) { t.stop(); }); micOK = true;
+  /* getUserMedia called synchronously (inside the tap); never left hanging: after 4 s a hint, after 15 s a message */
+  var AUDIO = { audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } };
+  function askMic(msgEl) {
+    var done = false, hint, kill;
+    return new Promise(function (res, rej) {
+      var p;
+      try { p = navigator.mediaDevices.getUserMedia(AUDIO); } catch (e) { return rej(e); }
+      hint = setTimeout(function () { if (!done && msgEl) msgEl.textContent = 'Waiting for the microphone… If a question about the microphone is showing, tap “Allow”.'; }, 4000);
+      kill = setTimeout(function () { if (!done) { done = true; rej(new Error('timeout')); } }, 15000);
+      p.then(function (s) {
+        if (done) { s.getTracks().forEach(function (t) { t.stop(); }); return; }   // answered too late: release it
+        done = true; clearTimeout(hint); clearTimeout(kill); if (msgEl && /^Waiting/.test(msgEl.textContent)) msgEl.textContent = ''; res(s);
+      }, function (e) { if (done) return; done = true; clearTimeout(hint); clearTimeout(kill); rej(e); });
     });
   }
   var micStarting = false;
-  function startMic(loadEl, msgEl, kind, onStop) {
-    if (micStarting) return Promise.resolve(null);
+  /* My turn. Call it straight from the tap handler.
+     opts: {load, msg, kind, onStop(buf, heard), onRec()} */
+  var asking = null;   // the card whose microphone question is open
+  function myTurn(o) {
+    if (micStarting) {
+      // review M1: never silent. A download is running: show it here too and say "Ready!" here when it ends.
+      if (DL.on) { dlJoin(o); o.msg.textContent = 'Please wait. The listening helper is still downloading.'; o.msg.className = o.msg.className.replace(/\s*good/, ''); }
+      else { o.msg.textContent = 'Waiting for the microphone… If a question about the microphone is showing, tap “Allow”.'; if (asking && asking !== o && !asking.msg.isConnected) asking = o; }
+      return;
+    }
+    unlockAudio();
+    if (!hasGUM()) return micError(new Error('nomic'), o.msg);
+    var off = scorerOff(), first = !off && !window.MT.ready();
     micStarting = true;
-    var micErr = function (e) { if (e && e.kind !== 'model') e.kind = e.kind || 'mic'; throw e; };
-    var pre = window.MT.ready() ? Promise.resolve() : checkMic().catch(micErr).then(function () { return ensureModel(loadEl); });
-    return pre.then(function () { return record(kind, onStop).catch(micErr); })
-      .catch(function (e) { if (loadEl && loadEl !== msgEl) loadEl.textContent = ''; micError(e, msgEl); return null; })
-      .then(function (r) { micStarting = false; return r; });
+    var p = askMic(o.msg);   // inside the tap
+    asking = o;
+    if (first) {
+      // 1) the microphone works and is allowed, 2) download the helper, 3) she taps My turn again to read
+      var everyone = function (f) {   // every card that asked during the download and is still on screen
+        var L = DL.subs.slice(); if (L.indexOf(o) < 0) L.push(o); if (asking && L.indexOf(asking) < 0) L.push(asking);
+        L.filter(function (x) { return x.msg.isConnected; }).forEach(f);
+      };
+      p.then(function (s) { s.getTracks().forEach(function (t) { t.stop(); }); DL.subs = [o].concat(asking && asking !== o ? [asking] : []); asking = null; return ensureModel(o.load); })
+        .then(function () { everyone(function (x) { x.msg.textContent = 'Ready! Tap 🎤 My turn and read it out loud.'; x.msg.className = x.msg.className.replace(/\s*good/, '') + ' good'; }); })
+        .catch(function (e) {
+          if (e && e.kind === 'engine') { everyone(function (x) { x.msg.textContent = 'Stars can’t start on this device. Tap 🎤 My turn to record yourself and compare. ' + starsNote(); }); return; }
+          everyone(function (x) { micError(e, x.msg); });
+        })
+        .then(function () { micStarting = false; asking = null; DL.subs = []; });
+      return;
+    }
+    p.then(function (s) {
+      micStarting = false; asking = null;
+      record(s, o.kind, o.onStop); if (o.onRec) o.onRec();
+    }, function (e) { micStarting = false; var to = asking && asking.msg.isConnected ? asking : o; asking = null; micError(e, to.msg); });
+  }
+  /* no stars on this device: play her voice back so she can compare with 🔊 Listen */
+  function compareOnly(buf, heard, msgEl) {
+    if (!msgEl.isConnected) return;   // the sheet was closed while recording
+    if (!heard) { msgEl.textContent = 'I didn’t hear you. Tap My turn and read it out loud.'; return; }
+    msgEl.textContent = 'Here is your voice. Tap 🔊 Listen and compare. ' + starsNote();
+    hearMe();
   }
   function feedback(stars, isSent) {
     if (stars >= 5) return ['Mastered! Great reading!', true];
@@ -267,11 +412,13 @@
       var hear = el('button', { text: '▶ Hear me', onclick: hearMe }); hear.disabled = true;
       mic.onclick = function () {
         if (rec) { rec.stop(); return; }
-        if (micStarting) return;   // already starting (double tap during the download)
         stopAudio(); msg.textContent = ''; msg.className = 'msg';
-        startMic(load, msg, isSent ? 'sent' : 'word', function (buf, heard) {
+        myTurn({ load: load, msg: msg, kind: isSent ? 'sent' : 'word',
+          onRec: function () { mic.classList.add('rec'); mic.textContent = '⏹ Stop'; msg.textContent = 'Read it now…'; },
+          onStop: function (buf, heard) {
             mic.classList.remove('rec'); mic.textContent = '🎤 My turn';
-            lastRec = buf; hear.disabled = false;
+            lastRec = buf; hear.disabled = !buf;
+            if (scorerOff() || !window.MT.ready()) return compareOnly(buf, heard, msg);
             if (!heard) { msg.textContent = 'I didn’t hear you. Tap My turn and read it out loud.'; return; }
             msg.textContent = 'Listening…'; mic.disabled = true;
             window.MT.to16k(buf).then(function (x) {
@@ -284,7 +431,7 @@
               if (isSent) spans.forEach(function (sp, i) { sp.classList.toggle('low', r.stars < 5 && r.words[i] < -3.5); });
               panel.querySelector('.cnt').textContent = (cur + 1) + ' of ' + list.length + (mastered(id) ? '  ✓ mastered' : '');
             }).catch(function () { mic.disabled = false; msg.textContent = 'Something went wrong. Tap My turn and try again.'; });
-        }).then(function (r) { if (r) { mic.classList.add('rec'); mic.textContent = '⏹ Stop'; } });
+          } });
       };
       panel.appendChild(el('div', { class: 'acts' }, [listen, mic]));
       panel.appendChild(load);
@@ -326,15 +473,18 @@
       });
       box.appendChild(line);
       var stars = el('span', { class: 'st', html: starsHTML(best(sid)) });
+      var rl = el('div', { class: 'load rl' });   // review M2: this sentence's own download line, in view
       var m = el('span', { class: 'm' });
       var lb = el('button', { text: '🔊', 'aria-label': 'Listen', onclick: function () { playSentence(s, spans); } });
       var mic = el('button', { class: 'mic', text: '🎤 My turn' });
       mic.onclick = function () {
         if (rec) { rec.stop(); return; }
-        if (micStarting) return;   // already starting (double tap during the download)
-        stopAudio(); m.textContent = '';
-        startMic(load, m, 'sent', function (buf, heard) {
-            mic.classList.remove('rec'); mic.textContent = '🎤 My turn'; lastRec = buf;
+        stopAudio(); m.textContent = ''; m.style.color = '';
+        myTurn({ load: rl, msg: m, kind: 'sent',
+          onRec: function () { mic.classList.add('rec'); mic.textContent = '⏹ Stop'; m.textContent = 'Read it now…'; },
+          onStop: function (buf, heard) {
+            mic.classList.remove('rec'); mic.textContent = '🎤 My turn'; lastRec = buf; hb.disabled = !buf;
+            if (scorerOff() || !window.MT.ready()) return compareOnly(buf, heard, m);
             if (!heard) { m.textContent = 'I didn’t hear you.'; return; }
             m.textContent = 'Listening…'; mic.disabled = true;
             window.MT.to16k(buf).then(function (x) { return window.MT.scoreSent(x, s); }).then(function (r) {
@@ -345,10 +495,11 @@
               spans.forEach(function (sp, i) { sp.classList.toggle('low', r.stars < 5 && r.words[i] < -3.5); });
               box.classList.toggle('done', mastered(sid));
             }).catch(function () { mic.disabled = false; m.textContent = 'Something went wrong. Try again.'; });
-        }).then(function (r) { if (r) { mic.classList.add('rec'); mic.textContent = '⏹ Stop'; } });
+          } });
       };
-      var hb = el('button', { text: '▶ Hear me', onclick: hearMe });
+      var hb = el('button', { text: '▶ Hear me', onclick: hearMe }); hb.disabled = true;   // review M4: only after a recording
       box.appendChild(el('div', { class: 'row' }, [lb, mic, hb, stars, m]));
+      box.appendChild(rl);
       panel.appendChild(box);
       blocks.push({ s: s, spans: spans });
     });
@@ -372,10 +523,160 @@
     $sheet.appendChild(panel);
   }
 
+  /* ---------- Write & circle mode (Nov 30, 2026: iPad feedback "she can't circle or write") ----------
+     A canvas over the page image. Finger, stylus or mouse (pointer events, touch-action:none while writing).
+     Strokes are stored in PAGE-RELATIVE coordinates (0..1 of the page width/height) in localStorage
+     ('ph-mm1-ink:p<n>'), so they survive a reload and scale with the page on rotation. Two fingers scroll the page.
+     With a stylus, finger/palm touches are ignored for drawing. Tap mode = the hotspots, exactly as before. */
+  var INK_COLORS = [['#e0403a', 'Red'], ['#2f6fe0', 'Blue'], ['#22a447', 'Green'], ['#1f2340', 'Black']];
+  var inkMode = 'tap', inkColor = INK_COLORS[0][0], inkTool = 'pen';   // kept while she moves between pages
+  function inkKey(n) { return KEY + '-ink:p' + n; }
+  function inkLoad(n) {
+    try { var d = JSON.parse(localStorage.getItem(inkKey(n)) || 'null'); return d && d.s instanceof Array ? d.s : []; } catch (e) { return []; }
+  }
+  function inkSave(n, strokes) {
+    try {
+      if (!strokes.length) localStorage.removeItem(inkKey(n));
+      else localStorage.setItem(inkKey(n), JSON.stringify({ v: 1, s: strokes }));
+      return true;
+    } catch (e) { toast('The drawing could not be saved on this device (storage full or private mode).', 4000); return false; }
+  }
+  function inkLayer(p, box, img) {
+    var cv = el('canvas', { class: 'ink', 'aria-hidden': 'true' });
+    box.appendChild(cv);
+    var g = cv.getContext('2d'), strokes = inkLoad(p.n), cur = null, penSeen = false;
+    var ptrs = {}, nPtr = 0, pan = null, palms = {}, nPalm = 0;
+    function size() {
+      var W = box.clientWidth, H = img.clientHeight || W * 3508 / 2480, dpr = Math.min(3, window.devicePixelRatio || 1);
+      if (!W) return;
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      cv.style.width = W + 'px'; cv.style.height = H + 'px';
+      draw();
+    }
+    function visible() {   // strokes after the last "Clear page" mark (Clear is undoable)
+      var i = strokes.length - 1; while (i >= 0 && !strokes[i].x) i--;
+      return strokes.slice(i + 1);
+    }
+    function line(st) {
+      var W = cv.width, H = cv.height, P = st.p;
+      g.globalCompositeOperation = st.e ? 'destination-out' : 'source-over';
+      g.strokeStyle = st.c || '#e0403a'; g.fillStyle = g.strokeStyle;
+      g.lineWidth = Math.max(1, st.w * W); g.lineCap = 'round'; g.lineJoin = 'round';
+      if (P.length === 2) { g.beginPath(); g.arc(P[0] * W, P[1] * H, g.lineWidth / 2, 0, 7); g.fill(); return; }
+      g.beginPath(); g.moveTo(P[0] * W, P[1] * H);
+      for (var i = 2; i < P.length - 2; i += 2) {   // smooth: quadratic through midpoints
+        var mx = (P[i] + P[i + 2]) / 2 * W, my = (P[i + 1] + P[i + 3]) / 2 * H;
+        g.quadraticCurveTo(P[i] * W, P[i + 1] * H, mx, my);
+      }
+      g.lineTo(P[P.length - 2] * W, P[P.length - 1] * H); g.stroke();
+    }
+    function draw() { g.clearRect(0, 0, cv.width, cv.height); visible().forEach(line); if (cur) line(cur); g.globalCompositeOperation = 'source-over'; }
+    function pt(e) {
+      var r = cv.getBoundingClientRect();
+      return [Math.round(Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * 1e4) / 1e4, Math.round(Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) * 1e4) / 1e4];
+    }
+    function down(e) {
+      if (inkMode !== 'write') return;
+      if (e.pointerType === 'pen') penSeen = true;
+      if (penSeen && e.pointerType === 'touch') {   // a stylus was used: fingers never draw (palm), but two fingers still scroll (review W3)
+        e.preventDefault();
+        palms[e.pointerId] = e.clientY; nPalm++;
+        try { cv.setPointerCapture(e.pointerId); } catch (x) {}
+        if (nPalm >= 2 && !cur) pan = { y: e.clientY };
+        return;
+      }
+      e.preventDefault();
+      ptrs[e.pointerId] = e.clientY; nPtr++;
+      try { cv.setPointerCapture(e.pointerId); } catch (x) {}
+      if (nPtr >= 2) { cur = null; draw(); pan = { y: e.clientY }; return; }   // two fingers: scroll, not draw
+      var q = pt(e);
+      cur = { c: inkTool === 'eraser' ? '#000' : inkColor, w: inkTool === 'eraser' ? 0.035 : 0.0075, p: q };
+      if (inkTool === 'eraser') cur.e = 1;
+      draw();
+    }
+    function move(e) {
+      if (e.pointerId in palms) {
+        e.preventDefault();
+        if (pan && nPalm >= 2) { var py = e.clientY, pd = py - palms[e.pointerId]; palms[e.pointerId] = py; window.scrollBy(0, -pd / nPalm); }
+        else palms[e.pointerId] = e.clientY;
+        return;
+      }
+      if (!(e.pointerId in ptrs)) return;
+      e.preventDefault();
+      if (pan) { var y = e.clientY, dy = y - ptrs[e.pointerId]; ptrs[e.pointerId] = y; window.scrollBy(0, -dy / Math.max(1, nPtr)); return; }
+      if (!cur) return;
+      var list = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!list || !list.length) list = [e];
+      list.forEach(function (ev) {
+        var q = pt(ev), P = cur.p, lx = P[P.length - 2], ly = P[P.length - 1];
+        if (Math.abs(q[0] - lx) + Math.abs(q[1] - ly) > 0.0015) P.push(q[0], q[1]);
+      });
+      draw();
+    }
+    function up(e) {
+      if (e.pointerId in palms) { delete palms[e.pointerId]; nPalm = Math.max(0, nPalm - 1); if (nPalm < 2 && !nPtr) pan = null; return; }
+      if (!(e.pointerId in ptrs)) return;
+      delete ptrs[e.pointerId]; nPtr = Math.max(0, nPtr - 1);
+      if (pan) { if (!nPtr) pan = null; return; }
+      if (cur) { strokes.push(cur); cur = null; draw(); inkSave(p.n, strokes); upd(); }
+    }
+    cv.addEventListener('pointerdown', down);
+    cv.addEventListener('pointermove', move);
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) { cv.addEventListener(t, up); });
+    cv.addEventListener('touchstart', function (e) { if (inkMode === 'write' && e.touches.length < 2) e.preventDefault(); }, { passive: false });   // old iOS: no scroll/zoom while writing
+    cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+
+    /* the bar: mode toggle + tools */
+    var bar = el('div', { class: 'inkbar' });
+    var bTap = el('button', { type: 'button', class: 'mode', 'data-m': 'tap', text: '👆 Tap to listen' });
+    var bWrite = el('button', { type: 'button', class: 'mode', 'data-m': 'write', text: '✏️ Write' });
+    var tools = el('div', { class: 'tools' });
+    var sw = INK_COLORS.map(function (c) {
+      var b = el('button', { type: 'button', class: 'sw', 'aria-label': c[1], title: c[1], style: 'background:' + c[0] });
+      b.addEventListener('click', function () { inkColor = c[0]; inkTool = 'pen'; upd(); });
+      tools.appendChild(b); return b;
+    });
+    var bEr = el('button', { type: 'button', class: 'tool', 'data-t': 'eraser', 'aria-label': 'Eraser', title: 'Eraser' }, [el('span', { text: '🧽' }), el('span', { class: 'lbl', text: ' Eraser' })]);
+    var bUndo = el('button', { type: 'button', class: 'tool', 'data-t': 'undo', 'aria-label': 'Undo', title: 'Undo' }, [el('span', { text: '↶' }), el('span', { class: 'lbl', text: ' Undo' })]);
+    var bClr = el('button', { type: 'button', class: 'tool', 'data-t': 'clear', 'aria-label': 'Clear page', title: 'Clear page' }, [el('span', { text: '🗑 Clear' }), el('span', { class: 'lbl', text: ' page' })]);
+    bEr.addEventListener('click', function () { inkTool = inkTool === 'eraser' ? 'pen' : 'eraser'; upd(); });
+    bUndo.addEventListener('click', function () { if (strokes.length) { strokes.pop(); draw(); inkSave(p.n, strokes); upd(); } });
+    bClr.addEventListener('click', function () { if (visible().length) { strokes.push({ x: 1, p: [] }); draw(); inkSave(p.n, strokes); upd(); } });
+    [bEr, bUndo, bClr].forEach(function (b) { tools.appendChild(b); });
+    tools.appendChild(el('div', { class: 'inkhow', text: 'One finger writes. Two fingers move the page.' }));   // review W2
+    bar.appendChild(el('div', { class: 'modes' }, [bTap, bWrite]));
+    bar.appendChild(tools);
+    var hint = null;
+    function setMode(m) { inkMode = m; stopAudio(); if (hint && m === 'write') { hint.remove(); hint = null; } upd(); }
+    bTap.addEventListener('click', function () { setMode('tap'); });
+    bWrite.addEventListener('click', function () { setMode('write'); });
+    function upd() {
+      var wr = inkMode === 'write';
+      box.classList.toggle('writing', wr);
+      bTap.classList.toggle('on', !wr); bWrite.classList.toggle('on', wr);
+      bTap.setAttribute('aria-pressed', !wr); bWrite.setAttribute('aria-pressed', wr);
+      tools.hidden = !wr;
+      sw.forEach(function (b, i) { b.classList.toggle('on', inkTool === 'pen' && inkColor === INK_COLORS[i][0]); });
+      bEr.classList.toggle('on', inkTool === 'eraser');
+      bUndo.disabled = !strokes.length; bClr.disabled = !visible().length;
+    }
+    // first time a READ / WRITE / check page opens: a one-line hint
+    if (/^(READ|WRITE|CHECK|RETAKE_PRACTICE|RETAKE_CHECK)$/.test(p.type)) {
+      var hk = KEY + '-hint:p' + p.n, seen = null;   // review W4: no hint while Write is already on
+      try { seen = localStorage.getItem(hk); if (!seen && inkMode !== 'write') localStorage.setItem(hk, '1'); } catch (e) {}
+      if (!seen && inkMode !== 'write') { hint = el('div', { class: 'inkhint', text: 'Tap ✏️ Write to circle and write on the page.' }); bar.appendChild(hint); bWrite.classList.add('nudge'); }
+    }
+    var onResize = function () { size(); };
+    window.addEventListener('resize', onResize); window.addEventListener('orientationchange', onResize);
+    if (window.ResizeObserver) { try { new ResizeObserver(onResize).observe(box); } catch (e) {} }
+    if (img.complete) size(); else img.addEventListener('load', size);
+    upd();
+    return { bar: bar, cleanup: function () { window.removeEventListener('resize', onResize); window.removeEventListener('orientationchange', onResize); } };
+  }
+
   /* ---------- views ---------- */
   function setAcc(u) { document.documentElement.style.setProperty('--acc', UNITC[u] || '#f28c28'); }
   function home() {
-    stopAudio(); setAcc(1); document.title = 'Miao Miao · ' + (DATA.packet ? DATA.packet.title : 'Phonics & Spelling · Workbook 1');
+    stopAudio(); if (inkNow) { inkNow.cleanup(); inkNow = null; } setAcc(1); document.title = 'Miao Miao · ' + (DATA.packet ? DATA.packet.title : 'Phonics & Spelling · Workbook 1');
     var w = el('div', { class: 'wrap' });
     $app.innerHTML = '';
     $app.appendChild(el('div', { class: 'top' }, [el('h1', { text: DATA.packet ? DATA.packet.title : 'Phonics & Spelling · Workbook 1' })]));
@@ -383,9 +684,10 @@
     var ol = el('ol');
     [(DATA.packet ? 'Scan the QR code on a page of the packet, or tap a day below.' : 'Scan the QR code on a page of the book, or tap a day below.') + ' The same page opens here.',
       'Tap any part of the page to hear it: the sound, the words, the sentences, and the instructions. On a Story page, tap the story box to open the story.',
+      'To circle and write on the page, tap ✏️ Write. To hear the page again, tap 👆 Tap to listen.',
       'Tap a word or a sentence. Listen, then tap 🎤 My turn and read it out loud. The first time, My turn downloads about 52 MB (once only), so use Wi-Fi.',
       '5 stars = mastered (a green ✓ on the page). Fewer stars? Listen again and try again until the bar is full.',
-      'If the microphone does not work in WeChat, tap ··· (top right) and choose “Open in browser”. Then allow the microphone.'
+      'If the microphone does not work in WeChat, tap ··· (top right) and choose “Open in Safari” (Android: “Open in browser”). Then allow the microphone.'
     ].forEach(function (t) { ol.appendChild(el('li', { text: t })); });
     w.appendChild(el('div', { class: 'howto' }, [el('h2', { text: 'How to use this page (for grown-ups)' }), ol]));
     var G = groups(), units = {};
@@ -409,10 +711,11 @@
       });
       card.appendChild(grid); w.appendChild(card);
     });
-    w.appendChild(el('p', { class: 'tip', text: 'Progress is saved on this phone.' }));
+    w.appendChild(el('p', { class: 'tip', text: 'Progress and drawings are saved on this device.' }));
     $app.appendChild(w);
     window.scrollTo(0, 0);
   }
+  var inkNow = null;
   function page(n) {
     stopAudio();
     var p = pageByN(n); if (!p) return home();
@@ -427,7 +730,7 @@
     var w = el('div', { class: 'wrap' });
     if (g.pages.length > 1) {
       var tabs = el('div', { class: 'tabs' });
-      g.pages.forEach(function (q) { tabs.appendChild(el('a', { href: '#p' + q.n, class: q === p ? 'on' : '', text: tabName(q) })); });
+      g.pages.forEach(function (q) { tabs.appendChild(el('a', { href: '#p' + q.n, class: q === p ? 'on' : '', text: tabName(q) + ' page' })); });   // review W1: not a second "Write" button
       w.appendChild(tabs);
     } else w.appendChild(el('div', { style: 'height:10px' }));
     var it = groupItems(g);
@@ -437,6 +740,7 @@
     var box = el('div', { class: 'pagebox' });
     var img = el('img', { src: 'img/p' + p.n + '.jpg?v=1', alt: 'Page ' + PN(p) });
     box.appendChild(img);
+    img.setAttribute('draggable', 'false');
     var pageList = p.items.filter(function (x) { return x.indexOf('st:') !== 0; });
     var hsEls = [];
     function refreshChecks() {
@@ -461,10 +765,14 @@
       });
       box.appendChild(b); hsEls.push({ e: b, h: h });
     });
+    if (inkNow) inkNow.cleanup();
+    inkNow = inkLayer(p, box, img);
+    w.appendChild(inkNow.bar);
     w.appendChild(box);
     refreshChecks();
     w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
     if (p.big) w.appendChild(bigBlock(p));
+    if (p.type === 'HOW_TO_USE (grown-up)') w.appendChild(el('p', { class: 'tip inktip', text: 'Tap ✏️ Write to circle and write on the page with a finger or a pen.' }));
     if (p.lines) w.appendChild(linesBlock(p));
     if (p.dict) w.appendChild(grownBlock(p));
     var V = VIS(), idx = V.indexOf(p), prev = idx >= 0 ? V[idx - 1] : null, next = idx >= 0 ? V[idx + 1] : null;
@@ -473,6 +781,7 @@
       next ? el('a', { href: '#p' + next.n, text: 'Page ' + PN(next) + ' ▶' }) : el('span')
     ]));
     $app.appendChild(w);
+    var topEl = $app.querySelector('.top'); if (topEl) document.documentElement.style.setProperty('--toph', topEl.offsetHeight + 'px');
     growTargets(box, hsEls);
     window.scrollTo(0, 0);
   }
