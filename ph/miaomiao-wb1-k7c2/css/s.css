@@ -106,44 +106,34 @@ a{color:inherit}
 .bigbtn{min-width:48px;min-height:48px;flex:1 1 48px;font-size:19px;font-weight:700;border-radius:12px;border:2px solid var(--acc,#E8761A);background:#fff;color:#1d2142;cursor:pointer}
 .bigbtn.playing{background:#ffe9a8}
 
-/* Nov 30, 2026: Write & circle mode (canvas over the page) */
-.pagebox .ink{position:absolute;left:0;top:0;width:100%;height:100%;z-index:5;pointer-events:none;touch-action:auto}
-.pagebox.writing .ink{pointer-events:auto;touch-action:none;cursor:crosshair}
-.pagebox.writing{box-shadow:0 0 0 3px var(--acc),0 2px 10px rgba(0,0,0,.12)}
+/* Nov 30, 2026 (v6): one page, tap to hear AND draw. The canvas is always on top of the page image.
+   One finger on the page draws or taps (no scrolling); two fingers pan or pinch (touch-action: pinch-zoom). */
+.pagebox .ink{position:absolute;left:0;top:0;width:100%;height:100%;z-index:5;touch-action:pinch-zoom;cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.pagebox .ink.off{pointer-events:none}
 .pagebox img{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.inkbar{position:sticky;top:var(--toph,52px);z-index:15;background:var(--bg);padding:6px 0 6px;margin:0 -2px}
-.inkbar .modes{display:flex;gap:8px}
-.inkbar .mode{flex:1;min-height:46px;border-radius:14px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:17px;padding:8px 6px}
-.inkbar .mode.on{background:var(--acc);border-color:var(--acc);color:#fff}
-.inkbar .mode.nudge:not(.on){animation:nudge 1.2s ease-in-out 3}
-@keyframes nudge{50%{box-shadow:0 0 0 5px rgba(242,140,40,.35)}}
-.inkbar .tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
-.inkbar .tools[hidden]{display:none}
-.inkbar .sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--line);padding:0}
+.inkbar{position:sticky;top:var(--toph,52px);z-index:15;background:var(--bg);padding:6px 0;margin:0 -2px}
+.inkbar .tools{display:flex;flex-wrap:nowrap;align-items:center;gap:8px}
+.inkbar .sw{width:44px;height:44px;flex:0 0 44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--line);padding:0}
 .inkbar .sw.on{box-shadow:0 0 0 3px var(--ink);transform:scale(1.08)}
-.inkbar .tool{min-height:44px;border-radius:12px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:15px;padding:6px 10px}
+.inkbar .tool{min-height:44px;border-radius:12px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:15px;padding:6px 10px;white-space:nowrap}
 .inkbar .tool.on{background:#ffe9a8;border-color:#e0b400}
 .inkbar .tool:disabled{opacity:.45}
-.inkhint{margin-top:8px;background:#fff3c4;border:2px solid #f2c94c;border-radius:12px;padding:8px 10px;font-weight:700;text-align:center}
+.inkbar .tool[data-t=eraser]{margin-left:auto}
+.inkhint{position:absolute;left:4px;right:4px;top:calc(100% + 6px);z-index:16;box-shadow:0 4px 14px rgba(0,0,0,.18);background:#fff3c4;border:2px solid #f2c94c;border-radius:12px;padding:8px 10px;font-weight:700;text-align:center;line-height:1.35}
+.inkhint b{color:var(--acc);white-space:nowrap}
 .load .dl{height:10px;background:#efe6da;border-radius:6px;overflow:hidden;margin:6px auto 0;max-width:320px}
 .load .dl i{display:block;height:100%;background:var(--acc);width:0;transition:width .2s}
 .load{font-weight:700}
 @media (max-width:600px){
-.inkbar .tools{gap:6px;flex-wrap:nowrap}
+.inkbar .tools{gap:6px}
 .inkbar .sw{width:36px;height:36px;flex:0 0 36px}
-.inkbar .tool{min-width:44px;padding:6px 8px;white-space:nowrap}
+.inkbar .tool{min-width:44px;padding:6px 8px}
 .inkbar .tool .lbl{display:none}
-.inkbar .mode{min-height:44px;font-size:16px}
 }
-/* review round 3 */
-.inkbar .inkhow{flex-basis:100%;font-size:13px;color:var(--soft);font-weight:700;margin-top:-2px}
-@media (max-width:600px){.inkbar .tools{flex-wrap:wrap}.inkbar .inkhow{order:9}}
 .story .rl{text-align:left;margin-top:4px}
 .story .rl:empty{display:none}
 @media (max-height:500px) and (orientation:landscape){
 .top{padding-top:max(4px,env(safe-area-inset-top));padding-bottom:4px}
 .top h1{font-size:16px}.top .btn-home{padding:4px 10px}
-.inkbar{padding:3px 0}.inkbar .mode{min-height:36px;font-size:15px;padding:4px 6px}
-.inkbar .tools{margin-top:4px;flex-wrap:nowrap}.inkbar .sw{width:32px;height:32px;flex:0 0 32px}.inkbar .tool{min-height:36px;padding:3px 8px}
-.inkbar .inkhow{display:none}
+.inkbar{padding:3px 0}.inkbar .sw{width:32px;height:32px;flex:0 0 32px}.inkbar .tool{min-height:36px;padding:3px 8px}
 }

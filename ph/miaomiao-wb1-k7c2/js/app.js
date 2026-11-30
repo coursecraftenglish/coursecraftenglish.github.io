@@ -523,13 +523,21 @@
     $sheet.appendChild(panel);
   }
 
-  /* ---------- Write & circle mode (Nov 30, 2026: iPad feedback "she can't circle or write") ----------
-     A canvas over the page image. Finger, stylus or mouse (pointer events, touch-action:none while writing).
-     Strokes are stored in PAGE-RELATIVE coordinates (0..1 of the page width/height) in localStorage
-     ('ph-mm1-ink:p<n>'), so they survive a reload and scale with the page on rotation. Two fingers scroll the page.
-     With a stylus, finger/palm touches are ignored for drawing. Tap mode = the hotspots, exactly as before. */
+  /* ---------- One page: tap to hear AND draw (Nov 30, 2026: "no mode switching, effortless for a 6-7-year-old") ----------
+     The ink canvas lies over the page image ALL the time and gets every pointer (finger, stylus, mouse alike):
+     - TAP  = up within TAP_MS of down, never moved more than TAP_PX from the start point. The hotspot under that
+              point gets a click (same handlers as before: clip + highlight, practice sheet with My turn, story box).
+              The click is fired from the browser's own trusted 'click' on the canvas (a real user gesture for iOS audio),
+              or from a short fallback timer if no click comes. No hotspot under the point = nothing happens. No dot.
+     - STROKE = moved past TAP_PX. Ink starts at the down point (the buffered points are kept), and no audio plays.
+     - Two fingers: the browser pans/pinches (canvas touch-action: pinch-zoom; one finger never scrolls on the page).
+       If a browser does not take over the gesture (no pointercancel), the page is scrolled by hand.
+     - After a stylus has been used, fingers no longer draw (palm), but finger taps still play and two fingers still scroll.
+     Strokes are stored PAGE-RELATIVE (0..1) in localStorage 'ph-mm1-ink:p<n>' (try/catch) and redrawn on resize/rotation. */
   var INK_COLORS = [['#e0403a', 'Red'], ['#2f6fe0', 'Blue'], ['#22a447', 'Green'], ['#1f2340', 'Black']];
-  var inkMode = 'tap', inkColor = INK_COLORS[0][0], inkTool = 'pen';   // kept while she moves between pages
+  var TAP_PX = 10, TAP_MS = 500, CLICK_WAIT = 350, ERASER_IDLE = 5000;
+  var inkColor = INK_COLORS[0][0], inkTool = 'pen', HAS_PE = !!window.PointerEvent;   // colour kept while she moves between pages
+  var K_HINT = KEY + '-hint-one';
   function inkKey(n) { return KEY + '-ink:p' + n; }
   function inkLoad(n) {
     try { var d = JSON.parse(localStorage.getItem(inkKey(n)) || 'null'); return d && d.s instanceof Array ? d.s : []; } catch (e) { return []; }
@@ -541,11 +549,21 @@
       return true;
     } catch (e) { toast('The drawing could not be saved on this device (storage full or private mode).', 4000); return false; }
   }
+  /* the hotspot (topmost) under a screen point, looking through the canvas */
+  function hotspotAt(x, y, box) {
+    var L = document.elementsFromPoint ? document.elementsFromPoint(x, y) : [];
+    for (var i = 0; i < L.length; i++) {
+      var h = L[i].closest ? L[i].closest('.hs') : null;
+      if (h && box.contains(h)) return h;
+    }
+    return null;
+  }
   function inkLayer(p, box, img) {
-    var cv = el('canvas', { class: 'ink', 'aria-hidden': 'true' });
+    var cv = el('canvas', { class: 'ink' + (HAS_PE ? '' : ' off'), 'aria-hidden': 'true' });
     box.appendChild(cv);
     var g = cv.getContext('2d'), strokes = inkLoad(p.n), cur = null, penSeen = false;
-    var ptrs = {}, nPtr = 0, pan = null, palms = {}, nPalm = 0;
+    var P = {}, nP = 0, pan = false;   // live pointers: {x0,y0,t0,y,moved,draw,buf,touch}
+    var lastTap = null, tapTimer = 0, erTimer = 0;
     function size() {
       var W = box.clientWidth, H = img.clientHeight || W * 3508 / 2480, dpr = Math.min(3, window.devicePixelRatio || 1);
       if (!W) return;
@@ -558,119 +576,146 @@
       return strokes.slice(i + 1);
     }
     function line(st) {
-      var W = cv.width, H = cv.height, P = st.p;
+      var W = cv.width, H = cv.height, Q = st.p;
       g.globalCompositeOperation = st.e ? 'destination-out' : 'source-over';
       g.strokeStyle = st.c || '#e0403a'; g.fillStyle = g.strokeStyle;
       g.lineWidth = Math.max(1, st.w * W); g.lineCap = 'round'; g.lineJoin = 'round';
-      if (P.length === 2) { g.beginPath(); g.arc(P[0] * W, P[1] * H, g.lineWidth / 2, 0, 7); g.fill(); return; }
-      g.beginPath(); g.moveTo(P[0] * W, P[1] * H);
-      for (var i = 2; i < P.length - 2; i += 2) {   // smooth: quadratic through midpoints
-        var mx = (P[i] + P[i + 2]) / 2 * W, my = (P[i + 1] + P[i + 3]) / 2 * H;
-        g.quadraticCurveTo(P[i] * W, P[i + 1] * H, mx, my);
+      if (Q.length === 2) { g.beginPath(); g.arc(Q[0] * W, Q[1] * H, g.lineWidth / 2, 0, 7); g.fill(); return; }
+      g.beginPath(); g.moveTo(Q[0] * W, Q[1] * H);
+      for (var i = 2; i < Q.length - 2; i += 2) {   // smooth: quadratic through midpoints
+        var mx = (Q[i] + Q[i + 2]) / 2 * W, my = (Q[i + 1] + Q[i + 3]) / 2 * H;
+        g.quadraticCurveTo(Q[i] * W, Q[i + 1] * H, mx, my);
       }
-      g.lineTo(P[P.length - 2] * W, P[P.length - 1] * H); g.stroke();
+      g.lineTo(Q[Q.length - 2] * W, Q[Q.length - 1] * H); g.stroke();
     }
     function draw() { g.clearRect(0, 0, cv.width, cv.height); visible().forEach(line); if (cur) line(cur); g.globalCompositeOperation = 'source-over'; }
-    function pt(e) {
+    function rel(x, y) {
       var r = cv.getBoundingClientRect();
-      return [Math.round(Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * 1e4) / 1e4, Math.round(Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) * 1e4) / 1e4];
+      return [Math.round(Math.min(1, Math.max(0, (x - r.left) / r.width)) * 1e4) / 1e4, Math.round(Math.min(1, Math.max(0, (y - r.top) / r.height)) * 1e4) / 1e4];
     }
+    function addPt(q) { var Q = cur.p, lx = Q[Q.length - 2], ly = Q[Q.length - 1]; if (Math.abs(q[0] - lx) + Math.abs(q[1] - ly) > 0.0015) Q.push(q[0], q[1]); }
+    function dropCur() { if (cur) { cur = null; draw(); } }
+    function commit() {
+      if (!cur) return;
+      var st = cur; cur = null;
+      if (st.p.length >= 4) { strokes.push(st); inkSave(p.n, strokes); }
+      draw(); upd();
+      if (st.e) armEraser();
+    }
+    function startPan() { pan = true; Object.keys(P).forEach(function (k) { P[k].draw = false; P[k].tapOk = false; }); }
     function down(e) {
-      if (inkMode !== 'write') return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
       if (e.pointerType === 'pen') penSeen = true;
-      if (penSeen && e.pointerType === 'touch') {   // a stylus was used: fingers never draw (palm), but two fingers still scroll (review W3)
-        e.preventDefault();
-        palms[e.pointerId] = e.clientY; nPalm++;
-        try { cv.setPointerCapture(e.pointerId); } catch (x) {}
-        if (nPalm >= 2 && !cur) pan = { y: e.clientY };
-        return;
-      }
-      e.preventDefault();
-      ptrs[e.pointerId] = e.clientY; nPtr++;
+      e.preventDefault();   // mouse: no text selection / image drag. (Touch scrolling is governed by touch-action.)
       try { cv.setPointerCapture(e.pointerId); } catch (x) {}
-      if (nPtr >= 2) { cur = null; draw(); pan = { y: e.clientY }; return; }   // two fingers: scroll, not draw
-      var q = pt(e);
-      cur = { c: inkTool === 'eraser' ? '#000' : inkColor, w: inkTool === 'eraser' ? 0.035 : 0.0075, p: q };
-      if (inkTool === 'eraser') cur.e = 1;
-      draw();
+      clearTimeout(tapTimer); lastTap = null;
+      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: Date.now(), y: e.clientY, moved: false, tapOk: true, buf: [rel(e.clientX, e.clientY)],
+        mayDraw: !(penSeen && e.pointerType === 'touch') };   // after a stylus, fingers do not draw (palm)
+      nP++;
+      if (nP >= 2) {   // a second finger: scroll / pinch, never draw. A stroke that only just began is dropped.
+        Object.keys(P).forEach(function (k) { var o = P[k]; if (o.draw && cur && Date.now() - o.t0 > 300) commit(); });
+        dropCur(); startPan();
+      }
     }
     function move(e) {
-      if (e.pointerId in palms) {
-        e.preventDefault();
-        if (pan && nPalm >= 2) { var py = e.clientY, pd = py - palms[e.pointerId]; palms[e.pointerId] = py; window.scrollBy(0, -pd / nPalm); }
-        else palms[e.pointerId] = e.clientY;
+      var o = P[e.pointerId]; if (!o) return;
+      if (pan) {   // fallback when the browser did not take over the two-finger gesture
+        var dy = e.clientY - o.y; o.y = e.clientY;
+        if (nP >= 2 && dy) window.scrollBy(0, -dy / nP);
         return;
       }
-      if (!(e.pointerId in ptrs)) return;
-      e.preventDefault();
-      if (pan) { var y = e.clientY, dy = y - ptrs[e.pointerId]; ptrs[e.pointerId] = y; window.scrollBy(0, -dy / Math.max(1, nPtr)); return; }
-      if (!cur) return;
-      var list = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!list || !list.length) list = [e];
+      o.y = e.clientY;
+      var list = e.getCoalescedEvents ? e.getCoalescedEvents() : null; if (!list || !list.length) list = [e];
       list.forEach(function (ev) {
-        var q = pt(ev), P = cur.p, lx = P[P.length - 2], ly = P[P.length - 1];
-        if (Math.abs(q[0] - lx) + Math.abs(q[1] - ly) > 0.0015) P.push(q[0], q[1]);
+        if (!o.moved && Math.max(Math.abs(ev.clientX - o.x0), Math.abs(ev.clientY - o.y0)) > TAP_PX) {
+          o.moved = true; o.tapOk = false;
+          if (o.mayDraw) {   // it is a stroke: start the ink at the down point, with every point so far
+            o.draw = true;
+            cur = { c: inkTool === 'eraser' ? '#000' : inkColor, w: inkTool === 'eraser' ? 0.035 : 0.0075, p: o.buf[0].slice() };
+            if (inkTool === 'eraser') { cur.e = 1; clearTimeout(erTimer); }
+            for (var i = 1; i < o.buf.length; i++) addPt(o.buf[i]);
+          }
+        }
+        var q = rel(ev.clientX, ev.clientY);
+        if (o.draw && cur) addPt(q); else if (!o.moved) o.buf.push(q);
       });
-      draw();
+      if (o.draw) draw();
     }
     function up(e) {
-      if (e.pointerId in palms) { delete palms[e.pointerId]; nPalm = Math.max(0, nPalm - 1); if (nPalm < 2 && !nPtr) pan = null; return; }
-      if (!(e.pointerId in ptrs)) return;
-      delete ptrs[e.pointerId]; nPtr = Math.max(0, nPtr - 1);
-      if (pan) { if (!nPtr) pan = null; return; }
-      if (cur) { strokes.push(cur); cur = null; draw(); inkSave(p.n, strokes); upd(); }
+      var o = P[e.pointerId]; if (!o) return;
+      delete P[e.pointerId]; nP = Math.max(0, nP - 1);
+      dismissHint();   // the hint floats over the page (no layout jump when it goes)
+      if (e.type !== 'pointerup') {   // pointercancel / lost capture: the browser took the gesture (two-finger pan or pinch)
+        if (o.draw) dropCur();
+        if (nP === 0) pan = false; else startPan();
+        return;
+      }
+      if (pan) { if (nP === 0) pan = false; return; }
+      if (o.draw) { commit(); return; }
+      if (o.tapOk && !o.moved && Date.now() - o.t0 <= TAP_MS) {
+        // a TAP: play it from the browser's trusted click on the canvas (iOS audio needs a user gesture); fallback timer
+        lastTap = { x: o.x0, y: o.y0 };
+        tapTimer = setTimeout(fireTap, CLICK_WAIT);
+      }
     }
-    cv.addEventListener('pointerdown', down);
-    cv.addEventListener('pointermove', move);
-    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) { cv.addEventListener(t, up); });
-    cv.addEventListener('touchstart', function (e) { if (inkMode === 'write' && e.touches.length < 2) e.preventDefault(); }, { passive: false });   // old iOS: no scroll/zoom while writing
+    function fireTap() {
+      clearTimeout(tapTimer);
+      var t = lastTap; lastTap = null; if (!t) return;
+      var h = hotspotAt(t.x, t.y, box);
+      if (h) h.click();   // the hotspot's own handler: clip + highlight, practice sheet, story box
+    }
+    if (HAS_PE) {
+      cv.addEventListener('pointerdown', down);
+      cv.addEventListener('pointermove', move);
+      ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) { cv.addEventListener(t, function (e) { if (t !== 'lostpointercapture' || P[e.pointerId]) up(e); }); });
+      cv.addEventListener('click', function () { if (lastTap) fireTap(); });
+    }
     cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
 
-    /* the bar: mode toggle + tools */
+    /* the toolbar: always visible, one row */
     var bar = el('div', { class: 'inkbar' });
-    var bTap = el('button', { type: 'button', class: 'mode', 'data-m': 'tap', text: '👆 Tap to listen' });
-    var bWrite = el('button', { type: 'button', class: 'mode', 'data-m': 'write', text: '✏️ Write' });
     var tools = el('div', { class: 'tools' });
     var sw = INK_COLORS.map(function (c) {
-      var b = el('button', { type: 'button', class: 'sw', 'aria-label': c[1], title: c[1], style: 'background:' + c[0] });
-      b.addEventListener('click', function () { inkColor = c[0]; inkTool = 'pen'; upd(); });
+      var b = el('button', { type: 'button', class: 'sw', 'aria-label': c[1] + ' pen', title: c[1], style: 'background:' + c[0] });
+      b.addEventListener('click', function () { inkColor = c[0]; setTool('pen'); });
       tools.appendChild(b); return b;
     });
     var bEr = el('button', { type: 'button', class: 'tool', 'data-t': 'eraser', 'aria-label': 'Eraser', title: 'Eraser' }, [el('span', { text: '🧽' }), el('span', { class: 'lbl', text: ' Eraser' })]);
     var bUndo = el('button', { type: 'button', class: 'tool', 'data-t': 'undo', 'aria-label': 'Undo', title: 'Undo' }, [el('span', { text: '↶' }), el('span', { class: 'lbl', text: ' Undo' })]);
-    var bClr = el('button', { type: 'button', class: 'tool', 'data-t': 'clear', 'aria-label': 'Clear page', title: 'Clear page' }, [el('span', { text: '🗑 Clear' }), el('span', { class: 'lbl', text: ' page' })]);
-    bEr.addEventListener('click', function () { inkTool = inkTool === 'eraser' ? 'pen' : 'eraser'; upd(); });
+    var bClr = el('button', { type: 'button', class: 'tool', 'data-t': 'clear', 'aria-label': 'Clear page', title: 'Clear page' }, [el('span', { text: '🗑' }), el('span', { class: 'lbl', text: ' Clear' })]);
+    function armEraser() { clearTimeout(erTimer); if (inkTool === 'eraser') erTimer = setTimeout(function () { if (!cur) setTool('pen'); else armEraser(); }, ERASER_IDLE); }
+    function setTool(t) { inkTool = t; clearTimeout(erTimer); if (t === 'eraser') armEraser(); upd(); }
+    bEr.addEventListener('click', function () { setTool(inkTool === 'eraser' ? 'pen' : 'eraser'); });
     bUndo.addEventListener('click', function () { if (strokes.length) { strokes.pop(); draw(); inkSave(p.n, strokes); upd(); } });
     bClr.addEventListener('click', function () { if (visible().length) { strokes.push({ x: 1, p: [] }); draw(); inkSave(p.n, strokes); upd(); } });
     [bEr, bUndo, bClr].forEach(function (b) { tools.appendChild(b); });
-    tools.appendChild(el('div', { class: 'inkhow', text: 'One finger writes. Two fingers move the page.' }));   // review W2
-    bar.appendChild(el('div', { class: 'modes' }, [bTap, bWrite]));
     bar.appendChild(tools);
-    var hint = null;
-    function setMode(m) { inkMode = m; stopAudio(); if (hint && m === 'write') { hint.remove(); hint = null; } upd(); }
-    bTap.addEventListener('click', function () { setMode('tap'); });
-    bWrite.addEventListener('click', function () { setMode('write'); });
     function upd() {
-      var wr = inkMode === 'write';
-      box.classList.toggle('writing', wr);
-      bTap.classList.toggle('on', !wr); bWrite.classList.toggle('on', wr);
-      bTap.setAttribute('aria-pressed', !wr); bWrite.setAttribute('aria-pressed', wr);
-      tools.hidden = !wr;
-      sw.forEach(function (b, i) { b.classList.toggle('on', inkTool === 'pen' && inkColor === INK_COLORS[i][0]); });
-      bEr.classList.toggle('on', inkTool === 'eraser');
+      sw.forEach(function (b, i) { var on = inkTool === 'pen' && inkColor === INK_COLORS[i][0]; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+      bEr.classList.toggle('on', inkTool === 'eraser'); bEr.setAttribute('aria-pressed', inkTool === 'eraser');
       bUndo.disabled = !strokes.length; bClr.disabled = !visible().length;
     }
-    // first time a READ / WRITE / check page opens: a one-line hint
-    if (/^(READ|WRITE|CHECK|RETAKE_PRACTICE|RETAKE_CHECK)$/.test(p.type)) {
-      var hk = KEY + '-hint:p' + p.n, seen = null;   // review W4: no hint while Write is already on
-      try { seen = localStorage.getItem(hk); if (!seen && inkMode !== 'write') localStorage.setItem(hk, '1'); } catch (e) {}
-      if (!seen && inkMode !== 'write') { hint = el('div', { class: 'inkhint', text: 'Tap ✏️ Write to circle and write on the page.' }); bar.appendChild(hint); bWrite.classList.add('nudge'); }
+    // one-time hint (the first page she opens), closed by a tap on it or by using the page
+    var hint = null;
+    function dismissHint() { if (hint) { hint.remove(); hint = null; lsSet(K_HINT, '1'); } }   // seen = closed, used the page, or 20 s on screen
+    if (HAS_PE && !lsGet(K_HINT)) {
+      hint = el('button', { type: 'button', class: 'inkhint' }, [
+        el('span', { text: 'Tap a word to hear it. Draw with your finger to circle or write. Use two fingers to scroll.' }),
+        el('b', { text: ' OK' })]);
+      hint.addEventListener('click', dismissHint);
+      bar.appendChild(hint);
+      setTimeout(function () { if (hint && hint.isConnected) dismissHint(); }, 20000);
     }
     var onResize = function () { size(); };
     window.addEventListener('resize', onResize); window.addEventListener('orientationchange', onResize);
-    if (window.ResizeObserver) { try { new ResizeObserver(onResize).observe(box); } catch (e) {} }
+    var ro = null;
+    if (window.ResizeObserver) { try { ro = new ResizeObserver(onResize); ro.observe(box); } catch (e) {} }
     if (img.complete) size(); else img.addEventListener('load', size);
     upd();
-    return { bar: bar, cleanup: function () { window.removeEventListener('resize', onResize); window.removeEventListener('orientationchange', onResize); } };
+    return { bar: bar, cleanup: function () {
+      window.removeEventListener('resize', onResize); window.removeEventListener('orientationchange', onResize);
+      if (ro) ro.disconnect(); clearTimeout(tapTimer); clearTimeout(erTimer);
+    } };
   }
 
   /* ---------- views ---------- */
@@ -684,7 +729,8 @@
     var ol = el('ol');
     [(DATA.packet ? 'Scan the QR code on a page of the packet, or tap a day below.' : 'Scan the QR code on a page of the book, or tap a day below.') + ' The same page opens here.',
       'Tap any part of the page to hear it: the sound, the words, the sentences, and the instructions. On a Story page, tap the story box to open the story.',
-      'To circle and write on the page, tap ✏️ Write. To hear the page again, tap 👆 Tap to listen.',
+      'To circle or write, draw on the page with a finger. To scroll, use two fingers on the page.',
+      'Above the page: pick a color, 🧽 erase, ↶ undo, or 🗑 clear the page.',
       'Tap a word or a sentence. Listen, then tap 🎤 My turn and read it out loud. The first time, My turn downloads about 52 MB (once only), so use Wi-Fi.',
       '5 stars = mastered (a green ✓ on the page). Fewer stars? Listen again and try again until the bar is full.',
       'If the microphone does not work in WeChat, tap ··· (top right) and choose “Open in Safari” (Android: “Open in browser”). Then allow the microphone.'
@@ -730,7 +776,7 @@
     var w = el('div', { class: 'wrap' });
     if (g.pages.length > 1) {
       var tabs = el('div', { class: 'tabs' });
-      g.pages.forEach(function (q) { tabs.appendChild(el('a', { href: '#p' + q.n, class: q === p ? 'on' : '', text: tabName(q) + ' page' })); });   // review W1: not a second "Write" button
+      g.pages.forEach(function (q) { tabs.appendChild(el('a', { href: '#p' + q.n, class: q === p ? 'on' : '', text: tabName(q) })); });   // v9: no Write mode any more, so plain Read / Story / Write
       w.appendChild(tabs);
     } else w.appendChild(el('div', { style: 'height:10px' }));
     var it = groupItems(g);
@@ -772,7 +818,7 @@
     refreshChecks();
     w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
     if (p.big) w.appendChild(bigBlock(p));
-    if (p.type === 'HOW_TO_USE (grown-up)') w.appendChild(el('p', { class: 'tip inktip', text: 'Tap ✏️ Write to circle and write on the page with a finger or a pen.' }));
+    if (p.type === 'HOW_TO_USE (grown-up)') w.appendChild(el('p', { class: 'tip inktip', text: 'On every page: tap a word to hear it. Draw with a finger to circle or write. Use two fingers to scroll.' }));
     if (p.lines) w.appendChild(linesBlock(p));
     if (p.dict) w.appendChild(grownBlock(p));
     var V = VIS(), idx = V.indexOf(p), prev = idx >= 0 ? V[idx - 1] : null, next = idx >= 0 ? V[idx + 1] : null;
