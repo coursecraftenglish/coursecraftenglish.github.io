@@ -534,9 +534,20 @@
        If a browser does not take over the gesture (no pointercancel), the page is scrolled by hand.
      - After a stylus has been used, fingers no longer draw (palm), but finger taps still play and two fingers still scroll.
      Strokes are stored PAGE-RELATIVE (0..1) in localStorage 'ph-mm1-ink:p<n>' (try/catch) and redrawn on resize/rotation. */
+  /* Nov 30, 2026 (v11) stylus rules:
+     - A pen's eraser end (buttons & 32 / button 5) or barrel button (buttons & 2 / button 2) erases that stroke;
+       releasing the button = the next stroke draws again. A pen tap without movement still plays.
+     - Apple Pencil gives web pages no eraser button, double-tap or squeeze. So once a pen has DRAWN in this session,
+       a finger DRAG erases (like note apps); a finger TAP still plays. Palm guards: no finger ink while a pen is down,
+       for 400 ms after the pen lifts, or for a very wide contact; a finger rub that is still going when the pen
+       touches down is undone.
+     - Before a pen has drawn (only seen), fingers do not draw (palm), as before. */
   var INK_COLORS = [['#e0403a', 'Red'], ['#2f6fe0', 'Blue'], ['#22a447', 'Green'], ['#1f2340', 'Black']];
-  var TAP_PX = 10, TAP_MS = 500, CLICK_WAIT = 350, ERASER_IDLE = 5000;
+  var TAP_PX = 10, TAP_PX_PEN = 3, TAP_MS = 500,   // v11: a pen is precise: short marks (t crossbar, k arms) are strokes, not taps
+      CLICK_WAIT = 350, ERASER_IDLE = 5000, ER_W = 0.035, PALM_MS = 400, PALM_PX = 44;
   var inkColor = INK_COLORS[0][0], inkTool = 'pen', HAS_PE = !!window.PointerEvent;   // colour kept while she moves between pages
+  var penSeen = false, penDrew = false, penToast = false, penUpAt = 0;   // this session (kept between pages)
+  function penEraseBtn(e) { return e.pointerType === 'pen' && (((e.buttons || 0) & 32) || ((e.buttons || 0) & 2) || e.button === 5 || e.button === 2); }
   var K_HINT = KEY + '-hint-one';
   function inkKey(n) { return KEY + '-ink:p' + n; }
   function inkLoad(n) {
@@ -558,10 +569,11 @@
     }
     return null;
   }
-  function inkLayer(p, box, img) {
+  function inkLayer(p, box, img, opts) {
+    opts = opts || {};
     var cv = el('canvas', { class: 'ink' + (HAS_PE ? '' : ' off'), 'aria-hidden': 'true' });
     box.appendChild(cv);
-    var g = cv.getContext('2d'), strokes = inkLoad(p.n), cur = null, penSeen = false;
+    var g = cv.getContext('2d'), strokes = inkLoad(p.n), cur = null;
     var P = {}, nP = 0, pan = false;   // live pointers: {x0,y0,t0,y,moved,draw,buf,touch}
     var lastTap = null, tapTimer = 0, erTimer = 0;
     function size() {
@@ -578,6 +590,7 @@
     function line(st) {
       var W = cv.width, H = cv.height, Q = st.p;
       g.globalCompositeOperation = st.e ? 'destination-out' : 'source-over';
+      g.globalAlpha = st.fa == null ? 1 : st.fa;   // v11: a wrong circle fades out
       g.strokeStyle = st.c || '#e0403a'; g.fillStyle = g.strokeStyle;
       g.lineWidth = Math.max(1, st.w * W); g.lineCap = 'round'; g.lineJoin = 'round';
       if (Q.length === 2) { g.beginPath(); g.arc(Q[0] * W, Q[1] * H, g.lineWidth / 2, 0, 7); g.fill(); return; }
@@ -588,32 +601,49 @@
       }
       g.lineTo(Q[Q.length - 2] * W, Q[Q.length - 1] * H); g.stroke();
     }
-    function draw() { g.clearRect(0, 0, cv.width, cv.height); visible().forEach(line); if (cur) line(cur); g.globalCompositeOperation = 'source-over'; }
+    function draw() { g.clearRect(0, 0, cv.width, cv.height); visible().forEach(line); if (cur) line(cur); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
     function rel(x, y) {
       var r = cv.getBoundingClientRect();
       return [Math.round(Math.min(1, Math.max(0, (x - r.left) / r.width)) * 1e4) / 1e4, Math.round(Math.min(1, Math.max(0, (y - r.top) / r.height)) * 1e4) / 1e4];
     }
     function addPt(q) { var Q = cur.p, lx = Q[Q.length - 2], ly = Q[Q.length - 1]; if (Math.abs(q[0] - lx) + Math.abs(q[1] - ly) > 0.0015) Q.push(q[0], q[1]); }
     function dropCur() { if (cur) { cur = null; draw(); } }
-    function commit() {
+    function commit(o) {
       if (!cur) return;
       var st = cur; cur = null;
-      if (st.p.length >= 4) { strokes.push(st); inkSave(p.n, strokes); }
+      if (st.p.length >= 4) {
+        strokes.push(st); inkSave(p.n, strokes);
+        if (o && o.pen && !st.e && !penDrew) penDrew = true;   // from now on a finger drag erases
+        if (opts.onInk) opts.onInk(st);
+      }
       draw(); upd();
-      if (st.e) armEraser();
+      if (st.e && st.tool) armEraser();
     }
     function startPan() { pan = true; Object.keys(P).forEach(function (k) { P[k].draw = false; P[k].tapOk = false; }); }
+    function penDown() { return Object.keys(P).some(function (k) { return P[k].pen; }); }
     function down(e) {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
-      if (e.pointerType === 'pen') penSeen = true;
+      var isPen = e.pointerType === 'pen', isTouch = e.pointerType === 'touch';
+      if (isPen) {
+        penSeen = true;
+        if (!penToast) { penToast = true; toast('Pencil detected: draw with the pencil, rub with your finger to erase.', 4500); }
+        // the pen wins: a finger rub (palm) that is still going is undone
+        Object.keys(P).forEach(function (k) { var q = P[k]; if (q.touch) { if (q.draw) dropCur(); q.draw = false; q.mayDraw = false; q.tapOk = false; } });
+      }
       e.preventDefault();   // mouse: no text selection / image drag. (Touch scrolling is governed by touch-action.)
       try { cv.setPointerCapture(e.pointerId); } catch (x) {}
+      if (opts.wantsSound) unlockAudio();   // inside the gesture (iOS), for the ✓ / ✗ sounds
       clearTimeout(tapTimer); lastTap = null;
-      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: Date.now(), y: e.clientY, moved: false, tapOk: true, buf: [rel(e.clientX, e.clientY)],
-        mayDraw: !(penSeen && e.pointerType === 'touch') };   // after a stylus, fingers do not draw (palm)
+      var wide = isTouch && Math.max(e.width || 0, e.height || 0) >= PALM_PX;
+      var palmy = isTouch && (penDown() || Date.now() - penUpAt < PALM_MS || wide);
+      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: Date.now(), y: e.clientY, moved: false, tapOk: !wide, buf: [rel(e.clientX, e.clientY)],
+        pen: isPen, touch: isTouch,
+        erase: isPen ? !!penEraseBtn(e) : (isTouch && penDrew),                // pen eraser/barrel button; finger after the pen drew
+        mayDraw: isTouch ? (penDrew ? !palmy : !penSeen) : true };              // pen seen but not drawn yet: fingers do not draw (palm)
+      if (isPen) return;   // pens never count as a finger for two-finger scrolling
       nP++;
-      if (nP >= 2) {   // a second finger: scroll / pinch, never draw. A stroke that only just began is dropped.
-        Object.keys(P).forEach(function (k) { var o = P[k]; if (o.draw && cur && Date.now() - o.t0 > 300) commit(); });
+      if (nP >= 2 && !penDown()) {   // a second finger: scroll / pinch, never draw. A stroke that only just began is dropped.
+        Object.keys(P).forEach(function (k) { var o = P[k]; if (o.draw && cur && Date.now() - o.t0 > 300) commit(o); });
         dropCur(); startPan();
       }
     }
@@ -621,18 +651,19 @@
       var o = P[e.pointerId]; if (!o) return;
       if (pan) {   // fallback when the browser did not take over the two-finger gesture
         var dy = e.clientY - o.y; o.y = e.clientY;
-        if (nP >= 2 && dy) window.scrollBy(0, -dy / nP);
+        if (nP >= 2 && dy && !o.pen) window.scrollBy(0, -dy / nP);
         return;
       }
       o.y = e.clientY;
       var list = e.getCoalescedEvents ? e.getCoalescedEvents() : null; if (!list || !list.length) list = [e];
       list.forEach(function (ev) {
-        if (!o.moved && Math.max(Math.abs(ev.clientX - o.x0), Math.abs(ev.clientY - o.y0)) > TAP_PX) {
+        if (!o.moved && Math.max(Math.abs(ev.clientX - o.x0), Math.abs(ev.clientY - o.y0)) > (o.pen ? TAP_PX_PEN : TAP_PX)) {
           o.moved = true; o.tapOk = false;
           if (o.mayDraw) {   // it is a stroke: start the ink at the down point, with every point so far
             o.draw = true;
-            cur = { c: inkTool === 'eraser' ? '#000' : inkColor, w: inkTool === 'eraser' ? 0.035 : 0.0075, p: o.buf[0].slice() };
-            if (inkTool === 'eraser') { cur.e = 1; clearTimeout(erTimer); }
+            var er = inkTool === 'eraser' || o.erase || (o.pen && penEraseBtn(ev));
+            cur = { c: er ? '#000' : inkColor, w: er ? ER_W : 0.0075, p: o.buf[0].slice() };
+            if (er) { cur.e = 1; if (inkTool === 'eraser') { cur.tool = 1; clearTimeout(erTimer); } }
             for (var i = 1; i < o.buf.length; i++) addPt(o.buf[i]);
           }
         }
@@ -643,7 +674,7 @@
     }
     function up(e) {
       var o = P[e.pointerId]; if (!o) return;
-      delete P[e.pointerId]; nP = Math.max(0, nP - 1);
+      delete P[e.pointerId]; if (!o.pen) nP = Math.max(0, nP - 1); else penUpAt = Date.now();
       dismissHint();   // the hint floats over the page (no layout jump when it goes)
       if (e.type !== 'pointerup') {   // pointercancel / lost capture: the browser took the gesture (two-finger pan or pinch)
         if (o.draw) dropCur();
@@ -651,10 +682,10 @@
         return;
       }
       if (pan) { if (nP === 0) pan = false; return; }
-      if (o.draw) { commit(); return; }
+      if (o.draw) { commit(o); return; }
       if (o.tapOk && !o.moved && Date.now() - o.t0 <= TAP_MS) {
         // a TAP: play it from the browser's trusted click on the canvas (iOS audio needs a user gesture); fallback timer
-        lastTap = { x: o.x0, y: o.y0 };
+        lastTap = { x: o.x0, y: o.y0, touch: o.touch };
         tapTimer = setTimeout(fireTap, CLICK_WAIT);
       }
     }
@@ -662,7 +693,13 @@
       clearTimeout(tapTimer);
       var t = lastTap; lastTap = null; if (!t) return;
       var h = hotspotAt(t.x, t.y, box);
-      if (h) h.click();   // the hotspot's own handler: clip + highlight, practice sheet, story box
+      if (h) { h.click(); return; }   // the hotspot's own handler: clip + highlight, practice sheet, story box
+      // v11: a tap inside a letter box (no hotspot there) is a dot, so she can dot an i
+      var q = rel(t.x, t.y);
+      if (inkTool === 'pen' && !(t.touch && penDrew) && opts.dotAt && opts.dotAt(q[0], q[1])) {
+        var st = { c: inkColor, w: 0.0075, p: q.slice() }; strokes.push(st); inkSave(p.n, strokes); draw(); upd();
+        if (opts.onInk) opts.onInk(st);
+      }
     }
     if (HAS_PE) {
       cv.addEventListener('pointerdown', down);
@@ -686,9 +723,13 @@
     function armEraser() { clearTimeout(erTimer); if (inkTool === 'eraser') erTimer = setTimeout(function () { if (!cur) setTool('pen'); else armEraser(); }, ERASER_IDLE); }
     function setTool(t) { inkTool = t; clearTimeout(erTimer); if (t === 'eraser') armEraser(); upd(); }
     bEr.addEventListener('click', function () { setTool(inkTool === 'eraser' ? 'pen' : 'eraser'); });
-    bUndo.addEventListener('click', function () { if (strokes.length) { strokes.pop(); draw(); inkSave(p.n, strokes); upd(); } });
-    bClr.addEventListener('click', function () { if (visible().length) { strokes.push({ x: 1, p: [] }); draw(); inkSave(p.n, strokes); upd(); } });
-    [bEr, bUndo, bClr].forEach(function (b) { tools.appendChild(b); });
+    bUndo.addEventListener('click', function () { if (strokes.length) { var st = strokes.pop(); draw(); inkSave(p.n, strokes); upd(); if (opts.onInk) opts.onInk(st.x ? 'all' : st); } });
+    bClr.addEventListener('click', function () { if (visible().length) { strokes.push({ x: 1, p: [] }); draw(); inkSave(p.n, strokes); upd(); if (opts.onInk) opts.onInk('all'); } });
+    var bMute = el('button', { type: 'button', class: 'tool', 'data-t': 'mute', 'aria-label': 'Sounds on or off', title: 'Sounds on / off' }, [el('span', { class: 'ic' })]);
+    function updMute() { var m = fxMuted(); bMute.querySelector('.ic').textContent = m ? '🔇' : '🔈'; bMute.setAttribute('aria-pressed', m); bMute.classList.toggle('on', m); }
+    bMute.addEventListener('click', function () { lsSet(K_MUTE, fxMuted() ? null : '1'); updMute(); });
+    updMute();
+    [bEr, bUndo, bClr, bMute].forEach(function (b) { tools.appendChild(b); });
     bar.appendChild(tools);
     function upd() {
       sw.forEach(function (b, i) { var on = inkTool === 'pen' && inkColor === INK_COLORS[i][0]; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
@@ -712,10 +753,319 @@
     if (window.ResizeObserver) { try { ro = new ResizeObserver(onResize); ro.observe(box); } catch (e) {} }
     if (img.complete) size(); else img.addEventListener('load', size);
     upd();
-    return { bar: bar, cleanup: function () {
+    /* v11 API for the letter boxes */
+    function vis0() { var i = strokes.length - 1; while (i >= 0 && !strokes[i].x) i--; return i + 1; }
+    var api = {
+      visible: visible,
+      /* remove the pen ink inside rect [x0,y0,x1,y1] (page-relative); returns the removed pieces (for "Mark it right") */
+      cutRect: function (r) {
+        var cut = [], out = strokes.slice(0, vis0());
+        strokes.slice(vis0()).forEach(function (st) {
+          if (st.e || st.x || !st.p) { out.push(st); return; }
+          var Q = st.p, seg = [], inn = [];
+          function flush(arr, into) { if (arr.length >= 2) into.push({ c: st.c, w: st.w, p: arr.slice() }); }
+          var keep = [];
+          for (var i = 0; i < Q.length; i += 2) {
+            var inside = Q[i] >= r[0] && Q[i] <= r[2] && Q[i + 1] >= r[1] && Q[i + 1] <= r[3];
+            if (inside) { if (seg.length) { flush(seg, keep); seg = []; } inn.push(Q[i], Q[i + 1]); }
+            else { if (inn.length) { flush(inn, cut); inn = []; } seg.push(Q[i], Q[i + 1]); }
+          }
+          flush(seg, keep); flush(inn, cut);
+          if (keep.length === 1 && keep[0].p.length === Q.length) out.push(st); else keep.forEach(function (k) { out.push(k); });
+        });
+        if (cut.length) { strokes.length = 0; out.forEach(function (s2) { strokes.push(s2); }); inkSave(p.n, strokes); draw(); upd(); }
+        return cut;
+      },
+      remove: function (st0) { var i = strokes.indexOf(st0); if (i >= 0) { strokes.splice(i, 1); inkSave(p.n, strokes); draw(); upd(); } },
+      redraw: function () { draw(); }, save: function () { inkSave(p.n, strokes); },
+      add: function (list) { if (!list || !list.length) return; list.forEach(function (s2) { strokes.push(s2); }); inkSave(p.n, strokes); draw(); upd(); }
+    };
+    return { bar: bar, api: api, cleanup: function () {
       window.removeEventListener('resize', onResize); window.removeEventListener('orientationchange', onResize);
       if (ro) ro.disconnect(); clearTimeout(tapTimer); clearTimeout(erTimer);
     } };
+  }
+
+  /* ---------- v11: letter boxes + ✓ check, and 👁 Hide (cover-and-write) on the WRITE / CHECK pages ----------
+     wr.json (write/items.py) gives, per page, items {k:'fix'|'set', a:[answers], b:[boxes %], ck:[✓ %], grp} and
+     hide [{w, r:[x,y,w,h] %, btn:'left'|'below'}]. Strokes are page-relative; boxes are converted to the same 0..1 frame.
+     Check: every box's ink (minus what a later eraser stroke rubbed out) is read by window.LETTERS (on-device).
+     Right = green. Wrong = red outline, the ink fades and is removed, she rewrites that letter. Empty box that needs a
+     letter = red dashed. Press and hold ✓ (grown-up) = "Mark it right" (the removed ink comes back).
+     States are saved per page: 'ph-mm1-chk:p<n>' {itemIndex: {s:[...], w:matchedWord}}; hidden words 'ph-mm1-hide:p<n>'. */
+  /* v11: tiny synthesised ✓ / ✗ sounds (WebAudio, < 0.4 s, quiet). Separate from the word player: never stops it.
+     One at a time (a new one cuts the last one). 🔈 in the toolbar mutes them ('ph-mm1-mute'). */
+  var K_MUTE = KEY + '-mute', fxNode = null;
+  function fxMuted() { return lsGet(K_MUTE) === '1'; }
+  function fx(kind) {
+    window.__fx = (window.__fx || []).concat([kind + (fxMuted() ? ':muted' : '')]);   // test hook
+    if (fxMuted()) return;
+    var ctx = AC0 || unlockAudio(); if (!ctx) return;
+    try {
+      if (fxNode) { try { fxNode.stop(); } catch (e) {} fxNode = null; }
+      var t = ctx.currentTime + 0.01, gn = ctx.createGain(), o = ctx.createOscillator();
+      o.type = 'sine'; gn.connect(ctx.destination); o.connect(gn);
+      if (kind === 'ding') {   // soft bell: 1320 Hz, then 1760 Hz, 0.35 s decay
+        o.frequency.setValueAtTime(1320, t); o.frequency.setValueAtTime(1760, t + 0.07);
+        gn.gain.setValueAtTime(0.0001, t); gn.gain.exponentialRampToValueAtTime(0.07, t + 0.01); gn.gain.exponentialRampToValueAtTime(0.0001, t + 0.35);
+        o.start(t); o.stop(t + 0.37);
+      } else {   // gentle low boop: 260 -> 190 Hz, 0.3 s
+        o.frequency.setValueAtTime(260, t); o.frequency.exponentialRampToValueAtTime(190, t + 0.28);
+        gn.gain.setValueAtTime(0.0001, t); gn.gain.exponentialRampToValueAtTime(0.06, t + 0.03); gn.gain.exponentialRampToValueAtTime(0.0001, t + 0.3);
+        o.start(t); o.stop(t + 0.32);
+      }
+      fxNode = o; o.onended = function () { if (fxNode === o) fxNode = null; try { gn.disconnect(); } catch (e) {} };
+    } catch (e) {}
+  }
+  /* v11: circling. A finished stroke that (mostly) encloses ONE option of a circling item: right = ✓ + ding (ink stays);
+     wrong = ✗ + boop, then the circle fades out and is erased (and the ✗ fades). Anything else (doodles, open lines,
+     loops around nothing or around two options) does nothing. Pure function, exposed for tests as window.__circleHit. */
+  function windingIn(P, x, y) {   // nonzero winding number of the closed polyline P [x,y,...] around (x,y)
+    var w = 0, n = P.length / 2;
+    for (var i = 0; i < n; i++) {
+      var x1 = P[2 * i], y1 = P[2 * i + 1], j = (i + 1) % n, x2 = P[2 * j], y2 = P[2 * j + 1];
+      if (y1 <= y) { if (y2 > y && (x2 - x1) * (y - y1) - (x - x1) * (y2 - y1) > 0) w++; }
+      else if (y2 <= y && (x2 - x1) * (y - y1) - (x - x1) * (y2 - y1) < 0) w--;
+    }
+    return w !== 0;
+  }
+  function circleHit(Q, circ) {
+    if (!circ || !circ.length || Q.length < 16) return null;
+    var P = [], x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, len = 0;
+    for (var i = 0; i < Q.length; i += 2) {
+      var x = Q[i] * PW, y = Q[i + 1] * PH; P.push(x, y);
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+      if (i) len += Math.hypot(x - P[P.length - 4], y - P[P.length - 3]);
+    }
+    var size = Math.max(x1 - x0, y1 - y0), gap = Math.hypot(P[0] - P[P.length - 2], P[1] - P[P.length - 1]);
+    var area = 0; for (var k = 0, m = P.length / 2; k < m; k++) { var j2 = (k + 1) % m; area += P[2 * k] * P[2 * j2 + 1] - P[2 * j2] * P[2 * k + 1]; }
+    area = Math.abs(area) / 2;
+    // a loop, roughly closed, with real area inside (an open arc, a line or a back-and-forth scribble is not)
+    if (size < 8 || gap > 0.45 * size || len < 1.9 * size || area < 0.3 * (x1 - x0) * (y1 - y0)) return null;
+    var hits = [], near = 0;
+    circ.forEach(function (c, ci) {
+      c.o.forEach(function (o, oi) {
+        var ox = o[0] / 100 * PW, oy = o[1] / 100 * PH, ow = o[2] / 100 * PW, oh = o[3] / 100 * PH, n = 0;
+        for (var a = 0; a < 5; a++) for (var b = 0; b < 5; b++) if (windingIn(P, ox + ow * (0.1 + 0.2 * a), oy + oh * (0.1 + 0.2 * b))) n++;
+        var f = n / 25;
+        if (f >= 0.6) hits.push({ c: ci, o: oi, f: f }); else if (f >= 0.45) near++;
+      });
+    });
+    if (hits.length !== 1 || near) return null;
+    return hits[0];
+  }
+  window.__circleHit = circleHit;
+  var WR = null, LETTERS_URL = 'lib/letters.bin?v=1', PW = 1240, PH = 1754;
+  function jget(k, d) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
+  function jset(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function writeLayer(p, box, ink) {
+    var cfg = WR && WR.pages && WR.pages[p.n]; if (!cfg) return null;
+    var KC = KEY + '-chk:p' + p.n, KH = KEY + '-hide:p' + p.n;
+    var st = jget(KC, {}), hid = jget(KH, []), removed = {};
+    var items = (cfg.items || []).map(function (it, i) {
+      var o = { it: it, i: i, boxes: [], rects: it.b.map(function (r) { return [r[0] / 100, r[1] / 100, (r[0] + r[2]) / 100, (r[1] + r[3]) / 100]; }) };
+      it.b.forEach(function (r) {
+        var d = el('div', { class: 'lbox', style: 'left:' + r[0] + '%;top:' + r[1] + '%;width:' + r[2] + '%;height:' + r[3] + '%' });
+        box.appendChild(d); o.boxes.push(d);
+      });
+      var c = it.ck;
+      o.btn = el('button', { type: 'button', class: 'ckb', 'aria-label': 'Check the spelling', title: 'Check (grown-up: press and hold = mark it right)',
+        style: 'left:' + c[0] + '%;top:' + c[1] + '%;width:' + c[2] + '%;height:' + c[3] + '%' }, [el('i', { class: 'fill' }), el('span', { text: '✓' })]);
+      box.appendChild(o.btn);
+      holdOrTap(o.btn, function () { check(o); }, function () { markRight(o); });
+      return o;
+    });
+    function S(o) { return st[o.i] || (st[o.i] = { s: [] }); }
+    function paint(o) {
+      var s = S(o).s, any = false, all = o.boxes.length > 0, need = 0;
+      o.boxes.forEach(function (d, j) {
+        var v = s[j] || ''; d.className = 'lbox' + (v ? ' ' + v : '');
+        if (v === 'bad' || v === 'miss') any = true;
+      });
+      // the word is right when every box that should hold a letter is ok/man and no other box is bad
+      var w = S(o).w || o.it.a[0];
+      for (var j = 0; j < o.boxes.length; j++) { var v2 = s[j] || ''; if (j < w.length) { need++; if (v2 !== 'ok' && v2 !== 'man') all = false; } else if (v2 === 'bad') all = false; }
+      o.btn.classList.toggle('good', all && need > 0); o.btn.classList.toggle('bad', any);
+    }
+    function save() { jset(KC, st); }
+    items.forEach(paint);
+    /* ink -> the strokes of each box (pixel frame, so a letter keeps its shape) */
+    function inkOf(o) {
+      var V = ink.visible(), out = o.rects.map(function () { return []; });
+      V.forEach(function (s, si) {
+        if (s.e || !s.p || s.x) return;
+        var er = V.slice(si + 1).filter(function (q) { return q.e; });
+        var pts = [], Q = s.p;
+        for (var i = 0; i < Q.length; i += 2) {
+          var x = Q[i], y = Q[i + 1], gone = false;
+          for (var k = 0; k < er.length && !gone; k++) {
+            var E = er[k].p, rr = (er[k].w * PW) / 2 + (s.w * PW) / 2;
+            for (var m = 0; m < E.length; m += 2) { var dx = (E[m] - x) * PW, dy = (E[m + 1] - y) * PH; if (dx * dx + dy * dy <= rr * rr) { gone = true; break; } }
+          }
+          pts.push(gone ? null : [x, y]);
+        }
+        // pieces between rubbed-out points; each piece goes to the box holding most of its points
+        var piece = [];
+        function flush() {
+          if (!piece.length) return;
+          var cnt = o.rects.map(function (r) { var n = 0; for (var a = 0; a < piece.length; a++) { var q = piece[a]; if (q[0] >= r[0] && q[0] <= r[2] && q[1] >= r[1] && q[1] <= r[3]) n++; } return n; });
+          var best = -1, bn = 0; cnt.forEach(function (n, j) { if (n > bn) { bn = n; best = j; } });
+          if (best >= 0 && bn >= Math.max(1, piece.length * 0.4)) { var f = []; piece.forEach(function (q) { f.push(q[0] * PW, q[1] * PH); }); out[best].push(f); }
+          piece = [];
+        }
+        pts.forEach(function (q) { if (q) piece.push(q); else flush(); }); flush();
+      });
+      return out;
+    }
+    function inkSize(L) { var n = 0; L.forEach(function (f) { n += f.length / 2; }); return n; }
+    function check(o) {
+      stopAudio();
+      var per = inkOf(o), filled = per.map(function (L) { return inkSize(L) > 0; });
+      if (!filled.some(Boolean)) { toast('Write the word first: one letter in each box. Then tap ✓.', 3500); return; }
+      o.btn.classList.add('busy');
+      window.LETTERS.load(LETTERS_URL).then(function () {
+        o.btn.classList.remove('busy');
+        var P2 = per.map(function (L, j) { return filled[j] ? window.LETTERS.classify(L) : null; });
+        var word = o.it.a[0];
+        if (o.it.k === 'set') {   // sort columns: the best not-yet-used answer of the group
+          var used = {}; items.forEach(function (q) { if (q !== o && q.it.grp === o.it.grp && q.btn.classList.contains('good') && S(q).w) used[S(q).w] = 1; });
+          var cand = o.it.a.filter(function (w) { return !used[w]; }); if (!cand.length) cand = o.it.a;
+          var bestS = -1e9;
+          cand.forEach(function (w) {
+            var sc = 0;
+            for (var j = 0; j < o.boxes.length; j++) {
+              if (j < w.length) sc += P2[j] ? (window.LETTERS.judge(P2[j], w[j]).ok ? 2 : 0) : -1;
+              else sc -= P2[j] ? 1 : 0;
+            }
+            if (sc > bestS) { bestS = sc; word = w; }
+          });
+        }
+        var s = [], bad = [];
+        for (var j = 0; j < o.boxes.length; j++) {
+          var exp = word[j] || '';
+          if (exp && !P2[j]) s[j] = 'miss';
+          else if (!exp && P2[j]) { s[j] = 'bad'; bad.push(j); }
+          else if (exp) { var r = window.LETTERS.judge(P2[j], exp); s[j] = r.ok ? 'ok' : 'bad'; if (!r.ok) bad.push(j); }
+          else s[j] = '';
+        }
+        st[o.i] = { s: s, w: word }; save(); paint(o);
+        // wrong letters: the ink fades, then it is removed so she rewrites just that letter (kept for "Mark it right")
+        if (bad.length) {
+          o.boxes.forEach(function (d, j) { if (bad.indexOf(j) >= 0) d.classList.add('fade'); });
+          setTimeout(function () {
+            bad.forEach(function (j) { var r0 = o.rects[j]; removed[o.i + ':' + j] = ink.cutRect(r0); });
+            o.boxes.forEach(function (d) { d.classList.remove('fade'); });
+          }, 700);
+        }
+        var nm = s.filter(function (v) { return v === 'miss'; }).length;
+        fx(!bad.length && !nm ? 'ding' : 'boop');
+        if (bad.length || nm) {   // a red ✗ pops up beside the word's ✓, then fades
+          var c0 = o.it.ck, xm = el('span', { class: 'cmark no fadeout', 'aria-hidden': 'true', text: '✗' });
+          xm.style.left = (c0[0] + c0[2] + 0.3) + '%'; xm.style.top = (c0[1] + c0[3] / 2 - 1.1) + '%'; box.appendChild(xm);
+          setTimeout(function () { xm.remove(); }, 1500);
+        }
+        if (!bad.length && !nm) toast('Great spelling! ⭐', 2200);
+        else toast(bad.length ? 'Write the red box' + (bad.length > 1 ? 'es' : '') + ' again.' : 'One letter goes in each red box.', 2600);
+      }, function () { o.btn.classList.remove('busy'); toast('The letter checker could not load. Check the internet and tap ✓ again.', 4000); });
+    }
+    function markRight(o) {
+      var s = S(o).s, w = S(o).w || o.it.a[0];
+      for (var j = 0; j < o.boxes.length; j++) {
+        if (j < w.length && s[j] !== 'ok') s[j] = 'man';
+        if (j >= w.length && s[j] === 'bad') s[j] = '';
+        var k = o.i + ':' + j; if (removed[k]) { ink.add(removed[k]); delete removed[k]; }
+      }
+      S(o).w = w; save(); paint(o);
+      toast('Marked right by a grown-up.', 2200);
+    }
+    /* circling items: ✓ / ✗ marks; results 'ph-mm1-circ:p<n>' {itemId: option} */
+    var KO = KEY + '-circ:p' + p.n, cst = jget(KO, {}), circ = cfg.circ || [];
+    var cmarks = circ.map(function (c) {
+      var m = el('span', { class: 'cmark ok', 'aria-hidden': 'true', text: '✓' }); m.hidden = true; box.appendChild(m); return m;
+    });
+    function placeMark(m, o, right, c) {
+      if (c && /^lc/.test(c.id)) {   // c / t rows: small letters, so the mark goes at the end of the row (after the t)
+        var L = c.o[c.o.length - 1]; m.style.left = (L[0] + L[2] + (right ? 3.0 : 1.0)) + '%'; m.style.top = (L[1] + L[3] / 2 - 1.1) + '%'; return;
+      }
+      // pictures and words: ✓ on the top-right corner of the option, ✗ just right of it
+      m.style.left = (o[0] + o[2] + (right ? -0.6 : 0.4)) + '%'; m.style.top = (o[1] - (right ? 1.0 : -o[3] / 2 + 1.1)) + '%';
+    }
+    function paintCirc() { circ.forEach(function (c, i) { var v = cst[c.id]; cmarks[i].hidden = v == null; if (v != null) placeMark(cmarks[i], c.o[v], true, c); }); }
+    paintCirc();
+    function circled(st0) {
+      var h = circleHit(st0.p, circ); if (!h) return false;
+      var c = circ[h.c], o = c.o[h.o];
+      if (h.o === c.ans) {
+        cst[c.id] = h.o; jset(KO, cst); st0.k = c.id; ink.save(); paintCirc(); fx('ding');
+        var m = cmarks[h.c]; m.classList.remove('pop'); void m.offsetWidth; m.classList.add('pop');
+      } else {
+        fx('boop');
+        var x = el('span', { class: 'cmark no', 'aria-hidden': 'true', text: '✗' }); placeMark(x, o, false, c); box.appendChild(x);
+        var t0 = Date.now() + 700;
+        (function fade() {   // after ~0.7 s the circle fades out (0.4 s), then it is erased; the ✗ fades with it
+          var f = (Date.now() - t0) / 400;
+          if (f < 0) return requestAnimationFrame(fade);
+          if (f >= 1) { ink.remove(st0); x.remove(); return; }
+          st0.fa = 1 - f; ink.redraw(); x.style.opacity = String(1 - f); requestAnimationFrame(fade);
+        })();
+      }
+      return true;
+    }
+    /* new ink in a box: that box (and the word's ✓) goes back to plain */
+    function onInk(stroke) {
+      if (stroke === 'all') { cst = {}; jset(KO, cst); paintCirc(); }
+      else if (stroke && stroke.k && !stroke.e && ink.visible().indexOf(stroke) < 0) { delete cst[stroke.k]; jset(KO, cst); paintCirc(); }   // undo of a right circle
+      else if (stroke && !stroke.e && stroke.p && stroke.p.length >= 16 && !stroke.k && circ.length && ink.visible().indexOf(stroke) >= 0) circled(stroke);
+      var hit = function () { return true; };
+      if (stroke !== 'all') {
+        var Q = stroke.p;   // a box resets only when the new stroke really goes into it (not when a letter on the next line grazes its edge)
+        hit = function (r) { var n = 0, m = 0; for (var i = 0; i < Q.length; i += 2) { m++; if (Q[i] >= r[0] && Q[i] <= r[2] && Q[i + 1] >= r[1] && Q[i + 1] <= r[3]) n++; } return n >= Math.max(1, m * 0.25); };
+      }
+      var ch = false;
+      items.forEach(function (o) {
+        var s = S(o).s;
+        o.rects.forEach(function (r, j) { if (s[j] && hit(r)) { s[j] = ''; ch = true; delete removed[o.i + ':' + j]; } });
+        if (ch) paint(o);
+      });
+      if (ch) save();
+    }
+    function dotAt(x, y) { return items.some(function (o) { return o.rects.some(function (r) { return x >= r[0] && x <= r[2] && y >= r[1] && y <= r[3]; }); }); }
+    /* 👁 Hide: a sticky note over the model word until it is tapped again */
+    var hide = (cfg.hide || []).map(function (h, i) {
+      var r = h.r;
+      var patch = el('button', { type: 'button', class: 'patch', 'aria-label': 'Show the word again', title: 'Tap to show the word',
+        style: 'left:' + (r[0] - 0.6) + '%;top:' + (r[1] - 0.45) + '%;width:' + (r[2] + 1.2) + '%;height:' + (r[3] + 0.9) + '%' }, [el('span', { text: '?' })]);
+      var pos = h.btn === 'left' ? 'right:' + (100 - 20.6) + '%;top:' + (r[1] + r[3] / 2) + '%' : 'left:' + (r[0] + r[2] / 2) + '%;top:' + (r[1] + r[3] + 0.35) + '%';
+      var b = el('button', { type: 'button', class: 'hideb ' + h.btn, 'aria-label': 'Hide the word ' + h.w, title: 'Hide the word', style: pos }, [el('span', { text: '👁' }), el('span', { class: 'lbl', text: ' Hide' })]);
+      function set(on) {
+        var L = jget(KH, []).filter(function (x) { return x !== i; }); if (on) L.push(i); jset(KH, L);
+        patch.hidden = !on; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
+      }
+      patch.addEventListener('click', function () { set(false); });
+      b.addEventListener('click', function () { set(patch.hidden); });
+      box.appendChild(patch); box.appendChild(b);
+      set(hid.indexOf(i) >= 0);
+      return { patch: patch, b: b };
+    });
+    return { onInk: onInk, dotAt: dotAt, items: items, hide: hide, check: check, markRight: markRight, circ: circ, cmarks: cmarks };
+  }
+  /* tap = act; press and hold 0.8 s = the grown-up action (the button fills while held) */
+  function holdOrTap(btn, tap, hold) {
+    var t0 = 0, raf = 0, done = false, fill = btn.querySelector('.fill');
+    function stop() { cancelAnimationFrame(raf); if (fill) fill.style.height = '0'; }
+    btn.addEventListener('pointerdown', function (e) {
+      e.preventDefault(); t0 = Date.now(); done = false;
+      (function step() {
+        var f = Math.min(1, (Date.now() - t0) / 800); if (fill) fill.style.height = f * 100 + '%';
+        if (f >= 1) { done = true; stop(); hold(); return; }
+        raf = requestAnimationFrame(step);
+      })();
+    });
+    btn.addEventListener('pointerup', function () { var was = t0 && !done; stop(); t0 = 0; if (was) tap(); });
+    ['pointerleave', 'pointercancel'].forEach(function (ev) { btn.addEventListener(ev, function () { stop(); t0 = 0; }); });
+    btn.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    btn.addEventListener('click', function (e) { e.preventDefault(); });
+    btn.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(); } });
   }
 
   /* ---------- views ---------- */
@@ -762,6 +1112,24 @@
     window.scrollTo(0, 0);
   }
   var inkNow = null;
+  /* v11: short help behind a ? button (replaces the long text list under the how-to page) */
+  function helpPanel() {
+    var panel = el('div', { class: 'help', hidden: '' });
+    panel.appendChild(el('div', { class: 'hhead' }, [el('b', { text: 'How it works' }), el('button', { type: 'button', class: 'hx', 'aria-label': 'Close the help', text: '✕', onclick: function () { show(false); } })]));
+    var ul = el('ul');
+    ['Tap a word to hear it.',
+      'Draw with a finger or a pencil to circle or write. Two fingers scroll.',
+      'With a pencil: rub with your finger to erase.',
+      'Letter boxes: one letter in each box, then tap ✓. Green = right. Red = write it again.',
+      'Grown-ups: press and hold ✓ to mark a word right.',
+      '👁 Hide covers a word. Tap the note to see it again.'
+    ].forEach(function (t) { ul.appendChild(el('li', { text: t })); });
+    panel.appendChild(ul);
+    var btn = el('button', { type: 'button', class: 'helpb', 'aria-label': 'Help', 'aria-expanded': 'false', text: '?' });
+    function show(on) { panel.hidden = !on; btn.setAttribute('aria-expanded', on); btn.classList.toggle('on', on); }
+    btn.addEventListener('click', function () { show(panel.hidden); });
+    return { btn: btn, panel: panel };
+  }
   function page(n) {
     stopAudio();
     var p = pageByN(n); if (!p) return home();
@@ -769,11 +1137,23 @@
     var g = groupOf(p);
     document.title = pageTitle(p) + ' · Miao Miao';
     $app.innerHTML = '';
+    // v11: Back / Next float at the top (in the header) and the bottom (fixed bar), so she never scrolls to move on
+    var V = VIS(), idx = V.indexOf(p), prev = idx >= 0 ? V[idx - 1] : null, next = idx >= 0 ? V[idx + 1] : null;
+    function go(q) { if (q) location.hash = '#p' + q.n; }
+    function navBtn(q, back, cls) {
+      var b = el('button', { type: 'button', class: cls + (back ? ' back' : ' next'), 'aria-label': back ? 'Back a page' : 'Next page' },
+        back ? [el('span', { text: '◀' }), el('span', { class: 'lbl', text: ' Back' })] : [el('span', { class: 'lbl', text: 'Next ' }), el('span', { text: '▶' })]);
+      if (q) b.addEventListener('click', function () { go(q); }); else b.disabled = true;
+      return b;
+    }
+    var help = helpPanel();
     $app.appendChild(el('div', { class: 'top' }, [
       el('button', { class: 'btn-home', text: '⌂ Home', onclick: function () { location.hash = ''; } }),
-      el('h1', { text: p.unit ? pageTitle(p) : (DATA.packet ? 'Packet 1' : 'Workbook 1') })
+      el('h1', { text: p.unit ? pageTitle(p) : (DATA.packet ? 'Packet 1' : 'Workbook 1') }),
+      help.btn, navBtn(prev, true, 'tnav'), navBtn(next, false, 'tnav')
     ]));
-    var w = el('div', { class: 'wrap' });
+    $app.appendChild(help.panel);
+    var w = el('div', { class: 'wrap haspnav' });
     if (g.pages.length > 1) {
       var tabs = el('div', { class: 'tabs' });
       g.pages.forEach(function (q) { tabs.appendChild(el('a', { href: '#p' + q.n, class: q === p ? 'on' : '', text: tabName(q) })); });   // v9: no Write mode any more, so plain Read / Story / Write
@@ -812,21 +1192,24 @@
       box.appendChild(b); hsEls.push({ e: b, h: h });
     });
     if (inkNow) inkNow.cleanup();
-    inkNow = inkLayer(p, box, img);
+    var wl = null;   // the letter boxes (WRITE / CHECK pages) hear about new ink and dots through these
+    var wcfg = WR && WR.pages && WR.pages[p.n];
+    inkNow = inkLayer(p, box, img, { onInk: function (st) { if (wl) wl.onInk(st); }, dotAt: function (x, y) { return wl ? wl.dotAt(x, y) : false; }, wantsSound: !!wcfg });
+    wl = writeLayer(p, box, inkNow.api);
+    window.__phWrite = wl;   // test hook
     w.appendChild(inkNow.bar);
     w.appendChild(box);
     refreshChecks();
-    w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
+    var HOWTO = p.type === 'HOW_TO_USE (grown-up)';
+    if (!HOWTO) w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : wl && wl.items.length ? 'Write one letter in each box, then tap ✓.' : wl && wl.circ.length ? 'Tap to listen, then circle the answer on the page.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
     if (p.big) w.appendChild(bigBlock(p));
-    if (p.type === 'HOW_TO_USE (grown-up)') w.appendChild(el('p', { class: 'tip inktip', text: 'On every page: tap a word to hear it. Draw with a finger to circle or write. Use two fingers to scroll.' }));
-    if (p.lines) w.appendChild(linesBlock(p));
+    // v11: the how-to page is one page like the others (its lines are tap spots on the page; tips are in the ? panel)
     if (p.dict) w.appendChild(grownBlock(p));
-    var V = VIS(), idx = V.indexOf(p), prev = idx >= 0 ? V[idx - 1] : null, next = idx >= 0 ? V[idx + 1] : null;
-    w.appendChild(el('div', { class: 'nav' }, [
-      prev ? el('a', { href: '#p' + prev.n, text: '◀ Page ' + PN(prev) }) : el('span'),
-      next ? el('a', { href: '#p' + next.n, text: 'Page ' + PN(next) + ' ▶' }) : el('span')
-    ]));
     $app.appendChild(w);
+    $app.appendChild(el('div', { class: 'fnav' }, [el('div', { class: 'in' }, [
+      navBtn(prev, true, 'bnav'),
+      el('span', { class: 'pg', text: 'page ' + PN(p) + (DATA.packet ? ' of ' + V.length : '') }),
+      navBtn(next, false, 'bnav')])]));
     var topEl = $app.querySelector('.top'); if (topEl) document.documentElement.style.setProperty('--toph', topEl.offsetHeight + 'px');
     growTargets(box, hsEls);
     window.scrollTo(0, 0);
@@ -880,17 +1263,6 @@
         row.appendChild(b);
       });
       wrap.appendChild(row);
-    });
-    return wrap;
-  }
-  /* How-to page: the same lines as a big tappable list (the printed lines are tiny on a phone) */
-  function linesBlock(p) {
-    var wrap = el('div', { class: 'lines' });
-    wrap.appendChild(el('h3', { text: 'Tap a line to hear it' }));
-    p.lines.forEach(function (l) {
-      var b = el('button', { class: 'line' + (l.h ? ' lh' : ''), type: 'button', text: l.t });
-      b.addEventListener('click', function () { lightWhilePlaying(b, playList(l.src, 250)); });
-      wrap.appendChild(b);
     });
     return wrap;
   }
@@ -952,7 +1324,10 @@
   };
 
   loadProg();
+  var wrP = fetch('wr.json?v=2').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });   // letter boxes (optional)
   fetch('data.json?v=2').then(function (r) { return r.json(); }).then(function (d) {
+    return wrP.then(function (w) { WR = w; return d; });
+  }).then(function (d) {
     DATA = d; window.__phData = d;
     if (d.packet) d.packet.pages.forEach(function (x) { var p = pageByN(x.n); if (p) p.pn = x.pn; });
     window.addEventListener('hashchange', route);

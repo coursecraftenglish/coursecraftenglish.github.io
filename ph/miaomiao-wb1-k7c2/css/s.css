@@ -137,3 +137,59 @@ a{color:inherit}
 .top h1{font-size:16px}.top .btn-home{padding:4px 10px}
 .inkbar{padding:3px 0}.inkbar .sw{width:32px;height:32px;flex:0 0 32px}.inkbar .tool{min-height:36px;padding:3px 8px}
 }
+
+/* Nov 30, 2026 (v7): floating Back / Next (header + fixed bottom bar), ? help, letter boxes + ✓, 👁 Hide */
+.top{gap:6px}
+.top h1{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tnav,.bnav,.helpb{min-height:40px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);font-weight:700;font-size:15px;padding:4px 10px;white-space:nowrap}
+.tnav:disabled,.bnav:disabled{opacity:.4}
+.helpb{min-width:40px;padding:4px 0;font-size:18px}
+.helpb.on{background:#ffe9a8;border-color:#e0b400}
+.help{position:fixed;left:50%;transform:translateX(-50%);top:calc(var(--toph,52px) + 6px);z-index:40;width:min(94vw,520px);background:#fffdf5;border:2px solid #f2c94c;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.2);padding:10px 14px}
+.help[hidden]{display:none}
+.help .hhead{display:flex;justify-content:space-between;align-items:center}
+.help .hx{border:0;background:#f3ede4;border-radius:12px;padding:6px 10px;font-weight:700}
+.help ul{margin:6px 0 2px;padding-left:20px}
+.help li{margin:5px 0;line-height:1.35;font-size:15px}
+.fnav{position:fixed;left:0;right:0;bottom:0;z-index:30;pointer-events:none;padding:0 8px calc(8px + env(safe-area-inset-bottom))}
+.fnav .in{pointer-events:auto;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:8px;background:rgba(255,248,239,.96);border:2px solid var(--line);border-radius:16px;padding:6px;box-shadow:0 4px 16px rgba(0,0,0,.16)}
+.fnav .bnav{flex:1;min-height:44px;font-size:16px}
+.fnav .pg{color:var(--soft);font-size:14px;white-space:nowrap}
+.wrap.haspnav{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+@media (max-width:600px){.tnav .lbl{display:none}.tnav{padding:4px 9px}.top .btn-home{padding:8px 9px}}
+@media (max-height:500px) and (orientation:landscape){.fnav{padding-bottom:max(4px,env(safe-area-inset-bottom))}.fnav .in{padding:3px}.fnav .bnav{min-height:34px}.tnav,.helpb{min-height:32px}.wrap.haspnav{padding-bottom:60px}}
+/* letter boxes (under the ink) and ✓ (above it) */
+.pagebox .lbox{position:absolute;z-index:4;pointer-events:none;border:1.5px dashed rgba(47,111,224,.55);border-radius:5px;background:rgba(255,255,255,.12);transition:box-shadow .25s,background .25s,border-color .25s}
+.pagebox .lbox.ok,.pagebox .lbox.man{border:2px solid var(--ok);background:rgba(34,164,71,.16);box-shadow:0 0 8px 2px rgba(34,164,71,.55)}
+.pagebox .lbox.man{border-style:double;border-width:3px}
+.pagebox .lbox.bad{border:2.5px solid var(--bad);background:rgba(224,64,58,.07);box-shadow:0 0 6px 1px rgba(224,64,58,.45)}
+.pagebox .lbox.miss{border:2.5px dashed var(--bad);background:rgba(224,64,58,.05)}
+.pagebox .lbox.fade{background:rgba(255,255,255,.75)}
+.pagebox .ckb{position:absolute;z-index:7;min-width:26px;min-height:26px;border-radius:50%;border:2px solid var(--acc);background:#fff;color:var(--acc);font-weight:700;font-size:16px;padding:0;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.pagebox .ckb span{position:relative}
+.pagebox .ckb .fill{position:absolute;left:0;right:0;bottom:0;height:0;background:rgba(242,140,40,.35)}
+.pagebox .ckb.good{background:var(--ok);border-color:var(--ok);color:#fff}
+.pagebox .ckb.bad{border-color:var(--bad);color:var(--bad)}
+.pagebox .ckb.busy{opacity:.6;animation:rec 1s infinite}
+/* 👁 Hide: sticky note */
+.pagebox .patch{position:absolute;z-index:7;border:0;padding:0;border-radius:3px 3px 10px 3px;background:linear-gradient(160deg,#fff59a,#ffe45c);box-shadow:1px 2px 4px rgba(0,0,0,.25);color:#b88a00;font-weight:700;font-size:16px;transform:rotate(-1.5deg);touch-action:manipulation}
+.pagebox .patch[hidden]{display:none}
+.pagebox .hideb{position:absolute;z-index:7;min-height:26px;min-width:28px;border-radius:12px;border:2px solid var(--line);background:#fff;font-size:13px;font-weight:700;padding:1px 5px;white-space:nowrap;touch-action:manipulation;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.pagebox .hideb.left{transform:translateY(-50%)}
+.pagebox .hideb.below{transform:translateX(-50%)}
+.pagebox .hideb.on{background:#fff3a8;border-color:#e0b400}
+.pagebox .hideb.below .lbl{display:none}
+@media (max-width:600px){.pagebox .hideb .lbl{display:none}.pagebox .hideb{font-size:12px;padding:0 3px}}
+@media (max-width:600px){.pagebox .ckb{min-width:20px;min-height:20px;font-size:12px;border-width:1.5px}.pagebox .hideb{min-height:20px;min-width:22px}}
+/* circling: ✓ / ✗ marks */
+.pagebox .cmark{position:absolute;z-index:6;pointer-events:none;width:30px;height:30px;margin-left:-15px;border-radius:50%;color:#fff;font-weight:700;font-size:19px;line-height:30px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pagebox .cmark[hidden]{display:none}
+.pagebox .cmark.ok{background:var(--ok)}
+.pagebox .cmark.no{background:var(--bad);margin-left:0;animation:cpop .25s ease-out}
+.pagebox .cmark.pop{animation:cpop .3s ease-out}
+.pagebox .cmark.fadeout{animation:cpop .25s ease-out,cfade .5s ease-in 1s forwards}
+@keyframes cpop{0%{transform:scale(.3)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes cfade{to{opacity:0}}
+@media (max-width:600px){.pagebox .cmark{width:20px;height:20px;line-height:20px;font-size:13px;margin-left:-10px}.pagebox .cmark.no{margin-left:0}}
+@media (max-width:600px){.inkbar .sw{width:32px;height:32px;flex:0 0 32px}.inkbar .tools{gap:5px}.inkbar .tool{min-width:40px;padding:6px 6px}}
+html{scroll-padding-bottom:calc(90px + env(safe-area-inset-bottom))}   /* scrollIntoView keeps things above the floating bottom bar */
