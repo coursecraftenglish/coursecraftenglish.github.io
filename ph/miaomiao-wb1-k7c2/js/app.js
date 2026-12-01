@@ -660,7 +660,7 @@
         if (!o.moved && Math.max(Math.abs(ev.clientX - o.x0), Math.abs(ev.clientY - o.y0)) > (o.pen ? TAP_PX_PEN : TAP_PX)) {
           o.moved = true; o.tapOk = false;
           if (o.mayDraw) {   // it is a stroke: start the ink at the down point, with every point so far
-            o.draw = true;
+            o.draw = true; if (opts.onStart) opts.onStart();
             var er = inkTool === 'eraser' || o.erase || (o.pen && penEraseBtn(ev));
             cur = { c: er ? '#000' : inkColor, w: er ? ER_W : 0.0075, p: o.buf[0].slice() };
             if (er) { cur.e = 1; if (inkTool === 'eraser') { cur.tool = 1; clearTimeout(erTimer); } }
@@ -697,6 +697,7 @@
       // v11: a tap inside a letter box (no hotspot there) is a dot, so she can dot an i
       var q = rel(t.x, t.y);
       if (inkTool === 'pen' && !(t.touch && penDrew) && opts.dotAt && opts.dotAt(q[0], q[1])) {
+        if (opts.onStart) opts.onStart();
         var st = { c: inkColor, w: 0.0075, p: q.slice() }; strokes.push(st); inkSave(p.n, strokes); draw(); upd();
         if (opts.onInk) opts.onInk(st);
       }
@@ -918,13 +919,42 @@
       return out;
     }
     function inkSize(L) { var n = 0; L.forEach(function (f) { n += f.length / 2; }); return n; }
-    function check(o) {
-      stopAudio();
+    /* v12: automatic check. When every box the word needs has ink and no new stroke has started for AUTO_MS,
+       the word checks itself (same ✓ + ding / ✗ + fade). Every stroke start cancels the wait. Sort-column words
+       (any length): when the filled boxes match a SHORTER answer's length, a quiet look first; it only shows if
+       that reading is all right, otherwise it waits AUTO_MORE longer for more letters. The ✓ button still checks by
+       hand, and press and hold ✓ is still "Mark it right". */
+    var AUTO_MS = 1200, AUTO_MORE = 2500, autoT = {};
+    function cancelAuto() { Object.keys(autoT).forEach(function (k) { clearTimeout(autoT[k]); }); autoT = {}; }
+    function filledOf(o) { return inkOf(o).map(function (L) { return inkSize(L) > 0; }); }
+    function autoMode(o) {
+      var f = filledOf(o), n = f.filter(Boolean).length; if (!n) return null;
+      var pre = 0; while (pre < f.length && f[pre]) pre++;
+      if (o.it.k === 'set') {
+        var lens = o.it.a.map(function (w) { return w.length; }), mx = Math.max.apply(null, lens);
+        if (n > pre || pre >= mx) return 'firm';
+        return lens.indexOf(pre) >= 0 ? 'soft' : null;
+      }
+      var L = o.it.a[0].length;
+      return (pre >= L || n > L) ? 'firm' : null;
+    }
+    function armAuto(o) {
+      clearTimeout(autoT[o.i]);
+      if (!autoMode(o)) return;
+      if (window.LETTERS && !window.LETTERS.ready()) window.LETTERS.load(LETTERS_URL).catch(function () {});   // ready before the check
+      autoT[o.i] = setTimeout(function () {
+        delete autoT[o.i]; if (!box.isConnected) return;
+        var m = autoMode(o); if (m) check(o, m);
+      }, AUTO_MS);
+    }
+    function check(o, auto) {
+      if (!auto) { stopAudio(); clearTimeout(autoT[o.i]); delete autoT[o.i]; }   // an automatic check never stops the word audio
       var per = inkOf(o), filled = per.map(function (L) { return inkSize(L) > 0; });
-      if (!filled.some(Boolean)) { toast('Write the word first: one letter in each box. Then tap ✓.', 3500); return; }
-      o.btn.classList.add('busy');
+      if (!filled.some(Boolean)) { if (!auto) toast('Write the word first: one letter in each box.', 3500); return; }
+      if (!auto) o.btn.classList.add('busy');
       window.LETTERS.load(LETTERS_URL).then(function () {
         o.btn.classList.remove('busy');
+        if (!box.isConnected) return;
         var P2 = per.map(function (L, j) { return filled[j] ? window.LETTERS.classify(L) : null; });
         var word = o.it.a[0];
         if (o.it.k === 'set') {   // sort columns: the best not-yet-used answer of the group
@@ -941,6 +971,11 @@
           });
         }
         var s = [], bad = [];
+        if (auto === 'soft') {   // a shorter answer fits the filled boxes: show only if it is all right, else wait for more letters
+          var allOk = true;
+          for (var q = 0; q < o.boxes.length; q++) { var e2 = word[q] || ''; if (e2 ? !(P2[q] && window.LETTERS.judge(P2[q], e2).ok) : !!P2[q]) allOk = false; }
+          if (!allOk) { clearTimeout(autoT[o.i]); autoT[o.i] = setTimeout(function () { delete autoT[o.i]; if (box.isConnected && autoMode(o)) check(o, 'firm'); }, AUTO_MORE); return; }
+        }
         for (var j = 0; j < o.boxes.length; j++) {
           var exp = word[j] || '';
           if (exp && !P2[j]) s[j] = 'miss';
@@ -1028,6 +1063,9 @@
         if (ch) paint(o);
       });
       if (ch) save();
+      // v12: a stroke that went into a word's boxes (re)starts that word's automatic check
+      if (stroke !== 'all' && stroke && !stroke.e && ink.visible().indexOf(stroke) >= 0)
+        items.forEach(function (o) { if (o.rects.some(function (r) { return hit(r); })) armAuto(o); });
     }
     function dotAt(x, y) { return items.some(function (o) { return o.rects.some(function (r) { return x >= r[0] && x <= r[2] && y >= r[1] && y <= r[3]; }); }); }
     /* 👁 Hide: a sticky note over the model word until it is tapped again */
@@ -1047,7 +1085,7 @@
       set(hid.indexOf(i) >= 0);
       return { patch: patch, b: b };
     });
-    return { onInk: onInk, dotAt: dotAt, items: items, hide: hide, check: check, markRight: markRight, circ: circ, cmarks: cmarks };
+    return { onInk: onInk, onStart: cancelAuto, dotAt: dotAt, items: items, hide: hide, check: check, markRight: markRight, circ: circ, cmarks: cmarks };
   }
   /* tap = act; press and hold 0.8 s = the grown-up action (the button fills while held) */
   function holdOrTap(btn, tap, hold) {
@@ -1120,7 +1158,7 @@
     ['Tap a word to hear it.',
       'Draw with a finger or a pencil to circle or write. Two fingers scroll.',
       'With a pencil: rub with your finger to erase.',
-      'Letter boxes: one letter in each box, then tap ✓. Green = right. Red = write it again.',
+      'Letter boxes: one letter in each box. When every box is filled, it checks by itself.',
       'Grown-ups: press and hold ✓ to mark a word right.',
       '👁 Hide covers a word. Tap the note to see it again.'
     ].forEach(function (t) { ul.appendChild(el('li', { text: t })); });
@@ -1194,14 +1232,14 @@
     if (inkNow) inkNow.cleanup();
     var wl = null;   // the letter boxes (WRITE / CHECK pages) hear about new ink and dots through these
     var wcfg = WR && WR.pages && WR.pages[p.n];
-    inkNow = inkLayer(p, box, img, { onInk: function (st) { if (wl) wl.onInk(st); }, dotAt: function (x, y) { return wl ? wl.dotAt(x, y) : false; }, wantsSound: !!wcfg });
+    inkNow = inkLayer(p, box, img, { onInk: function (st) { if (wl) wl.onInk(st); }, onStart: function () { if (wl) wl.onStart(); }, dotAt: function (x, y) { return wl ? wl.dotAt(x, y) : false; }, wantsSound: !!wcfg });
     wl = writeLayer(p, box, inkNow.api);
     window.__phWrite = wl;   // test hook
     w.appendChild(inkNow.bar);
     w.appendChild(box);
     refreshChecks();
     var HOWTO = p.type === 'HOW_TO_USE (grown-up)';
-    if (!HOWTO) w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : wl && wl.items.length ? 'Write one letter in each box, then tap ✓.' : wl && wl.circ.length ? 'Tap to listen, then circle the answer on the page.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
+    if (!HOWTO) w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : wl && wl.items.length ? 'Write one letter in each box. When every box is filled, it checks by itself.' : wl && wl.circ.length ? 'Tap to listen, then circle the answer on the page.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
     if (p.big) w.appendChild(bigBlock(p));
     // v11: the how-to page is one page like the others (its lines are tap spots on the page; tips are in the ? panel)
     if (p.dict) w.appendChild(grownBlock(p));
