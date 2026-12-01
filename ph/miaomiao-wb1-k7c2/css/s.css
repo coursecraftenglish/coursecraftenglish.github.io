@@ -193,3 +193,11 @@ a{color:inherit}
 @media (max-width:600px){.pagebox .cmark{width:20px;height:20px;line-height:20px;font-size:13px;margin-left:-10px}.pagebox .cmark.no{margin-left:0}}
 @media (max-width:600px){.inkbar .sw{width:32px;height:32px;flex:0 0 32px}.inkbar .tools{gap:5px}.inkbar .tool{min-width:40px;padding:6px 6px}}
 html{scroll-padding-bottom:calc(90px + env(safe-area-inset-bottom))}   /* scrollIntoView keeps things above the floating bottom bar */
+/* v14: hide-all buttons, listen buttons, 🔊 on the hide note */
+.pagebox .hideb.grp{transform:translate(-50%,-50%)}
+.pagebox .patch span{font-size:15px;color:#7a5b00}
+.pagebox .patch.playing{outline:3px solid #2f6fe0}
+.pagebox .lsb{position:absolute;z-index:7;transform:translate(-50%,-50%);min-width:26px;min-height:26px;border-radius:50%;border:2px solid #f08a24;background:#fff;font-size:15px;padding:0;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.2);touch-action:manipulation}
+.pagebox .lsb.playing{background:#ffe7c7}
+@media (max-width:600px){.pagebox .lsb{min-width:22px;min-height:22px;font-size:11px}.pagebox .hideb.grp .lbl{display:none}}
+.pagebox .hideb.compact .lbl{display:none}
