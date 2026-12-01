@@ -679,7 +679,7 @@
       // erasing old ink works anywhere (the 🧽, a pen's eraser end, a finger rub that starts on ink after the pencil)
       var canErase = inkTool === 'eraser' || (isPen && !!penEraseBtn(e)) || (isTouch && penDrew && inkNear(q0, 0.03));
       var palmy = isTouch && (penDown() || Date.now() - penUpAt < PALM_MS || wide);
-      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: now, last: now, palm: wide, y: e.clientY, sy: e.clientY, moved: false, tapOk: !wide, buf: [q0], free: !inZone && !canErase,
+      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: now, last: now, palm: wide, y: e.clientY, sy: e.clientY, moved: false, tapOk: !wide, buf: [q0], q0: q0, free: !inZone && !canErase,
         pen: isPen, touch: isTouch,
         erase: isPen ? !!penEraseBtn(e) : (isTouch && penDrew),                // pen eraser/barrel button; finger after the pen drew
         mayDraw: (inZone || canErase) && (isTouch ? (penDrew ? !palmy : !penSeen) : true) };   // pen seen but not drawn yet: fingers do not draw (palm)
@@ -729,7 +729,7 @@
         return;
       }
       if (pan && !o.pen) { if (!fingers()) pan = false; return; }
-      if (o.draw && cur && !cur.e && Date.now() - o.t0 <= TINY_MS && tinyCur() && hotspotNear(o.x0, o.y0, box, 8)) {
+      if (o.draw && cur && !cur.e && Date.now() - o.t0 <= TINY_MS && tinyCur() && !(opts.inBox && opts.inBox(o.q0[0], o.q0[1])) && hotspotNear(o.x0, o.y0, box, 8)) {   // v15: never inside a letter box (a short letter stroke is writing)
         dropCur(); o.draw = false; o.tapOk = true; o.moved = false;   // v14: a pen tap that wobbled a few px on a word / number = a tap, not a dot
       }
       if (o.draw) { commit(o); return; }
@@ -1274,8 +1274,11 @@
       Z.push([x - px, y - py, x + w + px, y + h + py]);
     }); });
     (cfg.zones || []).forEach(function (r) { Z.push([r[0] / 100, r[1] / 100, (r[0] + r[2]) / 100, (r[1] + r[3]) / 100]); });
+    var ZB = [];   // v15: the letter boxes themselves (+25%): strokes here are always writing, never a tap
+    items.forEach(function (o) { o.rects.forEach(function (r) { var w = r[2] - r[0], h = r[3] - r[1]; ZB.push([r[0] - w * 0.25, r[1] - h * 0.25, r[2] + w * 0.25, r[3] + h * 0.25]); }); });
+    function inBox(x, y) { for (var k = 0; k < ZB.length; k++) { var z = ZB[k]; if (x >= z[0] && x <= z[2] && y >= z[1] && y <= z[3]) return true; } return false; }
     function zoneAt(x, y) { for (var k = 0; k < Z.length; k++) { var z = Z[k]; if (x >= z[0] && x <= z[2] && y >= z[1] && y <= z[3]) return true; } return false; }
-    return { onInk: onInk, onStart: cancelAuto, dotAt: dotAt, zoneAt: zoneAt, zones: Z, items: items, hide: hide, check: check, markRight: markRight, circ: circ, cmarks: cmarks };
+    return { onInk: onInk, onStart: cancelAuto, dotAt: dotAt, zoneAt: zoneAt, inBox: inBox, zones: Z, items: items, hide: hide, check: check, markRight: markRight, circ: circ, cmarks: cmarks };
   }
   /* tap = act; press and hold 0.8 s = the grown-up action (the button fills while held) */
   function holdOrTap(btn, tap, hold) {
@@ -1392,7 +1395,7 @@
     function upd() { var d = countDone(it); barI.style.width = (it.length ? d / it.length * 100 : 0) + '%'; barT.textContent = d + ' of ' + it.length + ' mastered'; }
     if (it.length) { w.appendChild(el('div', { class: 'mast' }, [el('span', { text: 'Today:' }), el('div', { class: 'bar' }, [barI]), barT])); upd(); }
     var box = el('div', { class: 'pagebox' });
-    var img = el('img', { src: 'img/p' + p.n + '.jpg?v=3', alt: 'Page ' + PN(p) });
+    var img = el('img', { src: 'img/p' + p.n + '.jpg?v=4', alt: 'Page ' + PN(p) });
     box.appendChild(img);
     img.setAttribute('draggable', 'false');
     var pageList = p.items.filter(function (x) { return x.indexOf('st:') !== 0; });
@@ -1423,7 +1426,8 @@
     var wl = null;   // the letter boxes (WRITE / CHECK pages) hear about new ink and dots through these
     var wcfg = WR && WR.pages && WR.pages[p.n];
     inkNow = inkLayer(p, box, img, { onInk: function (st) { if (wl) wl.onInk(st); }, onStart: function () { if (wl) wl.onStart(); }, dotAt: function (x, y) { return wl ? wl.dotAt(x, y) : false; }, wantsSound: !!wcfg,
-      hasZones: !!wcfg, zoneAt: wcfg ? function (x, y) { return wl ? wl.zoneAt(x, y) : true; } : null });
+      hasZones: !!wcfg, zoneAt: wcfg ? function (x, y) { return wl ? wl.zoneAt(x, y) : true; } : null,
+      inBox: wcfg ? function (x, y) { return wl ? wl.inBox(x, y) : false; } : null });
     wl = writeLayer(p, box, inkNow.api);
     window.__phWrite = wl;   // test hook
     w.appendChild(inkNow.bar);
@@ -1554,8 +1558,8 @@
   };
 
   loadProg();
-  var wrP = fetch('wr.json?v=3').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });   // letter boxes (optional)
-  fetch('data.json?v=3').then(function (r) { return r.json(); }).then(function (d) {
+  var wrP = fetch('wr.json?v=4').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });   // letter boxes (optional)
+  fetch('data.json?v=4').then(function (r) { return r.json(); }).then(function (d) {
     return wrP.then(function (w) { WR = w; return d; });
   }).then(function (d) {
     DATA = d; window.__phData = d;
