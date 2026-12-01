@@ -574,7 +574,22 @@
     var cv = el('canvas', { class: 'ink' + (HAS_PE ? '' : ' off'), 'aria-hidden': 'true' });
     box.appendChild(cv);
     var g = cv.getContext('2d'), strokes = inkLoad(p.n), cur = null;
-    var P = {}, nP = 0, pan = false;   // live pointers: {x0,y0,t0,y,moved,draw,buf,touch}
+    var P = {}, pan = false;   // live pointers: {x0,y0,t0,last,y,moved,draw,buf,touch,pen,palm}
+    /* v13 (stuck-state fix): the finger count is worked out from the live pointers (it was a counter: one lost
+       pointerup left it at 1 for good, so every later touch looked like a second finger = scroll, nothing drew and
+       nothing was checked until the page was reloaded; Clear page did not help). Palm-size contacts never count. */
+    function fingers() { var n = 0; for (var k in P) if (P[k].touch && !P[k].palm) n++; return n; }
+    function forget(k) {   // drop a pointer whose up never came (its stroke, if any, is kept)
+      var o = P[k]; delete P[k]; if (o && o.draw && cur) commit(o);
+      if (!fingers()) pan = false;
+    }
+    function inkNear(q, r) {   // is there visible pen ink within r (page widths) of page point q?
+      var a = PH / PW, V = visible();
+      for (var i = 0; i < V.length; i++) { var st = V[i]; if (st.e || st.x || !st.p) continue;
+        for (var j = 0; j < st.p.length; j += 2) if (Math.abs(st.p[j] - q[0]) < r && Math.abs(st.p[j + 1] - q[1]) * a < r) return true; }
+      return false;
+    }
+    function erasesSomething(st) { for (var j = 0; j < st.p.length; j += 6) if (inkNear([st.p[j], st.p[j + 1]], ER_W * 0.6)) return true; return false; }
     var lastTap = null, tapTimer = 0, erTimer = 0;
     function size() {
       var W = box.clientWidth, H = img.clientHeight || W * 3508 / 2480, dpr = Math.min(3, window.devicePixelRatio || 1);
@@ -611,19 +626,28 @@
     function commit(o) {
       if (!cur) return;
       var st = cur; cur = null;
+      var erNothing = st.e && st.tool && st.p.length >= 4 && !erasesSomething(st);   // v13: the 🧽 rubbed only blank paper
       if (st.p.length >= 4) {
         strokes.push(st); inkSave(p.n, strokes);
         if (o && o.pen && !st.e && !penDrew) penDrew = true;   // from now on a finger drag erases
         if (opts.onInk) opts.onInk(st);
       }
       draw(); upd();
-      if (st.e && st.tool) armEraser();
+      if (erNothing) setTool('pen');   // v13: the eraser was left on by mistake: the pen comes back at once (no hidden 5 s eraser loop)
+      else if (st.e && st.tool) armEraser();
     }
-    function startPan() { pan = true; Object.keys(P).forEach(function (k) { P[k].draw = false; P[k].tapOk = false; }); }
+    function startPan() { pan = true; Object.keys(P).forEach(function (k) { if (P[k].pen) return; P[k].draw = false; P[k].tapOk = false; }); }   // a pen is never stopped by fingers
     function penDown() { return Object.keys(P).some(function (k) { return P[k].pen; }); }
     function down(e) {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
-      var isPen = e.pointerType === 'pen', isTouch = e.pointerType === 'touch';
+      var isPen = e.pointerType === 'pen', isTouch = e.pointerType === 'touch', now = Date.now();
+      // v13: forget pointers that can no longer be down: the same id coming down again, every touch when this touch
+      // is the browser's primary one (= no other finger is on the glass), and contacts silent for 1.5 s
+      if (P[e.pointerId]) forget(e.pointerId);
+      Object.keys(P).forEach(function (k) {
+        var q = P[k];
+        if ((isTouch && e.isPrimary && q.touch) || (q.touch && !q.draw && now - q.last > 1500)) forget(k);
+      });
       if (isPen) {
         penSeen = true;
         if (!penToast) { penToast = true; toast('Pencil detected: draw with the pencil, rub with your finger to erase.', 4500); }
@@ -636,22 +660,22 @@
       clearTimeout(tapTimer); lastTap = null;
       var wide = isTouch && Math.max(e.width || 0, e.height || 0) >= PALM_PX;
       var palmy = isTouch && (penDown() || Date.now() - penUpAt < PALM_MS || wide);
-      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: Date.now(), y: e.clientY, moved: false, tapOk: !wide, buf: [rel(e.clientX, e.clientY)],
+      P[e.pointerId] = { x0: e.clientX, y0: e.clientY, t0: now, last: now, palm: wide, y: e.clientY, moved: false, tapOk: !wide, buf: [rel(e.clientX, e.clientY)],
         pen: isPen, touch: isTouch,
         erase: isPen ? !!penEraseBtn(e) : (isTouch && penDrew),                // pen eraser/barrel button; finger after the pen drew
         mayDraw: isTouch ? (penDrew ? !palmy : !penSeen) : true };              // pen seen but not drawn yet: fingers do not draw (palm)
       if (isPen) return;   // pens never count as a finger for two-finger scrolling
-      nP++;
-      if (nP >= 2 && !penDown()) {   // a second finger: scroll / pinch, never draw. A stroke that only just began is dropped.
+      if (!wide && fingers() >= 2 && !penDown()) {   // a second finger: scroll / pinch, never draw. A stroke that only just began is dropped.
         Object.keys(P).forEach(function (k) { var o = P[k]; if (o.draw && cur && Date.now() - o.t0 > 300) commit(o); });
         dropCur(); startPan();
       }
     }
     function move(e) {
       var o = P[e.pointerId]; if (!o) return;
-      if (pan) {   // fallback when the browser did not take over the two-finger gesture
-        var dy = e.clientY - o.y; o.y = e.clientY;
-        if (nP >= 2 && dy && !o.pen) window.scrollBy(0, -dy / nP);
+      o.last = Date.now();
+      if (pan && !o.pen) {   // fallback when the browser did not take over the two-finger gesture
+        var dy = e.clientY - o.y, nf = fingers(); o.y = e.clientY;
+        if (nf >= 2 && dy) window.scrollBy(0, -dy / nf);
         return;
       }
       o.y = e.clientY;
@@ -661,7 +685,9 @@
           o.moved = true; o.tapOk = false;
           if (o.mayDraw) {   // it is a stroke: start the ink at the down point, with every point so far
             o.draw = true; if (opts.onStart) opts.onStart();
-            var er = inkTool === 'eraser' || o.erase || (o.pen && penEraseBtn(ev));
+            // v13: a finger after the pencil erases only when it starts ON ink; on blank paper it draws (a circle)
+            var fingerEr = o.erase && !o.pen && inkTool !== 'eraser' && !inkNear(o.buf[0], 0.03);
+            var er = inkTool === 'eraser' || (o.erase && !fingerEr) || (o.pen && penEraseBtn(ev));
             cur = { c: er ? '#000' : inkColor, w: er ? ER_W : 0.0075, p: o.buf[0].slice() };
             if (er) { cur.e = 1; if (inkTool === 'eraser') { cur.tool = 1; clearTimeout(erTimer); } }
             for (var i = 1; i < o.buf.length; i++) addPt(o.buf[i]);
@@ -674,14 +700,15 @@
     }
     function up(e) {
       var o = P[e.pointerId]; if (!o) return;
-      delete P[e.pointerId]; if (!o.pen) nP = Math.max(0, nP - 1); else penUpAt = Date.now();
+      delete P[e.pointerId]; if (o.pen) penUpAt = Date.now();
       dismissHint();   // the hint floats over the page (no layout jump when it goes)
-      if (e.type !== 'pointerup') {   // pointercancel / lost capture: the browser took the gesture (two-finger pan or pinch)
+      // v13: capture lost while drawing (some browsers send it before pointerup) keeps the stroke, like pointerup
+      if (e.type === 'pointercancel' || (e.type !== 'pointerup' && !o.draw)) {   // the browser took the gesture (two-finger pan or pinch)
         if (o.draw) dropCur();
-        if (nP === 0) pan = false; else startPan();
+        if (!fingers()) pan = false; else if (!o.pen) startPan();
         return;
       }
-      if (pan) { if (nP === 0) pan = false; return; }
+      if (pan && !o.pen) { if (!fingers()) pan = false; return; }
       if (o.draw) { commit(o); return; }
       if (o.tapOk && !o.moved && Date.now() - o.t0 <= TAP_MS) {
         // a TAP: play it from the browser's trusted click on the canvas (iOS audio needs a user gesture); fallback timer
@@ -725,7 +752,11 @@
     function setTool(t) { inkTool = t; clearTimeout(erTimer); if (t === 'eraser') armEraser(); upd(); }
     bEr.addEventListener('click', function () { setTool(inkTool === 'eraser' ? 'pen' : 'eraser'); });
     bUndo.addEventListener('click', function () { if (strokes.length) { var st = strokes.pop(); draw(); inkSave(p.n, strokes); upd(); if (opts.onInk) opts.onInk(st.x ? 'all' : st); } });
-    bClr.addEventListener('click', function () { if (visible().length) { strokes.push({ x: 1, p: [] }); draw(); inkSave(p.n, strokes); upd(); if (opts.onInk) opts.onInk('all'); } });
+    bClr.addEventListener('click', function () {
+      // v13: Clear page also resets the pointer state and puts the pen back (nothing hidden can keep the page dead)
+      Object.keys(P).forEach(function (k) { if (!P[k].draw) delete P[k]; }); if (!fingers()) pan = false;
+      if (inkTool === 'eraser') setTool('pen');
+      if (visible().length) { strokes.push({ x: 1, p: [] }); draw(); inkSave(p.n, strokes); upd(); if (opts.onInk) opts.onInk('all'); } });
     var bMute = el('button', { type: 'button', class: 'tool', 'data-t': 'mute', 'aria-label': 'Sounds on or off', title: 'Sounds on / off' }, [el('span', { class: 'ic' })]);
     function updMute() { var m = fxMuted(); bMute.querySelector('.ic').textContent = m ? '🔇' : '🔈'; bMute.setAttribute('aria-pressed', m); bMute.classList.toggle('on', m); }
     bMute.addEventListener('click', function () { lsSet(K_MUTE, fxMuted() ? null : '1'); updMute(); });
@@ -818,42 +849,121 @@
       fxNode = o; o.onended = function () { if (fxNode === o) fxNode = null; try { gn.disconnect(); } catch (e) {} };
     } catch (e) {}
   }
-  /* v11: circling. A finished stroke that (mostly) encloses ONE option of a circling item: right = ✓ + ding (ink stays);
-     wrong = ✗ + boop, then the circle fades out and is erased (and the ✗ fades). Anything else (doodles, open lines,
-     loops around nothing or around two options) does nothing. Pure function, exposed for tests as window.__circleHit. */
-  function windingIn(P, x, y) {   // nonzero winding number of the closed polyline P [x,y,...] around (x,y)
-    var w = 0, n = P.length / 2;
-    for (var i = 0; i < n; i++) {
-      var x1 = P[2 * i], y1 = P[2 * i + 1], j = (i + 1) % n, x2 = P[2 * j], y2 = P[2 * j + 1];
-      if (y1 <= y) { if (y2 > y && (x2 - x1) * (y - y1) - (x - x1) * (y2 - y1) > 0) w++; }
-      else if (y2 <= y && (x2 - x1) * (y - y1) - (x - x1) * (y2 - y1) < 0) w--;
+  /* v13 (Dec 2026 feedback: "far too strict for a child"): forgiving circle detection. Pure function (page px math),
+     exposed for tests as window.__circleHit. A finished stroke counts as circling ONE option when:
+     A. it goes around the option's centre by at least about half a turn (open loops, half circles, overshoots,
+        egg shapes; a lead-in or tail line adds almost no turn, so it is ignored), and it is not a straight line; or
+     B. its loop part (the stroke minus any lead-in / tail) is a small loop whose centre is INSIDE the option's box.
+     If A finds several options (one big loop around two), the option whose box holds the loop's centre wins; when the
+     centre is not clearly in one of them, nothing happens (no guessing between neighbours). Dots, lines, zigzags = nothing. */
+  var CIRC_TURN = 0.44, CIRC_FAT = 0.2;
+  function circPts(Q) {   // page px, resampled every ~3 px (removes speed effects; tiny jitters merge)
+    var P = [], lx = null, ly = null;
+    for (var i = 0; i < Q.length; i += 2) {
+      var x = Q[i] * PW, y = Q[i + 1] * PH;
+      if (lx == null) { P.push([x, y]); lx = x; ly = y; continue; }
+      var d = Math.hypot(x - lx, y - ly); if (d < 3) continue;
+      var k = Math.floor(d / 3);
+      for (var j = 1; j <= k; j++) P.push([lx + (x - lx) * j / k, ly + (y - ly) * j / k]);
+      lx = x; ly = y;
     }
-    return w !== 0;
+    return P;
+  }
+  function circFat(L) {   // thinness: sqrt(minor / major variance); a straight line ~0, a circle 1, a half circle ~0.45
+    var n = L.length; if (n < 3) return 0;
+    var mx = 0, my = 0; L.forEach(function (p) { mx += p[0]; my += p[1]; }); mx /= n; my /= n;
+    var a = 0, b = 0, c = 0; L.forEach(function (p) { var dx = p[0] - mx, dy = p[1] - my; a += dx * dx; b += dx * dy; c += dy * dy; });
+    var t = (a + c) / 2, d = Math.sqrt(Math.max(0, (a - c) * (a - c) / 4 + b * b)), l1 = t + d, l2 = t - d;
+    return l1 > 0 ? Math.sqrt(Math.max(0, l2) / l1) : 0;
+  }
+  function circTurn(L, cx, cy, sx, sy, rin2, rout2) {   // net turns of L around (cx,cy) in a scaled frame; points too near / far are skipped
+    var s = 0, pa = null;
+    for (var i = 0; i < L.length; i++) {
+      var u = (L[i][0] - cx) / sx, v = (L[i][1] - cy) / sy, r2 = u * u + v * v;
+      var dp2 = (L[i][0] - cx) * (L[i][0] - cx) + (L[i][1] - cy) * (L[i][1] - cy);
+      if (r2 < rin2 || dp2 > rout2) { pa = null; continue; }
+      var a = Math.atan2(v, u);
+      if (pa != null) { var d = a - pa; if (d > Math.PI) d -= 2 * Math.PI; else if (d < -Math.PI) d += 2 * Math.PI; s += d; }
+      pa = a;
+    }
+    return Math.abs(s) / (2 * Math.PI);
+  }
+  function circShape(P, size) {   // heading turns along the stroke: total |turn|, net turn, and how much of it sits in one corner
+    var st = Math.max(1, Math.min(3, Math.round(size / 30))), H = [], abs = 0, net = 0, steps = [];
+    for (var i = 0; i + st < P.length; i++) H.push(Math.atan2(P[i + st][1] - P[i][1], P[i + st][0] - P[i][0]));
+    for (var j = 1; j < H.length; j++) { var d = H[j] - H[j - 1]; if (d > Math.PI) d -= 2 * Math.PI; else if (d < -Math.PI) d += 2 * Math.PI; abs += Math.abs(d); net += d; steps.push(Math.abs(d)); }
+    var w = Math.max(3, Math.round(0.15 * steps.length)), mw = 0, cur = 0;
+    for (var k = 0; k < steps.length; k++) { cur += steps[k]; if (k >= w) cur -= steps[k - w]; if (cur > mw) mw = cur; }
+    return { abs: abs / (2 * Math.PI), net: Math.abs(net) / (2 * Math.PI), corner: abs ? mw / abs : 0 };
+  }
+  function circLoop(P) {   // the loop part: the longest stretch that comes back near its own start (lead-in / tail dropped)
+    var n = P.length, cum = [0];
+    for (var i = 1; i < n; i++) cum.push(cum[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
+    var best = null, bl = 0;
+    for (var i2 = 0; i2 < n; i2++) for (var j = n - 1; j > i2 + 6; j--) {
+      var arc = cum[j] - cum[i2]; if (arc <= bl) break;
+      if (arc >= 24 && Math.hypot(P[j][0] - P[i2][0], P[j][1] - P[i2][1]) <= 0.12 * arc) { best = [i2, j]; bl = arc; break; }
+    }
+    return best ? { L: P.slice(best[0], best[1] + 1), closed: true } : { L: P, closed: false };
+  }
+  function circFit(L) {   // least-squares circle centre (Kasa); the centre of an arc too, not just of a full loop
+    var n = L.length, mx = 0, my = 0; L.forEach(function (p) { mx += p[0]; my += p[1]; }); mx /= n; my /= n;
+    var suu = 0, svv = 0, suv = 0, suuu = 0, svvv = 0, suvv = 0, svuu = 0;
+    L.forEach(function (p) { var u = p[0] - mx, v = p[1] - my; suu += u * u; svv += v * v; suv += u * v; suuu += u * u * u; svvv += v * v * v; suvv += u * v * v; svuu += v * u * u; });
+    var det = suu * svv - suv * suv; if (Math.abs(det) < 1e-9) return [mx, my];
+    var a = (suuu + suvv) / 2, b = (svvv + svuu) / 2;
+    return [mx + (a * svv - b * suv) / det, my + (b * suu - a * suv) / det];
   }
   function circleHit(Q, circ) {
-    if (!circ || !circ.length || Q.length < 16) return null;
-    var P = [], x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, len = 0;
-    for (var i = 0; i < Q.length; i += 2) {
-      var x = Q[i] * PW, y = Q[i + 1] * PH; P.push(x, y);
-      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
-      if (i) len += Math.hypot(x - P[P.length - 4], y - P[P.length - 3]);
-    }
-    var size = Math.max(x1 - x0, y1 - y0), gap = Math.hypot(P[0] - P[P.length - 2], P[1] - P[P.length - 1]);
-    var area = 0; for (var k = 0, m = P.length / 2; k < m; k++) { var j2 = (k + 1) % m; area += P[2 * k] * P[2 * j2 + 1] - P[2 * j2] * P[2 * k + 1]; }
-    area = Math.abs(area) / 2;
-    // a loop, roughly closed, with real area inside (an open arc, a line or a back-and-forth scribble is not)
-    if (size < 8 || gap > 0.45 * size || len < 1.9 * size || area < 0.3 * (x1 - x0) * (y1 - y0)) return null;
-    var hits = [], near = 0;
-    circ.forEach(function (c, ci) {
-      c.o.forEach(function (o, oi) {
-        var ox = o[0] / 100 * PW, oy = o[1] / 100 * PH, ow = o[2] / 100 * PW, oh = o[3] / 100 * PH, n = 0;
-        for (var a = 0; a < 5; a++) for (var b = 0; b < 5; b++) if (windingIn(P, ox + ow * (0.1 + 0.2 * a), oy + oh * (0.1 + 0.2 * b))) n++;
-        var f = n / 25;
-        if (f >= 0.6) hits.push({ c: ci, o: oi, f: f }); else if (f >= 0.45) near++;
-      });
+    if (!circ || !circ.length || !Q || Q.length < 8) return null;
+    var P = circPts(Q); if (P.length < 6) return null;
+    var x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    P.forEach(function (p) { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+    if (Math.max(x1 - x0, y1 - y0) < 10) return null;   // a dot
+    var sh = circShape(P, Math.max(x1 - x0, y1 - y0));
+    if (sh.corner >= 0.7 && sh.abs <= 0.8) return null;        // a tick, a V or an L: the turning sits in one corner
+    if (sh.abs >= 4.5 && sh.net <= sh.abs / 3) return null;    // a back-and-forth scribble or zigzag
+    var LP = circLoop(P), L = LP.L, lx = 0, ly = 0;
+    L.forEach(function (p) { lx += p[0]; ly += p[1]; }); lx /= L.length; ly /= L.length;   // the loop's centre
+    var all = [];
+    circ.forEach(function (c, ci) { c.o.forEach(function (o, oi) {
+      var hw = o[2] / 200 * PW, hh = o[3] / 200 * PH, R = Math.max(hw, hh);
+      all.push({ c: ci, o: oi, cx: (o[0] + o[2] / 2) / 100 * PW, cy: (o[1] + o[3] / 2) / 100 * PH, hw: hw, hh: hh, sx: hw + 6, sy: hh + 6, rout: Math.max(2.6 * R, R + 60) });
+    }); });
+    function nd(a, x, y) { return Math.hypot((x - a.cx) / a.sx, (y - a.cy) / a.sy); }   // 1 = on the (padded) box edge
+    // A. goes around the option's centre
+    var cand = [];
+    all.forEach(function (a) {
+      var t = circTurn(P, a.cx, a.cy, a.sx, a.sy, 0.0625, a.rout * a.rout); if (t < CIRC_TURN) return;
+      var near = P.filter(function (p) { return (p[0] - a.cx) * (p[0] - a.cx) + (p[1] - a.cy) * (p[1] - a.cy) <= a.rout * a.rout; })
+                  .map(function (p) { return [(p[0] - a.cx) / a.sx, (p[1] - a.cy) / a.sy]; });
+      if (circFat(near) < CIRC_FAT) return;   // a straight line that passes the picture is not a circle
+      a.t = t; cand.push(a);
     });
-    if (hits.length !== 1 || near) return null;
-    return hits[0];
+    if (cand.length) {
+      // the loop's own centre (circle fit of the loop part) must be nearest to the chosen option: a big loop
+      // drawn around one option that also sweeps past its neighbour is never given to the neighbour
+      var fc = circFit(L.length >= 0.45 * P.length ? L : P), byFit = all.slice().sort(function (p, q) { return nd(p, fc[0], fc[1]) - nd(q, fc[0], fc[1]); });
+      if (cand.length === 1) {
+        var a0 = cand[0], dA = nd(a0, fc[0], fc[1]), b0 = byFit[0];
+        if (b0 !== a0 && nd(b0, fc[0], fc[1]) < 0.75 * dA) return null;
+        return { c: a0.c, o: a0.o, f: 1 };
+      }
+      // one loop around several options: the loop's centre decides, only when it is clearly in one of them
+      cand.sort(function (p, q) { return nd(p, fc[0], fc[1]) - nd(q, fc[0], fc[1]); });
+      var d0 = nd(cand[0], fc[0], fc[1]), d1 = nd(cand[1], fc[0], fc[1]);
+      var t0 = Math.min(1, cand[0].t), tOther = Math.max.apply(null, cand.slice(1).map(function (a) { return Math.min(1, a.t); }));
+      var clear = t0 >= tOther + 0.2 ? d1 >= 1.6 * d0 + 0.3 : t0 >= tOther - 0.05 && d1 >= 2.5 * d0 + 0.5;
+      return d0 <= 1 && byFit[0] === cand[0] && clear ? { c: cand[0].c, o: cand[0].o, f: 0.8 } : null;
+    }
+    // B. a small loop (or a half loop) drawn inside / on one option: its centre is in that box
+    if (circFat(L) < 0.3) return null;
+    if (circTurn(L, lx, ly, 1, 1, 4, 1e12) < (LP.closed ? 0.75 : 0.6)) return null;   // it must curl around its own centre
+    var inb = all.filter(function (a) { return Math.abs(lx - a.cx) <= a.hw + 4 && Math.abs(ly - a.cy) <= a.hh + 4; });
+    if (inb.length !== 1) return null;
+    var a1 = inb[0], k = 0;
+    L.forEach(function (p) { if (Math.abs(p[0] - a1.cx) <= a1.hw * 1.25 + 6 && Math.abs(p[1] - a1.cy) <= a1.hh * 1.25 + 6) k++; });
+    return k >= 0.6 * L.length ? { c: a1.c, o: a1.o, f: 0.6 } : null;
   }
   window.__circleHit = circleHit;
   var WR = null, LETTERS_URL = 'lib/letters.bin?v=1', PW = 1240, PH = 1754;
@@ -924,7 +1034,7 @@
        (any length): when the filled boxes match a SHORTER answer's length, a quiet look first; it only shows if
        that reading is all right, otherwise it waits AUTO_MORE longer for more letters. The ✓ button still checks by
        hand, and press and hold ✓ is still "Mark it right". */
-    var AUTO_MS = 1200, AUTO_MORE = 2500, autoT = {};
+    var AUTO_MS = 500, AUTO_MORE = 2500, autoT = {};
     function cancelAuto() { Object.keys(autoT).forEach(function (k) { clearTimeout(autoT[k]); }); autoT = {}; }
     function filledOf(o) { return inkOf(o).map(function (L) { return inkSize(L) > 0; }); }
     function autoMode(o) {
@@ -1202,7 +1312,7 @@
     function upd() { var d = countDone(it); barI.style.width = (it.length ? d / it.length * 100 : 0) + '%'; barT.textContent = d + ' of ' + it.length + ' mastered'; }
     if (it.length) { w.appendChild(el('div', { class: 'mast' }, [el('span', { text: 'Today:' }), el('div', { class: 'bar' }, [barI]), barT])); upd(); }
     var box = el('div', { class: 'pagebox' });
-    var img = el('img', { src: 'img/p' + p.n + '.jpg?v=1', alt: 'Page ' + PN(p) });
+    var img = el('img', { src: 'img/p' + p.n + '.jpg?v=2', alt: 'Page ' + PN(p) });
     box.appendChild(img);
     img.setAttribute('draggable', 'false');
     var pageList = p.items.filter(function (x) { return x.indexOf('st:') !== 0; });
@@ -1239,7 +1349,7 @@
     w.appendChild(box);
     refreshChecks();
     var HOWTO = p.type === 'HOW_TO_USE (grown-up)';
-    if (!HOWTO) w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : wl && wl.items.length ? 'Write one letter in each box. When every box is filled, it checks by itself.' : wl && wl.circ.length ? 'Tap to listen, then circle the answer on the page.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
+    if (!HOWTO) w.appendChild(el('p', { class: 'tip', text: p.type === 'STORY' ? 'Tap the story to listen and read it with 🎤 My turn.' : wl && wl.items.length ? 'Write one letter in each box. When every box is filled, it checks by itself.' + (wl.circ.some(function (c) { return /^look/.test(c.id); }) ? ' Look and circle: say the word out loud, then circle it.' : '') : wl && wl.circ.length ? 'Tap to listen, then circle the answer on the page.' : p.items.length ? 'Tap the page to hear it. Tap a word or sentence for 🎤 My turn.' : 'Tap the page to hear the instructions.' }));
     if (p.big) w.appendChild(bigBlock(p));
     // v11: the how-to page is one page like the others (its lines are tap spots on the page; tips are in the ? panel)
     if (p.dict) w.appendChild(grownBlock(p));
@@ -1363,7 +1473,7 @@
 
   loadProg();
   var wrP = fetch('wr.json?v=2').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });   // letter boxes (optional)
-  fetch('data.json?v=2').then(function (r) { return r.json(); }).then(function (d) {
+  fetch('data.json?v=3').then(function (r) { return r.json(); }).then(function (d) {
     return wrP.then(function (w) { WR = w; return d; });
   }).then(function (d) {
     DATA = d; window.__phData = d;
