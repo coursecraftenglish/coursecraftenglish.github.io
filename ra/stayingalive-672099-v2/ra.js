@@ -4,12 +4,13 @@
 const SLUG='stayingalive';
 const A='../stayingalive-672099/';   // preview: pages, pictures, story audio and old clips come from the live site folder
 const ENGINE_BASE=location.origin+'/ph/miaomiao-wb1-k7c2/';   // shared speech model (same files and phone cache as the phonics site)
-const D=await (await fetch('data.json?v=3')).json();
+const D=await (await fetch('data.json?v=4')).json();
+const picUrl=g=>g.img?(g.img.indexOf('/')>=0?g.img:A+'pics/'+g.img+'.jpg'):'';
 const $=id=>document.getElementById(id);
 const au=$('au'),spread=$('spread');
 const mq=matchMedia('(max-width:760px)');
 let view=0,cur=null,stopAt=null,meanings=true,sel=null;
-const all=[];D.pages.forEach((p,pi)=>p.words.forEach(w=>{w.pi=pi;all.push(w)}));all.sort((a,b)=>a.s-b.s);
+const all=[],every=[];D.pages.forEach((p,pi)=>p.words.forEach(w=>{w.pi=pi;every.push(w);if(w.s>=0)all.push(w)}));all.sort((a,b)=>a.s-b.s);
 function groups(){const n=D.pages.length;const g=[];if(mq.matches){for(let i=0;i<n;i++)g.push([i])}else{for(let i=0;i<n;i+=2)g.push([i,i+1].filter(x=>x<n))}return g}
 let G=groups();
 function render(){
@@ -48,12 +49,13 @@ const slow=$('slow');slow.onclick=()=>{const on=slow.getAttribute('aria-pressed'
 const mean=$('mean');mean.onclick=()=>{meanings=mean.getAttribute('aria-pressed')!=='true';mean.setAttribute('aria-pressed',meanings);if(!meanings)closeCard();render()};
 const CLIPS=new Set(D.clips||[]);let wa=null;
 function wkey(t){return t.replace(/[‘’]/g,"'").toLowerCase().replace(/[^a-z'\-]/g,'').replace(/^['\-]+|['\-]+$/g,'')}
-function seekWord(w){au.currentTime=Math.max(0,w.s-0.03);stopAt=w.e+0.08;au.play()}
+function seekWord(w){if(!(w.s>=0))return;au.currentTime=Math.max(0,w.s-0.03);stopAt=w.e+0.08;au.play()}
 function stopClip(){if(wa){try{wa.pause()}catch(e){}}if(meSrc){try{meSrc.stop()}catch(e){}meSrc=null}}
 function playFile(f,rate,fallback){stopAt=null;au.pause();stopClip();
   wa=new Audio(f);wa.playbackRate=rate||1;try{wa.preservesPitch=true;wa.webkitPreservesPitch=true}catch(e){}
   wa.play().catch(()=>fallback&&fallback());wa.onerror=()=>fallback&&fallback()}
-function playWord(w){const k=w.c||wkey(w.t);
+function playWord(w){const gg=w.g&&D.gloss[w.g];if(gg&&gg.hc){playFile(gg.hc,au.playbackRate,()=>seekWord(w));return}
+  const k=w.c||wkey(w.t);
   if(k&&CLIPS.has(k)){playFile(A+'w/'+k.replace(/['\-]/g,'_')+'.mp3',au.playbackRate,()=>seekWord(w));return}
   seekWord(w)}
 function tap(w){setCur(w);playWord(w);if(meanings&&w.g)openCard(w);else closeCard()}
@@ -69,8 +71,9 @@ function myList(){return Object.keys(MY).filter(k=>D.gloss[k]&&(MY[k].s||MY[k].q
 
 /* ---------- search index: every card word + the forms that appear in the story ---------- */
 const FIRST={},FORMS={};   // key -> first occurrence (prefer the plain form), key -> set of forms
-all.slice().sort((a,b)=>a.pi-b.pi||a.y-b.y||a.x-b.x).forEach(w=>{if(!w.g)return;const f=wkey(w.t);(FORMS[w.g]=FORMS[w.g]||new Set()).add(f);
+every.slice().sort((a,b)=>a.pi-b.pi||a.y-b.y||a.x-b.x).forEach(w=>{if(!w.g)return;const f=wkey(w.t);(FORMS[w.g]=FORMS[w.g]||new Set()).add(f);
   const hw=D.gloss[w.g].w.toLowerCase();if(!FIRST[w.g]||(FIRST[w.g]._f!==hw&&f===hw)){FIRST[w.g]=w;w._f=f}});
+Object.keys(D.gloss).forEach(k=>{const b=D.gloss[k].b;if(b&&!FIRST[b]&&FIRST[k])FIRST[b]=FIRST[k]});
 const KEYS=Object.keys(D.gloss);
 function lev(a,b){const m=a.length,n=b.length;if(Math.abs(m-n)>2)return 9;let p=Array.from({length:n+1},(_,i)=>i);
   for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
@@ -102,7 +105,7 @@ function drawSugg(){const q=sq.value;sugg.innerHTML='';hi=-1;shown=[];
   const ql=q.toLowerCase().trim();
   shown.forEach((k,i)=>{const g=D.gloss[k];const b=document.createElement('button');b.type='button';b.className='sopt';b.id='so'+i;b.setAttribute('role','option');
     const w=esc(g.w);const m=g.w.toLowerCase().startsWith(ql)?'<mark>'+w.slice(0,ql.length)+'</mark>'+w.slice(ql.length):w;
-    b.innerHTML=(g.img?'<img loading="lazy" alt="" src="'+A+'pics/'+g.img+'.jpg">':'')+'<span>'+m+'</span><span class="pp">'+esc(g.pos||'')+'</span>';
+    b.innerHTML=(g.img?'<img loading="lazy" alt="" src="'+picUrl(g)+'">':'')+'<span>'+m+'</span><span class="pp">'+esc(g.pos||'')+'</span>';
     b.onmousedown=e=>e.preventDefault();b.onclick=()=>choose(k);sugg.appendChild(b)});
   sugg.hidden=false}
 sq.addEventListener('input',drawSugg);
@@ -114,7 +117,7 @@ sform.addEventListener('submit',e=>{e.preventDefault();if(shown.length)choose(sh
 document.addEventListener('pointerdown',e=>{if(!sform.hidden&&!bar.contains(e.target))closeSearch()});
 
 /* jump to the word in the passage, flash it, open its card */
-function choose(k){closeSearch();addMy(k,'search');const w=FIRST[k];if(!w)return;
+function choose(k){closeSearch();addMy(k,'search');const w=FIRST[k];if(!w){stopAt=null;au.pause();openCard({g:k,t:D.gloss[k].w,s:-1,e:-1,pi:-1},true);return}
   stopAt=null;au.pause();
   const v=viewOf(w.pi);if(v!==view){view=v;render()}
   setCur(w);
@@ -139,10 +142,10 @@ const sheet=$('sheet');
 function hwFile(k){const g=D.gloss[k];return g&&g.hc?g.hc:null}
 function hearIt(rate){if(!sel)return;const f=hwFile(sel.g);if(f)playFile(f,rate||1,()=>playWord(sel));else playWord(sel)}
 function openCard(w,fromSearch){sel=w;const g=D.gloss[w.g];
-  const pic=$('cpic');if(g.img){pic.src=A+'pics/'+g.img+'.jpg';pic.alt=g.w;pic.hidden=false}else pic.hidden=true;
+  const pic=$('cpic');if(g.img){pic.src=picUrl(g);pic.alt=g.w;pic.hidden=false}else pic.hidden=true;
   $('cword').textContent=g.w;$('cpos').textContent=g.pos;$('cdef').textContent=g.d;$('cex').textContent=g.ex;
   const st=$('star'),on=!!(MY[w.g]&&MY[w.g].s);st.setAttribute('aria-pressed',on);st.textContent=on?'★':'☆';st.setAttribute('aria-label',on?'Remove from My words':'Add to My words');
-  resetSay();sheet.hidden=false;sheet.scrollTop=0;
+  $('fromhere').hidden=!(w.s>=0);resetSay();sheet.hidden=false;sheet.scrollTop=0;
   if(fromSearch)hearIt(1);
   prefetchEngine()}
 function closeCard(){if(rec)rec.stop();sheet.hidden=true;sel=null}
@@ -162,7 +165,7 @@ let toastT=null;function toast(t,ms){let el=document.querySelector('.toast');if(
 /* ---------- SAY IT: the phonics-practice-site engine (Whisper tiny.en on the phone, no audio leaves it) ----------
    Recorder, microphone messages and the first-time download flow are the engine's own (ph/miaomiao-wb1-k7c2 app.js v15). */
 let SAY=null,sayP=null;
-function loadSay(){if(!sayP)sayP=fetch('say.json?v=3').then(r=>r.json()).then(j=>SAY=j).catch(e=>{sayP=null;throw e});return sayP}
+function loadSay(){if(!sayP)sayP=fetch('say.json?v=4').then(r=>r.json()).then(j=>SAY=j).catch(e=>{sayP=null;throw e});return sayP}
 let engP=null,CACHED=false;
 function addScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
 function prefetchEngine(){if(engP)return engP;window.RA_MT_BASE=ENGINE_BASE;
