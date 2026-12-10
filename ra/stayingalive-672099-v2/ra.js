@@ -321,9 +321,10 @@ function judge(item,r){
   item.ck.forEach((k,i)=>{const gm=t-fits[i];
     if(k==='r'){if(gm<item.m5)item.cg[i].forEach(g=>red[g]=true)}
     else{const g=item.cg[i][0];if(gm<item.g5[g])red[g]=true}});
-  if(t<item.t5&&r.tok){const sp=item.tsp[r.tv]||[];r.tok.forEach((lp,j)=>{if(lp<item.t5&&sp[j])item.ch.forEach((g,gi)=>{if(g[0]<sp[j][1]&&sp[j][0]<g[1])red[gi]=true})})}
-  // lesson twins (leaf/leave): a card word that is one sound away from another card word must beat it clearly
+  // lesson twins (leaf/leave, shapes/shape): a card word that is one sound away from another card word must beat it clearly
   (item.tw||[]).forEach(([i,need])=>{if(t-fits[i]<need){if(s5>=5)s5=4;item.cg[i].forEach(g=>red[g]=true)}});
+  // weak sound tokens mark parts only when no rival or slip already shows which part to fix (keeps "sh" alone red for sells/shells)
+  if(!red.some(x=>x)&&t<item.t5&&r.tok){const sp=item.tsp[r.tv]||[];r.tok.forEach((lp,j)=>{if(lp<item.t5&&sp[j])item.ch.forEach((g,gi)=>{if(g[0]<sp[j][1]&&sp[j][0]<g[1])red[gi]=true})})}
   let anyRed=red.some(x=>x);
   if(s5>=5&&anyRed)s5=4;                       // a part that needs work: not mastered yet
   if(s5<5&&!anyRed){red.fill(true);anyRed=true}
