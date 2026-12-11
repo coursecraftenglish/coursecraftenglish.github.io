@@ -1,0 +1,33 @@
+{
+ "key": "ability__noun",
+ "word": "ability",
+ "exact_form": "ability",
+ "headword": "ability",
+ "part_of_speech": "noun",
+ "definition": "being able to do something",
+ "example": "Birds have the ability to fly.",
+ "sense_note": "Meaning: being able to do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1661,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_ability.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/ability.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

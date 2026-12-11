@@ -1,0 +1,28 @@
+{
+ "key": "ancestors__noun",
+ "word": "ancestors",
+ "exact_form": "ancestors",
+ "headword": "ancestors",
+ "part_of_speech": "noun",
+ "definition": "family members who lived a long time before you",
+ "example": "Grandpa showed me photos of our ancestors.",
+ "sense_note": "Meaning: family members who lived a long time before you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1684,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_ancestor.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

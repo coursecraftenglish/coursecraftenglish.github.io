@@ -1,0 +1,28 @@
+{
+ "key": "aching__verb",
+ "word": "aching",
+ "exact_form": "aching",
+ "headword": "ache",
+ "part_of_speech": "verb",
+ "definition": "to hurt for a long time",
+ "example": "My legs ache after the long walk.",
+ "sense_note": "Meaning: to hurt for a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1669,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_ache.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

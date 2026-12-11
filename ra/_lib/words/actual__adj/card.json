@@ -1,0 +1,33 @@
+{
+ "key": "actual__adj",
+ "word": "actual",
+ "exact_form": "actual",
+ "headword": "actual",
+ "part_of_speech": "adjective",
+ "definition": "real; true",
+ "example": "In the book, the ladybug looks big, but its actual size is very small.",
+ "sense_note": "Meaning: real; true",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1670,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_actual.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/actual.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

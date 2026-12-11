@@ -1,0 +1,28 @@
+{
+ "key": "addressed__verb",
+ "word": "addressed",
+ "exact_form": "addressed",
+ "headword": "address",
+ "part_of_speech": "verb",
+ "definition": "to speak to a person or a group",
+ "example": "The teacher addressed the class.",
+ "sense_note": "Meaning: to speak to a person or a group",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1672,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_address.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "affectionately__adv",
+ "word": "affectionately",
+ "exact_form": "affectionately",
+ "headword": "affectionately",
+ "part_of_speech": "adverb",
+ "definition": "in a loving and caring way",
+ "example": "Grandma smiled at me affectionately.",
+ "sense_note": "Meaning: in a loving and caring way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1673,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/affectionately.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/affectionately.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

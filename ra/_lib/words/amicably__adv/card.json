@@ -1,0 +1,33 @@
+{
+ "key": "amicably__adv",
+ "word": "amicably",
+ "exact_form": "amicably",
+ "headword": "amicably",
+ "part_of_speech": "adverb",
+ "definition": "in a friendly way, without fighting",
+ "example": "The two boys shook hands amicably after the game.",
+ "sense_note": "Meaning: in a friendly way, without fighting",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1681,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/amicably.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/amicably.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "apple__noun",
+ "word": "apple",
+ "exact_form": "apple",
+ "headword": "apple",
+ "part_of_speech": "noun",
+ "definition": "a round red or green fruit",
+ "example": "I eat an apple at lunch.",
+ "sense_note": "Meaning: a round red or green fruit",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1692,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_apple.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/apple.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

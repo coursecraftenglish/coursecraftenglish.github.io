@@ -1,0 +1,33 @@
+{
+ "key": "approaches__verb",
+ "word": "approaches",
+ "exact_form": "approaches",
+ "headword": "approach",
+ "part_of_speech": "verb",
+ "definition": "to come near",
+ "example": "The cat approaches the bowl.",
+ "sense_note": "Meaning: to come near",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1694,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_approach.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/approaches.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

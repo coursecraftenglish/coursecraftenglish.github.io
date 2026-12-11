@@ -1,0 +1,33 @@
+{
+ "key": "amused__adj",
+ "word": "amused",
+ "exact_form": "amused",
+ "headword": "amused",
+ "part_of_speech": "adjective",
+ "definition": "thinking that something is funny",
+ "example": "Dad looked amused when the dog wore my hat.",
+ "sense_note": "Meaning: thinking that something is funny",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1683,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/amused.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/amused.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

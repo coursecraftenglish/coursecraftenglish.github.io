@@ -1,0 +1,33 @@
+{
+ "key": "aches__noun",
+ "word": "aches",
+ "exact_form": "aches",
+ "headword": "ache",
+ "part_of_speech": "noun",
+ "definition": "a pain that goes on for a long time",
+ "example": "After the long walk, I had an ache in my legs.",
+ "sense_note": "Meaning: a pain that goes on for a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1668,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/ache.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/aches.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "alcove__noun",
+ "word": "alcove",
+ "exact_form": "alcove",
+ "headword": "alcove",
+ "part_of_speech": "noun",
+ "definition": "a small space set back in a wall",
+ "example": "We sat in a quiet alcove to read.",
+ "sense_note": "Meaning: a small space set back in a wall",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1678,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/alcove.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/alcove.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

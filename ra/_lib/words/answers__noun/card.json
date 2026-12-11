@@ -1,0 +1,33 @@
+{
+ "key": "answers__noun",
+ "word": "answers",
+ "exact_form": "answers",
+ "headword": "answer",
+ "part_of_speech": "noun",
+ "definition": "what you say or find to fix a question or a problem",
+ "example": "I know the answer!",
+ "sense_note": "Meaning: what you say or find to fix a question or a problem",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1688,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_answer.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/answers.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

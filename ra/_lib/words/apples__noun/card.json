@@ -1,0 +1,33 @@
+{
+ "key": "apples__noun",
+ "word": "apples",
+ "exact_form": "apples",
+ "headword": "apples",
+ "part_of_speech": "noun",
+ "definition": "round red or green fruits that grow on trees.",
+ "example": "I eat an apple every day.",
+ "sense_note": "Meaning: round red or green fruits that grow on trees.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1693,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_apples.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/apples.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

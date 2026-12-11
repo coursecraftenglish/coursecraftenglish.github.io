@@ -1,0 +1,33 @@
+{
+ "key": "ally__noun",
+ "word": "ally",
+ "exact_form": "ally",
+ "headword": "ally",
+ "part_of_speech": "noun",
+ "definition": "a person or group that helps you and is on your side",
+ "example": "My brother is my ally in the water fight.",
+ "sense_note": "Meaning: a person or group that helps you and is on your side",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1680,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_ally.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/ally.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "accurately__adv",
+ "word": "accurately",
+ "exact_form": "accurately",
+ "headword": "accurately",
+ "part_of_speech": "adverb",
+ "definition": "with no mistakes; exactly right",
+ "example": "She drew the map accurately.",
+ "sense_note": "Meaning: with no mistakes; exactly right",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1667,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_accurately.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/accurately.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
