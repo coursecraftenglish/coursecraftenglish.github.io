@@ -1,0 +1,46 @@
+{
+ "key": "butterflies__noun",
+ "word": "butterflies",
+ "exact_form": "butterflies",
+ "headword": "butterfly",
+ "part_of_speech": "noun",
+ "definition": "an insect with big, colorful wings",
+ "example": "A butterfly sits on a flower.",
+ "sense_note": "Meaning: an insect with big, colorful wings",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 413,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an insect with four big, colorful wings",
+   "example": "A butterfly sits on a flower.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "an insect with big colorful wings",
+   "example": "A butterfly sits on a leaf.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_butterfly.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/butterflies.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

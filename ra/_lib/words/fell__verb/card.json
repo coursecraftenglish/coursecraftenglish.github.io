@@ -1,0 +1,33 @@
+{
+ "key": "fell__verb",
+ "word": "fell",
+ "exact_form": "fell",
+ "headword": "fall",
+ "part_of_speech": "verb",
+ "definition": "to go down to the ground by accident; fell = past of fall",
+ "example": "He fell off his bike.",
+ "sense_note": "Meaning: to go down to the ground by accident; fell = past of fall",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 393,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_fall.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/fell.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

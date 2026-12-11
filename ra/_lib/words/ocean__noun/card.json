@@ -1,0 +1,52 @@
+{
+ "key": "ocean__noun",
+ "word": "ocean",
+ "exact_form": "ocean",
+ "headword": "ocean",
+ "part_of_speech": "noun",
+ "definition": "a very, very big sea",
+ "example": "Whales live in the ocean.",
+ "sense_note": "Meaning: a very, very big sea",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 422,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a very big sea",
+   "example": "Whales live in the ocean.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "the very big area of salty water that covers much of the Earth",
+   "example": "Whales swim in the ocean.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "a very big area of salt water",
+   "example": "Whales live in the ocean.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_ocean.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/ocean.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

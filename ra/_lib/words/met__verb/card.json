@@ -1,0 +1,46 @@
+{
+ "key": "met__verb",
+ "word": "met",
+ "exact_form": "met",
+ "headword": "meet",
+ "part_of_speech": "verb",
+ "definition": "to see someone at a place; to see someone for the first time",
+ "example": "I met my new teacher today.",
+ "sense_note": "Meaning: to see someone at a place; to see someone for the first time",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 6
+ },
+ "rank": 406,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to come together and talk",
+   "example": "Our class met in the library.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to see and talk to someone, often for the first time",
+   "example": "I met a new friend at school.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_meet.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/met.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

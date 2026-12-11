@@ -1,0 +1,40 @@
+{
+ "key": "idea__noun",
+ "word": "idea",
+ "exact_form": "idea",
+ "headword": "idea",
+ "part_of_speech": "noun",
+ "definition": "something new you think of",
+ "example": "I have an idea! Let's make a fort.",
+ "sense_note": "Meaning: something new you think of",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 6
+ },
+ "rank": 401,
+ "source_sites": [
+  "deltona-c5f010",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a thought or a plan you have in your mind",
+   "example": "I have a great idea for a game!",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_idea.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/idea.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

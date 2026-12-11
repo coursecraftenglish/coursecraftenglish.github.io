@@ -1,0 +1,46 @@
+{
+ "key": "words__noun",
+ "word": "words",
+ "exact_form": "words",
+ "headword": "words",
+ "part_of_speech": "noun",
+ "definition": "what people say or write",
+ "example": "Her kind words made me happy.",
+ "sense_note": "Meaning: what people say or write",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 399,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "plantsplaces-624ed6",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a group of letters that has a meaning",
+   "example": "I can read ten new words.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "a sound or group of letters that means something",
+   "example": "Baby can say three words now.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_words.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/words.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,35 @@
+{
+ "key": "hear__verb",
+ "word": "hear",
+ "exact_form": "hear",
+ "headword": "hear",
+ "part_of_speech": "verb",
+ "definition": "to get sounds with your ears",
+ "example": "I hear music.",
+ "sense_note": "Meaning: to get sounds with your ears",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 395,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_hear.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/hear.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "working__verb",
+ "word": "working",
+ "exact_form": "working",
+ "headword": "working",
+ "part_of_speech": "verb",
+ "definition": "doing a job",
+ "example": "The farmer is working in the field.",
+ "sense_note": "Meaning: doing a job",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 6
+ },
+ "rank": 411,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do a job; work = the things you do at a job. It also means to go well. \"How does a family farm work?\" = how the people on a farm do all the farm jobs.",
+   "example": "Mom works in a big office. My new toy car works well.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to do a job or try hard to make something happen",
+   "example": "We work together to clean the classroom.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_working.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/working.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

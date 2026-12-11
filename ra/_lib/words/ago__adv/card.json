@@ -1,0 +1,46 @@
+{
+ "key": "ago__adv",
+ "word": "ago",
+ "exact_form": "ago",
+ "headword": "ago",
+ "part_of_speech": "adverb",
+ "definition": "before now; in the past",
+ "example": "I lost my tooth two days ago.",
+ "sense_note": "Meaning: before now; in the past",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 412,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "before now",
+   "example": "I lost my tooth two days ago.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "before now, in the past",
+   "example": "I lost my tooth two days ago.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_ago.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/ago.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

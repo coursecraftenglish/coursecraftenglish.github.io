@@ -1,0 +1,52 @@
+{
+ "key": "diagram__noun",
+ "word": "diagram",
+ "exact_form": "diagram",
+ "headword": "diagram",
+ "part_of_speech": "noun",
+ "definition": "a drawing that shows the parts of something",
+ "example": "The diagram shows the parts of a flower.",
+ "sense_note": "Meaning: a drawing that shows the parts of something",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 416,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a picture with lines that shows the parts of something",
+   "example": "The diagram shows the parts of a flower.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a simple picture that shows the parts of something or how it works",
+   "example": "The diagram shows the parts of a flower.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "a simple drawing that shows the parts of something",
+   "example": "The diagram shows the parts of a plant.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_diagram.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/diagram.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

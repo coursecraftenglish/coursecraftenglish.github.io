@@ -1,0 +1,41 @@
+{
+ "key": "happy__adj",
+ "word": "happy",
+ "exact_form": "happy",
+ "headword": "happy",
+ "part_of_speech": "adjective",
+ "definition": "feeling good",
+ "example": "The girl is happy at her party.",
+ "sense_note": "Meaning: feeling good",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 418,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "feeling good and glad",
+   "example": "The children were happy at the beach.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_happy.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/happy.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

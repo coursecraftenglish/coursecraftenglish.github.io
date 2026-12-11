@@ -1,0 +1,46 @@
+{
+ "key": "partner__noun",
+ "word": "partner",
+ "exact_form": "partner",
+ "headword": "partner",
+ "part_of_speech": "noun",
+ "definition": "a person you work or play with",
+ "example": "I work with my partner.",
+ "sense_note": "Meaning: a person you work or play with",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 397,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "placestolive-e96309",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person who works or plays with you",
+   "example": "My partner and I did the puzzle together.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_partner.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/partner.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

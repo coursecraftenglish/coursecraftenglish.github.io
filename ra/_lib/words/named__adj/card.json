@@ -1,0 +1,52 @@
+{
+ "key": "named__adj",
+ "word": "named",
+ "exact_form": "named",
+ "headword": "named",
+ "part_of_speech": "verb",
+ "definition": "gave a name to someone or something",
+ "example": "We named our puppy Lucky.",
+ "sense_note": "Meaning: gave a name to someone or something",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 421,
+ "source_sites": [
+  "mountain-454289",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "with the name; called",
+   "example": "I have a dog named Lucky.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "with the name",
+   "example": "I have a cat named Coco.",
+   "site": "worldupclose-cf9cba"
+  },
+  {
+   "definition": "to give someone or something a name; named means called",
+   "example": "My dog is named Lucky.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_named.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/named.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

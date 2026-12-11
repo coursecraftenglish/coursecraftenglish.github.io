@@ -1,0 +1,41 @@
+{
+ "key": "true__adj",
+ "word": "true",
+ "exact_form": "true",
+ "headword": "true",
+ "part_of_speech": "adjective",
+ "definition": "real; not made up",
+ "example": "Is that story true?",
+ "sense_note": "Meaning: real; not made up",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 6
+ },
+ "rank": 410,
+ "source_sites": [
+  "castle-f8893a",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "right; it really happened",
+   "example": "It is true that the sun is hot.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_true.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/true.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

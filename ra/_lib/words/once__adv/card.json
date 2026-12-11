@@ -1,0 +1,33 @@
+{
+ "key": "once__adv",
+ "word": "once",
+ "exact_form": "once",
+ "headword": "once",
+ "part_of_speech": "adverb",
+ "definition": "before; at a time in the past",
+ "example": "The once tiny puppy is now a big dog.",
+ "sense_note": "Meaning: before; at a time in the past",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 396,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_once.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/once.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

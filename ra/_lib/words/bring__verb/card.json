@@ -1,0 +1,46 @@
+{
+ "key": "bring__verb",
+ "word": "bring",
+ "exact_form": "bring",
+ "headword": "bring",
+ "part_of_speech": "verb",
+ "definition": "to take someone or something with you to a place",
+ "example": "Please bring your book to class.",
+ "sense_note": "Meaning: to take someone or something with you to a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 392,
+ "source_sites": [
+  "deltona-c5f010",
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to take something with you to a place",
+   "example": "Please bring your book to class.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to carry something to a person or place",
+   "example": "Please bring me a cup.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_bring.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/bring.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

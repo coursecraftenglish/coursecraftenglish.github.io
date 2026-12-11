@@ -1,0 +1,46 @@
+{
+ "key": "science__noun",
+ "word": "science",
+ "exact_form": "science",
+ "headword": "science",
+ "part_of_speech": "noun",
+ "definition": "learning how the world works by looking and trying things",
+ "example": "I like science class.",
+ "sense_note": "Meaning: learning how the world works by looking and trying things",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 398,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "learning about the world by watching and testing",
+   "example": "In science we look at bugs and plants.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_science.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/science.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

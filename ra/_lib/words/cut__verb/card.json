@@ -1,0 +1,45 @@
+{
+ "key": "cut__verb",
+ "word": "cut",
+ "exact_form": "cut",
+ "headword": "cut",
+ "part_of_speech": "verb",
+ "definition": "to use scissors or a knife to make something into pieces",
+ "example": "I cut the paper with scissors.",
+ "sense_note": "Meaning: to use scissors or a knife to make something into pieces",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 415,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make something into pieces or shorter",
+   "example": "Mom cut the cake into eight pieces.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_cut.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/cut.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "key": "kept__verb",
+ "word": "kept",
+ "exact_form": "kept",
+ "headword": "keep",
+ "part_of_speech": "verb",
+ "definition": "to make someone stay a certain way",
+ "example": "My puppy kept me busy all day.",
+ "sense_note": "Meaning: to make someone stay a certain way | Same spelling, other meaning(s) in the library: kept__write_down. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 6
+ },
+ "rank": 402,
+ "source_sites": [
+  "allaboard-190c13",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make something stay the same",
+   "example": "I kept my room clean all week.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_kept.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/kept.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

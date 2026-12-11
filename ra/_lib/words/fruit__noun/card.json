@@ -1,0 +1,46 @@
+{
+ "key": "fruit__noun",
+ "word": "fruit",
+ "exact_form": "fruit",
+ "headword": "fruit",
+ "part_of_speech": "noun",
+ "definition": "the sweet part of a plant that you can eat, like an apple or an orange",
+ "example": "Apples and oranges are fruit.",
+ "sense_note": "Meaning: the sweet part of a plant that you can eat, like an apple or an orange",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 7
+ },
+ "rank": 394,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "plantsplaces-624ed6",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "sweet food that grows on trees and plants, like apples and bananas. Fruits = more than one fruit.",
+   "example": "I eat fruit every day.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "the sweet part of a plant that you can eat, like an apple",
+   "example": "I eat fruit every day.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_fruit.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/fruit.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

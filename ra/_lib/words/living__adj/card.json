@@ -1,0 +1,40 @@
+{
+ "key": "living__adj",
+ "word": "living",
+ "exact_form": "living",
+ "headword": "living",
+ "part_of_speech": "adjective",
+ "definition": "alive; growing and needing food and water",
+ "example": "Plants and animals are living things.",
+ "sense_note": "Meaning: alive; growing and needing food and water | Same spelling, other meaning(s) in the library: living__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 419,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "alive; able to grow and need food and water",
+   "example": "A tree is a living thing.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_living.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/living.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}
