@@ -1,0 +1,33 @@
+{
+ "key": "expression__noun",
+ "word": "expression",
+ "exact_form": "expression",
+ "headword": "expression",
+ "part_of_speech": "noun",
+ "definition": "the look on your face that shows how you feel",
+ "example": "His expression showed he was happy.",
+ "sense_note": "Meaning: the look on your face that shows how you feel",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 870,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_expression.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/expression.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

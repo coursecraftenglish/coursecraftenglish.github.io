@@ -1,0 +1,33 @@
+{
+ "key": "famous__adj",
+ "word": "famous",
+ "exact_form": "famous",
+ "headword": "famous",
+ "part_of_speech": "adjective",
+ "definition": "known by many, many people",
+ "example": "She is a famous singer.",
+ "sense_note": "Meaning: known by many, many people",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 871,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_famous.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/famous.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

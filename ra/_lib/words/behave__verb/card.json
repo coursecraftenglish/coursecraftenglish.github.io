@@ -1,0 +1,40 @@
+{
+ "key": "behave__verb",
+ "word": "behave",
+ "exact_form": "behave",
+ "headword": "behave",
+ "part_of_speech": "verb",
+ "definition": "to act in a good, polite way",
+ "example": "Please behave in the library.",
+ "sense_note": "Meaning: to act in a good, polite way",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 852,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to act in a certain way",
+   "example": "The children behave well in class.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_behave.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/behave.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

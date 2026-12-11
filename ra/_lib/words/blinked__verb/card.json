@@ -1,0 +1,40 @@
+{
+ "key": "blinked__verb",
+ "word": "blinked",
+ "exact_form": "blinked",
+ "headword": "blink",
+ "part_of_speech": "verb",
+ "definition": "to close and open your eyes quickly",
+ "example": "He blinked in the bright sun.",
+ "sense_note": "Meaning: to close and open your eyes quickly",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 855,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to close and open your eyes very fast",
+   "example": "The baby blinked in the bright sun.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/blink.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/blinked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

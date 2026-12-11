@@ -1,0 +1,33 @@
+{
+ "key": "enjoy__verb",
+ "word": "enjoy",
+ "exact_form": "enjoy",
+ "headword": "enjoy",
+ "part_of_speech": "verb",
+ "definition": "to like doing something",
+ "example": "I enjoy swimming.",
+ "sense_note": "Meaning: to like doing something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 869,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_enjoy.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/enjoy.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

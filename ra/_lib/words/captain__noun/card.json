@@ -1,0 +1,40 @@
+{
+ "key": "captain__noun",
+ "word": "captain",
+ "exact_form": "captain",
+ "headword": "captain",
+ "part_of_speech": "noun",
+ "definition": "the leader of a group, a team or a ship",
+ "example": "The captain told the team the plan.",
+ "sense_note": "Meaning: the leader of a group, a team or a ship",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 859,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a leader of soldiers or of a ship",
+   "example": "The captain steered the ship.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_captain.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/captain.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

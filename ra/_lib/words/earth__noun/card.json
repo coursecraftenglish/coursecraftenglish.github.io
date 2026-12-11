@@ -1,0 +1,33 @@
+{
+ "key": "earth__noun",
+ "word": "earth",
+ "exact_form": "earth",
+ "headword": "earth",
+ "part_of_speech": "noun",
+ "definition": "the planet we live on",
+ "example": "We live on planet Earth.",
+ "sense_note": "Meaning: the planet we live on",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 867,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_earth.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/earth.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

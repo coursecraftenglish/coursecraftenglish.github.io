@@ -1,0 +1,34 @@
+{
+ "key": "chase__verb",
+ "word": "chase",
+ "exact_form": "chase",
+ "headword": "chase",
+ "part_of_speech": "verb",
+ "definition": "to run after something to catch it",
+ "example": "The dog likes to chase the ball.",
+ "sense_note": "Meaning: to run after something to catch it",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 863,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_chase.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/chase.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

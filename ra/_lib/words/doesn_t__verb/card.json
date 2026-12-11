@@ -1,0 +1,30 @@
+{
+ "key": "doesn_t__verb",
+ "word": "doesn't",
+ "exact_form": "doesn't",
+ "headword": "doesn't",
+ "part_of_speech": "verb (does not)",
+ "definition": "does not",
+ "example": "She doesn't like milk.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 866,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/doesn_t.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

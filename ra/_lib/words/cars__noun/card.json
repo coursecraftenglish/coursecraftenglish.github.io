@@ -1,0 +1,40 @@
+{
+ "key": "cars__noun",
+ "word": "cars",
+ "exact_form": "cars",
+ "headword": "cars",
+ "part_of_speech": "noun",
+ "definition": "things with four wheels that people drive on the road.",
+ "example": "There are many cars on the road.",
+ "sense_note": "Meaning: things with four wheels that people drive on the road.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 862,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a machine with four wheels that people drive",
+   "example": "We drive to school in a car.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_cars.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/cars.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

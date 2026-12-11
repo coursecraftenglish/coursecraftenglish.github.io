@@ -1,0 +1,33 @@
+{
+ "key": "diamond__noun",
+ "word": "diamond",
+ "exact_form": "diamond",
+ "headword": "diamond",
+ "part_of_speech": "noun",
+ "definition": "a very hard, clear stone that shines",
+ "example": "Grandma’s ring has a small diamond.",
+ "sense_note": "Meaning: a very hard, clear stone that shines",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 865,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_diamond.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/diamond.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

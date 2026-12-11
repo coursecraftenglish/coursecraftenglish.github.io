@@ -1,0 +1,33 @@
+{
+ "key": "feels__verb",
+ "word": "feels",
+ "exact_form": "feels",
+ "headword": "feels",
+ "part_of_speech": "verb",
+ "definition": "seems; is like",
+ "example": "The water feels cold.",
+ "sense_note": "Meaning: seems; is like",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 873,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_feel.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/feels.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

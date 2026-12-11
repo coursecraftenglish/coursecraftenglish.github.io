@@ -1,0 +1,44 @@
+{
+ "key": "bite__verb",
+ "word": "bite",
+ "exact_form": "bite",
+ "headword": "bite",
+ "part_of_speech": "verb",
+ "definition": "to cut or hold something with your teeth",
+ "example": "I bite into an apple.",
+ "sense_note": "Meaning: to cut or hold something with your teeth",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 854,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to cut with your teeth; bitten = when teeth have cut you; a bite = cut with teeth",
+   "example": "Be careful, that dog might bite.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_bite.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/bite.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

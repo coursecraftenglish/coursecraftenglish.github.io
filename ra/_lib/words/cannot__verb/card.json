@@ -1,0 +1,30 @@
+{
+ "key": "cannot__verb",
+ "word": "cannot",
+ "exact_form": "cannot",
+ "headword": "cannot",
+ "part_of_speech": "modal verb",
+ "definition": "is not able to",
+ "example": "A fish cannot walk.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 858,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/cannot.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "america__noun",
+ "word": "america",
+ "exact_form": "america",
+ "headword": "america",
+ "part_of_speech": "noun (place)",
+ "definition": "the United States, a big country in North America",
+ "example": "My cousin lives in America.",
+ "sense_note": "Meaning: the United States, a big country in North America",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 848,
+ "source_sites": [
+  "castle-f8893a",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "another name for the United States",
+   "example": "Many families came to America on ships.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_america.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/america.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

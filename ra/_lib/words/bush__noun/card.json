@@ -1,0 +1,33 @@
+{
+ "key": "bush__noun",
+ "word": "bush",
+ "exact_form": "bush",
+ "headword": "bush",
+ "part_of_speech": "noun",
+ "definition": "a small, low plant with many branches",
+ "example": "A rabbit hid behind the bush.",
+ "sense_note": "Meaning: a small, low plant with many branches",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 856,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_bush.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/bush.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

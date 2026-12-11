@@ -1,0 +1,40 @@
+{
+ "key": "fields__noun",
+ "word": "fields",
+ "exact_form": "fields",
+ "headword": "field",
+ "part_of_speech": "noun",
+ "definition": "a big open piece of land where crops grow",
+ "example": "The farmer works in the field.",
+ "sense_note": "Meaning: a big open piece of land where crops grow",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 874,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big piece of land where farmers grow food",
+   "example": "The farmer plants corn in his field.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_field.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/fields.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fantastic__adj",
+ "word": "fantastic",
+ "exact_form": "fantastic",
+ "headword": "fantastic",
+ "part_of_speech": "adjective",
+ "definition": "very, very good",
+ "example": "The fireworks were fantastic!",
+ "sense_note": "Meaning: very, very good",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 872,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_fantastic.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/fantastic.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

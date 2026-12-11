@@ -1,0 +1,33 @@
+{
+ "key": "giving__verb",
+ "word": "giving",
+ "exact_form": "giving",
+ "headword": "give",
+ "part_of_speech": "verb",
+ "definition": "to let someone have something",
+ "example": "I am giving my friend a card.",
+ "sense_note": "Meaning: to let someone have something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 879,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_giving.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/giving.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

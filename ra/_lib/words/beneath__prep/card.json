@@ -1,0 +1,40 @@
+{
+ "key": "beneath__prep",
+ "word": "beneath",
+ "exact_form": "beneath",
+ "headword": "beneath",
+ "part_of_speech": "preposition",
+ "definition": "under",
+ "example": "The cat is sleeping beneath the table.",
+ "sense_note": "Meaning: under",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 853,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "under something",
+   "example": "The cat sleeps beneath the bed.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/beneath.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/beneath.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
