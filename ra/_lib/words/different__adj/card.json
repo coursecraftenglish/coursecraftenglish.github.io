@@ -41,5 +41,181 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "dif",
+    "say": "DIF",
+    "ph": [
+     "D",
+     "IH",
+     "F"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "fer",
+    "say": "fer",
+    "ph": [
+     "F",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ent",
+    "say": "unt",
+    "ph": [
+     "AH",
+     "N",
+     "T"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: DIF · fer · unt.",
+  "pron": [
+   "D",
+   "IH1",
+   "F",
+   "ER0",
+   "AH0",
+   "N",
+   "T"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Dif.",
+    "Fer.",
+    "Unt."
+   ],
+   "per_part": [
+    "tts",
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.0,
+    "join": {
+     "whisper": "different.",
+     "parakeet": "different.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.228,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Different.",
+      "parakeet": "Different",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.29,
+      "gop": 0.047,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "The frame.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.122,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Right.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.378,
+    "join": {
+     "whisper": "De Faire, un't.",
+     "parakeet": "Defer unt",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.233,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Diff.",
+      "parakeet": "Diff.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -1.184,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Fed.",
+      "parakeet": "Sir.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.502,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "\"Un't.\"",
+      "parakeet": "Unt",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 \"fer\": no listener agrees (Whisper 'Fed.', Parakeet 'Sir.', closest other sound ER->R)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }

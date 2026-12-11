@@ -1,0 +1,167 @@
+{
+ "key": "cycle__noun",
+ "word": "cycle",
+ "exact_form": "cycle",
+ "headword": "cycle",
+ "part_of_speech": "noun",
+ "definition": "things that happen again and again in the same order",
+ "example": "A plant’s life cycle goes from seed to plant to seed again.",
+ "sense_note": "Meaning: things that happen again and again in the same order",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full zoom: right objects, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "cy",
+    "say": "SY",
+    "ph": [
+     "S",
+     "AY"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "cle",
+    "say": "kul",
+    "ph": [
+     "K",
+     "AH",
+     "L"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "S",
+   "AY1",
+   "K",
+   "AH0",
+   "L"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Sy.",
+    "Kul."
+   ],
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.048,
+    "join": {
+     "whisper": "cycle.",
+     "parakeet": "Cycle",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": 0.243,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "- Say.",
+      "parakeet": "Psych",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.593,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Pickle.",
+      "parakeet": "Pickle.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.175,
+    "join": {
+     "whisper": "See, cool.",
+     "parakeet": "See. Cool.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -1.101,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "See",
+      "parakeet": "C",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": -0.502,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "Cool.",
+      "parakeet": "Cool.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 \"cy\": no listener agrees (Whisper 'See', Parakeet 'C', closest other sound AY->AA)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
+}
