@@ -1,0 +1,33 @@
+{
+ "key": "kick__noun",
+ "word": "kick",
+ "exact_form": "kick",
+ "headword": "kick",
+ "part_of_speech": "noun / verb",
+ "definition": "hitting with your foot or leg",
+ "example": "He gave the ball a big kick.",
+ "sense_note": "Meaning: hitting with your foot or leg",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1083,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_kick.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/kick.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

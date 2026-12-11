@@ -1,0 +1,33 @@
+{
+ "key": "lights__noun",
+ "word": "lights",
+ "exact_form": "lights",
+ "headword": "light",
+ "part_of_speech": "noun",
+ "definition": "what lets us see, like from the sun or a lamp",
+ "example": "Turn on the light, please.",
+ "sense_note": "Meaning: what lets us see, like from the sun or a lamp",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1087,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_light.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/lights.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

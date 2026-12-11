@@ -1,0 +1,33 @@
+{
+ "key": "kissed__noun",
+ "word": "kissed",
+ "exact_form": "kissed",
+ "headword": "kiss",
+ "part_of_speech": "noun / verb",
+ "definition": "to touch someone with your lips to show love",
+ "example": "Grandma gave me a kiss.",
+ "sense_note": "Meaning: to touch someone with your lips to show love",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1085,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_kiss.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/kissed.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

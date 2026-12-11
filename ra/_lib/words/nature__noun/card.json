@@ -1,0 +1,33 @@
+{
+ "key": "nature__noun",
+ "word": "nature",
+ "exact_form": "nature",
+ "headword": "nature",
+ "part_of_speech": "noun",
+ "definition": "plants, animals, trees, rivers and everything not made by people",
+ "example": "We walk in nature.",
+ "sense_note": "Meaning: plants, animals, trees, rivers and everything not made by people",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1103,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_nature.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/nature.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

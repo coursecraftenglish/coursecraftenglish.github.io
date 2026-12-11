@@ -1,0 +1,33 @@
+{
+ "key": "lunch__noun",
+ "word": "lunch",
+ "exact_form": "lunch",
+ "headword": "lunch",
+ "part_of_speech": "noun",
+ "definition": "the food you eat in the middle of the day",
+ "example": "I eat lunch at school.",
+ "sense_note": "Meaning: the food you eat in the middle of the day",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1092,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_lunch.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/lunch.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

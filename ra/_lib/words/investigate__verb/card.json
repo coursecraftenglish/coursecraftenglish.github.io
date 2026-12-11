@@ -1,0 +1,44 @@
+{
+ "key": "investigate__verb",
+ "word": "investigate",
+ "exact_form": "investigate",
+ "headword": "investigate",
+ "part_of_speech": "verb",
+ "definition": "to look closely to find out the facts",
+ "example": "Detectives investigate a mystery.",
+ "sense_note": "Meaning: to look closely to find out the facts",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1080,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look at something closely to find out about it",
+   "example": "We investigate the bug with a hand lens.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_investigate.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/investigate.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

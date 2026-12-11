@@ -1,0 +1,34 @@
+{
+ "key": "mechanical__adj",
+ "word": "mechanical",
+ "exact_form": "mechanical",
+ "headword": "mechanical",
+ "part_of_speech": "adjective",
+ "definition": "about machines and how they work",
+ "example": "A mechanical toy moves when you wind it up.",
+ "sense_note": "Meaning: about machines and how they work",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1096,
+ "source_sites": [
+  "allaboard-190c13",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_mechanical.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/mechanical.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

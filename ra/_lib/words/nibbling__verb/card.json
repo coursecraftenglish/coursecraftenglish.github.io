@@ -1,0 +1,40 @@
+{
+ "key": "nibbling__verb",
+ "word": "nibbling",
+ "exact_form": "nibbling",
+ "headword": "nibble",
+ "part_of_speech": "verb",
+ "definition": "to eat with small, little bites",
+ "example": "The rabbit nibbles a carrot.",
+ "sense_note": "Meaning: to eat with small, little bites",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1105,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to eat with very small bites",
+   "example": "The mouse nibbles the cheese.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_nibble.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/nibbling.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

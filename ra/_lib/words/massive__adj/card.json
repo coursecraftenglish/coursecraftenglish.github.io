@@ -1,0 +1,33 @@
+{
+ "key": "massive__adj",
+ "word": "massive",
+ "exact_form": "massive",
+ "headword": "massive",
+ "part_of_speech": "adjective",
+ "definition": "very, very big and heavy",
+ "example": "The whale is massive!",
+ "sense_note": "Meaning: very, very big and heavy",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1095,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_massive.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/massive.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

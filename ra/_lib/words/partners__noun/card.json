@@ -1,0 +1,28 @@
+{
+ "key": "partners__noun",
+ "word": "partners",
+ "exact_form": "partners",
+ "headword": "partners",
+ "part_of_speech": "noun",
+ "definition": "people who do something together",
+ "example": "My partner and I built a model.",
+ "sense_note": "Meaning: people who do something together",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1108,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_partner.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

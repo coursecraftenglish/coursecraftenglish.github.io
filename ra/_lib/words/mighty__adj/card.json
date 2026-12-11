@@ -1,0 +1,33 @@
+{
+ "key": "mighty__adj",
+ "word": "mighty",
+ "exact_form": "mighty",
+ "headword": "mighty",
+ "part_of_speech": "adjective",
+ "definition": "very big and strong",
+ "example": "The mighty lion roared.",
+ "sense_note": "Meaning: very big and strong | Same spelling, other meaning(s) in the library: mighty__adv. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1098,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_mighty.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/mighty.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

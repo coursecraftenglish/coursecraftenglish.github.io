@@ -1,0 +1,40 @@
+{
+ "key": "millions__num",
+ "word": "millions",
+ "exact_form": "millions",
+ "headword": "million",
+ "part_of_speech": "number",
+ "definition": "the number 1,000,000; a very, very big number",
+ "example": "There are millions of stars in the sky.",
+ "sense_note": "Meaning: the number 1,000,000; a very, very big number",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1100,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a very, very big number (1,000,000)",
+   "example": "There are millions of stars in the sky.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_million.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/millions.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

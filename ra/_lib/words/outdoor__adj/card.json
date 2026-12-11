@@ -1,0 +1,40 @@
+{
+ "key": "outdoor__adj",
+ "word": "outdoor",
+ "exact_form": "outdoor",
+ "headword": "outdoor",
+ "part_of_speech": "adjective",
+ "definition": "outside, not in a building.",
+ "example": "We have an outdoor pool.",
+ "sense_note": "Meaning: outside, not in a building.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1106,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "happening outside",
+   "example": "We have outdoor lessons in summer.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_outdoor.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/outdoor.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

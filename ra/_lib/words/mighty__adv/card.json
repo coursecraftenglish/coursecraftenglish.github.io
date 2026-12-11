@@ -1,0 +1,33 @@
+{
+ "key": "mighty__adv",
+ "word": "mighty",
+ "exact_form": "mighty",
+ "headword": "mighty",
+ "part_of_speech": "adverb",
+ "definition": "very (an old way to say it)",
+ "example": "I'm mighty hungry!",
+ "sense_note": "Meaning: very (an old way to say it) | Same spelling, other meaning(s) in the library: mighty__adj. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1099,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_mighty.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/mighty.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

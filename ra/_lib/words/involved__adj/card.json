@@ -1,0 +1,40 @@
+{
+ "key": "involved__adj",
+ "word": "involved",
+ "exact_form": "involved",
+ "headword": "involved",
+ "part_of_speech": "adjective",
+ "definition": "being a part of something and helping with it",
+ "example": "Mia is involved with the school garden club.",
+ "sense_note": "Meaning: being a part of something and helping with it",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1081,
+ "source_sites": [
+  "deltona-c5f010",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have something as a part",
+   "example": "My job involves feeding the dog and walking him.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_involved.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/involved.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

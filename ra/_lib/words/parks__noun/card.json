@@ -1,0 +1,40 @@
+{
+ "key": "parks__noun",
+ "word": "parks",
+ "exact_form": "parks",
+ "headword": "park",
+ "part_of_speech": "noun",
+ "definition": "a big green place with grass and trees where people play",
+ "example": "We play in the park after school.",
+ "sense_note": "Meaning: a big green place with grass and trees where people play",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1107,
+ "source_sites": [
+  "deltona-c5f010",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big green place with trees and grass where people walk, play and see nature",
+   "example": "We saw bison in a big park.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_park.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/parks.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

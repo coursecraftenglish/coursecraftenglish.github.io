@@ -1,0 +1,40 @@
+{
+ "key": "market__noun",
+ "word": "market",
+ "exact_form": "market",
+ "headword": "market",
+ "part_of_speech": "noun",
+ "definition": "a place where people buy and sell food and other things. Many markets are outside. At a farmer's market, farmers sell their food.",
+ "example": "We buy fresh corn at the farmer's market.",
+ "sense_note": "Meaning: a place where people buy and sell food and other things. Many markets are outside. At a farmer's market, farmers sell their food.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1094,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a place where people buy and sell food and other things",
+   "example": "We buy fresh fruit at the market.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_market.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/market.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

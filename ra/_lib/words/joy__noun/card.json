@@ -1,0 +1,40 @@
+{
+ "key": "joy__noun",
+ "word": "joy",
+ "exact_form": "joy",
+ "headword": "joy",
+ "part_of_speech": "noun",
+ "definition": "a very happy feeling",
+ "example": "She jumped for joy when she saw the puppy.",
+ "sense_note": "Meaning: a very happy feeling",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1082,
+ "source_sites": [
+  "allaboard-190c13",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "great happiness",
+   "example": "The kids jump with joy.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_joy.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/joy.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

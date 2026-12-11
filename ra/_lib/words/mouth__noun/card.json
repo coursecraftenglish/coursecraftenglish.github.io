@@ -1,0 +1,40 @@
+{
+ "key": "mouth__noun",
+ "word": "mouth",
+ "exact_form": "mouth",
+ "headword": "mouth",
+ "part_of_speech": "noun",
+ "definition": "the part of your face you eat and speak with",
+ "example": "Open your mouth, please.",
+ "sense_note": "Meaning: the part of your face you eat and speak with",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1101,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part of your face you eat and talk with",
+   "example": "Open your mouth, please.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_mouth.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/mouth.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

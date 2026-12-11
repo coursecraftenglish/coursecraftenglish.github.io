@@ -1,0 +1,40 @@
+{
+ "key": "inspected__verb",
+ "word": "inspected",
+ "exact_form": "inspected",
+ "headword": "inspect",
+ "part_of_speech": "verb",
+ "definition": "to look at something very carefully to check it",
+ "example": "The doctor inspected my ears.",
+ "sense_note": "Meaning: to look at something very carefully to check it",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1079,
+ "source_sites": [
+  "castle-f8893a",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look at something carefully to check it",
+   "example": "Mum inspected my hands before dinner.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_inspect.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/inspected.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

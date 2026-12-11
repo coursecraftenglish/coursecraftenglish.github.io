@@ -1,0 +1,33 @@
+{
+ "key": "museum__noun",
+ "word": "museum",
+ "exact_form": "museum",
+ "headword": "museum",
+ "part_of_speech": "noun",
+ "definition": "a building where you can see old or special things",
+ "example": "We saw dinosaur bones at the museum.",
+ "sense_note": "Meaning: a building where you can see old or special things",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1102,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_museum.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/museum.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

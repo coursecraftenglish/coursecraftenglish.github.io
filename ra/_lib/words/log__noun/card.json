@@ -1,0 +1,40 @@
+{
+ "key": "log__noun",
+ "word": "log",
+ "exact_form": "log",
+ "headword": "log",
+ "part_of_speech": "noun",
+ "definition": "a big, thick piece of a tree trunk",
+ "example": "A frog sits on a log.",
+ "sense_note": "Meaning: a big, thick piece of a tree trunk",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1091,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big, thick piece of a tree",
+   "example": "We sat on a log in the forest.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_log.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/log.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
