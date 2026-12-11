@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-10-staying-alive",
+ "title": "Chapter 2 Lesson 3 · Staying Alive",
+ "book": "A Closer Look G2 (pgs. 68-75)",
+ "date": "2026-12-10",
+ "recording": "2026-12-10 Staying Alive (pgs. 68-75)",
+ "lesson": "Staying Alive, Chapter 2 Lesson 3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "shapes__noun",
+  "essential__adj",
+  "question__noun",
+  "vocabulary__noun",
+  "groups__noun"
+ ],
+ "queue": [
+  "shells__noun",
+  "next__adj",
+  "puppies__noun",
+  "adaptation__noun",
+  "themselves__pron",
+  "camouflage__noun",
+  "liquid__noun",
+  "anteater__noun",
+  "tarsier__noun",
+  "ptarmigan__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "a/sound.mp3",
+  "words": [
+   "trees__noun",
+   "helps__verb",
+   "parts__noun",
+   "tops__noun",
+   "homes__noun"
+  ],
+  "big": "-s"
+ },
+ "sentence": {
+  "text": "The color or shape of an animal helps it hide.",
+  "page": 71,
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/sentence.mp3",
+  "check": {
+   "words": [
+    "The",
+    "color",
+    "or",
+    "shape",
+    "of",
+    "an",
+    "animal",
+    "helps",
+    "it",
+    "hide."
+   ],
+   "ids": [
+    383,
+    3124,
+    393,
+    5485,
+    286,
+    281,
+    5044,
+    5419,
+    340,
+    7808,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "rv": [
+    {
+     "i": 3,
+     "ids": [
+      383,
+      3124,
+      393,
+      3338,
+      286,
+      281,
+      5044,
+      5419,
+      340,
+      7808,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      383,
+      3124,
+      393,
+      5485,
+      286,
+      281,
+      5044,
+      1037,
+      340,
+      7808,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 69.9,
+  "wcpm": 66
+ }
+}
