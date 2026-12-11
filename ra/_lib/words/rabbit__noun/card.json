@@ -1,0 +1,33 @@
+{
+ "key": "rabbit__noun",
+ "word": "rabbit",
+ "exact_form": "rabbit",
+ "headword": "rabbit",
+ "part_of_speech": "noun",
+ "definition": "a small animal with long ears and soft fur",
+ "example": "The rabbit ate a carrot.",
+ "sense_note": "Meaning: a small animal with long ears and soft fur",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1588,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_rabbit.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/rabbit.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

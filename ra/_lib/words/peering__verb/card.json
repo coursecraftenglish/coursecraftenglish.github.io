@@ -1,0 +1,33 @@
+{
+ "key": "peering__verb",
+ "word": "peering",
+ "exact_form": "peering",
+ "headword": "peer",
+ "part_of_speech": "verb",
+ "definition": "to look closely because it is hard to see",
+ "example": "We peered into the dark cave.",
+ "sense_note": "Meaning: to look closely because it is hard to see",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1574,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/peer.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/peering.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

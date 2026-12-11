@@ -1,0 +1,33 @@
+{
+ "key": "offering__verb",
+ "word": "offering",
+ "exact_form": "offering",
+ "headword": "offer",
+ "part_of_speech": "verb",
+ "definition": "to hold out something so someone can take it",
+ "example": "She offered me a cookie.",
+ "sense_note": "Meaning: to hold out something so someone can take it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1564,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_offer.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/offering.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

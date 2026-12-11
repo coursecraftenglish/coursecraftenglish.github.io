@@ -1,0 +1,33 @@
+{
+ "key": "narrowed__adj",
+ "word": "narrowed",
+ "exact_form": "narrowed",
+ "headword": "narrow",
+ "part_of_speech": "adjective",
+ "definition": "not wide",
+ "example": "The path was too narrow for two people.",
+ "sense_note": "Meaning: not wide",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1559,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/narrow.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/narrowed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

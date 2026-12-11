@@ -1,0 +1,33 @@
+{
+ "key": "passengers__noun",
+ "word": "passengers",
+ "exact_form": "passengers",
+ "headword": "passenger",
+ "part_of_speech": "noun",
+ "definition": "people who ride on a train, bus, car or plane",
+ "example": "The passengers sat on the bus.",
+ "sense_note": "Meaning: people who ride on a train, bus, car or plane",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1569,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_passengers.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/passengers.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

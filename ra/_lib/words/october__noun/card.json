@@ -1,0 +1,33 @@
+{
+ "key": "october__noun",
+ "word": "october",
+ "exact_form": "october",
+ "headword": "october",
+ "part_of_speech": "noun",
+ "definition": "the tenth month of the year",
+ "example": "The leaves turn orange in October.",
+ "sense_note": "Meaning: the tenth month of the year",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1563,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_october.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/october.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

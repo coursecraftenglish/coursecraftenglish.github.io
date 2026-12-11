@@ -1,0 +1,33 @@
+{
+ "key": "outer__adj",
+ "word": "outer",
+ "exact_form": "outer",
+ "headword": "outer",
+ "part_of_speech": "adjective",
+ "definition": "on the outside",
+ "example": "A nut has a hard outer shell.",
+ "sense_note": "Meaning: on the outside",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1567,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_outer.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/outer.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}
