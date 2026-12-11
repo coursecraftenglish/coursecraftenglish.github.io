@@ -1,0 +1,44 @@
+{
+ "key": "white__adj",
+ "word": "white",
+ "exact_form": "white",
+ "headword": "white",
+ "part_of_speech": "adjective",
+ "definition": "the color of snow and milk",
+ "example": "The snow is white.",
+ "sense_note": "Meaning: the color of snow and milk",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 10
+ },
+ "rank": 469,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the color of snow",
+   "example": "The snow is white.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_white.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/white.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

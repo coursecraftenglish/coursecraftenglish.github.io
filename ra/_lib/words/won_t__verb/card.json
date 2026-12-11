@@ -1,0 +1,31 @@
+{
+ "key": "won_t__verb",
+ "word": "won't",
+ "exact_form": "won't",
+ "headword": "won't",
+ "part_of_speech": "modal verb (will not)",
+ "definition": "will not",
+ "example": "I won't be late.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 10
+ },
+ "rank": 470,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/won_t.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

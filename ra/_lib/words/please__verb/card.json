@@ -1,0 +1,40 @@
+{
+ "key": "please__verb",
+ "word": "please",
+ "exact_form": "please",
+ "headword": "please",
+ "part_of_speech": "verb / adverb",
+ "definition": "\"please\" = a polite word when you ask; \"as they please\" = as they want",
+ "example": "Please pass the salt.",
+ "sense_note": "Meaning: \"please\" = a polite word when you ask; \"as they please\" = as they want",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 15
+ },
+ "rank": 457,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a nice word we say when we ask for something",
+   "example": "Can I have water, please?",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_please.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/please.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,26 @@
+{
+ "key": "should__verb",
+ "word": "should",
+ "exact_form": "should",
+ "headword": "should",
+ "part_of_speech": "modal verb",
+ "definition": "it is a good idea to",
+ "example": "You should drink water.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 13
+ },
+ "rank": 459,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

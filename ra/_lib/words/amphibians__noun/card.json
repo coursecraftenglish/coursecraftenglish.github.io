@@ -1,0 +1,46 @@
+{
+ "key": "amphibians__noun",
+ "word": "amphibians",
+ "exact_form": "amphibians",
+ "headword": "amphibian",
+ "part_of_speech": "noun",
+ "definition": "an animal that lives on land and in water and has smooth, damp skin",
+ "example": "A frog is an amphibian.",
+ "sense_note": "Meaning: an animal that lives on land and in water and has smooth, damp skin",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 482,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal like a frog; it starts life in water and has moist skin",
+   "example": "A frog is an amphibian.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "an animal that lives in water and on land, like a frog",
+   "example": "A frog is an amphibian.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_amphibian.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/amphibians.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

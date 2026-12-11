@@ -1,0 +1,34 @@
+{
+ "key": "behind__prep",
+ "word": "behind",
+ "exact_form": "behind",
+ "headword": "behind",
+ "part_of_speech": "preposition",
+ "definition": "at the back of",
+ "example": "The cat is behind the box.",
+ "sense_note": "Meaning: at the back of",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 15
+ },
+ "rank": 454,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_behind.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/behind.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

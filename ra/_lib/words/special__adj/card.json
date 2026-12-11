@@ -1,0 +1,40 @@
+{
+ "key": "special__adj",
+ "word": "special",
+ "exact_form": "special",
+ "headword": "special",
+ "part_of_speech": "adjective",
+ "definition": "not like the others; very important to you",
+ "example": "My birthday is a special day.",
+ "sense_note": "Meaning: not like the others; very important to you",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 477,
+ "source_sites": [
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "different and more important than usual",
+   "example": "My birthday is a special day.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_special.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/special.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

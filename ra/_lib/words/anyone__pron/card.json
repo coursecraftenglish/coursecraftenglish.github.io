@@ -1,0 +1,34 @@
+{
+ "key": "anyone__pron",
+ "word": "anyone",
+ "exact_form": "anyone",
+ "headword": "anyone",
+ "part_of_speech": "pronoun",
+ "definition": "any person",
+ "example": "Can anyone help me?",
+ "sense_note": "Meaning: any person",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 10
+ },
+ "rank": 464,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_anyone.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/anyone.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

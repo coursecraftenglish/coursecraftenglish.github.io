@@ -1,0 +1,40 @@
+{
+ "key": "led__verb",
+ "word": "led",
+ "exact_form": "led",
+ "headword": "led",
+ "part_of_speech": "verb (lead → led)",
+ "definition": "showed the way; was in charge of a group",
+ "example": "The teacher led the children to the park.",
+ "sense_note": "Meaning: showed the way; was in charge of a group",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 10
+ },
+ "rank": 465,
+ "source_sites": [
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "showed the way by going first (lead, led)",
+   "example": "The guide led us into the cave.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_led.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/led.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

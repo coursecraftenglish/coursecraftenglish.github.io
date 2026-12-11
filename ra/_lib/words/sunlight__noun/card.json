@@ -1,0 +1,34 @@
+{
+ "key": "sunlight__noun",
+ "word": "sunlight",
+ "exact_form": "sunlight",
+ "headword": "sunlight",
+ "part_of_speech": "noun",
+ "definition": "the light from the sun",
+ "example": "The cat sleeps in the sunlight.",
+ "sense_note": "Meaning: the light from the sun",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 479,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_sunlight.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/sunlight.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

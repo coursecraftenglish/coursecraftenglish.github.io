@@ -1,0 +1,40 @@
+{
+ "key": "stomach__noun",
+ "word": "stomach",
+ "exact_form": "stomach",
+ "headword": "stomach",
+ "part_of_speech": "noun",
+ "definition": "the part inside your body where food goes; your tummy",
+ "example": "My stomach hurts. I ate too much!",
+ "sense_note": "Meaning: the part inside your body where food goes; your tummy",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 478,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part inside your body where food goes after you eat",
+   "example": "My stomach hurts after too much candy.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_stomach.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/stomach.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

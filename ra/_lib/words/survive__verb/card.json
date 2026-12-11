@@ -1,0 +1,41 @@
+{
+ "key": "survive__verb",
+ "word": "survive",
+ "exact_form": "survive",
+ "headword": "survive",
+ "part_of_speech": "verb",
+ "definition": "to stay alive",
+ "example": "Plants need water to survive.",
+ "sense_note": "Meaning: to stay alive",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 480,
+ "source_sites": [
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to stay alive when things are hard",
+   "example": "Camels can survive with little water.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_survive.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/survive.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

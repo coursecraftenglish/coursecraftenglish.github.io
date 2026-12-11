@@ -1,0 +1,31 @@
+{
+ "key": "wasn_t__verb",
+ "word": "wasn't",
+ "exact_form": "wasn't",
+ "headword": "wasn't",
+ "part_of_speech": "verb (was not)",
+ "definition": "was not",
+ "example": "It wasn't my fault.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 481,
+ "source_sites": [
+  "allaboard-190c13",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/wasn_t.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

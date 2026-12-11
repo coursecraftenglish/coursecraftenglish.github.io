@@ -1,0 +1,40 @@
+{
+ "key": "little__adj",
+ "word": "little",
+ "exact_form": "little",
+ "headword": "little",
+ "part_of_speech": "adjective",
+ "definition": "small; not big",
+ "example": "I have a little dog.",
+ "sense_note": "Meaning: small; not big",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 485,
+ "source_sites": [
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "small; also younger",
+   "example": "My little sister is four years old.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_little.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/little.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

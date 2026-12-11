@@ -1,0 +1,46 @@
+{
+ "key": "eggs__noun",
+ "word": "eggs",
+ "exact_form": "eggs",
+ "headword": "egg",
+ "part_of_speech": "noun",
+ "definition": "a round thing that a baby bird, fish or reptile grows in",
+ "example": "I eat an egg for breakfast.",
+ "sense_note": "Meaning: a round thing that a baby bird, fish or reptile grows in",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 12
+ },
+ "rank": 460,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a round thing with a shell; baby birds and other animals come out of it",
+   "example": "The hen sat on her eggs.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a round thing that some baby animals grow in",
+   "example": "The bird has three eggs in its nest.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_egg.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/eggs.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

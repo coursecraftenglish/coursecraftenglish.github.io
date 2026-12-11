@@ -1,0 +1,26 @@
+{
+ "key": "what_s__contr",
+ "word": "what's",
+ "exact_form": "what's",
+ "headword": "what's",
+ "part_of_speech": "contraction",
+ "definition": "what is",
+ "example": "What's your name?",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 10
+ },
+ "rank": 468,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

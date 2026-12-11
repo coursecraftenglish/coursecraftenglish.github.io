@@ -1,0 +1,40 @@
+{
+ "key": "name__verb",
+ "word": "name",
+ "exact_form": "name",
+ "headword": "name",
+ "part_of_speech": "verb",
+ "definition": "to say what something is called",
+ "example": "Can you name this fruit?",
+ "sense_note": "Meaning: to say what something is called",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 474,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "what we call a person or thing",
+   "example": "My dog's name is Max.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_name.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/name.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

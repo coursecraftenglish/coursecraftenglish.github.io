@@ -1,0 +1,40 @@
+{
+ "key": "students__noun",
+ "word": "students",
+ "exact_form": "students",
+ "headword": "students",
+ "part_of_speech": "noun",
+ "definition": "people who learn at school.",
+ "example": "The students sit at their desks.",
+ "sense_note": "Meaning: people who learn at school.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 11
+ },
+ "rank": 461,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person who is learning at a school",
+   "example": "The students are reading in class.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_students.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/students.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

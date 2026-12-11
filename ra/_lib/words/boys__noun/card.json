@@ -1,0 +1,40 @@
+{
+ "key": "boys__noun",
+ "word": "boys",
+ "exact_form": "boys",
+ "headword": "boys",
+ "part_of_speech": "noun",
+ "definition": "young male children",
+ "example": "The boys played soccer.",
+ "sense_note": "Meaning: young male children",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 15
+ },
+ "rank": 455,
+ "source_sites": [
+  "allaboard-190c13",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a male child",
+   "example": "The boy plays soccer after school.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_boys.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/boys.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

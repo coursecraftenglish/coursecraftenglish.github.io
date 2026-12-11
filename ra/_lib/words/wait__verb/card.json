@@ -1,0 +1,33 @@
+{
+ "key": "wait__verb",
+ "word": "wait",
+ "exact_form": "wait",
+ "headword": "wait",
+ "part_of_speech": "verb",
+ "definition": "to stay until something happens",
+ "example": "We wait for the bus.",
+ "sense_note": "Meaning: to stay until something happens",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 11
+ },
+ "rank": 462,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_wait.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/wait.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

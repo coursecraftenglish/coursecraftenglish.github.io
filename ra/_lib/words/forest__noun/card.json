@@ -1,0 +1,40 @@
+{
+ "key": "forest__noun",
+ "word": "forest",
+ "exact_form": "forest",
+ "headword": "forest",
+ "part_of_speech": "noun",
+ "definition": "a big place with lots of trees",
+ "example": "We walk in the forest.",
+ "sense_note": "Meaning: a big place with lots of trees",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 483,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big area with many trees",
+   "example": "Deer live in the forest.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_forest.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/forest.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

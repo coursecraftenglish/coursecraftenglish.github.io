@@ -1,0 +1,34 @@
+{
+ "key": "making__verb",
+ "word": "making",
+ "exact_form": "making",
+ "headword": "make",
+ "part_of_speech": "verb",
+ "definition": "to build or create something",
+ "example": "I make a card for my mom.",
+ "sense_note": "Meaning: to build or create something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 486,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_make.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/making.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

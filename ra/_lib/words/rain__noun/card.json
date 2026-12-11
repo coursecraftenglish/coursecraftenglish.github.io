@@ -1,0 +1,33 @@
+{
+ "key": "rain__noun",
+ "word": "rain",
+ "exact_form": "rain",
+ "headword": "rain",
+ "part_of_speech": "noun",
+ "definition": "water that falls from clouds in drops",
+ "example": "The rain makes the grass wet.",
+ "sense_note": "Meaning: water that falls from clouds in drops",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 10
+ },
+ "rank": 466,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_rain.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/rain.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

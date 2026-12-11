@@ -1,0 +1,34 @@
+{
+ "key": "beautiful__adj",
+ "word": "beautiful",
+ "exact_form": "beautiful",
+ "headword": "beautiful",
+ "part_of_speech": "adjective",
+ "definition": "very nice to look at",
+ "example": "What a beautiful garden!",
+ "sense_note": "Meaning: very nice to look at",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 9
+ },
+ "rank": 471,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_beautiful.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/beautiful.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

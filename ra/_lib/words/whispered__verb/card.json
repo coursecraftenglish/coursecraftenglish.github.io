@@ -1,0 +1,41 @@
+{
+ "key": "whispered__verb",
+ "word": "whispered",
+ "exact_form": "whispered",
+ "headword": "whisper",
+ "part_of_speech": "verb",
+ "definition": "to speak very, very quietly",
+ "example": "She whispered a secret in my ear.",
+ "sense_note": "Meaning: to speak very, very quietly",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 11
+ },
+ "rank": 463,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to speak very quietly",
+   "example": "She whispered a secret to me.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/whisper.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/whispered.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

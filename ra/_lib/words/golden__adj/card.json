@@ -1,0 +1,40 @@
+{
+ "key": "golden__adj",
+ "word": "golden",
+ "exact_form": "golden",
+ "headword": "golden",
+ "part_of_speech": "adjective",
+ "definition": "made of gold, or bright yellow like gold",
+ "example": "The baby rode in a golden carriage.",
+ "sense_note": "Meaning: made of gold, or bright yellow like gold",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 16
+ },
+ "rank": 453,
+ "source_sites": [
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "yellow and shiny like gold",
+   "example": "The golden sun shines.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_golden.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/golden.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
