@@ -1,0 +1,34 @@
+{
+ "key": "teach__verb",
+ "word": "teach",
+ "exact_form": "teach",
+ "headword": "teach",
+ "part_of_speech": "verb",
+ "definition": "to help someone learn",
+ "example": "My dad teaches me to ride a bike.",
+ "sense_note": "Meaning: to help someone learn",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1176,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_teach.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/teach.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

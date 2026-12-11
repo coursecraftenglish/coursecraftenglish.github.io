@@ -1,0 +1,40 @@
+{
+ "key": "yelled__verb",
+ "word": "yelled",
+ "exact_form": "yelled",
+ "headword": "yell",
+ "part_of_speech": "verb",
+ "definition": "to shout loudly",
+ "example": "\"Wait for me!\" he yelled.",
+ "sense_note": "Meaning: to shout loudly",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1206,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to shout very loudly",
+   "example": "Don't yell in the library!",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/yell.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/yelled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

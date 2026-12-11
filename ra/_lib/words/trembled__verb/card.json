@@ -1,0 +1,40 @@
+{
+ "key": "trembled__verb",
+ "word": "trembled",
+ "exact_form": "trembled",
+ "headword": "tremble",
+ "part_of_speech": "verb",
+ "definition": "to shake because you are cold or scared",
+ "example": "The puppy trembled in the rain.",
+ "sense_note": "Meaning: to shake because you are cold or scared",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1183,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to shake a little because you are scared or cold",
+   "example": "My hands trembled before the test.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_tremble.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/trembled.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

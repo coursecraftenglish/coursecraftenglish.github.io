@@ -1,0 +1,44 @@
+{
+ "key": "turtles__noun",
+ "word": "turtles",
+ "exact_form": "turtles",
+ "headword": "turtles",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one turtle; animals with hard shells on their backs",
+ "example": "Two turtles walk on the sand.",
+ "sense_note": "Meaning: more than one turtle; animals with hard shells on their backs",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1188,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with a hard shell on its back",
+   "example": "The turtle walks slowly.",
+   "site": "allkindsanimals-8bc3e1"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_turtles.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/turtles.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

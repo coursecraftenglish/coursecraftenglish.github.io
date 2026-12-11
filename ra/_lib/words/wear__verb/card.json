@@ -1,0 +1,33 @@
+{
+ "key": "wear__verb",
+ "word": "wear",
+ "exact_form": "wear",
+ "headword": "wear",
+ "part_of_speech": "verb",
+ "definition": "to have clothes or other things on your body",
+ "example": "I wear a hat in winter.",
+ "sense_note": "Meaning: to have clothes or other things on your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1196,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_wear.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/wear.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

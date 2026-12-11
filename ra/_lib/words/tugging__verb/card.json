@@ -1,0 +1,40 @@
+{
+ "key": "tugging__verb",
+ "word": "tugging",
+ "exact_form": "tugging",
+ "headword": "tugging",
+ "part_of_speech": "verb",
+ "definition": "pulling hard",
+ "example": "The dog is tugging on the rope.",
+ "sense_note": "Meaning: pulling hard",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1186,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to pull quickly",
+   "example": "The puppy tugged at my sock.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_tug.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/tugging.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,45 @@
+{
+ "key": "turtle__noun",
+ "word": "turtle",
+ "exact_form": "turtle",
+ "headword": "turtle",
+ "part_of_speech": "noun",
+ "definition": "an animal with a hard shell on its back",
+ "example": "The turtle walks slowly.",
+ "sense_note": "Meaning: an animal with a hard shell on its back",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1187,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with a hard shell; here it means the tortoise",
+   "example": "The turtle hid in its shell.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_turtle.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/turtle.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

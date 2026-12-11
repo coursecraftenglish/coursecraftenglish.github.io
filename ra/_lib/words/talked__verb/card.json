@@ -1,0 +1,40 @@
+{
+ "key": "talked__verb",
+ "word": "talked",
+ "exact_form": "talked",
+ "headword": "talk",
+ "part_of_speech": "verb",
+ "definition": "to say things to someone; talked = past of talk",
+ "example": "We talked about our weekend.",
+ "sense_note": "Meaning: to say things to someone; talked = past of talk",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1175,
+ "source_sites": [
+  "allaboard-190c13",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say words to someone",
+   "example": "I talk with my friend at lunch.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_talked.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/talked.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

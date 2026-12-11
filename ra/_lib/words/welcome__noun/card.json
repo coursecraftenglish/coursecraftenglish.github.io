@@ -1,0 +1,33 @@
+{
+ "key": "welcome__noun",
+ "word": "welcome",
+ "exact_form": "welcome",
+ "headword": "welcome",
+ "part_of_speech": "noun",
+ "definition": "a happy hello for someone who arrives",
+ "example": "We got a warm welcome.",
+ "sense_note": "Meaning: a happy hello for someone who arrives",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1199,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_welcome.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/welcome.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

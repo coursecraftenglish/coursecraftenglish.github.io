@@ -1,0 +1,40 @@
+{
+ "key": "tortoise__noun",
+ "word": "tortoise",
+ "exact_form": "tortoise",
+ "headword": "tortoise",
+ "part_of_speech": "noun (animal)",
+ "definition": "a slow animal with a hard shell that lives on land",
+ "example": "The tortoise walks very slowly.",
+ "sense_note": "Meaning: a slow animal with a hard shell that lives on land",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1180,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a slow animal with a hard shell on its back",
+   "example": "The tortoise walked very slowly.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_tortoise.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/tortoise.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

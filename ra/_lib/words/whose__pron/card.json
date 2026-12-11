@@ -1,0 +1,30 @@
+{
+ "key": "whose__pron",
+ "word": "whose",
+ "exact_form": "whose",
+ "headword": "whose",
+ "part_of_speech": "pronoun",
+ "definition": "of which person",
+ "example": "Whose hat is this?",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1201,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/whose.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

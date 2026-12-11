@@ -1,0 +1,34 @@
+{
+ "key": "weak__adj",
+ "word": "weak",
+ "exact_form": "weak",
+ "headword": "weak",
+ "part_of_speech": "adjective",
+ "definition": "not strong",
+ "example": "I felt weak when I was sick.",
+ "sense_note": "Meaning: not strong",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1195,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_weak.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/weak.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

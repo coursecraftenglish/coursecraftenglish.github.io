@@ -1,0 +1,33 @@
+{
+ "key": "wood__noun",
+ "word": "wood",
+ "exact_form": "wood",
+ "headword": "wood",
+ "part_of_speech": "noun",
+ "definition": "the hard part of a tree. We use it for fires, tables and houses.",
+ "example": "Dad puts wood on the fire.",
+ "sense_note": "Meaning: the hard part of a tree. We use it for fires, tables and houses.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1204,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_wood.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/wood.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

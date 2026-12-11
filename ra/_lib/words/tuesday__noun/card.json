@@ -1,0 +1,40 @@
+{
+ "key": "tuesday__noun",
+ "word": "tuesday",
+ "exact_form": "tuesday",
+ "headword": "tuesday",
+ "part_of_speech": "noun (day)",
+ "definition": "the day after Monday and before Wednesday",
+ "example": "We have art class on Tuesday.",
+ "sense_note": "Meaning: the day after Monday and before Wednesday",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1185,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a day of the week. It comes after Monday.",
+   "example": "I have art class on Tuesday.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_tuesday.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/tuesday.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

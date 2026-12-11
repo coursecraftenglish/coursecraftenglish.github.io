@@ -1,0 +1,33 @@
+{
+ "key": "thousands__noun",
+ "word": "thousands",
+ "exact_form": "thousands",
+ "headword": "thousands",
+ "part_of_speech": "noun",
+ "definition": "the number 1,000; thousands = very many",
+ "example": "Thousands of stars are in the sky.",
+ "sense_note": "Meaning: the number 1,000; thousands = very many",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1179,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_thousand.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/thousands.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

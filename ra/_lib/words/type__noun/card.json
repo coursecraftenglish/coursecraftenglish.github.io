@@ -1,0 +1,33 @@
+{
+ "key": "type__noun",
+ "word": "type",
+ "exact_form": "type",
+ "headword": "type",
+ "part_of_speech": "noun",
+ "definition": "a kind or group of things",
+ "example": "A rose is a type of flower.",
+ "sense_note": "Meaning: a kind or group of things",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1190,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_type.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/type.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

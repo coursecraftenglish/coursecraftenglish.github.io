@@ -1,0 +1,33 @@
+{
+ "key": "transport__verb",
+ "word": "transport",
+ "exact_form": "transport",
+ "headword": "transport",
+ "part_of_speech": "verb",
+ "definition": "to move people or things from one place to another",
+ "example": "Trucks transport food to stores.",
+ "sense_note": "Meaning: to move people or things from one place to another",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1182,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_transport.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/transport.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

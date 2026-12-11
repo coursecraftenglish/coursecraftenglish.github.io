@@ -1,0 +1,33 @@
+{
+ "key": "training__noun",
+ "word": "training",
+ "exact_form": "training",
+ "headword": "training",
+ "part_of_speech": "noun",
+ "definition": "practice to learn how to do something",
+ "example": "Soccer training is on Monday.",
+ "sense_note": "Meaning: practice to learn how to do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1181,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_training.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/training.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

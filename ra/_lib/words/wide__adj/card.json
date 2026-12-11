@@ -1,0 +1,33 @@
+{
+ "key": "wide__adj",
+ "word": "wide",
+ "exact_form": "wide",
+ "headword": "wide",
+ "part_of_speech": "adjective",
+ "definition": "far from one side to the other",
+ "example": "The river is very wide.",
+ "sense_note": "Meaning: far from one side to the other",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1202,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_wide.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/wide.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}
