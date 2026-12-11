@@ -1,0 +1,33 @@
+{
+ "key": "herman__noun",
+ "word": "herman",
+ "exact_form": "herman",
+ "headword": "herman",
+ "part_of_speech": "proper noun (name)",
+ "definition": "a tailor who lived in Grandpa's room",
+ "example": "Herman sewed coats.",
+ "sense_note": "Meaning: a tailor who lived in Grandpa's room",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2182,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_herman.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/herman.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

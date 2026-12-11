@@ -1,0 +1,33 @@
+{
+ "key": "hitched__verb",
+ "word": "hitched",
+ "exact_form": "hitched",
+ "headword": "hitched",
+ "part_of_speech": "verb",
+ "definition": "tied to something so it can pull it",
+ "example": "The horse is hitched to the cart.",
+ "sense_note": "Meaning: tied to something so it can pull it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2194,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_hitch.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/hitched.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

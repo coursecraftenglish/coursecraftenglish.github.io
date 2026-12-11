@@ -1,0 +1,33 @@
+{
+ "key": "hillside__noun",
+ "word": "hillside",
+ "exact_form": "hillside",
+ "headword": "hillside",
+ "part_of_speech": "noun",
+ "definition": "the side of a hill",
+ "example": "Sheep walk on the hillside.",
+ "sense_note": "Meaning: the side of a hill",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2190,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_hillside.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/hillside.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

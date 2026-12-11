@@ -1,0 +1,33 @@
+{
+ "key": "homesickness__noun",
+ "word": "homesickness",
+ "exact_form": "homesickness",
+ "headword": "homesickness",
+ "part_of_speech": "noun",
+ "definition": "the sad feeling of missing your home",
+ "example": "Her homesickness went away after a few days.",
+ "sense_note": "Meaning: the sad feeling of missing your home",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2197,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/homesickness.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/homesickness.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

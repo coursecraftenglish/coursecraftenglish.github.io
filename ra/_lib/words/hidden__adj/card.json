@@ -1,0 +1,33 @@
+{
+ "key": "hidden__adj",
+ "word": "hidden",
+ "exact_form": "hidden",
+ "headword": "hidden",
+ "part_of_speech": "adjective",
+ "definition": "in a place where no one can see you",
+ "example": "The cat is hidden under the bed.",
+ "sense_note": "Meaning: in a place where no one can see you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2188,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_hidden.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/hidden.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

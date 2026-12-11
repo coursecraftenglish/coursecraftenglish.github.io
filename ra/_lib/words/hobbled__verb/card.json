@@ -1,0 +1,28 @@
+{
+ "key": "hobbled__verb",
+ "word": "hobbled",
+ "exact_form": "hobbled",
+ "headword": "hobble",
+ "part_of_speech": "verb",
+ "definition": "to walk slowly and with trouble because your legs hurt",
+ "example": "Grandpa hobbled to his chair.",
+ "sense_note": "Meaning: to walk slowly and with trouble because your legs hurt",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2195,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_hobble.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

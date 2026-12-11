@@ -1,0 +1,33 @@
+{
+ "key": "harnesses__noun",
+ "word": "harnesses",
+ "exact_form": "harnesses",
+ "headword": "harness",
+ "part_of_speech": "noun",
+ "definition": "straps a dog wears so it can pull a sled",
+ "example": "The dog wears a red harness.",
+ "sense_note": "Meaning: straps a dog wears so it can pull a sled",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2167,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_harness.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/harnesses.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

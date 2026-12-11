@@ -1,0 +1,33 @@
+{
+ "key": "heats__verb",
+ "word": "heats",
+ "exact_form": "heats",
+ "headword": "heats",
+ "part_of_speech": "verb",
+ "definition": "makes something hot",
+ "example": "Mom heats the soup.",
+ "sense_note": "Meaning: makes something hot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2176,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_heat.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/heats.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

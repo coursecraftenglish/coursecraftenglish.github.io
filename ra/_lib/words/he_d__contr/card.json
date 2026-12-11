@@ -1,0 +1,24 @@
+{
+ "key": "he_d__contr",
+ "word": "he'd",
+ "exact_form": "he'd",
+ "headword": "he'd",
+ "part_of_speech": "contraction",
+ "definition": "he had or he would",
+ "example": "He'd like a cookie.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2174,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

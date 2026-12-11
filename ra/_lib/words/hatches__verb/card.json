@@ -1,0 +1,33 @@
+{
+ "key": "hatches__verb",
+ "word": "hatches",
+ "exact_form": "hatches",
+ "headword": "hatch",
+ "part_of_speech": "verb",
+ "definition": "to come out of an egg",
+ "example": "The baby turtle hatches from its egg.",
+ "sense_note": "Meaning: to come out of an egg",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2168,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_hatch.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/hatches.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

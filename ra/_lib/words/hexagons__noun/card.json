@@ -1,0 +1,33 @@
+{
+ "key": "hexagons__noun",
+ "word": "hexagons",
+ "exact_form": "hexagons",
+ "headword": "hexagon",
+ "part_of_speech": "noun",
+ "definition": "a flat shape with six sides",
+ "example": "Each little room in a honeycomb is a hexagon.",
+ "sense_note": "Meaning: a flat shape with six sides",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2187,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_hexagon.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/hexagons.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

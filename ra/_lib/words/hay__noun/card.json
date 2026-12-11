@@ -1,0 +1,33 @@
+{
+ "key": "hay__noun",
+ "word": "hay",
+ "exact_form": "hay",
+ "headword": "hay",
+ "part_of_speech": "noun",
+ "definition": "dry grass that animals eat",
+ "example": "The horse ate a pile of hay.",
+ "sense_note": "Meaning: dry grass that animals eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2172,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/hay.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/hay.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "hires__verb",
+ "word": "hires",
+ "exact_form": "hires",
+ "headword": "hire",
+ "part_of_speech": "verb",
+ "definition": "to give someone a job and pay them",
+ "example": "The shop hired a new cook.",
+ "sense_note": "Meaning: to give someone a job and pay them",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2192,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_hires.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/hires.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

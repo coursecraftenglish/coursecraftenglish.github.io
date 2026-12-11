@@ -1,0 +1,33 @@
+{
+ "key": "haw__interj",
+ "word": "haw",
+ "exact_form": "haw",
+ "headword": "haw!",
+ "part_of_speech": "word",
+ "definition": "what a musher yells to tell sled dogs to turn left",
+ "example": "Haw! The dogs go left.",
+ "sense_note": "Meaning: what a musher yells to tell sled dogs to turn left",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2170,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_haw.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/haw.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

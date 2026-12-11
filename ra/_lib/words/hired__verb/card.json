@@ -1,0 +1,33 @@
+{
+ "key": "hired__verb",
+ "word": "hired",
+ "exact_form": "hired",
+ "headword": "hire",
+ "part_of_speech": "verb",
+ "definition": "to pay someone to do a job for you",
+ "example": "We hired a painter.",
+ "sense_note": "Meaning: to pay someone to do a job for you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2191,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hire.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/hired.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

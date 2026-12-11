@@ -1,0 +1,33 @@
+{
+ "key": "heron__noun",
+ "word": "heron",
+ "exact_form": "heron",
+ "headword": "heron",
+ "part_of_speech": "noun (animal)",
+ "definition": "a tall bird with long legs and a long beak that lives near water",
+ "example": "A heron stood in the river.",
+ "sense_note": "Meaning: a tall bird with long legs and a long beak that lives near water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2183,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_heron.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/heron.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

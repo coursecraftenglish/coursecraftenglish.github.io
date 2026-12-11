@@ -1,0 +1,33 @@
+{
+ "key": "high_tech__adj",
+ "word": "high-tech",
+ "exact_form": "high-tech",
+ "headword": "high-tech",
+ "part_of_speech": "adjective",
+ "definition": "using the newest machines and computers",
+ "example": "Our school has a high-tech robot.",
+ "sense_note": "Meaning: using the newest machines and computers",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2189,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_high_tech.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/high_tech.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "hershel__noun",
+ "word": "hershel",
+ "exact_form": "hershel",
+ "headword": "hershel",
+ "part_of_speech": "proper noun (name)",
+ "definition": "a man in one of Grandpa's funny stories",
+ "example": "Hershel looked at the moon.",
+ "sense_note": "Meaning: a man in one of Grandpa's funny stories",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2184,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hershel.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/hershel.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

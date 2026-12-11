@@ -1,0 +1,33 @@
+{
+ "key": "honors__verb",
+ "word": "honors",
+ "exact_form": "honors",
+ "headword": "honor",
+ "part_of_speech": "verb",
+ "definition": "to show that you think someone is very important and good",
+ "example": "Our school honors the best helpers with a party.",
+ "sense_note": "Meaning: to show that you think someone is very important and good",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2198,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_honors.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/honors.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}
