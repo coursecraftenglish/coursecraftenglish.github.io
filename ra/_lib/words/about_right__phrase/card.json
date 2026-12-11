@@ -1,0 +1,49 @@
+{
+ "key": "about_right__phrase",
+ "word": "about right",
+ "exact_form": "about right",
+ "headword": "about right",
+ "part_of_speech": "phrase",
+ "definition": "just good; almost perfect",
+ "example": "This bed is about right for me.",
+ "sense_note": "Meaning: just good; almost perfect",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2907,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_about_right.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/about_right.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "about",
+   "keys": [
+    "about__prep"
+   ]
+  },
+  {
+   "word": "right",
+   "keys": [
+    "right__adj",
+    "right__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

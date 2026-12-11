@@ -1,0 +1,44 @@
+{
+ "key": "at_last__phrase",
+ "word": "at last",
+ "exact_form": "at last",
+ "headword": "at last",
+ "part_of_speech": "phrase",
+ "definition": "finally; after a long wait",
+ "example": "At last, the bus is here!",
+ "sense_note": "Meaning: finally; after a long wait",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2924,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_last.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "at",
+   "keys": [
+    "at__prep"
+   ]
+  },
+  {
+   "word": "last",
+   "keys": [
+    "last__final",
+    "last__before_now"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

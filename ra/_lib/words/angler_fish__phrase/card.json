@@ -1,0 +1,45 @@
+{
+ "key": "angler_fish__phrase",
+ "word": "angler fish",
+ "exact_form": "angler fish",
+ "headword": "angler fish",
+ "part_of_speech": "noun",
+ "definition": "a deep-sea fish that has a light on its head to catch food",
+ "example": "An angler fish lives in the dark sea.",
+ "sense_note": "Meaning: a deep-sea fish that has a light on its head to catch food",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2918,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_angler.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "phrase_words": [
+  {
+   "word": "angler",
+   "keys": []
+  },
+  {
+   "word": "fish",
+   "keys": [
+    "fish__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

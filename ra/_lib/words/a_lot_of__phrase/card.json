@@ -1,0 +1,47 @@
+{
+ "key": "a_lot_of__phrase",
+ "word": "a lot of",
+ "exact_form": "a lot of",
+ "headword": "a lot of",
+ "part_of_speech": "phrase",
+ "definition": "many, or very much.",
+ "example": "There are a lot of apples in the box.",
+ "sense_note": "Meaning: many, or very much.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2905,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_lot.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "lot",
+   "keys": []
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

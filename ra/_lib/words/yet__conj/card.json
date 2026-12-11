@@ -1,0 +1,33 @@
+{
+ "key": "yet__conj",
+ "word": "yet",
+ "exact_form": "yet",
+ "headword": "yet",
+ "part_of_speech": "conjunction",
+ "definition": "but; even so",
+ "example": "He is small, yet he is very strong.",
+ "sense_note": "Meaning: but; even so",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2895,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_yet.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/yet.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

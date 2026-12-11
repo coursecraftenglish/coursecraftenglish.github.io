@@ -1,0 +1,28 @@
+{
+ "key": "yelling__verb",
+ "word": "yelling",
+ "exact_form": "yelling",
+ "headword": "yell",
+ "part_of_speech": "verb",
+ "definition": "to shout very loudly",
+ "example": "Don't yell in the library!",
+ "sense_note": "Meaning: to shout very loudly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2894,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_yell.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

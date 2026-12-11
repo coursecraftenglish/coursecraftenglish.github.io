@@ -1,0 +1,55 @@
+{
+ "key": "a_head_of_steam__phrase",
+ "word": "a head of steam",
+ "exact_form": "a head of steam",
+ "headword": "a head of steam",
+ "part_of_speech": "phrase",
+ "definition": "lots of steam, ready to go fast",
+ "example": "The train had a head of steam and raced away.",
+ "sense_note": "Meaning: lots of steam, ready to go fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2904,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_head.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "head",
+   "keys": [
+    "head__noun"
+   ]
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  },
+  {
+   "word": "steam",
+   "keys": [
+    "steam__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

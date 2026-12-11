@@ -1,0 +1,33 @@
+{
+ "key": "wrote__verb",
+ "word": "wrote",
+ "exact_form": "wrote",
+ "headword": "wrote",
+ "part_of_speech": "verb",
+ "definition": "put words on paper (past of write)",
+ "example": "I wrote a letter to my grandma.",
+ "sense_note": "Meaning: put words on paper (past of write)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2891,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_wrote.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/wrote.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

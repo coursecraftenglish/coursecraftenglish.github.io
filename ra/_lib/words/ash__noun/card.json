@@ -1,0 +1,28 @@
+{
+ "key": "ash__noun",
+ "word": "ash",
+ "exact_form": "ash",
+ "headword": "ashcat",
+ "part_of_speech": "noun",
+ "definition": "a worker who puts coal in a train's fire",
+ "example": "The ashcat shoveled coal all day.",
+ "sense_note": "Meaning: a worker who puts coal in a train's fire",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2923,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_ashcat.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

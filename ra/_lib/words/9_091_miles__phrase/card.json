@@ -1,0 +1,41 @@
+{
+ "key": "9_091_miles__phrase",
+ "word": "9,091 miles",
+ "exact_form": "9,091 miles",
+ "headword": "9,091 miles",
+ "part_of_speech": "number",
+ "definition": "nine thousand ninety-one miles; one mile less than 9,092",
+ "example": "Only one mile done, and still so far to go!",
+ "sense_note": "Meaning: nine thousand ninety-one miles; one mile less than 9,092",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2901,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_number_9091.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "9,091",
+   "keys": []
+  },
+  {
+   "word": "miles",
+   "keys": [
+    "miles__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,39 @@
+{
+ "key": "3_45_a_m__phrase",
+ "word": "3:45 a.m.",
+ "exact_form": "3:45 a.m.",
+ "headword": "3:45 a.m.",
+ "part_of_speech": "phrase",
+ "definition": "a time very, very early in the morning. The sky is still dark. a.m. = in the morning.",
+ "example": "At 3:45 a.m., I am asleep in bed.",
+ "sense_note": "Meaning: a time very, very early in the morning. The sky is still dark. a.m. = in the morning.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2900,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_time345.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "3:45",
+   "keys": []
+  },
+  {
+   "word": "a.m",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

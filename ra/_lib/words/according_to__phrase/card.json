@@ -1,0 +1,41 @@
+{
+ "key": "according_to__phrase",
+ "word": "according to",
+ "exact_form": "according to",
+ "headword": "according to",
+ "part_of_speech": "phrase",
+ "definition": "as someone says",
+ "example": "According to my mom, it will rain today.",
+ "sense_note": "Meaning: as someone says",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2910,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_according_to.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "according",
+   "keys": []
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

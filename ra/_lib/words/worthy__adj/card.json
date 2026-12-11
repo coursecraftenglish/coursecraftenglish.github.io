@@ -1,0 +1,33 @@
+{
+ "key": "worthy__adj",
+ "word": "worthy",
+ "exact_form": "worthy",
+ "headword": "worthy",
+ "part_of_speech": "adjective",
+ "definition": "good enough for something",
+ "example": "That drawing is worthy of a prize.",
+ "sense_note": "Meaning: good enough for something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2887,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/worthy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/worthy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

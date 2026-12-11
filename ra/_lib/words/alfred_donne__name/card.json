@@ -1,0 +1,39 @@
+{
+ "key": "alfred_donne__name",
+ "word": "alfred donné",
+ "exact_form": "alfred donné",
+ "headword": "alfred donné",
+ "part_of_speech": "name",
+ "definition": "a French doctor and scientist. In 1840 he took some of the first photos through a microscope",
+ "example": "Alfred Donné took photos of tiny things through a microscope.",
+ "sense_note": "Meaning: a French doctor and scientist. In 1840 he took some of the first photos through a microscope",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2911,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_donne.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "alfred",
+   "keys": []
+  },
+  {
+   "word": "donné",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

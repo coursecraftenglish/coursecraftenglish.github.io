@@ -1,0 +1,55 @@
+{
+ "key": "any_way_we_could__phrase",
+ "word": "any way we could",
+ "exact_form": "any way we could",
+ "headword": "any way we could",
+ "part_of_speech": "phrase",
+ "definition": "in every way possible, even if it was hard",
+ "example": "We got home any way we could.",
+ "sense_note": "Meaning: in every way possible, even if it was hard",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2919,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_any_way.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "any",
+   "keys": [
+    "any__det"
+   ]
+  },
+  {
+   "word": "way",
+   "keys": [
+    "way__noun"
+   ]
+  },
+  {
+   "word": "we",
+   "keys": [
+    "we__pron"
+   ]
+  },
+  {
+   "word": "could",
+   "keys": [
+    "could__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

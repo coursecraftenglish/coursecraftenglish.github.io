@@ -1,0 +1,39 @@
+{
+ "key": "abraham_lincoln__phrase",
+ "word": "abraham lincoln",
+ "exact_form": "abraham lincoln",
+ "headword": "abraham lincoln",
+ "part_of_speech": "noun (person)",
+ "definition": "the 16th president of the United States; he ended slavery and kept the country together",
+ "example": "Abraham Lincoln has a beard on Mount Rushmore.",
+ "sense_note": "Meaning: the 16th president of the United States; he ended slavery and kept the country together",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2909,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_lincoln.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "abraham",
+   "keys": []
+  },
+  {
+   "word": "lincoln",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

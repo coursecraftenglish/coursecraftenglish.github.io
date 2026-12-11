@@ -1,0 +1,33 @@
+{
+ "key": "yucca__noun",
+ "word": "yucca",
+ "exact_form": "yucca",
+ "headword": "yucca",
+ "part_of_speech": "noun",
+ "definition": "a desert plant with long, pointy leaves and white flowers",
+ "example": "A yucca plant grows by the road.",
+ "sense_note": "Meaning: a desert plant with long, pointy leaves and white flowers",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2898,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_yucca.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/yucca.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

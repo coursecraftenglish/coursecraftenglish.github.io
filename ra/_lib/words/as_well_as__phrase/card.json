@@ -1,0 +1,47 @@
+{
+ "key": "as_well_as__phrase",
+ "word": "as well as",
+ "exact_form": "as well as",
+ "headword": "as well as",
+ "part_of_speech": "phrase",
+ "definition": "and also",
+ "example": "She plays piano as well as guitar.",
+ "sense_note": "Meaning: and also",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2922,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_as_well_as.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "as",
+   "keys": [
+    "as__prep"
+   ]
+  },
+  {
+   "word": "well",
+   "keys": []
+  },
+  {
+   "word": "as",
+   "keys": [
+    "as__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "apply_for__phrase",
+ "word": "apply for",
+ "exact_form": "apply for",
+ "headword": "apply for",
+ "part_of_speech": "verb",
+ "definition": "to ask for something in writing",
+ "example": "My sister applied for a job.",
+ "sense_note": "Meaning: to ask for something in writing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2920,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_applied.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "apply",
+   "keys": []
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

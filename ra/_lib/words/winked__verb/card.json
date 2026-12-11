@@ -1,0 +1,33 @@
+{
+ "key": "winked__verb",
+ "word": "winked",
+ "exact_form": "winked",
+ "headword": "wink",
+ "part_of_speech": "verb",
+ "definition": "to go off and on quickly, like a light",
+ "example": "The little lights winked and went out.",
+ "sense_note": "Meaning: to go off and on quickly, like a light",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2883,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/wink.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/winked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

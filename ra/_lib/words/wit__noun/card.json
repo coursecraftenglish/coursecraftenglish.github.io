@@ -1,0 +1,33 @@
+{
+ "key": "wit__noun",
+ "word": "wit",
+ "exact_form": "wit",
+ "headword": "wit",
+ "part_of_speech": "noun",
+ "definition": "being smart and quick, often funny",
+ "example": "Her wit made everyone laugh.",
+ "sense_note": "Meaning: being smart and quick, often funny",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2884,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_wit.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/wit.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

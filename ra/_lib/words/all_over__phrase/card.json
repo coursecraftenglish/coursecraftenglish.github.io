@@ -1,0 +1,43 @@
+{
+ "key": "all_over__phrase",
+ "word": "all over",
+ "exact_form": "all over",
+ "headword": "all over",
+ "part_of_speech": "phrase",
+ "definition": "from many different places",
+ "example": "Kids from all over the city came to the show.",
+ "sense_note": "Meaning: from many different places",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2913,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_all_over.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "all",
+   "keys": [
+    "all__det"
+   ]
+  },
+  {
+   "word": "over",
+   "keys": [
+    "over__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

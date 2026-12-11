@@ -1,0 +1,59 @@
+{
+ "key": "american_museum_of_natural_history__name",
+ "word": "american museum of natural history",
+ "exact_form": "american museum of natural history",
+ "headword": "american museum of natural history",
+ "part_of_speech": "name",
+ "definition": "a very big science museum in New York City, with dinosaurs and animals",
+ "example": "You can see a giant whale at the American Museum of Natural History.",
+ "sense_note": "Meaning: a very big science museum in New York City, with dinosaurs and animals",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2917,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_amnh.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "american",
+   "keys": [
+    "american__adj"
+   ]
+  },
+  {
+   "word": "museum",
+   "keys": [
+    "museum__noun"
+   ]
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  },
+  {
+   "word": "natural",
+   "keys": []
+  },
+  {
+   "word": "history",
+   "keys": [
+    "history__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

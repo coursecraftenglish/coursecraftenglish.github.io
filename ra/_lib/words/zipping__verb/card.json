@@ -1,0 +1,33 @@
+{
+ "key": "zipping__verb",
+ "word": "zipping",
+ "exact_form": "zipping",
+ "headword": "zip",
+ "part_of_speech": "verb",
+ "definition": "to move very fast",
+ "example": "The race car zipped past us.",
+ "sense_note": "Meaning: to move very fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2899,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_zip.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/zipping.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

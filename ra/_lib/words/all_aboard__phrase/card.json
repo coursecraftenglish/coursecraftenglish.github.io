@@ -1,0 +1,43 @@
+{
+ "key": "all_aboard__phrase",
+ "word": "all aboard!",
+ "exact_form": "all aboard!",
+ "headword": "all aboard!",
+ "part_of_speech": "phrase",
+ "definition": "what a conductor shouts when the train is leaving: get on now!",
+ "example": "\"All aboard!\" shouted the conductor.",
+ "sense_note": "Meaning: what a conductor shouts when the train is leaving: get on now!",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2912,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_aboard.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "all",
+   "keys": [
+    "all__det"
+   ]
+  },
+  {
+   "word": "aboard",
+   "keys": [
+    "aboard__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
