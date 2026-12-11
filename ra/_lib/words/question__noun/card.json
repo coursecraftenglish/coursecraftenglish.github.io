@@ -59,5 +59,133 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ques",
+    "say": "KWES",
+    "ph": [
+     "K",
+     "W",
+     "EH",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "tion",
+    "say": "chun",
+    "ph": [
+     "CH",
+     "AH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Here the t sounds like ch.",
+  "pron": [
+   "K",
+   "W",
+   "EH1",
+   "S",
+   "CH",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Kwess.",
+    "Chun."
+   ],
+   "per_part": null,
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.403,
+    "join": {
+     "whisper": "Question.",
+     "parakeet": "Q.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.38,
+      "gop": -0.164,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "Question.",
+      "parakeet": "Question",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": -0.226,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Shin.",
+      "parakeet": "Shen",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.502,
+    "join": {
+     "whisper": "Quests, Chun!",
+     "parakeet": "Quess Chun",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.55,
+      "gop": -0.117,
+      "gop_alt": [
+       "EH",
+       "EY"
+      ],
+      "whisper": "Quests.",
+      "parakeet": "Quest",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.5,
+      "gop": -0.576,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Chun.",
+      "parakeet": "Chun",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
