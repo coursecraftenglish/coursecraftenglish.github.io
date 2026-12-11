@@ -1,0 +1,33 @@
+{
+ "key": "dollars__noun",
+ "word": "dollars",
+ "exact_form": "dollars",
+ "headword": "dollar",
+ "part_of_speech": "noun",
+ "definition": "money used in the United States",
+ "example": "This toy costs ten dollars.",
+ "sense_note": "Meaning: money used in the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1953,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_dollars.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/dollars.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

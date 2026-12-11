@@ -1,0 +1,33 @@
+{
+ "key": "dissolved__verb",
+ "word": "dissolved",
+ "exact_form": "dissolved",
+ "headword": "dissolve",
+ "part_of_speech": "verb",
+ "definition": "to disappear slowly",
+ "example": "The sugar dissolved in my tea.",
+ "sense_note": "Meaning: to disappear slowly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1946,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dissolve.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/dissolved.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

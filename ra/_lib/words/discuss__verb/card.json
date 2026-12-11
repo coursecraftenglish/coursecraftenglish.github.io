@@ -1,0 +1,33 @@
+{
+ "key": "discuss__verb",
+ "word": "discuss",
+ "exact_form": "discuss",
+ "headword": "discuss",
+ "part_of_speech": "verb",
+ "definition": "to talk with others about something",
+ "example": "Let's discuss our plan for the party.",
+ "sense_note": "Meaning: to talk with others about something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1942,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_discuss.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/discuss.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "drastic__adj",
+ "word": "drastic",
+ "exact_form": "drastic",
+ "headword": "drastic",
+ "part_of_speech": "adjective",
+ "definition": "very big and serious",
+ "example": "Moving to a new country is a drastic change.",
+ "sense_note": "Meaning: very big and serious",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1960,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/drastic.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/drastic.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

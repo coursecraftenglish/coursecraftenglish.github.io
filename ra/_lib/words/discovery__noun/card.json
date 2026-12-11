@@ -1,0 +1,33 @@
+{
+ "key": "discovery__noun",
+ "word": "discovery",
+ "exact_form": "discovery",
+ "headword": "discovery",
+ "part_of_speech": "noun (ship)",
+ "definition": "the name of the smallest of the three ships that sailed to Jamestown",
+ "example": "The Discovery was the smallest ship.",
+ "sense_note": "Meaning: the name of the smallest of the three ships that sailed to Jamestown",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1941,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_discovery.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/discovery.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

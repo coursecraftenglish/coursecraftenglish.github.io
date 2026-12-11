@@ -1,0 +1,33 @@
+{
+ "key": "document__verb",
+ "word": "document",
+ "exact_form": "document",
+ "headword": "document",
+ "part_of_speech": "verb",
+ "definition": "to write down or take pictures to keep a record",
+ "example": "I document my plant growing with photos.",
+ "sense_note": "Meaning: to write down or take pictures to keep a record",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1952,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_document.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/document.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

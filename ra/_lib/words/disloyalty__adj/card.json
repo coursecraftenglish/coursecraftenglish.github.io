@@ -1,0 +1,33 @@
+{
+ "key": "disloyalty__adj",
+ "word": "disloyalty",
+ "exact_form": "disloyalty",
+ "headword": "disloyal",
+ "part_of_speech": "adjective",
+ "definition": "not being a true friend to someone",
+ "example": "It is disloyal to tell your friend's secret.",
+ "sense_note": "Meaning: not being a true friend to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1944,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/disloyal.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/disloyalty.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

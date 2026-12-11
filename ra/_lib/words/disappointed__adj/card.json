@@ -1,0 +1,33 @@
+{
+ "key": "disappointed__adj",
+ "word": "disappointed",
+ "exact_form": "disappointed",
+ "headword": "disappointed",
+ "part_of_speech": "adjective",
+ "definition": "sad because something was not as good as you hoped",
+ "example": "I was disappointed when the picnic was canceled.",
+ "sense_note": "Meaning: sad because something was not as good as you hoped",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1939,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_disappointed.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/disappointed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

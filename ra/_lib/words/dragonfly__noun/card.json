@@ -1,0 +1,33 @@
+{
+ "key": "dragonfly__noun",
+ "word": "dragonfly",
+ "exact_form": "dragonfly",
+ "headword": "dragonfly",
+ "part_of_speech": "noun",
+ "definition": "an insect with a long thin body and four clear wings",
+ "example": "A dragonfly flies over the pond.",
+ "sense_note": "Meaning: an insect with a long thin body and four clear wings",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1959,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_dragonfly.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/dragonfly.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

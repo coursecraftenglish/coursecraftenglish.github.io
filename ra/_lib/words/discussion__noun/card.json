@@ -1,0 +1,33 @@
+{
+ "key": "discussion__noun",
+ "word": "discussion",
+ "exact_form": "discussion",
+ "headword": "discussion",
+ "part_of_speech": "noun",
+ "definition": "a talk between people about something",
+ "example": "We had a discussion about our trip.",
+ "sense_note": "Meaning: a talk between people about something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1943,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_discussion.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/discussion.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

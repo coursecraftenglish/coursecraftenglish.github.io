@@ -1,0 +1,33 @@
+{
+ "key": "digging__verb",
+ "word": "digging",
+ "exact_form": "digging",
+ "headword": "dig",
+ "part_of_speech": "verb / noun",
+ "definition": "to make a hole in the ground; a place where people dig for old things",
+ "example": "The dog is digging in the garden.",
+ "sense_note": "Meaning: to make a hole in the ground; a place where people dig for old things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1932,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_digging.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/digging.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

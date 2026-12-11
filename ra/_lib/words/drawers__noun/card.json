@@ -1,0 +1,33 @@
+{
+ "key": "drawers__noun",
+ "word": "drawers",
+ "exact_form": "drawers",
+ "headword": "drawer",
+ "part_of_speech": "noun",
+ "definition": "a box in furniture that slides in and out",
+ "example": "My socks are in the top drawer.",
+ "sense_note": "Meaning: a box in furniture that slides in and out",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1963,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/drawer.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/drawers.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

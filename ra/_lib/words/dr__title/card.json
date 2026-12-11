@@ -1,0 +1,33 @@
+{
+ "key": "dr__title",
+ "word": "dr",
+ "exact_form": "dr",
+ "headword": "dr.",
+ "part_of_speech": "title",
+ "definition": "a title for a person who studied for many years",
+ "example": "Dr. Lee is our dentist.",
+ "sense_note": "Meaning: a title for a person who studied for many years",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1958,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_dr.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/dr.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

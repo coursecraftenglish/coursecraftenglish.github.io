@@ -1,0 +1,33 @@
+{
+ "key": "dime__noun",
+ "word": "dime",
+ "exact_form": "dime",
+ "headword": "dime",
+ "part_of_speech": "noun",
+ "definition": "a small American coin that is worth 10 cents",
+ "example": "A dime is smaller than a penny.",
+ "sense_note": "Meaning: a small American coin that is worth 10 cents",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1934,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_dime.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/dime.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

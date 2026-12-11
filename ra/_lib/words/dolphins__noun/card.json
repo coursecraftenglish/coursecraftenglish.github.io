@@ -1,0 +1,33 @@
+{
+ "key": "dolphins__noun",
+ "word": "dolphins",
+ "exact_form": "dolphins",
+ "headword": "dolphin",
+ "part_of_speech": "noun",
+ "definition": "a smart sea mammal that breathes air with its lungs",
+ "example": "A dolphin jumps out of the water.",
+ "sense_note": "Meaning: a smart sea mammal that breathes air with its lungs",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1954,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_dolphin.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/dolphins.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
