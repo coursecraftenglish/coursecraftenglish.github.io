@@ -1,0 +1,33 @@
+{
+ "key": "mouthful__noun",
+ "word": "mouthful",
+ "exact_form": "mouthful",
+ "headword": "mouthful",
+ "part_of_speech": "noun",
+ "definition": "the amount you can put in your mouth",
+ "example": "She took a big mouthful of noodles.",
+ "sense_note": "Meaning: the amount you can put in your mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2351,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/mouthful.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/mouthful.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

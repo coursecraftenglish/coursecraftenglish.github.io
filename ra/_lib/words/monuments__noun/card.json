@@ -1,0 +1,33 @@
+{
+ "key": "monuments__noun",
+ "word": "monuments",
+ "exact_form": "monuments",
+ "headword": "monument",
+ "part_of_speech": "noun",
+ "definition": "a big statue or building made so people remember someone or something important",
+ "example": "There is a monument to a hero in the park.",
+ "sense_note": "Meaning: a big statue or building made so people remember someone or something important",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2346,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_monument.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/monuments.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

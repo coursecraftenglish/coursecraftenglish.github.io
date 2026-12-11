@@ -1,0 +1,33 @@
+{
+ "key": "moustache__noun",
+ "word": "moustache",
+ "exact_form": "moustache",
+ "headword": "moustache",
+ "part_of_speech": "noun",
+ "definition": "hair that grows above a man's top lip",
+ "example": "My grandpa has a grey moustache.",
+ "sense_note": "Meaning: hair that grows above a man's top lip",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2350,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/moustache.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/moustache.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

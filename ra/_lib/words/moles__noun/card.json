@@ -1,0 +1,28 @@
+{
+ "key": "moles__noun",
+ "word": "moles",
+ "exact_form": "moles",
+ "headword": "mole",
+ "part_of_speech": "noun",
+ "definition": "a small furry animal with strong paws that lives under the ground",
+ "example": "A mole digs in the dirt.",
+ "sense_note": "Meaning: a small furry animal with strong paws that lives under the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2343,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_mole.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

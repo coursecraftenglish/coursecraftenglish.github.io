@@ -1,0 +1,33 @@
+{
+ "key": "moist__adj",
+ "word": "moist",
+ "exact_form": "moist",
+ "headword": "moist",
+ "part_of_speech": "adjective",
+ "definition": "a little wet",
+ "example": "The frog has moist skin.",
+ "sense_note": "Meaning: a little wet",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2341,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_moist.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/moist.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

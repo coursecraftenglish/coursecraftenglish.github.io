@@ -1,0 +1,33 @@
+{
+ "key": "momentarily__adv",
+ "word": "momentarily",
+ "exact_form": "momentarily",
+ "headword": "momentarily",
+ "part_of_speech": "adverb",
+ "definition": "for a very short time",
+ "example": "The sun disappeared momentarily behind a cloud.",
+ "sense_note": "Meaning: for a very short time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2344,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/momentarily.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/momentarily.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

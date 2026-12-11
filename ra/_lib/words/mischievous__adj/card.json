@@ -1,0 +1,33 @@
+{
+ "key": "mischievous__adj",
+ "word": "mischievous",
+ "exact_form": "mischievous",
+ "headword": "mischievous",
+ "part_of_speech": "adjective",
+ "definition": "liking to play tricks",
+ "example": "The mischievous puppy hid my shoe.",
+ "sense_note": "Meaning: liking to play tricks",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2336,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/mischievous.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/mischievous.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

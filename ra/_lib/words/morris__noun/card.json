@@ -1,0 +1,33 @@
+{
+ "key": "morris__noun",
+ "word": "morris",
+ "exact_form": "morris",
+ "headword": "morris",
+ "part_of_speech": "proper noun (name)",
+ "definition": "Grandpa's brother, who met him in America",
+ "example": "Morris was waiting at the dock.",
+ "sense_note": "Meaning: Grandpa's brother, who met him in America",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2347,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_morris.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/morris.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

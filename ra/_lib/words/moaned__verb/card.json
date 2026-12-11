@@ -1,0 +1,33 @@
+{
+ "key": "moaned__verb",
+ "word": "moaned",
+ "exact_form": "moaned",
+ "headword": "moan",
+ "part_of_speech": "verb",
+ "definition": "to make a long, sad sound or say something in a sad way",
+ "example": "He moaned, \"My tummy hurts.\"",
+ "sense_note": "Meaning: to make a long, sad sound or say something in a sad way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2338,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_moan.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/moaned.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

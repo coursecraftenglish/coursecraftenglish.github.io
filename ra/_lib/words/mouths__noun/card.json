@@ -1,0 +1,33 @@
+{
+ "key": "mouths__noun",
+ "word": "mouths",
+ "exact_form": "mouths",
+ "headword": "mouth",
+ "part_of_speech": "noun",
+ "definition": "the part of your face you eat and talk with",
+ "example": "Open your mouth and say \"Ahh.\"",
+ "sense_note": "Meaning: the part of your face you eat and talk with",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2352,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_mouths.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/mouths.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "mowing__verb",
+ "word": "mowing",
+ "exact_form": "mowing",
+ "headword": "mow",
+ "part_of_speech": "verb",
+ "definition": "to cut grass short with a machine",
+ "example": "My dad is mowing the grass in the yard.",
+ "sense_note": "Meaning: to cut grass short with a machine",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2353,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/1.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/mowing.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

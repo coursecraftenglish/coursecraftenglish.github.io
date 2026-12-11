@@ -1,0 +1,28 @@
+{
+ "key": "mounted__verb",
+ "word": "mounted",
+ "exact_form": "mounted",
+ "headword": "mount",
+ "part_of_speech": "verb",
+ "definition": "to get on a horse or a bike",
+ "example": "She mounted her horse and rode away.",
+ "sense_note": "Meaning: to get on a horse or a bike",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2349,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_mount.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

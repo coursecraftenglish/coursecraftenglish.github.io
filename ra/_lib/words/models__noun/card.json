@@ -1,0 +1,33 @@
+{
+ "key": "models__noun",
+ "word": "models",
+ "exact_form": "models",
+ "headword": "model",
+ "part_of_speech": "noun",
+ "definition": "a small copy of something bigger",
+ "example": "I built a model of a plane.",
+ "sense_note": "Meaning: a small copy of something bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2339,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_models.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/models.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

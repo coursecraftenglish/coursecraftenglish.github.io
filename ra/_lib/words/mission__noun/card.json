@@ -1,0 +1,33 @@
+{
+ "key": "mission__noun",
+ "word": "mission",
+ "exact_form": "mission",
+ "headword": "mission",
+ "part_of_speech": "noun",
+ "definition": "an important job you are sent to do",
+ "example": "Their mission was to find the lost dog.",
+ "sense_note": "Meaning: an important job you are sent to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2337,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_mission.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/mission.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}
