@@ -1,0 +1,46 @@
+{
+ "key": "strong__adj",
+ "word": "strong",
+ "exact_form": "strong",
+ "headword": "strong",
+ "part_of_speech": "adjective",
+ "definition": "having a lot of power",
+ "example": "The weightlifter is strong.",
+ "sense_note": "Meaning: having a lot of power",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 447,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "having a lot of power in your body",
+   "example": "He is very strong.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_strong.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/strong.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

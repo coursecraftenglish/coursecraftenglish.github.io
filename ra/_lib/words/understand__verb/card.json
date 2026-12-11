@@ -1,0 +1,35 @@
+{
+ "key": "understand__verb",
+ "word": "understand",
+ "exact_form": "understand",
+ "headword": "understand",
+ "part_of_speech": "verb",
+ "definition": "to know what something means",
+ "example": "Now I understand the math problem!",
+ "sense_note": "Meaning: to know what something means",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 430,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_understand.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/understand.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

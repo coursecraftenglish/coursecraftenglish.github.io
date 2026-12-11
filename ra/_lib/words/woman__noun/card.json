@@ -1,0 +1,40 @@
+{
+ "key": "woman__noun",
+ "word": "woman",
+ "exact_form": "woman",
+ "headword": "woman",
+ "part_of_speech": "noun",
+ "definition": "an adult girl",
+ "example": "The woman is a doctor.",
+ "sense_note": "Meaning: an adult girl",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 22
+ },
+ "rank": 450,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an adult female person",
+   "example": "The woman is walking her dog.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_woman.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/woman.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

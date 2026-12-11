@@ -1,0 +1,41 @@
+{
+ "key": "sharp__adj",
+ "word": "sharp",
+ "exact_form": "sharp",
+ "headword": "sharp",
+ "part_of_speech": "adjective",
+ "definition": "able to cut things easily",
+ "example": "A knife is sharp.",
+ "sense_note": "Meaning: able to cut things easily",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 425,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "very good at seeing; also having a point that can cut",
+   "example": "Cats have sharp eyes.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_sharp.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/sharp.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

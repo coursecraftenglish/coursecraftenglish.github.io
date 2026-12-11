@@ -1,0 +1,46 @@
+{
+ "key": "record__verb",
+ "word": "record",
+ "exact_form": "record",
+ "headword": "record",
+ "part_of_speech": "verb / noun",
+ "definition": "to write down so people can remember; records are the papers that keep this information",
+ "example": "The nurse records my height.",
+ "sense_note": "Meaning: to write down so people can remember; records are the papers that keep this information",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 441,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "plantsplaces-624ed6",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to write or draw something so you remember it",
+   "example": "Record the weather in your notebook.",
+   "site": "plantsplaces-624ed6"
+  },
+  {
+   "definition": "facts that are kept so people can remember",
+   "example": "My teacher keeps a record of our reading.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_record.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/record.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

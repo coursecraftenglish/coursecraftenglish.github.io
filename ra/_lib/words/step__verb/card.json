@@ -1,0 +1,37 @@
+{
+ "key": "step__verb",
+ "word": "step",
+ "exact_form": "step",
+ "headword": "step",
+ "part_of_speech": "verb",
+ "definition": "to move your foot to walk",
+ "example": "Step into the water slowly.",
+ "sense_note": "Meaning: to move your foot to walk | Same spelling, other meaning(s) in the library: step__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 428,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_step.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/step.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

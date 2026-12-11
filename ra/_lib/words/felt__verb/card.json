@@ -1,0 +1,40 @@
+{
+ "key": "felt__verb",
+ "word": "felt",
+ "exact_form": "felt",
+ "headword": "feel",
+ "part_of_speech": "verb",
+ "definition": "to have a feeling, like happy or sad",
+ "example": "I felt happy on my birthday.",
+ "sense_note": "Meaning: to have a feeling, like happy or sad",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 23
+ },
+ "rank": 449,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to know something in your body or mind, like pain or happiness",
+   "example": "I felt happy at my party.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_felt.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/felt.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,45 @@
+{
+ "key": "carry__verb",
+ "word": "carry",
+ "exact_form": "carry",
+ "headword": "carry",
+ "part_of_speech": "verb",
+ "definition": "to hold something and take it to another place",
+ "example": "I carry my bag to school.",
+ "sense_note": "Meaning: to hold something and take it to another place",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 435,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "castle-f8893a",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to hold something and take it with you",
+   "example": "I carry my bag to school.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_carry.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/carry.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

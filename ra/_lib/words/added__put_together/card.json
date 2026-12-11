@@ -1,0 +1,33 @@
+{
+ "key": "added__put_together",
+ "word": "added",
+ "exact_form": "added",
+ "headword": "add",
+ "part_of_speech": "verb",
+ "definition": "to put one thing with another",
+ "example": "Add sugar to the tea.",
+ "sense_note": "Meaning: to put one thing with another | Same spelling, other meaning(s) in the library: added__say_more. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 432,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_add.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/added.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "bats__noun",
+ "word": "bats",
+ "exact_form": "bats",
+ "headword": "bat",
+ "part_of_speech": "noun",
+ "definition": "a small animal that flies at night. It has wings made of skin.",
+ "example": "Bats sleep upside down in the day.",
+ "sense_note": "Meaning: a small animal that flies at night. It has wings made of skin.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 20
+ },
+ "rank": 451,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalsgrow-0be8f3",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small animal that flies at night; it is a mammal",
+   "example": "A bat sleeps all day.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "a small animal with wings that flies at night",
+   "example": "Bats sleep in the day.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_bat.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/bats.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

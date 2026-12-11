@@ -1,0 +1,41 @@
+{
+ "key": "sun__noun",
+ "word": "sun",
+ "exact_form": "sun",
+ "headword": "sun",
+ "part_of_speech": "noun",
+ "definition": "the big bright star in the sky that gives us light",
+ "example": "The sun is hot today.",
+ "sense_note": "Meaning: the big bright star in the sky that gives us light",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 429,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the big bright star that gives us light in the day",
+   "example": "The sun is hot.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_sun.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/sun.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

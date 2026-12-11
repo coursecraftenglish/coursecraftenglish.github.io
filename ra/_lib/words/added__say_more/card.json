@@ -1,0 +1,40 @@
+{
+ "key": "added__say_more",
+ "word": "added",
+ "exact_form": "added",
+ "headword": "add",
+ "part_of_speech": "verb",
+ "definition": "here: to say more; added = past of add",
+ "example": "\"And bring your hat,\" Mom added.",
+ "sense_note": "Meaning: here: to say more; added = past of add | Same spelling, other meaning(s) in the library: added__put_together. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 433,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say more after something",
+   "example": "\"And bring a hat,\" Mom added.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_added.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/added.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,50 @@
+{
+ "key": "frogs__noun",
+ "word": "frogs",
+ "exact_form": "frogs",
+ "headword": "frogs",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one frog",
+ "example": "Three frogs sit on a log.",
+ "sense_note": "Meaning: more than one frog",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 39
+ },
+ "rank": 448,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "sophiarainbow-2e4f17",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small green amphibian with long back legs that jumps",
+   "example": "The frog jumps into the pond.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "a small green animal that jumps and lives near water",
+   "example": "A frog jumped into the pond.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_frogs.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/frogs.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

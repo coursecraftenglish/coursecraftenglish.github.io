@@ -1,0 +1,33 @@
+{
+ "key": "saved__money",
+ "word": "saved",
+ "exact_form": "saved",
+ "headword": "save",
+ "part_of_speech": "verb",
+ "definition": "to keep money and not spend it",
+ "example": "I saved my money to buy a new book.",
+ "sense_note": "Meaning: to keep money and not spend it | Same spelling, other meaning(s) in the library: saved__keep_safe. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 424,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_saved.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/saved.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

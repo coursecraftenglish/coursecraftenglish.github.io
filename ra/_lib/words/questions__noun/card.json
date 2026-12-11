@@ -1,0 +1,52 @@
+{
+ "key": "questions__noun",
+ "word": "questions",
+ "exact_form": "questions",
+ "headword": "questions",
+ "part_of_speech": "noun",
+ "definition": "things you ask when you want to know something",
+ "example": "She asked many questions about space.",
+ "sense_note": "Meaning: things you ask when you want to know something",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 440,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "deltona-c5f010",
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something you ask to find out the answer",
+   "example": "The boy put up his hand to ask a question.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "something you ask",
+   "example": "The teacher asked me a question.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "something you ask to find out an answer",
+   "example": "I ask my teacher a question.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_question.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/questions.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

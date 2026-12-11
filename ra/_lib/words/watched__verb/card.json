@@ -1,0 +1,41 @@
+{
+ "key": "watched__verb",
+ "word": "watched",
+ "exact_form": "watched",
+ "headword": "watch",
+ "part_of_speech": "verb",
+ "definition": "to look at something for some time",
+ "example": "We watched the birds fly.",
+ "sense_note": "Meaning: to look at something for some time",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 5
+ },
+ "rank": 431,
+ "source_sites": [
+  "allaboard-190c13",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look at something for a while",
+   "example": "I watched the birds in the park.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_watch.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/watched.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

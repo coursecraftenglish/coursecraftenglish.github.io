@@ -1,0 +1,37 @@
+{
+ "key": "solid__all_one_thing",
+ "word": "solid",
+ "exact_form": "solid",
+ "headword": "solid",
+ "part_of_speech": "adjective",
+ "definition": "made all of one thing, with nothing else inside",
+ "example": "The ring is solid gold.",
+ "sense_note": "Meaning: made all of one thing, with nothing else inside | Same spelling, other meaning(s) in the library: solid__hard, solid__one_color. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 444,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_solid.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/solid.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

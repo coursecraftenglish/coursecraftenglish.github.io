@@ -1,0 +1,46 @@
+{
+ "key": "agreed__verb",
+ "word": "agreed",
+ "exact_form": "agreed",
+ "headword": "agree",
+ "part_of_speech": "verb",
+ "definition": "to say yes to an idea; agreed = past of agree",
+ "example": "Dad agreed to take us to the zoo.",
+ "sense_note": "Meaning: to say yes to an idea; agreed = past of agree",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 434,
+ "source_sites": [
+  "allaboard-190c13",
+  "deltona-c5f010",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to think the same; to say yes",
+   "example": "We all agreed to play tag.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to think the same as someone else",
+   "example": "We all agreed to play tag.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_agreed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/agreed.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

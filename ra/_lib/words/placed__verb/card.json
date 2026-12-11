@@ -1,0 +1,56 @@
+{
+ "key": "placed__verb",
+ "word": "placed",
+ "exact_form": "placed",
+ "headword": "place",
+ "part_of_speech": "verb (place + d)",
+ "definition": "put somewhere carefully",
+ "example": "She placed the cup on the table.",
+ "sense_note": "Meaning: put somewhere carefully",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 439,
+ "source_sites": [
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put something in a spot",
+   "example": "She placed the cake on the table.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to put something somewhere",
+   "example": "She placed the vase on the table.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "to put something in a special spot",
+   "example": "I placed the cup on the table.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_place.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/placed.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

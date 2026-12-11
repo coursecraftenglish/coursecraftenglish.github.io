@@ -1,0 +1,46 @@
+{
+ "key": "model__noun",
+ "word": "model",
+ "exact_form": "model",
+ "headword": "model",
+ "part_of_speech": "noun",
+ "definition": "a small copy of something, made to show how it works",
+ "example": "We made a model of a volcano.",
+ "sense_note": "Meaning: a small copy of something, made to show how it works",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 438,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small copy of a real thing",
+   "example": "I made a model of a turtle with clay.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a small copy of something real",
+   "example": "I made a model of a boat.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_model.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/model.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

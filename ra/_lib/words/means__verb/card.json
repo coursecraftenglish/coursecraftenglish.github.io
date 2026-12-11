@@ -1,0 +1,46 @@
+{
+ "key": "means__verb",
+ "word": "means",
+ "exact_form": "means",
+ "headword": "means",
+ "part_of_speech": "verb",
+ "definition": "says the same as; tells you what a word is",
+ "example": "Hola means hello.",
+ "sense_note": "Meaning: says the same as; tells you what a word is",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 437,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "sleddogs-42bde8",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to show or say that something is true",
+   "example": "A red light means stop.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "to have as its idea; to say the same as another word",
+   "example": "“Huge” means very big.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_means.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/means.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

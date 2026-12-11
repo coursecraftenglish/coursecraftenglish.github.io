@@ -1,0 +1,52 @@
+{
+ "key": "lived__verb",
+ "word": "lived",
+ "exact_form": "lived",
+ "headword": "lived",
+ "part_of_speech": "verb (live → lived)",
+ "definition": "had your home in a place",
+ "example": "My grandma lived in a small village.",
+ "sense_note": "Meaning: had your home in a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 4
+ },
+ "rank": 436,
+ "source_sites": [
+  "allaboard-190c13",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have your home in a place",
+   "example": "We lived in a small house.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to have your home in a place; lived = past of live",
+   "example": "My cousin lives in Shanghai.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "had a home in a place",
+   "example": "We lived in a small town.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_lived.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/lived.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}
