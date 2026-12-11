@@ -1,0 +1,40 @@
+{
+ "key": "light__noun",
+ "word": "light",
+ "exact_form": "light",
+ "headword": "light",
+ "part_of_speech": "noun",
+ "definition": "what lets us see, like from the sun or a lamp",
+ "example": "Turn on the light, please.",
+ "sense_note": "Meaning: what lets us see, like from the sun or a lamp | Same spelling, other meaning(s) in the library: light__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 18
+ },
+ "rank": 265,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "what lets us see, like the light from the sun or a lamp",
+   "example": "The light from the window woke me up.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_light.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/light.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,50 @@
+{
+ "key": "leaves__plant",
+ "word": "leaves",
+ "exact_form": "leaves",
+ "headword": "leaves",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one leaf; the flat green parts of a plant",
+ "example": "The leaves are green.",
+ "sense_note": "Meaning: more than one leaf; the flat green parts of a plant | Same spelling, other meaning(s) in the library: leaves__go_away. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 12
+ },
+ "rank": 291,
+ "source_sites": [
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a flat green part of a plant (more than one are called leaves)",
+   "example": "A green leaf falls from the tree.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "a flat green part of a plant",
+   "example": "A leaf fell on my head.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_leaves.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/leaves.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

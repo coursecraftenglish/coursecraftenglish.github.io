@@ -1,0 +1,34 @@
+{
+ "key": "without__prep",
+ "word": "without",
+ "exact_form": "without",
+ "headword": "without",
+ "part_of_speech": "preposition",
+ "definition": "not having something",
+ "example": "A worm is an animal without legs.",
+ "sense_note": "Meaning: not having something",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 17
+ },
+ "rank": 272,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_without.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/without.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

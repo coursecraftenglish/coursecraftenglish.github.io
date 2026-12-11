@@ -1,0 +1,57 @@
+{
+ "key": "young__adj",
+ "word": "young",
+ "exact_form": "young",
+ "headword": "young",
+ "part_of_speech": "noun",
+ "definition": "an animal’s babies",
+ "example": "The mother cat feeds her young.",
+ "sense_note": "Meaning: an animal’s babies",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 14
+ },
+ "rank": 277,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not old; also used for the babies of animals",
+   "example": "A kitten is a young cat.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "not old; still growing",
+   "example": "The young bat stays close to its mother.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "not old; in the early part of life",
+   "example": "My puppy is young.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "babies of an animal",
+   "example": "The bird feeds its young.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_young.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/young.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

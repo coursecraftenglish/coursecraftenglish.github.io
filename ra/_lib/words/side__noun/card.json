@@ -1,0 +1,40 @@
+{
+ "key": "side__noun",
+ "word": "side",
+ "exact_form": "side",
+ "headword": "side",
+ "part_of_speech": "noun",
+ "definition": "the left or right part of something, not the top or bottom",
+ "example": "There is a little house on the side of the hill.",
+ "sense_note": "Meaning: the left or right part of something, not the top or bottom | Same spelling, other meaning(s) in the library: side__team. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 18
+ },
+ "rank": 267,
+ "source_sites": [
+  "mountain-454289",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the place next to something",
+   "example": "We walked on the side of the road.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_side.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/side.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

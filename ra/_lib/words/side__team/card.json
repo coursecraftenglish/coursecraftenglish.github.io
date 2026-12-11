@@ -1,0 +1,33 @@
+{
+ "key": "side__team",
+ "word": "side",
+ "exact_form": "side",
+ "headword": "side",
+ "part_of_speech": "noun",
+ "definition": "one of two groups that think different things",
+ "example": "In the game, I was on the red side.",
+ "sense_note": "Meaning: one of two groups that think different things | Same spelling, other meaning(s) in the library: side__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 18
+ },
+ "rank": 268,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_side.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/side.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

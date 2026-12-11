@@ -1,0 +1,45 @@
+{
+ "key": "close__adv",
+ "word": "close",
+ "exact_form": "close",
+ "headword": "close",
+ "part_of_speech": "adverb",
+ "definition": "near",
+ "example": "The cat sits close to the fire.",
+ "sense_note": "Meaning: near | Same spelling, other meaning(s) in the library: close__close_friends. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 13
+ },
+ "rank": 278,
+ "source_sites": [
+  "plantsplaces-624ed6",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "near; not far away. Closer = more near",
+   "example": "Sit closer to me so you can see the book.",
+   "site": "worldupclose-cf9cba"
+  },
+  {
+   "definition": "a photo taken very near something, so it looks big",
+   "example": "I took a close-up of a flower with my phone.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_close.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/close.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

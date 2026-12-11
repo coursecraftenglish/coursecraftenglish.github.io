@@ -1,0 +1,33 @@
+{
+ "key": "light__verb",
+ "word": "light",
+ "exact_form": "light",
+ "headword": "light",
+ "part_of_speech": "verb",
+ "definition": "to make a place bright",
+ "example": "Candles light the dark room.",
+ "sense_note": "Meaning: to make a place bright | Same spelling, other meaning(s) in the library: light__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 18
+ },
+ "rank": 266,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_light.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/light.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

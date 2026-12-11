@@ -1,0 +1,33 @@
+{
+ "key": "couldn_t__verb",
+ "word": "couldn't",
+ "exact_form": "couldn't",
+ "headword": "couldn't",
+ "part_of_speech": "modal verb (could not)",
+ "definition": "was not able to",
+ "example": "I couldn't find my shoe.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 19
+ },
+ "rank": 263,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/couldn_t.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

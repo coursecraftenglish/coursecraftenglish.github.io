@@ -1,0 +1,40 @@
+{
+ "key": "meet__verb",
+ "word": "meet",
+ "exact_form": "meet",
+ "headword": "meet",
+ "part_of_speech": "verb",
+ "definition": "to see someone and say hello for the first time",
+ "example": "Nice to meet you!",
+ "sense_note": "Meaning: to see someone and say hello for the first time | Same spelling, other meaning(s) in the library: meet__need. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 13
+ },
+ "rank": 282,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to come together and talk",
+   "example": "Our class met in the library.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_meet.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/meet.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

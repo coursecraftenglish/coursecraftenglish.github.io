@@ -1,0 +1,47 @@
+{
+ "key": "own__adj",
+ "word": "own",
+ "exact_form": "own",
+ "headword": "own",
+ "part_of_speech": "adjective",
+ "definition": "belonging to you and nobody else",
+ "example": "I have my own room.",
+ "sense_note": "Meaning: belonging to you and nobody else",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 16
+ },
+ "rank": 273,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "belonging to you",
+   "example": "I have my own room.",
+   "site": "wolfwolf-3aa3cb"
+  },
+  {
+   "definition": "belonging to you, not to someone else",
+   "example": "I have my own room.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_own.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/own.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

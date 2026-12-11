@@ -1,0 +1,33 @@
+{
+ "key": "inside__adv",
+ "word": "inside",
+ "exact_form": "inside",
+ "headword": "inside",
+ "part_of_speech": "adverb",
+ "definition": "in a room or building, not outside",
+ "example": "It was raining, so we played inside.",
+ "sense_note": "Meaning: in a room or building, not outside | Same spelling, other meaning(s) in the library: inside__prep. Check which one fits the text.",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 12
+ },
+ "rank": 288,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_inside.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/inside.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,42 @@
+{
+ "key": "wanted__verb",
+ "word": "wanted",
+ "exact_form": "wanted",
+ "headword": "want",
+ "part_of_speech": "verb",
+ "definition": "to wish to have or do something",
+ "example": "I want ice cream!",
+ "sense_note": "Meaning: to wish to have or do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 18
+ },
+ "rank": 270,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to wish for something",
+   "example": "I wanted ice cream after dinner.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_want.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/wanted.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "off__adv",
+ "word": "off",
+ "exact_form": "off",
+ "headword": "off",
+ "part_of_speech": "adverb / preposition",
+ "definition": "away from a place; not on",
+ "example": "Turn off the light.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 20
+ },
+ "rank": 262,
+ "source_sites": [
+  "allaboard-190c13",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/off.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

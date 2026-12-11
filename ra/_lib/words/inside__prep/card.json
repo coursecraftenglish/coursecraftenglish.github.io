@@ -1,0 +1,34 @@
+{
+ "key": "inside__prep",
+ "word": "inside",
+ "exact_form": "inside",
+ "headword": "inside",
+ "part_of_speech": "preposition",
+ "definition": "in something",
+ "example": "The cat is inside the box.",
+ "sense_note": "Meaning: in something | Same spelling, other meaning(s) in the library: inside__adv. Check which one fits the text.",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 12
+ },
+ "rank": 289,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_inside.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/inside.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

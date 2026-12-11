@@ -1,0 +1,33 @@
+{
+ "key": "that_s__contr",
+ "word": "that's",
+ "exact_form": "that's",
+ "headword": "that's",
+ "part_of_speech": "contraction",
+ "definition": "that is",
+ "example": "That's my bike.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 15
+ },
+ "rank": 275,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/that_s.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

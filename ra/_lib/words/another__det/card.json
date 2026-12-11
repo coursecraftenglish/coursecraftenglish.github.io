@@ -1,0 +1,41 @@
+{
+ "key": "another__det",
+ "word": "another",
+ "exact_form": "another",
+ "headword": "another",
+ "part_of_speech": "adjective",
+ "definition": "one more",
+ "example": "Can I have another cookie?",
+ "sense_note": "Meaning: one more",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 11
+ },
+ "rank": 293,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one more; a different one",
+   "example": "Can I have another cookie?",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_another.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/another.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

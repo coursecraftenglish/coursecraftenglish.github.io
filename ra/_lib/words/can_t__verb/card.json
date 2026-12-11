@@ -1,0 +1,33 @@
+{
+ "key": "can_t__verb",
+ "word": "can't",
+ "exact_form": "can't",
+ "headword": "can't",
+ "part_of_speech": "modal verb (cannot)",
+ "definition": "is not able to",
+ "example": "I can't reach the top shelf.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 12
+ },
+ "rank": 284,
+ "source_sites": [
+  "allaboard-190c13",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/can_t.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,52 @@
+{
+ "key": "cried__verb",
+ "word": "cried",
+ "exact_form": "cried",
+ "headword": "cry",
+ "part_of_speech": "verb",
+ "definition": "to shout; also to have tears; cried = past of cry",
+ "example": "\"Help!\" he cried.",
+ "sense_note": "Meaning: to shout; also to have tears; cried = past of cry",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 19
+ },
+ "rank": 264,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "here: to shout loudly; cried = past of cry",
+   "example": "\"Help!\" he cried.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to shout or say something loudly with strong feeling; also to have tears",
+   "example": "\"I won!\" she cried.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "a loud shout; to cry out means to shout loudly",
+   "example": "We heard a cry for help.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_cry.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/cried.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

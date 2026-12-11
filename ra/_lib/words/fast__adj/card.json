@@ -1,0 +1,62 @@
+{
+ "key": "fast__adj",
+ "word": "fast",
+ "exact_form": "fast",
+ "headword": "fast",
+ "part_of_speech": "adjective",
+ "definition": "moving or doing something in a short time",
+ "example": "A car is fast.",
+ "sense_note": "Meaning: moving or doing something in a short time",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 12
+ },
+ "rank": 285,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "moving very quickly",
+   "example": "The rabbit runs very fast.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "quick; moving very quickly",
+   "example": "The cheetah runs very fast.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "very quickly",
+   "example": "The cheetah runs fast.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "quickly, not slow",
+   "example": "The cheetah runs fast.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_fast.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/fast.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

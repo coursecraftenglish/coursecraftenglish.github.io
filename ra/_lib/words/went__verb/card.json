@@ -1,0 +1,42 @@
+{
+ "key": "went__verb",
+ "word": "went",
+ "exact_form": "went",
+ "headword": "go",
+ "part_of_speech": "verb",
+ "definition": "to move from one place to another; went = past of go",
+ "example": "We go to the park on Saturday.",
+ "sense_note": "Meaning: to move from one place to another; went = past of go",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 18
+ },
+ "rank": 271,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move from one place to another",
+   "example": "Let's go to the park!",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_go.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/went.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

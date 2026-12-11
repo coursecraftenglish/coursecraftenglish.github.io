@@ -1,0 +1,53 @@
+{
+ "key": "birds__noun",
+ "word": "birds",
+ "exact_form": "birds",
+ "headword": "bird",
+ "part_of_speech": "noun",
+ "definition": "an animal with feathers, two wings and a beak",
+ "example": "A bird sings in the tree.",
+ "sense_note": "Meaning: an animal with feathers, two wings and a beak",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 15
+ },
+ "rank": 274,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with feathers, wings and a beak",
+   "example": "The bird sings in the tree.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "an animal with feathers and wings",
+   "example": "A bird sings in the tree.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "an animal with wings and feathers; most birds can fly",
+   "example": "A bird sings in the morning.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_bird.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/birds.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

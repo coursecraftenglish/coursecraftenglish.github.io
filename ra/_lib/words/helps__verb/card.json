@@ -1,0 +1,46 @@
+{
+ "key": "helps__verb",
+ "word": "helps",
+ "exact_form": "helps",
+ "headword": "help",
+ "part_of_speech": "verb (help + s)",
+ "definition": "makes something easier for someone",
+ "example": "My brother helps me with my bag.",
+ "sense_note": "Meaning: makes something easier for someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 13
+ },
+ "rank": 280,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make something easier for someone",
+   "example": "I help my mom carry the bags.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_help.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/helps.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}
