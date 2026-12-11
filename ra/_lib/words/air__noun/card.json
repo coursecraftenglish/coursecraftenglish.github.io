@@ -49,5 +49,65 @@
   "source_site": "animalneeds-3ef9c9",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "air",
+    "say": "air",
+    "ph": [
+     "EH",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "EH1",
+   "R"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.698,
+    "join": {
+     "whisper": "air",
+     "parakeet": "Air.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.48,
+      "gop": -0.505,
+      "gop_alt": [
+       "EH",
+       "EY"
+      ],
+      "whisper": "Air.",
+      "parakeet": "Air",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

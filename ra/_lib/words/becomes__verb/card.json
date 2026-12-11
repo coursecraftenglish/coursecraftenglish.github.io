@@ -29,5 +29,131 @@
   "source_site": "animalsgrow-0be8f3",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "be",
+    "say": "bih",
+    "ph": [
+     "B",
+     "IH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "comes",
+    "say": "KUMZ",
+    "ph": [
+     "K",
+     "AH",
+     "M",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "B",
+   "IH0",
+   "K",
+   "AH1",
+   "M",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.311,
+    "join": {
+     "whisper": "becomes.",
+     "parakeet": "becomes",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": -0.466,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Beep.",
+      "parakeet": "B",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.77,
+      "gop": -0.29,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "Comes.",
+      "parakeet": "becomes",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.193,
+    "join": {
+     "whisper": "The Combs.",
+     "parakeet": "The Cums.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.44,
+      "gop": -0.054,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "There.",
+      "parakeet": "The",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.073,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "Coons.",
+      "parakeet": "Coombs",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

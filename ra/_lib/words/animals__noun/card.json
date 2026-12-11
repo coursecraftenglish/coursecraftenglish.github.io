@@ -66,5 +66,180 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "an",
+    "say": "AN",
+    "ph": [
+     "AE",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "i",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "mals",
+    "say": "mulz",
+    "ph": [
+     "M",
+     "AH",
+     "L",
+     "Z"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: AN · uh · mulz.",
+  "pron": [
+   "AE1",
+   "N",
+   "AH0",
+   "M",
+   "AH0",
+   "L",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "An.",
+    "Uh.",
+    "Mulz."
+   ],
+   "per_part": [
+    "tts",
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.279,
+    "join": {
+     "whisper": "animals.",
+     "parakeet": "Animals",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.24,
+      "gop": 0.01,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Anna!",
+      "parakeet": "And",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.1,
+      "gop": -0.673,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Nope.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.58,
+      "gop": -0.183,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "AMOLES.",
+      "parakeet": "Amals",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.361,
+    "join": {
+     "whisper": "And uh, moles.",
+     "parakeet": "and uh moles.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.54,
+      "gop": 0.215,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "And",
+      "parakeet": "An",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": -0.758,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "Ugh.",
+      "parakeet": "Ugh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.71,
+      "gop": -0.132,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "Moles.",
+      "parakeet": "Moles",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 \"i\": no listener agrees (Whisper 'Ugh.', Parakeet 'Ugh.', closest other sound AH->UH)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }
