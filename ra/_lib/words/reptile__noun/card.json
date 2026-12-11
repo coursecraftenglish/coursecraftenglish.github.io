@@ -1,0 +1,40 @@
+{
+ "key": "reptile__noun",
+ "word": "reptile",
+ "exact_form": "reptile",
+ "headword": "reptile",
+ "part_of_speech": "noun",
+ "definition": "an animal with dry, scaly skin, like a snake or a turtle",
+ "example": "A turtle is a reptile.",
+ "sense_note": "Meaning: an animal with dry, scaly skin, like a snake or a turtle",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 925,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with dry skin covered in scales; most reptiles lay eggs",
+   "example": "A lizard is a reptile.",
+   "site": "allkindsanimals-8bc3e1"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_reptile.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/reptile.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

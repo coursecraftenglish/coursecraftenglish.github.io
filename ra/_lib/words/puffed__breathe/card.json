@@ -1,0 +1,33 @@
+{
+ "key": "puffed__breathe",
+ "word": "puffed",
+ "exact_form": "puffed",
+ "headword": "puff",
+ "part_of_speech": "verb",
+ "definition": "to breathe hard, or to make yourself look bigger",
+ "example": "The angry cat puffed up its fur.",
+ "sense_note": "Meaning: to breathe hard, or to make yourself look bigger | Same spelling, other meaning(s) in the library: puffed__blow_smoke. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 923,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/puff.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/puffed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

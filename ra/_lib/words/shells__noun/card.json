@@ -1,0 +1,44 @@
+{
+ "key": "shells__noun",
+ "word": "shells",
+ "exact_form": "shells",
+ "headword": "shells",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one shell; the hard covers on turtles, snails or eggs",
+ "example": "I found three shells on the beach.",
+ "sense_note": "Meaning: more than one shell; the hard covers on turtles, snails or eggs",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 937,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the hard cover on a turtle, a snail or an egg",
+   "example": "The snail hides in its shell.",
+   "site": "allkindsanimals-8bc3e1"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_shells.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/shells.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

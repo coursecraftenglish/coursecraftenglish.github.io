@@ -1,0 +1,33 @@
+{
+ "key": "smart__adj",
+ "word": "smart",
+ "exact_form": "smart",
+ "headword": "smart",
+ "part_of_speech": "adjective",
+ "definition": "quick to learn and think",
+ "example": "The smart dog opens the door.",
+ "sense_note": "Meaning: quick to learn and think",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 943,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_smart.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/smart.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

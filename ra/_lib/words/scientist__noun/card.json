@@ -1,0 +1,40 @@
+{
+ "key": "scientist__noun",
+ "word": "scientist",
+ "exact_form": "scientist",
+ "headword": "scientist",
+ "part_of_speech": "noun",
+ "definition": "a person who studies the world and does tests",
+ "example": "The scientist looks into a microscope.",
+ "sense_note": "Meaning: a person who studies the world and does tests",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 933,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person who studies how the world works",
+   "example": "The scientist looks at a plant in her lab.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_scientist.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/scientist.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "shiny__adj",
+ "word": "shiny",
+ "exact_form": "shiny",
+ "headword": "shiny",
+ "part_of_speech": "adjective",
+ "definition": "bright and smooth",
+ "example": "She has shiny new shoes.",
+ "sense_note": "Meaning: bright and smooth",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 938,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "bright, reflecting light",
+   "example": "I found a shiny stone.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shiny.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shiny.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

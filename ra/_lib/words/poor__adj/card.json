@@ -1,0 +1,33 @@
+{
+ "key": "poor__adj",
+ "word": "poor",
+ "exact_form": "poor",
+ "headword": "poor",
+ "part_of_speech": "adjective",
+ "definition": "(here) we say 'poor' when we feel sorry for someone",
+ "example": "Poor kitty! It's wet.",
+ "sense_note": "Meaning: (here) we say 'poor' when we feel sorry for someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 918,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_poor.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/poor.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

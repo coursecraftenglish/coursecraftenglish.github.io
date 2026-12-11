@@ -1,0 +1,34 @@
+{
+ "key": "predict__verb",
+ "word": "predict",
+ "exact_form": "predict",
+ "headword": "predict",
+ "part_of_speech": "verb",
+ "definition": "to say what you think will happen",
+ "example": "I predict it will rain today.",
+ "sense_note": "Meaning: to say what you think will happen",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 919,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_predict.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/predict.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

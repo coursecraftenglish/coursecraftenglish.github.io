@@ -1,0 +1,40 @@
+{
+ "key": "scooped__verb",
+ "word": "scooped",
+ "exact_form": "scooped",
+ "headword": "scoop",
+ "part_of_speech": "verb",
+ "definition": "to pick up with your hands or a spoon",
+ "example": "She scooped up the kitten.",
+ "sense_note": "Meaning: to pick up with your hands or a spoon",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 935,
+ "source_sites": [
+  "allaboard-190c13",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to pick up with a spoon or shovel; scooped = past of scoop",
+   "example": "She scooped the ice cream into a bowl.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/scoop.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/scooped.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

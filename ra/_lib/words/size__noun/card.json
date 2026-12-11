@@ -1,0 +1,33 @@
+{
+ "key": "size__noun",
+ "word": "size",
+ "exact_form": "size",
+ "headword": "size",
+ "part_of_speech": "noun",
+ "definition": "how big or small something is",
+ "example": "These shoes are the wrong size. They are too small.",
+ "sense_note": "Meaning: how big or small something is",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 941,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_size.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/size.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

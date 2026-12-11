@@ -1,0 +1,33 @@
+{
+ "key": "puffed__blow_smoke",
+ "word": "puffed",
+ "exact_form": "puffed",
+ "headword": "puff",
+ "part_of_speech": "verb",
+ "definition": "to blow out small clouds of smoke or air",
+ "example": "The old train puffed smoke.",
+ "sense_note": "Meaning: to blow out small clouds of smoke or air | Same spelling, other meaning(s) in the library: puffed__breathe. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 922,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_puffed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/puffed.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

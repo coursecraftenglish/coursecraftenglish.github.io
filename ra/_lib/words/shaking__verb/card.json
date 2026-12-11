@@ -1,0 +1,40 @@
+{
+ "key": "shaking__verb",
+ "word": "shaking",
+ "exact_form": "shaking",
+ "headword": "shake",
+ "part_of_speech": "verb",
+ "definition": "to move quickly up and down or side to side",
+ "example": "Shake the bottle before you open it.",
+ "sense_note": "Meaning: to move quickly up and down or side to side",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 936,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move something quickly up and down or side to side; shook = past of shake",
+   "example": "Shake the bottle before you drink.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shake.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shaking.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

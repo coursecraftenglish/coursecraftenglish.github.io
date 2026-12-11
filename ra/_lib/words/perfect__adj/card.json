@@ -1,0 +1,33 @@
+{
+ "key": "perfect__adj",
+ "word": "perfect",
+ "exact_form": "perfect",
+ "headword": "perfect",
+ "part_of_speech": "adjective",
+ "definition": "just right; with nothing wrong",
+ "example": "My test is perfect!",
+ "sense_note": "Meaning: just right; with nothing wrong",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 916,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_perfect.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/perfect.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

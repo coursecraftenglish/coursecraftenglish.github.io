@@ -1,0 +1,40 @@
+{
+ "key": "sometimes__adv",
+ "word": "sometimes",
+ "exact_form": "sometimes",
+ "headword": "sometimes",
+ "part_of_speech": "adverb",
+ "definition": "not always, but some of the time.",
+ "example": "Sometimes I ride my bike to school.",
+ "sense_note": "Meaning: not always, but some of the time.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 946,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not always; some of the time",
+   "example": "Sometimes it rains in summer.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_sometimes.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/sometimes.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

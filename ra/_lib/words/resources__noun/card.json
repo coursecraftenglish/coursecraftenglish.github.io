@@ -1,0 +1,40 @@
+{
+ "key": "resources__noun",
+ "word": "resources",
+ "exact_form": "resources",
+ "headword": "resources",
+ "part_of_speech": "noun",
+ "definition": "things you can use, like food, water, tools or money",
+ "example": "Water and trees are important resources.",
+ "sense_note": "Meaning: things you can use, like food, water, tools or money",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 926,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something useful that people use, like water, oil, wind or wood",
+   "example": "Water is an important resource.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_resource.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/resources.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

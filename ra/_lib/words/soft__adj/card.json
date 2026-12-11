@@ -1,0 +1,33 @@
+{
+ "key": "soft__adj",
+ "word": "soft",
+ "exact_form": "soft",
+ "headword": "soft",
+ "part_of_speech": "adjective",
+ "definition": "not hard; nice to touch",
+ "example": "My pillow is soft.",
+ "sense_note": "Meaning: not hard; nice to touch",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 944,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_soft.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/soft.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "salamander__noun",
+ "word": "salamander",
+ "exact_form": "salamander",
+ "headword": "salamander",
+ "part_of_speech": "noun",
+ "definition": "a small amphibian with a long tail and four legs",
+ "example": "A salamander hides under wet leaves.",
+ "sense_note": "Meaning: a small amphibian with a long tail and four legs",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 932,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small amphibian that looks like a lizard but has smooth, damp skin",
+   "example": "A salamander lives near water.",
+   "site": "allkindsanimals-8bc3e1"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_salamander.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/salamander.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

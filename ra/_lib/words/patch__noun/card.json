@@ -1,0 +1,40 @@
+{
+ "key": "patch__noun",
+ "word": "patch",
+ "exact_form": "patch",
+ "headword": "patch",
+ "part_of_speech": "noun",
+ "definition": "a small piece of land",
+ "example": "We grow carrots in a vegetable patch.",
+ "sense_note": "Meaning: a small piece of land",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 914,
+ "source_sites": [
+  "castle-f8893a",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small area of something on the ground",
+   "example": "There is a patch of snow on the grass.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/patch.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/patch.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

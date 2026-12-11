@@ -1,0 +1,34 @@
+{
+ "key": "solve__verb",
+ "word": "solve",
+ "exact_form": "solve",
+ "headword": "solve",
+ "part_of_speech": "verb",
+ "definition": "to find the answer to a problem",
+ "example": "I solved the puzzle!",
+ "sense_note": "Meaning: to find the answer to a problem",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 945,
+ "source_sites": [
+  "deltona-c5f010",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_solve.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/solve.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

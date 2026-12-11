@@ -1,0 +1,33 @@
+{
+ "key": "safety__noun",
+ "word": "safety",
+ "exact_form": "safety",
+ "headword": "safety",
+ "part_of_speech": "noun",
+ "definition": "a safe place where nothing can hurt you",
+ "example": "The duck swam to safety.",
+ "sense_note": "Meaning: a safe place where nothing can hurt you",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 931,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_safety.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/safety.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

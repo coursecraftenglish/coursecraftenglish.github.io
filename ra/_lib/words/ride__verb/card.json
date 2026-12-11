@@ -1,0 +1,33 @@
+{
+ "key": "ride__verb",
+ "word": "ride",
+ "exact_form": "ride",
+ "headword": "ride",
+ "part_of_speech": "verb",
+ "definition": "to sit on a horse, bike or car and move",
+ "example": "Let's ride our bikes to the park.",
+ "sense_note": "Meaning: to sit on a horse, bike or car and move",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 927,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_ride.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/ride.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

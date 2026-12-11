@@ -1,0 +1,34 @@
+{
+ "key": "pay__verb",
+ "word": "pay",
+ "exact_form": "pay",
+ "headword": "pay",
+ "part_of_speech": "verb",
+ "definition": "to give money for something",
+ "example": "Dad paid for the ice cream.",
+ "sense_note": "Meaning: to give money for something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 915,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_pay.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/pay.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}
