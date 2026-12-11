@@ -1,0 +1,33 @@
+{
+ "key": "birthplace__noun",
+ "word": "birthplace",
+ "exact_form": "birthplace",
+ "headword": "birthplace",
+ "part_of_speech": "noun",
+ "definition": "the place where someone or something started",
+ "example": "This little garage was the birthplace of a big company.",
+ "sense_note": "Meaning: the place where someone or something started",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1741,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_birthplace.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/birthplace.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

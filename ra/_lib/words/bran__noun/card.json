@@ -1,0 +1,33 @@
+{
+ "key": "bran__noun",
+ "word": "bran",
+ "exact_form": "bran",
+ "headword": "bran",
+ "part_of_speech": "noun",
+ "definition": "the brown outside part of grain, used as food for horses",
+ "example": "The farmer gave the pony a bowl of bran.",
+ "sense_note": "Meaning: the brown outside part of grain, used as food for horses",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1760,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/bran.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/bran.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

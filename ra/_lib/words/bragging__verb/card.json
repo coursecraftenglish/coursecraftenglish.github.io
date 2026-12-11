@@ -1,0 +1,33 @@
+{
+ "key": "bragging__verb",
+ "word": "bragging",
+ "exact_form": "bragging",
+ "headword": "brag",
+ "part_of_speech": "verb",
+ "definition": "to talk too proudly about yourself or your things",
+ "example": "He always brags about his new phone.",
+ "sense_note": "Meaning: to talk too proudly about yourself or your things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1758,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/brag.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/bragging.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

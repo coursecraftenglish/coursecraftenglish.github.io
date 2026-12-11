@@ -1,0 +1,33 @@
+{
+ "key": "bicycle__noun",
+ "word": "bicycle",
+ "exact_form": "bicycle",
+ "headword": "bicycle",
+ "part_of_speech": "noun",
+ "definition": "a bike. It has two wheels, and you push the pedals with your feet.",
+ "example": "I ride my bicycle in the park.",
+ "sense_note": "Meaning: a bike. It has two wheels, and you push the pedals with your feet.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1738,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_bicycle.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/bicycle.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

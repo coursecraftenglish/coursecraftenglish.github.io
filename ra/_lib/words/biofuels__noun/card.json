@@ -1,0 +1,33 @@
+{
+ "key": "biofuels__noun",
+ "word": "biofuels",
+ "exact_form": "biofuels",
+ "headword": "biofuel",
+ "part_of_speech": "noun",
+ "definition": "fuel made from plants, like corn, or from animal waste",
+ "example": "Some buses use biofuel made from corn.",
+ "sense_note": "Meaning: fuel made from plants, like corn, or from animal waste",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1739,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_biofuel.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/biofuels.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "bones__noun",
+ "word": "bones",
+ "exact_form": "bones",
+ "headword": "bone",
+ "part_of_speech": "noun",
+ "definition": "the hard white parts inside your body",
+ "example": "Dogs like to chew bones.",
+ "sense_note": "Meaning: the hard white parts inside your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1751,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_bone.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

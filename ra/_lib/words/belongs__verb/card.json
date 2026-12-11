@@ -1,0 +1,33 @@
+{
+ "key": "belongs__verb",
+ "word": "belongs",
+ "exact_form": "belongs",
+ "headword": "belong",
+ "part_of_speech": "verb",
+ "definition": "to be someone's; \"belongs to him\" = it is his",
+ "example": "This red bag belongs to me.",
+ "sense_note": "Meaning: to be someone's; \"belongs to him\" = it is his",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1732,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_belong.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/belongs.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

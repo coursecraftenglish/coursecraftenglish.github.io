@@ -1,0 +1,33 @@
+{
+ "key": "beloved__adj",
+ "word": "beloved",
+ "exact_form": "beloved",
+ "headword": "beloved",
+ "part_of_speech": "adjective",
+ "definition": "loved very much",
+ "example": "This is my beloved dog, Max.",
+ "sense_note": "Meaning: loved very much",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1733,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_beloved.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/beloved.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

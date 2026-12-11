@@ -1,0 +1,33 @@
+{
+ "key": "boasted__verb",
+ "word": "boasted",
+ "exact_form": "boasted",
+ "headword": "boast",
+ "part_of_speech": "verb",
+ "definition": "to talk too proudly about yourself",
+ "example": "He boasted, \"I am the fastest!\"",
+ "sense_note": "Meaning: to talk too proudly about yourself",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1749,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_boast.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/boasted.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

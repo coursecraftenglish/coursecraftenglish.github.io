@@ -1,0 +1,33 @@
+{
+ "key": "bickered__verb",
+ "word": "bickered",
+ "exact_form": "bickered",
+ "headword": "bicker",
+ "part_of_speech": "verb",
+ "definition": "to argue about small, silly things",
+ "example": "My brother and I bicker about the TV.",
+ "sense_note": "Meaning: to argue about small, silly things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1737,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/bicker.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/bickered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

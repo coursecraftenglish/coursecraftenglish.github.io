@@ -1,0 +1,33 @@
+{
+ "key": "beginning__noun",
+ "word": "beginning",
+ "exact_form": "beginning",
+ "headword": "beginning",
+ "part_of_speech": "noun",
+ "definition": "the first part or the start of something",
+ "example": "The beginning of the race is at the line.",
+ "sense_note": "Meaning: the first part or the start of something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1730,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_beginning.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/beginning.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

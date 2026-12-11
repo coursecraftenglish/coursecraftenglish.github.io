@@ -1,0 +1,33 @@
+{
+ "key": "boots__noun",
+ "word": "boots",
+ "exact_form": "boots",
+ "headword": "boot",
+ "part_of_speech": "noun",
+ "definition": "a big shoe that covers your foot and the bottom of your leg",
+ "example": "I wear boots in the rain.",
+ "sense_note": "Meaning: a big shoe that covers your foot and the bottom of your leg",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1753,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_boots.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/boots.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

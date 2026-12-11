@@ -1,0 +1,33 @@
+{
+ "key": "boiled__verb",
+ "word": "boiled",
+ "exact_form": "boiled",
+ "headword": "boil",
+ "part_of_speech": "verb",
+ "definition": "to make water so hot it bubbles",
+ "example": "Mom boiled water for tea.",
+ "sense_note": "Meaning: to make water so hot it bubbles",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1750,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_boiled.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/boiled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

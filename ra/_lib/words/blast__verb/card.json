@@ -1,0 +1,33 @@
+{
+ "key": "blast__verb",
+ "word": "blast",
+ "exact_form": "blast",
+ "headword": "blast",
+ "part_of_speech": "verb",
+ "definition": "to break rock with a big BOOM",
+ "example": "Workers blast rock to make a new road.",
+ "sense_note": "Meaning: to break rock with a big BOOM",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1744,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_blast.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/blast.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

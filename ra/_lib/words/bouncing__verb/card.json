@@ -1,0 +1,33 @@
+{
+ "key": "bouncing__verb",
+ "word": "bouncing",
+ "exact_form": "bouncing",
+ "headword": "bouncing",
+ "part_of_speech": "verb",
+ "definition": "jumping up and down again and again",
+ "example": "The ball is bouncing.",
+ "sense_note": "Meaning: jumping up and down again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1756,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_bouncing.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/bouncing.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

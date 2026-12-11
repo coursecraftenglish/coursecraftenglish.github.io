@@ -1,0 +1,28 @@
+{
+ "key": "blankets__noun",
+ "word": "blankets",
+ "exact_form": "blankets",
+ "headword": "blankets",
+ "part_of_speech": "noun",
+ "definition": "big warm cloths you put on a bed or over your body",
+ "example": "I sleep with two warm blankets.",
+ "sense_note": "Meaning: big warm cloths you put on a bed or over your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1743,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_blanket.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

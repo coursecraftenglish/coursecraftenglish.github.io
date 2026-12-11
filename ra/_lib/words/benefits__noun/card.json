@@ -1,0 +1,33 @@
+{
+ "key": "benefits__noun",
+ "word": "benefits",
+ "exact_form": "benefits",
+ "headword": "benefit",
+ "part_of_speech": "noun",
+ "definition": "a good thing that something gives you",
+ "example": "One benefit of walking is good health.",
+ "sense_note": "Meaning: a good thing that something gives you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1734,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_benefit.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/benefits.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

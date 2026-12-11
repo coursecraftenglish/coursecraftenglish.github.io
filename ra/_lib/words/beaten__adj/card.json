@@ -1,0 +1,33 @@
+{
+ "key": "beaten__adj",
+ "word": "beaten",
+ "exact_form": "beaten",
+ "headword": "beaten",
+ "part_of_speech": "adjective",
+ "definition": "having lost a game or a fight",
+ "example": "The beaten team shook hands with the winners.",
+ "sense_note": "Meaning: having lost a game or a fight",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1728,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_beat.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/beaten.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "bitten__verb",
+ "word": "bitten",
+ "exact_form": "bitten",
+ "headword": "bite",
+ "part_of_speech": "verb / noun",
+ "definition": "to cut with your teeth; bitten = when teeth have cut you; a bite = cut with teeth",
+ "example": "Be careful, that dog might bite.",
+ "sense_note": "Meaning: to cut with your teeth; bitten = when teeth have cut you; a bite = cut with teeth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1742,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_bite.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/bitten.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

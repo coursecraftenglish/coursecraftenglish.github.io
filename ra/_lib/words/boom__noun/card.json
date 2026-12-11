@@ -1,0 +1,33 @@
+{
+ "key": "boom__noun",
+ "word": "boom",
+ "exact_form": "boom",
+ "headword": "boom",
+ "part_of_speech": "noun",
+ "definition": "a deep, loud sound",
+ "example": "Boom! went the drum.",
+ "sense_note": "Meaning: a deep, loud sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1752,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_boom.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/boom.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

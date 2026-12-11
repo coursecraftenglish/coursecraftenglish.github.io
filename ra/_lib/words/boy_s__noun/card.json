@@ -1,0 +1,28 @@
+{
+ "key": "boy_s__noun",
+ "word": "boy's",
+ "exact_form": "boy's",
+ "headword": "boy",
+ "part_of_speech": "noun",
+ "definition": "a child who will grow up to be a man",
+ "example": "The boy plays soccer.",
+ "sense_note": "Meaning: a child who will grow up to be a man",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1757,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_boy.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

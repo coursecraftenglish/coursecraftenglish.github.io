@@ -1,0 +1,33 @@
+{
+ "key": "blinded__adj",
+ "word": "blinded",
+ "exact_form": "blinded",
+ "headword": "blinded",
+ "part_of_speech": "adjective",
+ "definition": "not able to see",
+ "example": "The bright sun blinded me.",
+ "sense_note": "Meaning: not able to see",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1745,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_blinded.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/blinded.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}
