@@ -1,0 +1,33 @@
+{
+ "key": "shoes__noun",
+ "word": "shoes",
+ "exact_form": "shoes",
+ "headword": "shoe",
+ "part_of_speech": "noun",
+ "definition": "what you wear on your feet",
+ "example": "I put on my new shoes.",
+ "sense_note": "Meaning: what you wear on your feet",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2616,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_shoes.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/shoes.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

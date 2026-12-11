@@ -1,0 +1,33 @@
+{
+ "key": "slavery__noun",
+ "word": "slavery",
+ "exact_form": "slavery",
+ "headword": "slavery",
+ "part_of_speech": "noun",
+ "definition": "when some people were owned by other people and made to work with no pay; it was very wrong",
+ "example": "Abraham Lincoln worked to end slavery.",
+ "sense_note": "Meaning: when some people were owned by other people and made to work with no pay; it was very wrong",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2633,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_slavery.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/slavery.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

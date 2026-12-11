@@ -1,0 +1,33 @@
+{
+ "key": "sleds__noun",
+ "word": "sleds",
+ "exact_form": "sleds",
+ "headword": "sled",
+ "part_of_speech": "noun",
+ "definition": "a thing you sit on to slide down snowy hills",
+ "example": "We ride a sled in winter.",
+ "sense_note": "Meaning: a thing you sit on to slide down snowy hills",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2634,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_sled.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/sleds.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

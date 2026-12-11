@@ -1,0 +1,33 @@
+{
+ "key": "shivered__verb",
+ "word": "shivered",
+ "exact_form": "shivered",
+ "headword": "shiver",
+ "part_of_speech": "verb",
+ "definition": "to shake because you are cold or scared",
+ "example": "I shivered in the snow.",
+ "sense_note": "Meaning: to shake because you are cold or scared",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2614,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shiver.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shivered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

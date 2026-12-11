@@ -1,0 +1,33 @@
+{
+ "key": "sliding__verb",
+ "word": "sliding",
+ "exact_form": "sliding",
+ "headword": "slid",
+ "part_of_speech": "verb",
+ "definition": "moved smoothly down (slide, slid)",
+ "example": "She slid down the slide at the park.",
+ "sense_note": "Meaning: moved smoothly down (slide, slid)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2636,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/slid.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sliding.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "sisters__noun",
+ "word": "sisters",
+ "exact_form": "sisters",
+ "headword": "sister",
+ "part_of_speech": "noun",
+ "definition": "a girl who has the same parents as you",
+ "example": "My sister is two years old.",
+ "sense_note": "Meaning: a girl who has the same parents as you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2627,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_sisters.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/sisters.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "shrill__adj",
+ "word": "shrill",
+ "exact_form": "shrill",
+ "headword": "shrill",
+ "part_of_speech": "adjective",
+ "definition": "high and loud in an unpleasant way",
+ "example": "The whistle made a shrill sound.",
+ "sense_note": "Meaning: high and loud in an unpleasant way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2621,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shrill.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shrill.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

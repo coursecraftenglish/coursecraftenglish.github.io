@@ -1,0 +1,33 @@
+{
+ "key": "silencing__verb",
+ "word": "silencing",
+ "exact_form": "silencing",
+ "headword": "silence",
+ "part_of_speech": "verb",
+ "definition": "to make someone stop talking",
+ "example": "The teacher silenced the class with a look.",
+ "sense_note": "Meaning: to make someone stop talking",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2625,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/silence.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/silencing.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "slithered__verb",
+ "word": "slithered",
+ "exact_form": "slithered",
+ "headword": "slither",
+ "part_of_speech": "verb",
+ "definition": "to move by sliding the body from side to side, like a snake",
+ "example": "The snake slithered under the rock.",
+ "sense_note": "Meaning: to move by sliding the body from side to side, like a snake",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2638,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_slither.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/slithered.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

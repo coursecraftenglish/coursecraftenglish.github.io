@@ -1,0 +1,33 @@
+{
+ "key": "slave__noun",
+ "word": "slave",
+ "exact_form": "slave",
+ "headword": "slave",
+ "part_of_speech": "noun",
+ "definition": "a person owned by another person and forced to work with no pay; this was very wrong",
+ "example": "Long ago, many people were slaves. Now this is against the law.",
+ "sense_note": "Meaning: a person owned by another person and forced to work with no pay; this was very wrong",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2632,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_slave.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/slave.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

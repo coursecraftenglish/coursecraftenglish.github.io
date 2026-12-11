@@ -1,0 +1,33 @@
+{
+ "key": "skidding__verb",
+ "word": "skidding",
+ "exact_form": "skidding",
+ "headword": "skidding",
+ "part_of_speech": "verb",
+ "definition": "sliding over the ground without control",
+ "example": "The bike is skidding on the ice.",
+ "sense_note": "Meaning: sliding over the ground without control",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2629,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_skidding.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/skidding.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

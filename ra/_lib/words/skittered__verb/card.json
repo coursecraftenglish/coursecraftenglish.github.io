@@ -1,0 +1,33 @@
+{
+ "key": "skittered__verb",
+ "word": "skittered",
+ "exact_form": "skittered",
+ "headword": "skitter",
+ "part_of_speech": "verb",
+ "definition": "to move quickly and lightly, a little scared",
+ "example": "The mouse skittered across the floor.",
+ "sense_note": "Meaning: to move quickly and lightly, a little scared",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2630,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/skitter.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/skittered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

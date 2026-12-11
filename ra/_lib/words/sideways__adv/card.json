@@ -1,0 +1,33 @@
+{
+ "key": "sideways__adv",
+ "word": "sideways",
+ "exact_form": "sideways",
+ "headword": "sideways",
+ "part_of_speech": "adverb",
+ "definition": "to the side, not up or down",
+ "example": "The crab walks sideways.",
+ "sense_note": "Meaning: to the side, not up or down",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2624,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_sideways.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/sideways.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

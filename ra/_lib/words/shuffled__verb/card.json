@@ -1,0 +1,33 @@
+{
+ "key": "shuffled__verb",
+ "word": "shuffled",
+ "exact_form": "shuffled",
+ "headword": "shuffle",
+ "part_of_speech": "verb",
+ "definition": "to move your feet slowly without lifting them",
+ "example": "He shuffled his feet because he was nervous.",
+ "sense_note": "Meaning: to move your feet slowly without lifting them",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2622,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shuffle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shuffled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "shovels__noun",
+ "word": "shovels",
+ "exact_form": "shovels",
+ "headword": "shovels",
+ "part_of_speech": "noun",
+ "definition": "tools with a long handle and a wide end. You use a shovel to dig.",
+ "example": "We dig a hole with a shovel.",
+ "sense_note": "Meaning: tools with a long handle and a wide end. You use a shovel to dig.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2619,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_shovels.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/shovels.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

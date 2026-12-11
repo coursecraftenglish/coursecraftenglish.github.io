@@ -1,0 +1,33 @@
+{
+ "key": "slither__verb",
+ "word": "slither",
+ "exact_form": "slither",
+ "headword": "slither",
+ "part_of_speech": "verb",
+ "definition": "to move by sliding on the ground, like a snake",
+ "example": "The snake slithered into the grass.",
+ "sense_note": "Meaning: to move by sliding on the ground, like a snake",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2637,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/slither.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/slither.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

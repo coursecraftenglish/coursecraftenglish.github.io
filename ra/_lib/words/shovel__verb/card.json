@@ -1,0 +1,33 @@
+{
+ "key": "shovel__verb",
+ "word": "shovel",
+ "exact_form": "shovel",
+ "headword": "shovel",
+ "part_of_speech": "verb",
+ "definition": "to move things like sand or coal with a big spoon-like tool",
+ "example": "We shovel snow in winter.",
+ "sense_note": "Meaning: to move things like sand or coal with a big spoon-like tool",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2618,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/13.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/shovel.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
