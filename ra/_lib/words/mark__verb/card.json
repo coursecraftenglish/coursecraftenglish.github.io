@@ -1,0 +1,33 @@
+{
+ "key": "mark__verb",
+ "word": "mark",
+ "exact_form": "mark",
+ "headword": "mark",
+ "part_of_speech": "verb",
+ "definition": "to show that something is special",
+ "example": "We have a party to mark my birthday.",
+ "sense_note": "Meaning: to show that something is special",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2309,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_mark.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/mark.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

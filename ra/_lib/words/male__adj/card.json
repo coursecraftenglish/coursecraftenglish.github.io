@@ -1,0 +1,33 @@
+{
+ "key": "male__adj",
+ "word": "male",
+ "exact_form": "male",
+ "headword": "male",
+ "part_of_speech": "adjective",
+ "definition": "a boy or man, or an animal that is like a father",
+ "example": "A male lion has a big mane.",
+ "sense_note": "Meaning: a boy or man, or an animal that is like a father",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2301,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_male.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/male.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "micro__prefix",
+ "word": "micro",
+ "exact_form": "micro",
+ "headword": "micro",
+ "part_of_speech": "word part",
+ "definition": "a word part that means very small (microscope = a tool to see very small things)",
+ "example": "Micro means small, so a microscope helps us see small things, like tiny germs.",
+ "sense_note": "Meaning: a word part that means very small (microscope = a tool to see very small things)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2332,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_micro.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/micro.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

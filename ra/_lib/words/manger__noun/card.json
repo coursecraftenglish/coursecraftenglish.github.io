@@ -1,0 +1,33 @@
+{
+ "key": "manger__noun",
+ "word": "manger",
+ "exact_form": "manger",
+ "headword": "manger",
+ "part_of_speech": "noun",
+ "definition": "a long box that holds food for animals",
+ "example": "The horse ate hay from the manger.",
+ "sense_note": "Meaning: a long box that holds food for animals",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2303,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/manger.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/manger.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

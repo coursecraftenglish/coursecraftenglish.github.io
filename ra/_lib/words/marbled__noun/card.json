@@ -1,0 +1,33 @@
+{
+ "key": "marbled__noun",
+ "word": "marbled",
+ "exact_form": "marbled",
+ "headword": "marble",
+ "part_of_speech": "noun",
+ "definition": "a hard, smooth, shiny stone used for buildings",
+ "example": "The hotel had a white marble floor.",
+ "sense_note": "Meaning: a hard, smooth, shiny stone used for buildings",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2307,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/marble.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/marbled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

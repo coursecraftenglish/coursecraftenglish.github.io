@@ -1,0 +1,33 @@
+{
+ "key": "method__noun",
+ "word": "method",
+ "exact_form": "method",
+ "headword": "method",
+ "part_of_speech": "noun",
+ "definition": "a way of doing something",
+ "example": "My method for remembering words is drawing pictures.",
+ "sense_note": "Meaning: a way of doing something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2330,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_method.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/method.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "measured__verb",
+ "word": "measured",
+ "exact_form": "measured",
+ "headword": "measure",
+ "part_of_speech": "verb",
+ "definition": "to find out how big, long or heavy something is",
+ "example": "We measured the table with a tape.",
+ "sense_note": "Meaning: to find out how big, long or heavy something is",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2323,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_measured.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/measured.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

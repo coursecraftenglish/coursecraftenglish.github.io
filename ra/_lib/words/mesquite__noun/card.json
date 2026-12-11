@@ -1,0 +1,33 @@
+{
+ "key": "mesquite__noun",
+ "word": "mesquite",
+ "exact_form": "mesquite",
+ "headword": "mesquite",
+ "part_of_speech": "noun",
+ "definition": "a small, spiky tree or bush that grows in dry deserts",
+ "example": "The mesquite bush grows in the desert.",
+ "sense_note": "Meaning: a small, spiky tree or bush that grows in dry deserts",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2329,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_mesquite.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/mesquite.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

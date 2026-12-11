@@ -1,0 +1,33 @@
+{
+ "key": "manner__noun",
+ "word": "manner",
+ "exact_form": "manner",
+ "headword": "manner",
+ "part_of_speech": "noun",
+ "definition": "the way a person acts or talks",
+ "example": "She has a kind manner.",
+ "sense_note": "Meaning: the way a person acts or talks",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2304,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_manner.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/manner.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

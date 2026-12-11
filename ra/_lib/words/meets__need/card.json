@@ -1,0 +1,33 @@
+{
+ "key": "meets__need",
+ "word": "meets",
+ "exact_form": "meets",
+ "headword": "meet",
+ "part_of_speech": "verb",
+ "definition": "to give or get what is needed",
+ "example": "Food and water meet a dog’s needs.",
+ "sense_note": "Meaning: to give or get what is needed",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2325,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_meet.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/meets.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

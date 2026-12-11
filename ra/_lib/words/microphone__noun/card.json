@@ -1,0 +1,33 @@
+{
+ "key": "microphone__noun",
+ "word": "microphone",
+ "exact_form": "microphone",
+ "headword": "microphone",
+ "part_of_speech": "noun",
+ "definition": "a thing you speak into to make your voice louder",
+ "example": "The singer held the microphone.",
+ "sense_note": "Meaning: a thing you speak into to make your voice louder",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2333,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_microphone.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/microphone.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

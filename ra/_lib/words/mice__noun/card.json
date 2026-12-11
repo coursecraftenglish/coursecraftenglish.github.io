@@ -1,0 +1,33 @@
+{
+ "key": "mice__noun",
+ "word": "mice",
+ "exact_form": "mice",
+ "headword": "mice",
+ "part_of_speech": "noun (animal)",
+ "definition": "small animals with long tails (one mouse, two mice)",
+ "example": "Two mice ate the cheese.",
+ "sense_note": "Meaning: small animals with long tails (one mouse, two mice)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2331,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_mouse.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/mice.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

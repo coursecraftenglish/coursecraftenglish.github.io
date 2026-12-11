@@ -1,0 +1,33 @@
+{
+ "key": "mate__noun",
+ "word": "mate",
+ "exact_form": "mate",
+ "headword": "mate",
+ "part_of_speech": "noun",
+ "definition": "an animal's partner that has babies with it",
+ "example": "The swan swims with its mate.",
+ "sense_note": "Meaning: an animal's partner that has babies with it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2317,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_mate.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/mate.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

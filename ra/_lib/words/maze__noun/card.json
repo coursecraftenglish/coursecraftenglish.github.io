@@ -1,0 +1,33 @@
+{
+ "key": "maze__noun",
+ "word": "maze",
+ "exact_form": "maze",
+ "headword": "maze",
+ "part_of_speech": "noun",
+ "definition": "a game of paths where it is easy to get lost",
+ "example": "We got lost in the corn maze.",
+ "sense_note": "Meaning: a game of paths where it is easy to get lost",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2320,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/maze.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/maze.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

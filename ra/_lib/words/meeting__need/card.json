@@ -1,0 +1,33 @@
+{
+ "key": "meeting__need",
+ "word": "meeting",
+ "exact_form": "meeting",
+ "headword": "meet",
+ "part_of_speech": "verb",
+ "definition": "to meet a need means to get what you need",
+ "example": "A bird drinks water to meet its needs.",
+ "sense_note": "Meaning: to meet a need means to get what you need",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2324,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_meet.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/meeting.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
