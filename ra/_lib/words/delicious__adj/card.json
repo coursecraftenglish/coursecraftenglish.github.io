@@ -1,0 +1,40 @@
+{
+ "key": "delicious__adj",
+ "word": "delicious",
+ "exact_form": "delicious",
+ "headword": "delicious",
+ "part_of_speech": "adjective",
+ "definition": "tasting very good",
+ "example": "This cake is delicious!",
+ "sense_note": "Meaning: tasting very good",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1017,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "tastes very, very good",
+   "example": "This mango is delicious!",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/delicious.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/delicious.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

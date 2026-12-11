@@ -1,0 +1,33 @@
+{
+ "key": "december__noun",
+ "word": "december",
+ "exact_form": "december",
+ "headword": "december",
+ "part_of_speech": "noun",
+ "definition": "the twelfth month of the year",
+ "example": "It snows in December where I live.",
+ "sense_note": "Meaning: the twelfth month of the year",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1014,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_december.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/december.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

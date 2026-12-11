@@ -1,0 +1,33 @@
+{
+ "key": "finish__verb",
+ "word": "finish",
+ "exact_form": "finish",
+ "headword": "finish",
+ "part_of_speech": "verb",
+ "definition": "to do the last part of something",
+ "example": "I finish my homework before dinner.",
+ "sense_note": "Meaning: to do the last part of something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1043,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_finish.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/finish.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "drawn__verb",
+ "word": "drawn",
+ "exact_form": "drawn",
+ "headword": "draw",
+ "part_of_speech": "verb",
+ "definition": "to make a picture or a line with a pencil, pen or stick",
+ "example": "She drew a line in the sand.",
+ "sense_note": "Meaning: to make a picture or a line with a pencil, pen or stick",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1022,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_draw.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

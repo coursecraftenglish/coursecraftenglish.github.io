@@ -1,0 +1,44 @@
+{
+ "key": "eats__verb",
+ "word": "eats",
+ "exact_form": "eats",
+ "headword": "eat",
+ "part_of_speech": "verb (eat + s)",
+ "definition": "puts food in the mouth and swallows it",
+ "example": "My cat eats fish.",
+ "sense_note": "Meaning: puts food in the mouth and swallows it",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1032,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put food in your mouth and swallow it",
+   "example": "I eat noodles for lunch.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_eat.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/eats.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

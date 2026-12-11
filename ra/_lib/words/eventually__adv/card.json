@@ -1,0 +1,40 @@
+{
+ "key": "eventually__adv",
+ "word": "eventually",
+ "exact_form": "eventually",
+ "headword": "eventually",
+ "part_of_speech": "adverb",
+ "definition": "at last, after a long time",
+ "example": "After many tries, she eventually learned to ride a bike.",
+ "sense_note": "Meaning: at last, after a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1038,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "in the end, after a long time",
+   "example": "We waited and waited. Eventually, the bus came.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_eventually.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/eventually.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "families__noun",
+ "word": "families",
+ "exact_form": "families",
+ "headword": "family",
+ "part_of_speech": "noun",
+ "definition": "a mother, a father and their children; people who are related",
+ "example": "My family eats dinner together.",
+ "sense_note": "Meaning: a mother, a father and their children; people who are related",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1040,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a group of people like a mom, a dad, and their children. Families = more than one family.",
+   "example": "My family eats dinner together.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_family.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/families.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,34 @@
+{
+ "key": "florida__noun",
+ "word": "florida",
+ "exact_form": "florida",
+ "headword": "florida",
+ "part_of_speech": "proper noun (place)",
+ "definition": "a warm, sunny state in the south-east of the United States",
+ "example": "Florida has many beaches and orange trees.",
+ "sense_note": "Meaning: a warm, sunny state in the south-east of the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1044,
+ "source_sites": [
+  "deltona-c5f010",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_florida.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/florida.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

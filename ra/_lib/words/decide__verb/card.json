@@ -1,0 +1,34 @@
+{
+ "key": "decide__verb",
+ "word": "decide",
+ "exact_form": "decide",
+ "headword": "decide",
+ "part_of_speech": "verb",
+ "definition": "to choose what to do",
+ "example": "I decide to wear my red shoes.",
+ "sense_note": "Meaning: to choose what to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1015,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_decide.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/decide.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

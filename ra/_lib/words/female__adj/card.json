@@ -1,0 +1,40 @@
+{
+ "key": "female__adj",
+ "word": "female",
+ "exact_form": "female",
+ "headword": "female",
+ "part_of_speech": "adjective",
+ "definition": "a girl or a woman; in animals, the mother kind",
+ "example": "The female bird lays the eggs.",
+ "sense_note": "Meaning: a girl or a woman; in animals, the mother kind",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1042,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a girl or a woman; an animal that can be a mother",
+   "example": "A female lion is called a lioness.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_female.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/female.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

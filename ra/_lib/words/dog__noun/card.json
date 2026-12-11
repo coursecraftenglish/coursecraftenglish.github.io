@@ -1,0 +1,44 @@
+{
+ "key": "dog__noun",
+ "word": "dog",
+ "exact_form": "dog",
+ "headword": "dog",
+ "part_of_speech": "noun",
+ "definition": "a pet that barks and wags its tail",
+ "example": "The dog runs fast.",
+ "sense_note": "Meaning: a pet that barks and wags its tail",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1021,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal that barks and is often a pet",
+   "example": "My dog likes to run.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_dog.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/dog.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "key": "eating__verb",
+ "word": "eating",
+ "exact_form": "eating",
+ "headword": "eat",
+ "part_of_speech": "verb",
+ "definition": "to put food in your mouth and swallow it",
+ "example": "I eat rice for lunch.",
+ "sense_note": "Meaning: to put food in your mouth and swallow it",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1031,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_eat.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/eating.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

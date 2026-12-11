@@ -1,0 +1,40 @@
+{
+ "key": "factories__noun",
+ "word": "factories",
+ "exact_form": "factories",
+ "headword": "factories",
+ "part_of_speech": "noun",
+ "definition": "big buildings where people and big tools make many things.",
+ "example": "This factory makes toy cars.",
+ "sense_note": "Meaning: big buildings where people and big tools make many things.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1039,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big building where people make things with machines",
+   "example": "My uncle works in a car factory.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_factories.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/factories.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

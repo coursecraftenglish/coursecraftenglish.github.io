@@ -1,0 +1,33 @@
+{
+ "key": "eleven__num",
+ "word": "eleven",
+ "exact_form": "eleven",
+ "headword": "eleven",
+ "part_of_speech": "number",
+ "definition": "the number 11",
+ "example": "There are eleven players on a soccer team.",
+ "sense_note": "Meaning: the number 11",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1034,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_eleven.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/eleven.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

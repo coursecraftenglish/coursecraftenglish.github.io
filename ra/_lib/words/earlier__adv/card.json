@@ -1,0 +1,33 @@
+{
+ "key": "earlier__adv",
+ "word": "earlier",
+ "exact_form": "earlier",
+ "headword": "earlier",
+ "part_of_speech": "adverb",
+ "definition": "before; at a sooner time",
+ "example": "I got up earlier than my brother.",
+ "sense_note": "Meaning: before; at a sooner time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1029,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_earlier.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/earlier.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

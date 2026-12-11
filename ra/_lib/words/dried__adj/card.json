@@ -1,0 +1,33 @@
+{
+ "key": "dried__adj",
+ "word": "dried",
+ "exact_form": "dried",
+ "headword": "dry",
+ "part_of_speech": "adjective / verb",
+ "definition": "not wet; to take the water out",
+ "example": "Hang the towels to dry.",
+ "sense_note": "Meaning: not wet; to take the water out",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1025,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_dry.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/dried.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

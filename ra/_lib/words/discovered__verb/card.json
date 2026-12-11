@@ -1,0 +1,40 @@
+{
+ "key": "discovered__verb",
+ "word": "discovered",
+ "exact_form": "discovered",
+ "headword": "discovered",
+ "part_of_speech": "verb",
+ "definition": "found something for the first time",
+ "example": "We discovered a bird nest in the tree.",
+ "sense_note": "Meaning: found something for the first time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1020,
+ "source_sites": [
+  "castle-f8893a",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to find or learn something for the first time",
+   "example": "We discovered a shell on the beach.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_discovered.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/discovered.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "difficult__adj",
+ "word": "difficult",
+ "exact_form": "difficult",
+ "headword": "difficult",
+ "part_of_speech": "adjective",
+ "definition": "hard; not easy",
+ "example": "This big puzzle is difficult.",
+ "sense_note": "Meaning: hard; not easy",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1019,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not easy; hard to do",
+   "example": "The puzzle was difficult.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_difficult.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/difficult.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

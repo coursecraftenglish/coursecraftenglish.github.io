@@ -1,0 +1,34 @@
+{
+ "key": "daughter__noun",
+ "word": "daughter",
+ "exact_form": "daughter",
+ "headword": "daughter",
+ "part_of_speech": "noun",
+ "definition": "a girl child of a mother or father",
+ "example": "She is their daughter.",
+ "sense_note": "Meaning: a girl child of a mother or father",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1013,
+ "source_sites": [
+  "castle-f8893a",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_daughter.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/daughter.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

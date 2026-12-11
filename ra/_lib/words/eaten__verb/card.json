@@ -1,0 +1,37 @@
+{
+ "key": "eaten__verb",
+ "word": "eaten",
+ "exact_form": "eaten",
+ "headword": "eaten",
+ "part_of_speech": "verb (eat)",
+ "definition": "put in the mouth and swallowed; \"getting eaten\" means another animal eats you",
+ "example": "The cake was eaten.",
+ "sense_note": "Meaning: put in the mouth and swallowed; \"getting eaten\" means another animal eats you",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1030,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_eaten.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/eaten.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

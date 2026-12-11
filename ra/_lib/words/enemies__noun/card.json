@@ -1,0 +1,44 @@
+{
+ "key": "enemies__noun",
+ "word": "enemies",
+ "exact_form": "enemies",
+ "headword": "enemies",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one enemy; animals that want to hurt or eat another animal",
+ "example": "Foxes and owls are enemies of mice.",
+ "sense_note": "Meaning: more than one enemy; animals that want to hurt or eat another animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1035,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal or person that wants to hurt you",
+   "example": "The cat is the mouse’s enemy.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_enemies.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/enemies.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

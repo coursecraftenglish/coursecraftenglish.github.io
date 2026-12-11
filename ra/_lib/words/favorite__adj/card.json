@@ -1,0 +1,34 @@
+{
+ "key": "favorite__adj",
+ "word": "favorite",
+ "exact_form": "favorite",
+ "headword": "favorite",
+ "part_of_speech": "adjective",
+ "definition": "the one you like the most",
+ "example": "Blue is my favorite color.",
+ "sense_note": "Meaning: the one you like the most",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1041,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_favorite.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/favorite.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

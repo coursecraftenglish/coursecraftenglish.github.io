@@ -1,0 +1,44 @@
+{
+ "key": "details__noun",
+ "word": "details",
+ "exact_form": "details",
+ "headword": "detail",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one detail; small parts or small pieces of information",
+ "example": "Her drawing has many details.",
+ "sense_note": "Meaning: more than one detail; small parts or small pieces of information",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1018,
+ "source_sites": [
+  "mountain-454289",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small fact or part",
+   "example": "Look at the details in the picture.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_detail.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/details.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

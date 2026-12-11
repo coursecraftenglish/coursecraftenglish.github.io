@@ -1,0 +1,40 @@
+{
+ "key": "eldest__adj",
+ "word": "eldest",
+ "exact_form": "eldest",
+ "headword": "eldest",
+ "part_of_speech": "adjective",
+ "definition": "the oldest in a family or group",
+ "example": "My eldest sister is 18.",
+ "sense_note": "Meaning: the oldest in a family or group",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1033,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the oldest person in a group",
+   "example": "My grandpa is the eldest in my family.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_eldest.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/eldest.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
