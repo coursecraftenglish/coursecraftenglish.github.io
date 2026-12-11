@@ -29,5 +29,174 @@
   "source_site": "worldupclose-cf9cba",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "straw",
+    "say": "STRAW",
+    "ph": [
+     "S",
+     "T",
+     "R",
+     "AO"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ber",
+    "say": "bair",
+    "ph": [
+     "B",
+     "EH",
+     "R"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ry",
+    "say": "ree",
+    "ph": [
+     "R",
+     "IY"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "The y at the end says ee.",
+  "pron": [
+   "S",
+   "T",
+   "R",
+   "AO1",
+   "B",
+   "EH2",
+   "R",
+   "IY0"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": [
+    "Straw.",
+    "Bair.",
+    "Ree."
+   ],
+   "per_part": [
+    "tts",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.106,
+    "join": {
+     "whisper": "Strong, very, very.",
+     "parakeet": "Strawberry",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.48,
+      "gop": -0.162,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "Strong.",
+      "parakeet": "Strap",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -1.172,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Mary.",
+      "parakeet": "A very",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.32,
+      "gop": 0.243,
+      "gop_alt": [
+       "IY",
+       "EY"
+      ],
+      "whisper": "Mary.",
+      "parakeet": "Very",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.785,
+    "join": {
+     "whisper": "straw bear re",
+     "parakeet": "Straw, bare, re",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.6,
+      "gop": -0.009,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "straw.",
+      "parakeet": "Straw",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.56,
+      "gop": -1.054,
+      "gop_alt": [
+       "EH",
+       "EY"
+      ],
+      "whisper": "Bear.",
+      "parakeet": "Bear.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.51,
+      "gop": -0.079,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Re",
+      "parakeet": "Re",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
