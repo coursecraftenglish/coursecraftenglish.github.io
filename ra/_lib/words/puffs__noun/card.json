@@ -1,0 +1,33 @@
+{
+ "key": "puffs__noun",
+ "word": "puffs",
+ "exact_form": "puffs",
+ "headword": "puffs",
+ "part_of_speech": "noun",
+ "definition": "small clouds of air or smoke",
+ "example": "Puffs of smoke came from the train.",
+ "sense_note": "Meaning: small clouds of air or smoke",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2480,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_puff.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/puffs.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

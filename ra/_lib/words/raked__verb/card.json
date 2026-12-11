@@ -1,0 +1,33 @@
+{
+ "key": "raked__verb",
+ "word": "raked",
+ "exact_form": "raked",
+ "headword": "rake",
+ "part_of_speech": "verb",
+ "definition": "to look quickly over all of a place",
+ "example": "Her eyes raked the crowd for her friend.",
+ "sense_note": "Meaning: to look quickly over all of a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2498,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/rake.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/raked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

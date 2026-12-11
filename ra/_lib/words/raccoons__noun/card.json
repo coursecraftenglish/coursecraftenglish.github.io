@@ -1,0 +1,33 @@
+{
+ "key": "raccoons__noun",
+ "word": "raccoons",
+ "exact_form": "raccoons",
+ "headword": "raccoon",
+ "part_of_speech": "noun",
+ "definition": "a furry gray animal with a black mask on its face and a striped tail",
+ "example": "A raccoon looks for food at night.",
+ "sense_note": "Meaning: a furry gray animal with a black mask on its face and a striped tail",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2492,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_raccoon.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/raccoons.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

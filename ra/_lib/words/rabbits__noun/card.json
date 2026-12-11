@@ -1,0 +1,28 @@
+{
+ "key": "rabbits__noun",
+ "word": "rabbits",
+ "exact_form": "rabbits",
+ "headword": "rabbit",
+ "part_of_speech": "noun",
+ "definition": "a small furry animal with long ears that hops",
+ "example": "The rabbit eats a carrot.",
+ "sense_note": "Meaning: a small furry animal with long ears that hops",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2491,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_rabbit.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

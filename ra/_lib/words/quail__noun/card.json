@@ -1,0 +1,33 @@
+{
+ "key": "quail__noun",
+ "word": "quail",
+ "exact_form": "quail",
+ "headword": "quail",
+ "part_of_speech": "noun (animal)",
+ "definition": "a small round bird that lives on the ground",
+ "example": "A quail ran under the bush.",
+ "sense_note": "Meaning: a small round bird that lives on the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2483,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_quail.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/quail.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

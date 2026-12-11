@@ -1,0 +1,33 @@
+{
+ "key": "quenched__verb",
+ "word": "quenched",
+ "exact_form": "quenched",
+ "headword": "quench",
+ "part_of_speech": "verb",
+ "definition": "to stop thirst by drinking",
+ "example": "Cold water quenched my thirst.",
+ "sense_note": "Meaning: to stop thirst by drinking",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2487,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/quench.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/quenched.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

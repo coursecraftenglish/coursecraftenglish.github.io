@@ -1,0 +1,33 @@
+{
+ "key": "raven__noun",
+ "word": "raven",
+ "exact_form": "raven",
+ "headword": "raven",
+ "part_of_speech": "noun (animal)",
+ "definition": "a big black bird",
+ "example": "A raven landed on the fence.",
+ "sense_note": "Meaning: a big black bird",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2502,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_raven.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/raven.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

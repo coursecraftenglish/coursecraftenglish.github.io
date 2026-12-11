@@ -1,0 +1,33 @@
+{
+ "key": "reacted__verb",
+ "word": "reacted",
+ "exact_form": "reacted",
+ "headword": "react",
+ "part_of_speech": "verb",
+ "definition": "to do something because of what happened",
+ "example": "How did you react to the news?",
+ "sense_note": "Meaning: to do something because of what happened",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2505,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/react.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/reacted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

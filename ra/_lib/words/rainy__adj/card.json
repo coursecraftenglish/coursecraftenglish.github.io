@@ -1,0 +1,33 @@
+{
+ "key": "rainy__adj",
+ "word": "rainy",
+ "exact_form": "rainy",
+ "headword": "rainy",
+ "part_of_speech": "adjective",
+ "definition": "with lots of rain",
+ "example": "It was a rainy day, so we stayed inside.",
+ "sense_note": "Meaning: with lots of rain",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2497,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/rainy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/rainy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

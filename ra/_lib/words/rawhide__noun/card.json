@@ -1,0 +1,33 @@
+{
+ "key": "rawhide__noun",
+ "word": "rawhide",
+ "exact_form": "rawhide",
+ "headword": "rawhide",
+ "part_of_speech": "noun",
+ "definition": "animal skin that is dried and hard, not soft leather",
+ "example": "The ball was made from rawhide.",
+ "sense_note": "Meaning: animal skin that is dried and hard, not soft leather",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2504,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_rawhide.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/rawhide.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

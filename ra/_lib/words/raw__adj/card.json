@@ -1,0 +1,33 @@
+{
+ "key": "raw__adj",
+ "word": "raw",
+ "exact_form": "raw",
+ "headword": "raw",
+ "part_of_speech": "adjective",
+ "definition": "red and sore",
+ "example": "My hands were raw from the rope.",
+ "sense_note": "Meaning: red and sore",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2503,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_raw.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/raw.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

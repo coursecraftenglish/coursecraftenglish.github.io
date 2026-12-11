@@ -1,0 +1,33 @@
+{
+ "key": "raid__noun",
+ "word": "raid",
+ "exact_form": "raid",
+ "headword": "raid",
+ "part_of_speech": "noun",
+ "definition": "a sudden attack on a place to take things or people",
+ "example": "Long ago, a raid could happen at night without warning.",
+ "sense_note": "Meaning: a sudden attack on a place to take things or people",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2494,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_raid.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/raid.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

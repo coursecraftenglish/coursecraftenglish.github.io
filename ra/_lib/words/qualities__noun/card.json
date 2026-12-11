@@ -1,0 +1,33 @@
+{
+ "key": "qualities__noun",
+ "word": "qualities",
+ "exact_form": "qualities",
+ "headword": "quality",
+ "part_of_speech": "noun",
+ "definition": "a good thing about a person, like being kind or brave",
+ "example": "Being kind is one of her best qualities.",
+ "sense_note": "Meaning: a good thing about a person, like being kind or brave",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2484,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_qualities.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/qualities.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}
