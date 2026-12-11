@@ -1,0 +1,14 @@
+{
+ "student": "Rhea",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-01-what-living-things-need",
+   "title": "Chapter 1 Lesson 1 · What Living Things Need",
+   "book": "A Closer Look G2 (pgs. 24-27)",
+   "date": "2026-11-01",
+   "file": "sets/set1.json"
+  }
+ ]
+}

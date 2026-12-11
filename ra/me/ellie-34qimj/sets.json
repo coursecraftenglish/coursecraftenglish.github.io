@@ -1,0 +1,14 @@
+{
+ "student": "Ellie",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-22-all-aboard",
+   "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+   "book": "Wonders G3 Anthology (p. 81)",
+   "date": "2026-11-22",
+   "file": "sets/set1.json"
+  }
+ ]
+}

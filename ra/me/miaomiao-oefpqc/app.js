@@ -24,7 +24,7 @@ function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsSet(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v);return true}catch(e){return false}}
 let P;try{P=JSON.parse(lsGet(K)||'{}')||{}}catch(e){P={}}
 if(!P.v){   // v1 (one page): best stars P.b, mastered dates P.d, sentence P.sent -> the first set (Dec 10 recording)
-  const first0=SETS.length?SETS[SETS.length-1].id:'x';const o={v:2,s:{},m:{}};
+  const first0=(SETS.find(x=>x.id==='2026-12-10-staying-alive')||SETS[SETS.length-1]||{id:'x'}).id;const o={v:2,s:{},m:{}};
   if(P.b&&Object.keys(P.b).length){o.s[first0]={b:P.b,sent:P.sent||{}};Object.keys(P.b).forEach(k=>{if(P.b[k]>=3)o.m[k]=(P.d&&P.d[k])||Date.now()})}
   P=o;save(true)}
 P.s=P.s||{};P.m=P.m||{};

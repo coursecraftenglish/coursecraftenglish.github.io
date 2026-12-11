@@ -1,0 +1,551 @@
+{
+ "id": "2026-11-05-yoon",
+ "title": "Reading 2 · Yoon and the Jade Bracelet",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-11-05",
+ "recording": "",
+ "lesson": "Yoon and the Jade Bracelet, Reading 2",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "bracelet__noun",
+  "rope__noun",
+  "asked__verb",
+  "jade__noun",
+  "older__adj"
+ ],
+ "why": {
+  "bracelet__noun": "bracelet -> \"bracket\" x12; NOT IN LIBRARY (make it)",
+  "rope__noun": "rope -> \"world\" x9; NOT IN LIBRARY (make it)",
+  "asked__verb": "asked -> \"said\" x5",
+  "jade__noun": "jade -> \"j\" x6; NOT IN LIBRARY (make it)",
+  "older__adj": "older -> \"good\" x3"
+ },
+ "queue": [
+  "jump__verb",
+  "mother__noun",
+  "wanted__verb",
+  "now__adv",
+  "teacher__noun",
+  "tried__verb",
+  "says__verb",
+  "true__adj",
+  "liked__verb",
+  "today__noun",
+  "waited__verb",
+  "whispered__verb",
+  "happen__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "symbols__noun",
+   "says__verb",
+   "songs__noun",
+   "friends__noun",
+   "pictures__noun"
+  ]
+ },
+ "sentence": {
+  "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set2.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "So",
+    "tell",
+    "me",
+    "about",
+    "the",
+    "inside",
+    "of",
+    "this",
+    "bracelet,",
+    "she",
+    "asked",
+    "the",
+    "older",
+    "girl."
+   ],
+   "ids": [
+    1406,
+    1560,
+    502,
+    546,
+    262,
+    2641,
+    286,
+    428,
+    42893,
+    11,
+    673,
+    1965,
+    262,
+    4697,
+    2576,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      26684,
+      1560,
+      502,
+      546,
+      262,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1406,
+      1560,
+      616,
+      546,
+      262,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1406,
+      1560,
+      616,
+      546,
+      262,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1406,
+      1560,
+      502,
+      546,
+      257,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1406,
+      1560,
+      502,
+      546,
+      257,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1406,
+      1560,
+      502,
+      546,
+      640,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 80.8,
+  "wcpm": 76
+ }
+}

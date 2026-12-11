@@ -1,0 +1,389 @@
+{
+ "id": "2026-11-22-gary",
+ "title": "Reading 3 · Gary the Dreamer",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-11-22",
+ "recording": "",
+ "lesson": "Gary the Dreamer, Reading 3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "liked__verb",
+  "looking__verb",
+  "collected__verb",
+  "pennies__noun",
+  "fruit__noun"
+ ],
+ "why": {
+  "liked__verb": "liked -> \"like\" x5",
+  "looking__verb": "looking -> \"look\"",
+  "collected__verb": "collected -> \"collect\" x2",
+  "pennies__noun": "pennies -> \"pannies\" x2",
+  "fruit__noun": "fruit -> \"food\""
+ },
+ "queue": [
+  "little__adj",
+  "stayed__verb",
+  "grew__verb",
+  "american__adj",
+  "men__noun",
+  "war__noun",
+  "jumping__verb",
+  "sticks__noun",
+  "tree__noun",
+  "scooped__verb",
+  "patted__verb",
+  "culture__noun"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "stayed__verb",
+   "scooped__verb",
+   "patted__verb",
+   "seemed__verb",
+   "watched__verb"
+  ]
+ },
+ "sentence": {
+  "text": "I liked dodge ball, kickball, and foursquare.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set3.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "I",
+    "liked",
+    "dodge",
+    "ball,",
+    "kickball,",
+    "and",
+    "foursquare."
+   ],
+   "ids": [
+    314,
+    8288,
+    24885,
+    2613,
+    11,
+    4829,
+    1894,
+    11,
+    290,
+    1440,
+    6616,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      2952,
+      8288,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      262,
+      8288,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      290,
+      8288,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      314,
+      588,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      314,
+      588,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      314,
+      588,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 85.2,
+  "wcpm": 59
+ }
+}

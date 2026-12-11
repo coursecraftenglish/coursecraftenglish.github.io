@@ -1,0 +1,95 @@
+{
+ "id": "2026-11-22-all-aboard",
+ "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+ "book": "Wonders G3 Anthology (p. 81)",
+ "date": "2026-11-22",
+ "recording": "",
+ "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "boiler__noun"
+ ],
+ "why": {
+  "boiler__noun": "boiler -> \"bowler\""
+ },
+ "queue": [],
+ "sound": null,
+ "sentence": {
+  "text": "The fire boiled the water.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "narration allaboard-190c13",
+  "check": {
+   "words": [
+    "The",
+    "fire",
+    "boiled",
+    "the",
+    "water."
+   ],
+   "ids": [
+    383,
+    2046,
+    29939,
+    262,
+    1660,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "rv": [
+    {
+     "i": 2,
+     "ids": [
+      383,
+      2046,
+      35737,
+      262,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 90.7,
+  "wcpm": 61
+ }
+}

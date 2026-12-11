@@ -1,0 +1,155 @@
+{
+ "id": "2026-11-21-gary",
+ "title": "Reading 3 · Gary the Dreamer",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-11-21",
+ "recording": "2026-11-21 Gary the Dreamer",
+ "lesson": "Gary the Dreamer, Reading 3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "sugar__noun",
+  "practiced__verb",
+  "pennies__noun",
+  "collected__verb",
+  "bigger__adj"
+ ],
+ "why": {
+  "sugar__noun": "sugar -> \"shoulders\" (2 times)",
+  "practiced__verb": "practiced -> \"presented\"",
+  "pennies__noun": "pennies -> \"plus / do\"",
+  "collected__verb": "collected -> \"17\"",
+  "bigger__adj": "bigger -> \"either / bit\""
+ },
+ "queue": [
+  "liked__verb",
+  "played__verb",
+  "learned__verb"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "liked__verb",
+   "played__verb",
+   "learned__verb",
+   "collected__verb",
+   "practiced__verb"
+  ]
+ },
+ "sentence": {
+  "text": "I liked dodge ball, kickball, and foursquare.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set6.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "I",
+    "liked",
+    "dodge",
+    "ball,",
+    "kickball,",
+    "and",
+    "foursquare."
+   ],
+   "ids": [
+    314,
+    8288,
+    24885,
+    2613,
+    11,
+    4829,
+    1894,
+    11,
+    290,
+    1440,
+    6616,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      314,
+      588,
+      24885,
+      2613,
+      11,
+      4829,
+      1894,
+      11,
+      290,
+      1440,
+      6616,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 62.2,
+  "wcpm": 47
+ }
+}

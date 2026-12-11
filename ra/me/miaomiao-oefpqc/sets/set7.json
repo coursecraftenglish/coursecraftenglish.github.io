@@ -1,0 +1,176 @@
+{
+ "id": "2026-11-28-animal-groups",
+ "title": "Chapter 2 Lesson 1 · Animal Groups",
+ "book": "A Closer Look G2 (pgs. 52-59)",
+ "date": "2026-11-28",
+ "recording": "2026-11-28 Animal Groups",
+ "lesson": "Animal Groups, Chapter 2 Lesson 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "backbones__noun",
+  "mammal__noun",
+  "amphibian__noun",
+  "coverings__noun",
+  "insect__noun"
+ ],
+ "why": {
+  "backbones__noun": "backbones -> \"bones / bad\" (5 times)",
+  "mammal__noun": "mammal -> \"men / online\"",
+  "amphibian__noun": "amphibian -> \"we\"",
+  "coverings__noun": "coverings -> \"towers / power\"",
+  "insect__noun": "insect -> \"inside\" (3 times)"
+ },
+ "queue": [
+  "classify__verb",
+  "mammals__noun",
+  "insects__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "groups__noun",
+   "mammals__noun",
+   "needs__noun",
+   "insects__noun",
+   "kinds__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Scientists classify animals into two main groups.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set7.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "Scientists",
+    "classify",
+    "animals",
+    "into",
+    "two",
+    "main",
+    "groups."
+   ],
+   "ids": [
+    23782,
+    36509,
+    4695,
+    656,
+    734,
+    1388,
+    2628,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      3783,
+      36509,
+      4695,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 6,
+     "ids": [
+      23782,
+      36509,
+      4695,
+      656,
+      734,
+      1388,
+      1448,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 57.2,
+  "wcpm": 39
+ }
+}

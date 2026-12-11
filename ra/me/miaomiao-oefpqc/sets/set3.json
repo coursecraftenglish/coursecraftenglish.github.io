@@ -1,0 +1,341 @@
+{
+ "id": "2026-11-12-yoon",
+ "title": "Reading 2 · Yoon and the Jade Bracelet (part 1)",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-11-12",
+ "recording": "2026-11-12 Yoon and the Jade Bracelet (part 1)",
+ "lesson": "Yoon and the Jade Bracelet (part 1), Reading 2",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "watched__verb",
+  "opened__verb",
+  "friends__noun",
+  "bracelet__noun",
+  "asked__verb"
+ ],
+ "why": {
+  "watched__verb": "on the practice list in Omar's notes",
+  "opened__verb": "opened -> \"open / of\"",
+  "friends__noun": "friends -> \"friend\" (4 times)",
+  "bracelet__noun": "bracelet -> \"bracet\"",
+  "asked__verb": "asked -> \"ask\" (2 times)"
+ },
+ "queue": [
+  "laughed__verb",
+  "answered__verb",
+  "pushed__verb"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "laughed__verb",
+   "answered__verb",
+   "pushed__verb",
+   "asked__verb"
+  ]
+ },
+ "sentence": {
+  "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set3.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "So",
+    "tell",
+    "me",
+    "about",
+    "the",
+    "inside",
+    "of",
+    "this",
+    "bracelet,",
+    "she",
+    "asked",
+    "the",
+    "older",
+    "girl."
+   ],
+   "ids": [
+    1406,
+    1560,
+    502,
+    546,
+    262,
+    2641,
+    286,
+    428,
+    42893,
+    11,
+    673,
+    1965,
+    262,
+    4697,
+    2576,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "rv": [
+    {
+     "i": 8,
+     "ids": [
+      1406,
+      1560,
+      502,
+      546,
+      262,
+      2641,
+      286,
+      428,
+      865,
+      23253,
+      11,
+      673,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      1406,
+      1560,
+      502,
+      546,
+      262,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      766,
+      1965,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 10,
+     "ids": [
+      1406,
+      1560,
+      502,
+      546,
+      262,
+      2641,
+      286,
+      428,
+      42893,
+      11,
+      673,
+      1265,
+      262,
+      4697,
+      2576,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 72,
+  "wcpm": 53
+ }
+}

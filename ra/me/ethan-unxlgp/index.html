@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="format-detection" content="telephone=no">
+<title>Ethan's Practice Pages</title>
+<link rel="stylesheet" href="pp.css?v=4">
+</head>
+<body>
+<button type="button" class="mute" id="mute" aria-label="Sounds on or off">🔔</button>
+<!-- HOME: her own home screen, one practice set per analysed recording (newest first) -->
+<div id="home" hidden>
+  <header class="top">
+    <div class="hi">🌟</div>
+    <h1 id="htitle">My Practice Pages</h1>
+    <p class="lesson">Pick a practice set. The newest one is at the top.</p>
+  </header>
+  <main>
+    <section class="box">
+      <h2><span class="num">📚</span> My practice sets</h2>
+      <div class="setlist" id="setlist"></div>
+    </section>
+    <section class="box">
+      <h2><span class="num">⭐</span> Words I've mastered</h2>
+      <div class="wall" id="hwall"></div>
+      <p class="help" id="hwallnote"></p>
+      <button type="button" class="btn send" id="hsend">📸 Send all my stars to Teacher Omar</button>
+    </section>
+    <p class="foot">Made by Teacher Omar · A new practice set comes after each reading you send.</p>
+  </main>
+</div>
+
+<!-- ONE PRACTICE SET -->
+<div id="set" hidden>
+  <header class="top">
+    <a href="#" class="back" id="back">← Ethan's home</a>
+    <h1 id="stitle"></h1>
+    <p class="date" id="sdate"></p>
+  </header>
+  <main>
+    <section class="box" id="secWords">
+      <h2><span class="num">1</span> Words to practice</h2>
+      <p class="help">Tap a word. Listen, tap its parts, then say it. Get ★★★ to master it!</p>
+      <div class="wgrid" id="wgrid"></div>
+    </section>
+
+    <section class="box" id="secSound">
+      <h2><span class="num">2</span> Sound to practice</h2>
+      <div class="sound">
+        <div class="sbig" id="sbig">-s</div>
+        <div>
+          <p class="sttl" id="sttl"></p>
+          <p class="show" id="show"></p>
+        </div>
+      </div>
+      <p class="tip"><span aria-hidden="true">👄</span> <span id="stip"></span></p>
+      <button type="button" class="btn play" id="splay">🔊 Listen first</button>
+      <div class="wgrid small" id="sgrid"></div>
+    </section>
+
+    <section class="box" id="secSent">
+      <h2><span class="num">3</span> Read it smoothly</h2>
+      <p class="sent" id="stext"></p>
+      <p class="help" id="snote"></p>
+      <div class="row">
+        <button type="button" class="btn play" id="shear">🔊 Hear it</button>
+        <button type="button" class="btn rec" id="srec">🎤 Record</button>
+        <button type="button" class="btn" id="sme" hidden>▶ Hear yourself</button>
+      </div>
+      <div class="sload" id="sload2"></div>
+      <p class="smsg" id="smsg2" role="status"></p>
+    </section>
+
+    <section class="box" id="secWall">
+      <h2><span class="num">4</span> My stars</h2>
+      <p class="mystars" id="mystars"></p>
+      <div class="wall" id="wall"></div>
+      <p class="help" id="wallnote"></p>
+      <button type="button" class="btn send" id="send">📸 Send my stars to Teacher Omar</button>
+    </section>
+    <a href="#" class="btn backb" id="back2">← Ethan's home</a>
+    <p class="foot">Made by Teacher Omar</p>
+  </main>
+</div>
+
+<!-- word card -->
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="cword">
+  <div class="card">
+    <button type="button" class="x" id="close" aria-label="Close">×</button>
+    <div class="ctop">
+      <img id="cpic" alt="">
+      <div>
+        <div class="cw" id="cword"></div>
+        <div class="cpos" id="cpos"></div>
+      </div>
+    </div>
+    <p class="cdef" id="cdef"></p>
+    <p class="cex" id="cex"></p>
+    <div class="chunks" id="chunks" hidden></div>
+    <p class="ctip" id="ctip" hidden></p>
+    <div class="row">
+      <button type="button" class="btn play" id="again">🔊 Hear it</button>
+      <button type="button" class="btn" id="slowc" aria-label="Hear it slowly">🐢</button>
+      <button type="button" class="btn rec" id="sayb">🎤 Say it</button>
+    </div>
+    <div class="say" id="say" hidden>
+      <div class="st3" id="st3"></div>
+      <div class="sload" id="sload"></div>
+      <p class="smsg" id="smsg" role="status"></p>
+      <button type="button" class="btn" id="me" hidden>▶ Hear yourself</button>
+    </div>
+  </div>
+</div>
+
+<!-- share picture -->
+<div class="sheet" id="share" hidden role="dialog" aria-modal="true">
+  <div class="card">
+    <button type="button" class="x" id="sclose" aria-label="Close">×</button>
+    <p class="help"><b>Press and hold the picture to save it</b>, then send it to Teacher Omar in WeChat.</p>
+    <img id="shimg" alt="My stars">
+    <a class="btn send" id="shdl" download="Ethan-stars.png">⬇ Save picture</a>
+  </div>
+</div>
+
+<audio id="au" preload="none"></audio>
+<script src="app.js?v=4"></script>
+</body>
+</html>

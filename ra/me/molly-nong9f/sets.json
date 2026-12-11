@@ -1,0 +1,28 @@
+{
+ "student": "Molly",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-22-gary",
+   "title": "Reading 3 · Gary the Dreamer",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-22",
+   "file": "sets/set3.json"
+  },
+  {
+   "id": "2026-11-15-yoon",
+   "title": "Reading 2 · Yoon and the Jade Bracelet",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-15",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-11-08-wolf",
+   "title": "Reading 1 · Wolf!",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-08",
+   "file": "sets/set1.json"
+  }
+ ]
+}

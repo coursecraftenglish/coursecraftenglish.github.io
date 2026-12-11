@@ -1,0 +1,505 @@
+{
+ "id": "2026-11-27-mountain-of-history",
+ "title": "Reading 5 · A Mountain of History",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-11-27",
+ "recording": "",
+ "lesson": "A Mountain of History, Reading 5",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "tells__verb",
+  "used__verb",
+  "mountain__noun",
+  "feet__measure",
+  "life__noun"
+ ],
+ "why": {
+  "tells__verb": "dropped the -s (tells -> tell)",
+  "used__verb": "used -> \"use\" x2",
+  "mountain__noun": "mountain -> \"histy\" x2",
+  "feet__measure": "feet -> \"another\"",
+  "life__noun": "life -> \"long\""
+ },
+ "queue": [
+  "visit__verb",
+  "black__adj",
+  "named__adj",
+  "led__verb",
+  "ended__verb",
+  "creating__verb",
+  "eleven__num",
+  "wide__adj",
+  "history__noun",
+  "presidents__noun",
+  "carving__verb",
+  "dynamite__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "presidents__noun",
+   "heads__noun",
+   "parks__noun"
+  ]
+ },
+ "sentence": {
+  "text": "The heads of four United States presidents have been carved into its side.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set5.mp3",
+  "source": "narration mountain-454289",
+  "check": {
+   "words": [
+    "The",
+    "heads",
+    "of",
+    "four",
+    "United",
+    "States",
+    "presidents",
+    "have",
+    "been",
+    "carved",
+    "into",
+    "its",
+    "side."
+   ],
+   "ids": [
+    383,
+    6665,
+    286,
+    1440,
+    1578,
+    1829,
+    19033,
+    423,
+    587,
+    23470,
+    656,
+    663,
+    1735,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      2566,
+      6665,
+      286,
+      1440,
+      1578,
+      1829,
+      19033,
+      423,
+      587,
+      23470,
+      656,
+      663,
+      1735,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      428,
+      6665,
+      286,
+      1440,
+      1578,
+      1829,
+      19033,
+      423,
+      587,
+      23470,
+      656,
+      663,
+      1735,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      26684,
+      6665,
+      286,
+      1440,
+      1578,
+      1829,
+      19033,
+      423,
+      587,
+      23470,
+      656,
+      663,
+      1735,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      383,
+      1182,
+      286,
+      1440,
+      1578,
+      1829,
+      19033,
+      423,
+      587,
+      23470,
+      656,
+      663,
+      1735,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      383,
+      6665,
+      783,
+      1440,
+      1578,
+      1829,
+      19033,
+      423,
+      587,
+      23470,
+      656,
+      663,
+      1735,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      383,
+      6665,
+      286,
+      329,
+      1578,
+      1829,
+      19033,
+      423,
+      587,
+      23470,
+      656,
+      663,
+      1735,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 79.5,
+  "wcpm": 50
+ }
+}

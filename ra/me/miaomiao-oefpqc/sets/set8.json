@@ -1,0 +1,321 @@
+{
+ "id": "2026-11-29-all-aboard",
+ "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+ "book": "Wonders G3 Anthology (pgs. 74-90)",
+ "date": "2026-11-29",
+ "recording": "2026-11-29 All Aboard! Elijah McCoy's Steam Engine",
+ "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "locomotive__noun",
+  "machines__noun",
+  "engineer__noun",
+  "boss__noun",
+  "coal__noun"
+ ],
+ "why": {
+  "locomotive__noun": "locomotive -> \"commuter / programme\"",
+  "machines__noun": "machines -> \"marcine\"",
+  "engineer__noun": "engineer -> \"junior / one\" (4 times)",
+  "boss__noun": "boss -> \"bus\" (3 times)",
+  "coal__noun": "coal -> \"fall / toll\""
+ },
+ "queue": [
+  "wheels__noun",
+  "boiler__noun",
+  "brothers__noun",
+  "sisters__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "days__noun",
+   "brothers__noun",
+   "sisters__noun",
+   "wheels__noun",
+   "boys__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Feeding coal into the firebox was hot, hard work.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set8.mp3",
+  "source": "narration allaboard-190c13",
+  "check": {
+   "words": [
+    "Feeding",
+    "coal",
+    "into",
+    "the",
+    "firebox",
+    "was",
+    "hot,",
+    "hard",
+    "work."
+   ],
+   "ids": [
+    18272,
+    278,
+    5655,
+    656,
+    262,
+    2046,
+    3524,
+    373,
+    3024,
+    11,
+    1327,
+    670,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11,
+     12
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      3745,
+      5655,
+      656,
+      262,
+      2046,
+      3524,
+      373,
+      3024,
+      11,
+      1327,
+      670,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      18272,
+      278,
+      2121,
+      656,
+      262,
+      2046,
+      3524,
+      373,
+      3024,
+      11,
+      1327,
+      670,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      18272,
+      278,
+      13592,
+      656,
+      262,
+      2046,
+      3524,
+      373,
+      3024,
+      11,
+      1327,
+      670,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      18272,
+      278,
+      5655,
+      656,
+      262,
+      2046,
+      3524,
+      373,
+      3024,
+      11,
+      2612,
+      670,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 61.5,
+  "wcpm": 42
+ }
+}

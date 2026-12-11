@@ -1,0 +1,35 @@
+{
+ "student": "Blaze",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-20-all-aboard",
+   "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+   "book": "Wonders G3 Anthology (pgs. 74-87)",
+   "date": "2026-11-20",
+   "file": "sets/set4.json"
+  },
+  {
+   "id": "2026-11-12-gary",
+   "title": "Reading 3 · Gary the Dreamer",
+   "book": "Wonders G3 Anthology (pgs. 59-63)",
+   "date": "2026-11-12",
+   "file": "sets/set3.json"
+  },
+  {
+   "id": "2026-11-10-plants-make-new-plants",
+   "title": "Chapter 1 Lesson 2 · Plants Make New Plants",
+   "book": "A Closer Look G2 (pgs. 28-32)",
+   "date": "2026-11-10",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-10-30-wolf",
+   "title": "Reading 1 · Wolf!",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-10-30",
+   "file": "sets/set1.json"
+  }
+ ]
+}

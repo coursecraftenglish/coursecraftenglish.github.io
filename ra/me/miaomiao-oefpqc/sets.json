@@ -9,6 +9,62 @@
    "book": "A Closer Look G2 (pgs. 68-75)",
    "date": "2026-12-10",
    "file": "sets/2026-12-10-staying-alive.json"
+  },
+  {
+   "id": "2026-11-29-all-aboard",
+   "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+   "book": "Wonders G3 Anthology (pgs. 74-90)",
+   "date": "2026-11-29",
+   "file": "sets/set8.json"
+  },
+  {
+   "id": "2026-11-28-animal-groups",
+   "title": "Chapter 2 Lesson 1 · Animal Groups",
+   "book": "A Closer Look G2 (pgs. 52-59)",
+   "date": "2026-11-28",
+   "file": "sets/set7.json"
+  },
+  {
+   "id": "2026-11-21-gary",
+   "title": "Reading 3 · Gary the Dreamer",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-21",
+   "file": "sets/set6.json"
+  },
+  {
+   "id": "2026-11-20-plants-alike-different",
+   "title": "Chapter 1 Lesson 3 · How Plants Are Alike and Different",
+   "book": "A Closer Look G2",
+   "date": "2026-11-20",
+   "file": "sets/set5.json"
+  },
+  {
+   "id": "2026-11-13-plants-make-new-plants",
+   "title": "Chapter 1 Lesson 2 · Plants Make New Plants",
+   "book": "A Closer Look G2",
+   "date": "2026-11-13",
+   "file": "sets/set4.json"
+  },
+  {
+   "id": "2026-11-12-yoon",
+   "title": "Reading 2 · Yoon and the Jade Bracelet (part 1)",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-12",
+   "file": "sets/set3.json"
+  },
+  {
+   "id": "2026-11-06-what-living-things-need",
+   "title": "Chapter 1 Lesson 1 · What Living Things Need",
+   "book": "A Closer Look G2 (pgs. 20-27)",
+   "date": "2026-11-06",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-11-05-wolf",
+   "title": "Reading 1 · Wolf!",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-05",
+   "file": "sets/set1.json"
   }
  ]
 }

@@ -1,0 +1,428 @@
+{
+ "id": "2026-11-06-what-living-things-need",
+ "title": "Chapter 1 Lesson 1 · What Living Things Need",
+ "book": "A Closer Look G2 (pgs. 20-27)",
+ "date": "2026-11-06",
+ "recording": "2026-11-06 What Living Things Need",
+ "lesson": "What Living Things Need, Chapter 1 Lesson 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "grow__verb",
+  "keep__verb",
+  "like__prep",
+  "give__verb",
+  "change__verb"
+ ],
+ "why": {
+  "grow__verb": "grow -> \"draw / drop\" (6 of 8)",
+  "keep__verb": "keep -> \"tip\"",
+  "like__prep": "like -> \"light\"",
+  "give__verb": "give -> \"have\"",
+  "change__verb": "change -> \"taint / ten\""
+ },
+ "queue": [
+  "living__adj",
+  "observe__verb",
+  "make__verb",
+  "called__verb"
+ ],
+ "sound": {
+  "id": "back-kg",
+  "title": "k and g at the back",
+  "how": "Say k and g at the BACK of your mouth, not t or d: cow, duck, go, grow.",
+  "tip": "Lift the back of your tongue to touch the roof of your mouth, then let it go: k (just air), g (voice on). Your tongue tip stays down.",
+  "audio": "../../_lib/sounds/back-kg.mp3",
+  "big": "k g",
+  "words": [
+   "make__verb",
+   "called__verb",
+   "can__verb",
+   "get__verb",
+   "good__adj"
+  ]
+ },
+ "sentence": {
+  "text": "Like all living things, plants need air, water, and space to live and grow.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set2.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "Like",
+    "all",
+    "living",
+    "things,",
+    "plants",
+    "need",
+    "air,",
+    "water,",
+    "and",
+    "space",
+    "to",
+    "live",
+    "and",
+    "grow."
+   ],
+   "ids": [
+    4525,
+    477,
+    2877,
+    1243,
+    11,
+    6134,
+    761,
+    1633,
+    11,
+    1660,
+    11,
+    290,
+    2272,
+    284,
+    2107,
+    290,
+    1663,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      1657,
+      477,
+      2877,
+      1243,
+      11,
+      6134,
+      761,
+      1633,
+      11,
+      1660,
+      11,
+      290,
+      2272,
+      284,
+      2107,
+      290,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      4525,
+      477,
+      4305,
+      1243,
+      11,
+      6134,
+      761,
+      1633,
+      11,
+      1660,
+      11,
+      290,
+      2272,
+      284,
+      2107,
+      290,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      4525,
+      477,
+      2877,
+      1702,
+      11,
+      6134,
+      761,
+      1633,
+      11,
+      1660,
+      11,
+      290,
+      2272,
+      284,
+      2107,
+      290,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 13,
+     "ids": [
+      4525,
+      477,
+      2877,
+      1243,
+      11,
+      6134,
+      761,
+      1633,
+      11,
+      1660,
+      11,
+      290,
+      2272,
+      284,
+      2107,
+      290,
+      3197,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 69,
+  "wcpm": 52
+ }
+}

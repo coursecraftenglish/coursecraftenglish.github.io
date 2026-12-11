@@ -1,0 +1,42 @@
+{
+ "student": "Ethan",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-27-mountain-of-history",
+   "title": "Reading 5 · A Mountain of History",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-27",
+   "file": "sets/set5.json"
+  },
+  {
+   "id": "2026-11-15-plants-alike-different",
+   "title": "Chapter 1 Lesson 3 · How Plants Are Alike and Different",
+   "book": "A Closer Look G2 (pgs. 39-43)",
+   "date": "2026-11-15",
+   "file": "sets/set4.json"
+  },
+  {
+   "id": "2026-11-07-plants-make-new-plants",
+   "title": "Chapter 1 Lesson 2 · Plants Make New Plants",
+   "book": "A Closer Look G2 (pgs. 28-35)",
+   "date": "2026-11-07",
+   "file": "sets/set3.json"
+  },
+  {
+   "id": "2026-11-05-yoon",
+   "title": "Reading 2 · Yoon and the Jade Bracelet",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-11-05",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-10-29-wolf",
+   "title": "Reading 1 · Wolf!",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-10-29",
+   "file": "sets/set1.json"
+  }
+ ]
+}

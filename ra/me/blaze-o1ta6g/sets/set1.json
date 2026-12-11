@@ -1,0 +1,318 @@
+{
+ "id": "2026-10-30-wolf",
+ "title": "Reading 1 · Wolf!",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-10-30",
+ "recording": "",
+ "lesson": "Wolf!, Reading 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "animals__noun",
+  "even__adv",
+  "big__adj",
+  "run__verb"
+ ],
+ "why": {
+  "animals__noun": "animals -> \"animal\" x2",
+  "even__adv": "even -> \"you\"",
+  "big__adj": "big -> \"skipped\"",
+  "run__verb": "run -> \"running\""
+ },
+ "queue": [
+  "lives__verb",
+  "duck__noun",
+  "never__adv",
+  "opened__verb",
+  "village__noun",
+  "replied__verb",
+  "class__noun",
+  "feeling__verb",
+  "chickens__noun",
+  "ignored__verb",
+  "giving__verb",
+  "growled__verb",
+  "farm__noun"
+ ],
+ "sound": null,
+ "sentence": {
+  "text": "This is a farm for educated animals.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "This",
+    "is",
+    "a",
+    "farm",
+    "for",
+    "educated",
+    "animals."
+   ],
+   "ids": [
+    770,
+    318,
+    257,
+    5318,
+    329,
+    15657,
+    4695,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      318,
+      318,
+      257,
+      5318,
+      329,
+      15657,
+      4695,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      355,
+      318,
+      257,
+      5318,
+      329,
+      15657,
+      4695,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      770,
+      318,
+      26684,
+      5318,
+      329,
+      15657,
+      4695,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      770,
+      318,
+      326,
+      5318,
+      329,
+      15657,
+      4695,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      770,
+      318,
+      284,
+      5318,
+      329,
+      15657,
+      4695,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      770,
+      318,
+      262,
+      5318,
+      329,
+      15657,
+      4695,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 74.1,
+  "wcpm": 36
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "id": "2026-11-13-plants-make-new-plants",
+ "title": "Chapter 1 Lesson 2 · Plants Make New Plants",
+ "book": "A Closer Look G2",
+ "date": "2026-11-13",
+ "recording": "2026-11-13 Plants Make New Plants",
+ "lesson": "Plants Make New Plants, Chapter 1 Lesson 2",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "cycle__noun",
+  "life__noun",
+  "carry__verb",
+  "move__verb",
+  "ride__verb"
+ ],
+ "why": {
+  "cycle__noun": "cycle -> \"seed\" / skipped",
+  "life__noun": "life -> \"alive / lives\"",
+  "carry__verb": "carry -> \"had\"",
+  "move__verb": "move -> \"have\"",
+  "ride__verb": "ride -> \"arrived\""
+ },
+ "queue": [
+  "observe__verb",
+  "hard__difficult",
+  "make__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "seeds__noun",
+   "helps__verb",
+   "grows__verb",
+   "lives__verb",
+   "kinds__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set4.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "Pollen",
+    "is",
+    "a",
+    "sticky",
+    "powder",
+    "inside",
+    "the",
+    "flower",
+    "that",
+    "helps",
+    "make",
+    "seeds."
+   ],
+   "ids": [
+    12868,
+    268,
+    318,
+    257,
+    23408,
+    11913,
+    2641,
+    262,
+    15061,
+    326,
+    5419,
+    787,
+    11904,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      26902,
+      318,
+      257,
+      23408,
+      11913,
+      2641,
+      262,
+      15061,
+      326,
+      5419,
+      787,
+      11904,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      12868,
+      268,
+      318,
+      257,
+      1181,
+      11913,
+      2641,
+      262,
+      15061,
+      326,
+      5419,
+      787,
+      11904,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      12868,
+      268,
+      318,
+      257,
+      11831,
+      11913,
+      2641,
+      262,
+      15061,
+      326,
+      5419,
+      787,
+      11904,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      12868,
+      268,
+      318,
+      257,
+      23408,
+      1176,
+      2641,
+      262,
+      15061,
+      326,
+      5419,
+      787,
+      11904,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      12868,
+      268,
+      318,
+      257,
+      23408,
+      11913,
+      2641,
+      262,
+      15061,
+      326,
+      1037,
+      787,
+      11904,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 10,
+     "ids": [
+      12868,
+      268,
+      318,
+      257,
+      23408,
+      11913,
+      2641,
+      262,
+      15061,
+      326,
+      5419,
+      925,
+      11904,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 67.2,
+  "wcpm": 50
+ }
+}

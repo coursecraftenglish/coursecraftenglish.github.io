@@ -1,0 +1,580 @@
+{
+ "id": "2026-11-20-all-aboard",
+ "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+ "book": "Wonders G3 Anthology (pgs. 74-87)",
+ "date": "2026-11-20",
+ "recording": "",
+ "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "steam__noun",
+  "needed__verb",
+  "places__noun",
+  "parts__noun",
+  "engine__noun"
+ ],
+ "why": {
+  "steam__noun": "steam -> \"skipped\" x5",
+  "needed__verb": "needed -> \"is\" x4",
+  "places__noun": "dropped the -s (places -> place)",
+  "parts__noun": "dropped the -s (parts -> ice)",
+  "engine__noun": "engine -> \"skipped\" x4"
+ },
+ "queue": [
+  "wheels__noun",
+  "train__noun",
+  "drips__verb",
+  "boss__noun",
+  "brothers__noun",
+  "boys__noun",
+  "grass__noun",
+  "work__verb",
+  "hard__difficult",
+  "coal__noun",
+  "knew__verb",
+  "sisters__noun",
+  "machines__noun",
+  "locomotive__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "brothers__noun",
+   "sisters__noun",
+   "machines__noun",
+   "wheels__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Could he invent an oil cup that oiled the engine while the train was running?",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set4.mp3",
+  "source": "narration allaboard-190c13",
+  "check": {
+   "words": [
+    "Could",
+    "he",
+    "invent",
+    "an",
+    "oil",
+    "cup",
+    "that",
+    "oiled",
+    "the",
+    "engine",
+    "while",
+    "the",
+    "train",
+    "was",
+    "running?"
+   ],
+   "ids": [
+    10347,
+    339,
+    8067,
+    281,
+    3056,
+    6508,
+    326,
+    3056,
+    276,
+    262,
+    3113,
+    981,
+    262,
+    4512,
+    373,
+    2491,
+    30
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      1234,
+      339,
+      8067,
+      281,
+      3056,
+      6508,
+      326,
+      3056,
+      276,
+      262,
+      3113,
+      981,
+      262,
+      4512,
+      373,
+      2491,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      10347,
+      26684,
+      8067,
+      281,
+      3056,
+      6508,
+      326,
+      3056,
+      276,
+      262,
+      3113,
+      981,
+      262,
+      4512,
+      373,
+      2491,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      10347,
+      281,
+      8067,
+      281,
+      3056,
+      6508,
+      326,
+      3056,
+      276,
+      262,
+      3113,
+      981,
+      262,
+      4512,
+      373,
+      2491,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      10347,
+      734,
+      8067,
+      281,
+      3056,
+      6508,
+      326,
+      3056,
+      276,
+      262,
+      3113,
+      981,
+      262,
+      4512,
+      373,
+      2491,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      10347,
+      339,
+      287,
+      281,
+      3056,
+      6508,
+      326,
+      3056,
+      276,
+      262,
+      3113,
+      981,
+      262,
+      4512,
+      373,
+      2491,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      10347,
+      339,
+      8067,
+      290,
+      3056,
+      6508,
+      326,
+      3056,
+      276,
+      262,
+      3113,
+      981,
+      262,
+      4512,
+      373,
+      2491,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 57.2,
+  "wcpm": 21
+ }
+}

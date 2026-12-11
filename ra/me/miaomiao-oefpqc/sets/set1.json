@@ -1,0 +1,471 @@
+{
+ "id": "2026-11-05-wolf",
+ "title": "Reading 1 · Wolf!",
+ "book": "Wonders G3 Anthology",
+ "date": "2026-11-05",
+ "recording": "2026-11-05 Wolf!",
+ "lesson": "Wolf!, Reading 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "duck__noun",
+  "cow__noun",
+  "quiet__adj",
+  "began__verb",
+  "children__noun"
+ ],
+ "why": {
+  "duck__noun": "duck -> \"dot / dog\" (0 of 11 right)",
+  "cow__noun": "cow -> \"tow / towel\" (0 of 9 right)",
+  "quiet__adj": "quiet -> \"twice\" (kw -> tw)",
+  "began__verb": "began -> \"bidden\"",
+  "children__noun": "children -> \"torrent\""
+ },
+ "queue": [
+  "thought__verb",
+  "public__adj",
+  "picnic__noun",
+  "called__verb",
+  "kept__verb"
+ ],
+ "sound": {
+  "id": "back-kg",
+  "title": "k and g at the back",
+  "how": "Say k and g at the BACK of your mouth, not t or d: cow, duck, go, grow.",
+  "tip": "Lift the back of your tongue to touch the roof of your mouth, then let it go: k (just air), g (voice on). Your tongue tip stays down.",
+  "audio": "../../_lib/sounds/back-kg.mp3",
+  "big": "k g",
+  "words": [
+   "go__verb",
+   "pig__noun",
+   "big__adj",
+   "kept__verb",
+   "called__verb"
+  ]
+ },
+ "sentence": {
+  "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "You've",
+    "got",
+    "a",
+    "long",
+    "way",
+    "to",
+    "go,",
+    "said",
+    "the",
+    "duck,",
+    "without",
+    "even",
+    "bothering",
+    "to",
+    "look",
+    "up."
+   ],
+   "ids": [
+    921,
+    1053,
+    1392,
+    257,
+    890,
+    835,
+    284,
+    467,
+    11,
+    531,
+    262,
+    22045,
+    11,
+    1231,
+    772,
+    41656,
+    284,
+    804,
+    510,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15
+    ],
+    [
+     16
+    ],
+    [
+     17
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "rv": [
+    {
+     "i": 6,
+     "ids": [
+      921,
+      1053,
+      1392,
+      257,
+      890,
+      835,
+      284,
+      466,
+      11,
+      531,
+      262,
+      22045,
+      11,
+      1231,
+      772,
+      41656,
+      284,
+      804,
+      510,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18,
+       19
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      921,
+      1053,
+      1392,
+      257,
+      890,
+      835,
+      284,
+      467,
+      11,
+      531,
+      262,
+      16605,
+      11,
+      1231,
+      772,
+      41656,
+      284,
+      804,
+      510,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18,
+       19
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      921,
+      1053,
+      1392,
+      257,
+      890,
+      835,
+      284,
+      467,
+      11,
+      531,
+      262,
+      3290,
+      11,
+      1231,
+      772,
+      41656,
+      284,
+      804,
+      510,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18,
+       19
+      ]
+     ]
+    },
+    {
+     "i": 14,
+     "ids": [
+      921,
+      1053,
+      1392,
+      257,
+      890,
+      835,
+      284,
+      467,
+      11,
+      531,
+      262,
+      22045,
+      11,
+      1231,
+      772,
+      41656,
+      284,
+      588,
+      510,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18,
+       19
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 73,
+  "wcpm": 68
+ }
+}
