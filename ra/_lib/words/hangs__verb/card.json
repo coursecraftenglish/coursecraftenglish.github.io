@@ -1,0 +1,33 @@
+{
+ "key": "hangs__verb",
+ "word": "hangs",
+ "exact_form": "hangs",
+ "headword": "hang",
+ "part_of_speech": "verb",
+ "definition": "to hold on to something from above",
+ "example": "The monkey hangs from a branch.",
+ "sense_note": "Meaning: to hold on to something from above",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2164,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_hang.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/hangs.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

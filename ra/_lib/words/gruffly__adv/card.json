@@ -1,0 +1,33 @@
+{
+ "key": "gruffly__adv",
+ "word": "gruffly",
+ "exact_form": "gruffly",
+ "headword": "gruffly",
+ "part_of_speech": "adverb",
+ "definition": "in a rough, unfriendly voice",
+ "example": "The old man spoke gruffly.",
+ "sense_note": "Meaning: in a rough, unfriendly voice",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2151,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_gruffly.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/gruffly.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

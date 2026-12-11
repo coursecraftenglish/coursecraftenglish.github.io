@@ -1,0 +1,33 @@
+{
+ "key": "guide__verb",
+ "word": "guide",
+ "exact_form": "guide",
+ "headword": "guide",
+ "part_of_speech": "verb",
+ "definition": "to show someone where to go or what to do",
+ "example": "Mom guides me across the street.",
+ "sense_note": "Meaning: to show someone where to go or what to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2154,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_guide.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/guide.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

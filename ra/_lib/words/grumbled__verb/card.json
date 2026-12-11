@@ -1,0 +1,28 @@
+{
+ "key": "grumbled__verb",
+ "word": "grumbled",
+ "exact_form": "grumbled",
+ "headword": "grumble",
+ "part_of_speech": "verb",
+ "definition": "to make a low noise, like a hungry tummy",
+ "example": "My tummy grumbles before lunch.",
+ "sense_note": "Meaning: to make a low noise, like a hungry tummy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2152,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_grumble.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "hammered__verb",
+ "word": "hammered",
+ "exact_form": "hammered",
+ "headword": "hammer",
+ "part_of_speech": "verb",
+ "definition": "to hit hard again and again",
+ "example": "My heart hammered before the race.",
+ "sense_note": "Meaning: to hit hard again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2158,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/hammer.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/hammered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "gratefully__adv",
+ "word": "gratefully",
+ "exact_form": "gratefully",
+ "headword": "gratefully",
+ "part_of_speech": "adverb",
+ "definition": "in a thankful way",
+ "example": "The tired puppy drank the water gratefully.",
+ "sense_note": "Meaning: in a thankful way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2136,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gratefully.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/gratefully.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

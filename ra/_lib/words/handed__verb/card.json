@@ -1,0 +1,33 @@
+{
+ "key": "handed__verb",
+ "word": "handed",
+ "exact_form": "handed",
+ "headword": "hand",
+ "part_of_speech": "verb",
+ "definition": "to give something to someone with your hand",
+ "example": "Please hand me the scissors.",
+ "sense_note": "Meaning: to give something to someone with your hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2161,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hand.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/handed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

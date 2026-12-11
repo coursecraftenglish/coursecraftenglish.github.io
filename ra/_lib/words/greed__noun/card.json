@@ -1,0 +1,33 @@
+{
+ "key": "greed__noun",
+ "word": "greed",
+ "exact_form": "greed",
+ "headword": "greed",
+ "part_of_speech": "noun",
+ "definition": "wanting much more than you need",
+ "example": "His greed made him take all the candy.",
+ "sense_note": "Meaning: wanting much more than you need",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2140,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_greed.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/greed.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

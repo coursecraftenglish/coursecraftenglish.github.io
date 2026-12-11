@@ -1,0 +1,33 @@
+{
+ "key": "habit__noun",
+ "word": "habit",
+ "exact_form": "habit",
+ "headword": "habit",
+ "part_of_speech": "noun",
+ "definition": "something you do again and again, often without thinking",
+ "example": "Brushing my teeth every night is a good habit.",
+ "sense_note": "Meaning: something you do again and again, often without thinking",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2156,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_habit.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/habit.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

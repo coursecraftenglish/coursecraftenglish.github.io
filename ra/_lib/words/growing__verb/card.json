@@ -1,0 +1,28 @@
+{
+ "key": "growing__verb",
+ "word": "growing",
+ "exact_form": "growing",
+ "headword": "grow",
+ "part_of_speech": "verb",
+ "definition": "to plant something and help it get big",
+ "example": "We grow tomatoes in our garden.",
+ "sense_note": "Meaning: to plant something and help it get big",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2150,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_grow.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "greeting__verb",
+ "word": "greeting",
+ "exact_form": "greeting",
+ "headword": "greet",
+ "part_of_speech": "verb",
+ "definition": "to say hello to someone",
+ "example": "We greet our teacher every morning.",
+ "sense_note": "Meaning: to say hello to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2143,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_greet.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/greeting.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

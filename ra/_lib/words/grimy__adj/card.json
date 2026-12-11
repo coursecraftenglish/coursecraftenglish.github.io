@@ -1,0 +1,33 @@
+{
+ "key": "grimy__adj",
+ "word": "grimy",
+ "exact_form": "grimy",
+ "headword": "grimy",
+ "part_of_speech": "adjective",
+ "definition": "very dirty",
+ "example": "My hands were grimy after I fixed my bike.",
+ "sense_note": "Meaning: very dirty",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2144,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_grimy.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/grimy.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

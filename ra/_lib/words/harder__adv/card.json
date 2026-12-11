@@ -1,0 +1,33 @@
+{
+ "key": "harder__adv",
+ "word": "harder",
+ "exact_form": "harder",
+ "headword": "harder",
+ "part_of_speech": "adverb",
+ "definition": "more and with more effort",
+ "example": "We must work harder.",
+ "sense_note": "Meaning: more and with more effort",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2165,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_harder.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/harder.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
