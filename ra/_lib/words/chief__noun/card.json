@@ -1,0 +1,40 @@
+{
+ "key": "chief__noun",
+ "word": "chief",
+ "exact_form": "chief",
+ "headword": "chief",
+ "part_of_speech": "noun",
+ "definition": "the leader of a group of people",
+ "example": "The chief made the big choices for the group.",
+ "sense_note": "Meaning: the leader of a group of people",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 718,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the leader of a tribe or group",
+   "example": "The chief spoke to the people.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_chief.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/chief.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

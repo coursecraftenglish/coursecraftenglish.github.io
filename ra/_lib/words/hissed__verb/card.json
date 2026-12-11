@@ -1,0 +1,33 @@
+{
+ "key": "hissed__verb",
+ "word": "hissed",
+ "exact_form": "hissed",
+ "headword": "hiss",
+ "part_of_speech": "verb",
+ "definition": "to make a long \"sss\" sound, like a snake",
+ "example": "The cat hissed at the dog.",
+ "sense_note": "Meaning: to make a long \"sss\" sound, like a snake",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 740,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hiss.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/hissed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

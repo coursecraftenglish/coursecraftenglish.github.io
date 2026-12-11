@@ -1,0 +1,33 @@
+{
+ "key": "teachers__noun",
+ "word": "teachers",
+ "exact_form": "teachers",
+ "headword": "teacher",
+ "part_of_speech": "noun",
+ "definition": "a person who helps students learn at school.",
+ "example": "My teacher reads us a story.",
+ "sense_note": "Meaning: a person who helps students learn at school.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 714,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_teachers.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/teachers.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

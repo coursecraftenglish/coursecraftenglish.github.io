@@ -1,0 +1,33 @@
+{
+ "key": "hug__noun",
+ "word": "hug",
+ "exact_form": "hug",
+ "headword": "hug",
+ "part_of_speech": "noun",
+ "definition": "putting your arms around someone you love",
+ "example": "I give my mom a big hug.",
+ "sense_note": "Meaning: putting your arms around someone you love",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 741,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_hug.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/hug.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

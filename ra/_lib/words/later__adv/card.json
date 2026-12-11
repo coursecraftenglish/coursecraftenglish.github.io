@@ -1,0 +1,34 @@
+{
+ "key": "later__adv",
+ "word": "later",
+ "exact_form": "later",
+ "headword": "later",
+ "part_of_speech": "adverb",
+ "definition": "after some time",
+ "example": "See you later!",
+ "sense_note": "Meaning: after some time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 742,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_later.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/later.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

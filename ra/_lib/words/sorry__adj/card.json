@@ -1,0 +1,33 @@
+{
+ "key": "sorry__adj",
+ "word": "sorry",
+ "exact_form": "sorry",
+ "headword": "sorry",
+ "part_of_speech": "adjective",
+ "definition": "feeling bad about something you did",
+ "example": "I'm sorry I broke your toy.",
+ "sense_note": "Meaning: feeling bad about something you did",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 726,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_sorry.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/sorry.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

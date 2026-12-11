@@ -1,0 +1,40 @@
+{
+ "key": "vegetables__noun",
+ "word": "vegetables",
+ "exact_form": "vegetables",
+ "headword": "vegetables",
+ "part_of_speech": "noun",
+ "definition": "plants we eat, like carrots, corn and potatoes.",
+ "example": "Eat your vegetables, please!",
+ "sense_note": "Meaning: plants we eat, like carrots, corn and potatoes.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 727,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a plant you eat, like a carrot or a potato",
+   "example": "Eat your vegetables!",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_vegetables.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/vegetables.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

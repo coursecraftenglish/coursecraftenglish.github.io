@@ -1,0 +1,40 @@
+{
+ "key": "reptiles__noun",
+ "word": "reptiles",
+ "exact_form": "reptiles",
+ "headword": "reptile",
+ "part_of_speech": "noun",
+ "definition": "an animal with dry skin covered in scales; most reptiles lay eggs",
+ "example": "A lizard is a reptile.",
+ "sense_note": "Meaning: an animal with dry skin covered in scales; most reptiles lay eggs",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 724,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with dry, scaly skin, like a snake or a lizard",
+   "example": "A lizard is a reptile.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_reptile.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/reptiles.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

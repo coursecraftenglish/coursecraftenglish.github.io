@@ -1,0 +1,40 @@
+{
+ "key": "babies__noun",
+ "word": "babies",
+ "exact_form": "babies",
+ "headword": "baby",
+ "part_of_speech": "noun",
+ "definition": "a very young child or animal",
+ "example": "The baby is sleeping.",
+ "sense_note": "Meaning: a very young child or animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 729,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a very young child",
+   "example": "The baby is sleeping.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_baby.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/babies.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

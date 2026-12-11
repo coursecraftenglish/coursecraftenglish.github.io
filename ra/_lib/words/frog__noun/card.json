@@ -1,0 +1,45 @@
+{
+ "key": "frog__noun",
+ "word": "frog",
+ "exact_form": "frog",
+ "headword": "frog",
+ "part_of_speech": "noun",
+ "definition": "a small green amphibian with long back legs that jumps",
+ "example": "The frog jumps into the pond.",
+ "sense_note": "Meaning: a small green amphibian with long back legs that jumps",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 738,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "sophiarainbow-2e4f17",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small green animal that jumps and lives near water",
+   "example": "A frog jumped into the pond.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_frog.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/frog.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

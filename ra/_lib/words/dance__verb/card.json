@@ -1,0 +1,40 @@
+{
+ "key": "dance__verb",
+ "word": "dance",
+ "exact_form": "dance",
+ "headword": "dance",
+ "part_of_speech": "verb / noun",
+ "definition": "to move your body to music; a dance is the moves you make",
+ "example": "We dance at my sister's birthday party.",
+ "sense_note": "Meaning: to move your body to music; a dance is the moves you make",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 735,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "moving your body to music",
+   "example": "We learned a new dance in class.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_dance.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/dance.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

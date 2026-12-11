@@ -1,0 +1,45 @@
+{
+ "key": "bird__noun",
+ "word": "bird",
+ "exact_form": "bird",
+ "headword": "bird",
+ "part_of_speech": "noun",
+ "definition": "an animal with feathers, two wings and a beak",
+ "example": "A bird sings in the tree.",
+ "sense_note": "Meaning: an animal with feathers, two wings and a beak",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 732,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with feathers and wings",
+   "example": "A little bird sang a song.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_bird.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/bird.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

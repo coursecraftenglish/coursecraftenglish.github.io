@@ -1,0 +1,33 @@
+{
+ "key": "glass__noun",
+ "word": "glass",
+ "exact_form": "glass",
+ "headword": "glass",
+ "part_of_speech": "noun",
+ "definition": "a hard, clear thing that you can see through; windows are made of it",
+ "example": "The window is made of glass.",
+ "sense_note": "Meaning: a hard, clear thing that you can see through; windows are made of it",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 720,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_glass.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/glass.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

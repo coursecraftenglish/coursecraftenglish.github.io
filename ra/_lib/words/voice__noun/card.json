@@ -1,0 +1,33 @@
+{
+ "key": "voice__noun",
+ "word": "voice",
+ "exact_form": "voice",
+ "headword": "voice",
+ "part_of_speech": "noun",
+ "definition": "the sound you make when you talk or sing",
+ "example": "She has a beautiful voice.",
+ "sense_note": "Meaning: the sound you make when you talk or sing",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 716,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_voice.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/voice.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

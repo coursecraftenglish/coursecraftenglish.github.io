@@ -1,0 +1,33 @@
+{
+ "key": "pushed__verb",
+ "word": "pushed",
+ "exact_form": "pushed",
+ "headword": "push",
+ "part_of_speech": "verb",
+ "definition": "to move something away from you with your hands",
+ "example": "I pushed the door open.",
+ "sense_note": "Meaning: to move something away from you with your hands",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 723,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_push.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/pushed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

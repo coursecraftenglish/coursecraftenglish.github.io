@@ -1,0 +1,33 @@
+{
+ "key": "lessons__noun",
+ "word": "lessons",
+ "exact_form": "lessons",
+ "headword": "lesson",
+ "part_of_speech": "noun",
+ "definition": "a time when someone teaches you something",
+ "example": "I have piano lessons on Monday.",
+ "sense_note": "Meaning: a time when someone teaches you something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 743,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_lessons.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/lessons.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

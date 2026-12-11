@@ -1,0 +1,28 @@
+{
+ "key": "tears__noun",
+ "word": "tears",
+ "exact_form": "tears",
+ "headword": "tears",
+ "part_of_speech": "noun",
+ "definition": "drops of water that come from your eyes when you cry",
+ "example": "Tears of joy ran down her face.",
+ "sense_note": "Meaning: drops of water that come from your eyes when you cry",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 715,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_tear.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

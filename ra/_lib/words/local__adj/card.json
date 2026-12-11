@@ -1,0 +1,40 @@
+{
+ "key": "local__adj",
+ "word": "local",
+ "exact_form": "local",
+ "headword": "local",
+ "part_of_speech": "adjective",
+ "definition": "from the place where you live; near your home",
+ "example": "We buy bread at a local shop.",
+ "sense_note": "Meaning: from the place where you live; near your home",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 7
+ },
+ "rank": 722,
+ "source_sites": [
+  "deltona-c5f010",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "from the place near you",
+   "example": "We buy apples at the local market.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_local.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/local.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

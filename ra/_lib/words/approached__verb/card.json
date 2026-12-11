@@ -1,0 +1,28 @@
+{
+ "key": "approached__verb",
+ "word": "approached",
+ "exact_form": "approached",
+ "headword": "approach",
+ "part_of_speech": "verb",
+ "definition": "to come near to someone or something",
+ "example": "The cat approached the bowl of milk.",
+ "sense_note": "Meaning: to come near to someone or something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 728,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_approach.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

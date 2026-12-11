@@ -1,0 +1,40 @@
+{
+ "key": "goods__noun",
+ "word": "goods",
+ "exact_form": "goods",
+ "headword": "goods",
+ "part_of_speech": "noun",
+ "definition": "things that people make or grow to sell, like toys, shoes and food.",
+ "example": "The shop sells many goods.",
+ "sense_note": "Meaning: things that people make or grow to sell, like toys, shoes and food.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 739,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "things that people make, buy, sell or trade",
+   "example": "The store sells goods like rice and soap.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_goods.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/goods.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "stopped__verb",
+ "word": "stopped",
+ "exact_form": "stopped",
+ "headword": "stop",
+ "part_of_speech": "verb",
+ "definition": "to not move anymore; stopped = past of stop",
+ "example": "The bus stopped at the corner.",
+ "sense_note": "Meaning: to not move anymore; stopped = past of stop",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 713,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_stopped.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/stopped.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
