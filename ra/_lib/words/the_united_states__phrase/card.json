@@ -1,0 +1,46 @@
+{
+ "key": "the_united_states__phrase",
+ "word": "the united states",
+ "exact_form": "the united states",
+ "headword": "the united states",
+ "part_of_speech": "proper noun (country)",
+ "definition": "a big country in North America; also called America",
+ "example": "New York is in the United States.",
+ "sense_note": "Meaning: a big country in North America; also called America",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1219,
+ "source_sites": [
+  "castle-f8893a",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_united_states.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "the",
+   "keys": [
+    "the__art"
+   ]
+  },
+  {
+   "word": "united",
+   "keys": []
+  },
+  {
+   "word": "states",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

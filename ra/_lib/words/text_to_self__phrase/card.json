@@ -1,0 +1,54 @@
+{
+ "key": "text_to_self__phrase",
+ "word": "text to self",
+ "exact_form": "text to self",
+ "headword": "text to self",
+ "part_of_speech": "phrase",
+ "definition": "a connection between what you read and your own life",
+ "example": "Text to self: the girl in the book loves rain, and so do I!",
+ "sense_note": "Meaning: a connection between what you read and your own life",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1217,
+ "source_sites": [
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "how the story is like your own life",
+   "example": "This story is like my trip. That is a text to self connection!",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_text_to_self.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "text",
+   "keys": [
+    "text__noun"
+   ]
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  },
+  {
+   "word": "self",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

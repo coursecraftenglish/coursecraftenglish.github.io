@@ -1,0 +1,48 @@
+{
+ "key": "native_american__phrase",
+ "word": "native american",
+ "exact_form": "native american",
+ "headword": "native american",
+ "part_of_speech": "noun / adjective",
+ "definition": "the first people who lived in America, long before other people came",
+ "example": "Native Americans lived in the Black Hills long ago.",
+ "sense_note": "Meaning: the first people who lived in America, long before other people came",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1216,
+ "source_sites": [
+  "mountain-454289",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person from the first peoples who lived in America",
+   "example": "Many Native Americans live in the United States today.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_native_american.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "native",
+   "keys": []
+  },
+  {
+   "word": "american",
+   "keys": [
+    "american__adj"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

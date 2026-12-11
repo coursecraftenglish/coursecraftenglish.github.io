@@ -1,0 +1,33 @@
+{
+ "key": "jamestown__noun",
+ "word": "jamestown",
+ "exact_form": "jamestown",
+ "headword": "jamestown",
+ "part_of_speech": "noun (place)",
+ "definition": "the first English town in America that lasted, started in 1607",
+ "example": "Jamestown is in the state of Virginia.",
+ "sense_note": "Meaning: the first English town in America that lasted, started in 1607",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 10
+ },
+ "rank": 1243,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_jamestown.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/jamestown.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

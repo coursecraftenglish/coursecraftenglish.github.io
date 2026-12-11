@@ -1,0 +1,24 @@
+{
+ "key": "she_d__contr",
+ "word": "she'd",
+ "exact_form": "she'd",
+ "headword": "she'd",
+ "part_of_speech": "contraction",
+ "definition": "she had or she would",
+ "example": "She'd like some juice.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 12
+ },
+ "rank": 1237,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

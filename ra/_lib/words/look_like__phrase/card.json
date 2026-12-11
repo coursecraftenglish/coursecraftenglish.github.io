@@ -1,0 +1,45 @@
+{
+ "key": "look_like__phrase",
+ "word": "look like",
+ "exact_form": "look like",
+ "headword": "look like",
+ "part_of_speech": "verb",
+ "definition": "to seem the same as someone or something",
+ "example": "I look like my dad.",
+ "sense_note": "Meaning: to seem the same as someone or something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1213,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_look_like.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "look",
+   "keys": [
+    "look__verb",
+    "look__seem"
+   ]
+  },
+  {
+   "word": "like",
+   "keys": [
+    "like__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

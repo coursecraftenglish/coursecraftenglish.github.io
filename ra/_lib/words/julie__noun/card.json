@@ -1,0 +1,33 @@
+{
+ "key": "julie__noun",
+ "word": "julie",
+ "exact_form": "julie",
+ "headword": "julie",
+ "part_of_speech": "proper noun (name)",
+ "definition": "the girl in this story; she visits her grandparents",
+ "example": "Julie loves Grandpa's stories.",
+ "sense_note": "Meaning: the girl in this story; she visits her grandparents",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 11
+ },
+ "rank": 1239,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_julie.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/julie.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

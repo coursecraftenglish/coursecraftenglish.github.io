@@ -1,0 +1,28 @@
+{
+ "key": "habitats__noun",
+ "word": "habitats",
+ "exact_form": "habitats",
+ "headword": "habitat",
+ "part_of_speech": "noun",
+ "definition": "the place where a plant or animal lives and finds food, water and a home",
+ "example": "The ocean is a habitat for fish.",
+ "sense_note": "Meaning: the place where a plant or animal lives and finds food, water and a home",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 10
+ },
+ "rank": 1242,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_habitat.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

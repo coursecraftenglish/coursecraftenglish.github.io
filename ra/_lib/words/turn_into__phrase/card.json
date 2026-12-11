@@ -1,0 +1,51 @@
+{
+ "key": "turn_into__phrase",
+ "word": "turn into",
+ "exact_form": "turn into",
+ "headword": "turn into",
+ "part_of_speech": "phrase",
+ "definition": "to change into something new",
+ "example": "A caterpillar turns into a butterfly.",
+ "sense_note": "Meaning: to change into something new",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1221,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to change something so it becomes something new.",
+   "example": "We turn apples into pie.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_turn_into.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "turn",
+   "keys": [
+    "turn__noun",
+    "turn__change"
+   ]
+  },
+  {
+   "word": "into",
+   "keys": [
+    "into__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

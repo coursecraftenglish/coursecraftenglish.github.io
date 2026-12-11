@@ -1,0 +1,53 @@
+{
+ "key": "get_rid_of__phrase",
+ "word": "get rid of",
+ "exact_form": "get rid of",
+ "headword": "get rid of",
+ "part_of_speech": "phrase",
+ "definition": "to take away something you do not want",
+ "example": "We got rid of the old toys in the box.",
+ "sense_note": "Meaning: to take away something you do not want",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1211,
+ "source_sites": [
+  "deltona-c5f010",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_get_rid.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/get_rid_of.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "get",
+   "keys": [
+    "get__verb"
+   ]
+  },
+  {
+   "word": "rid",
+   "keys": []
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

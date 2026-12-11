@@ -1,0 +1,33 @@
+{
+ "key": "grandfather__noun",
+ "word": "grandfather",
+ "exact_form": "grandfather",
+ "headword": "grandfather",
+ "part_of_speech": "noun",
+ "definition": "the father of your mother or father; Grandpa",
+ "example": "My grandfather tells funny stories.",
+ "sense_note": "Meaning: the father of your mother or father; Grandpa",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 12
+ },
+ "rank": 1235,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_grandfather.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/grandfather.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

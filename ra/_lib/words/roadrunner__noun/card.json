@@ -1,0 +1,33 @@
+{
+ "key": "roadrunner__noun",
+ "word": "roadrunner",
+ "exact_form": "roadrunner",
+ "headword": "roadrunner",
+ "part_of_speech": "noun (animal)",
+ "definition": "a bird from the desert that runs very fast on long legs; in this story he is the hero",
+ "example": "The roadrunner ran across the sand.",
+ "sense_note": "Meaning: a bird from the desert that runs very fast on long legs; in this story he is the hero",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 21
+ },
+ "rank": 1225,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_roadrunner.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/roadrunner.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

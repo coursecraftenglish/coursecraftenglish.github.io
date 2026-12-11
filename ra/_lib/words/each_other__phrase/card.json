@@ -1,0 +1,50 @@
+{
+ "key": "each_other__phrase",
+ "word": "each other",
+ "exact_form": "each other",
+ "headword": "each other",
+ "part_of_speech": "phrase",
+ "definition": "one person and the other person",
+ "example": "We help each other.",
+ "sense_note": "Meaning: one person and the other person",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1208,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one another. We help each other = I help you and you help me.",
+   "example": "My sister and I help each other.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_each_other.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "each",
+   "keys": [
+    "each__det"
+   ]
+  },
+  {
+   "word": "other",
+   "keys": [
+    "other__det"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

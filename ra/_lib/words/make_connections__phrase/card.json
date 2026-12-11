@@ -1,0 +1,48 @@
+{
+ "key": "make_connections__phrase",
+ "word": "make connections",
+ "exact_form": "make connections",
+ "headword": "make connections",
+ "part_of_speech": "phrase",
+ "definition": "to think how one thing is like another thing",
+ "example": "I make connections between the story and my life.",
+ "sense_note": "Meaning: to think how one thing is like another thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1214,
+ "source_sites": [
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to see how what you read is like things you know",
+   "example": "I make connections: the boy in the story has a dog like mine!",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_make_connections.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "make",
+   "keys": [
+    "make__verb"
+   ]
+  },
+  {
+   "word": "connections",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,33 @@
+{
+ "key": "chug__verb",
+ "word": "chug",
+ "exact_form": "chug",
+ "headword": "chug",
+ "part_of_speech": "verb",
+ "definition": "to move slowly with a chug-chug sound, like an old train",
+ "example": "The little train chugged up the hill.",
+ "sense_note": "Meaning: to move slowly with a chug-chug sound, like an old train",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 9
+ },
+ "rank": 1246,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_chugged.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/chug.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

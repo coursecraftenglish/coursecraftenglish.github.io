@@ -1,0 +1,48 @@
+{
+ "key": "for_example__phrase",
+ "word": "for example",
+ "exact_form": "for example",
+ "headword": "for example",
+ "part_of_speech": "phrase",
+ "definition": "used to give one thing that shows what you mean",
+ "example": "I like fruit, for example apples.",
+ "sense_note": "Meaning: used to give one thing that shows what you mean",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1210,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "here is one thing that shows what I mean",
+   "example": "I like fruit, for example apples and bananas.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_for_example.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  },
+  {
+   "word": "example",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

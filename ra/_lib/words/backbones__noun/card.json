@@ -1,0 +1,33 @@
+{
+ "key": "backbones__noun",
+ "word": "backbones",
+ "exact_form": "backbones",
+ "headword": "backbone",
+ "part_of_speech": "noun",
+ "definition": "the long line of bones down the middle of the back",
+ "example": "You have a backbone. Touch your back!",
+ "sense_note": "Meaning: the long line of bones down the middle of the back",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 10
+ },
+ "rank": 1240,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_backbone.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/backbones.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

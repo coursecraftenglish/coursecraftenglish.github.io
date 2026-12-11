@@ -1,0 +1,33 @@
+{
+ "key": "bucket__noun",
+ "word": "bucket",
+ "exact_form": "bucket",
+ "headword": "bucket",
+ "part_of_speech": "noun",
+ "definition": "an open container with a handle for carrying water",
+ "example": "We filled the bucket with sand.",
+ "sense_note": "Meaning: an open container with a handle for carrying water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 13
+ },
+ "rank": 1231,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/bucket.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/bucket.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

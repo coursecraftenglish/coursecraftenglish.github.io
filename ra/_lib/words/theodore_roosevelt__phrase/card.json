@@ -1,0 +1,46 @@
+{
+ "key": "theodore_roosevelt__phrase",
+ "word": "theodore roosevelt",
+ "exact_form": "theodore roosevelt",
+ "headword": "theodore roosevelt",
+ "part_of_speech": "noun (person)",
+ "definition": "the 26th president of the United States; he saved land for parks",
+ "example": "Theodore Roosevelt has glasses and a mustache on Mount Rushmore.",
+ "sense_note": "Meaning: the 26th president of the United States; he saved land for parks",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1220,
+ "source_sites": [
+  "castle-f8893a",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a President of the United States from 1901 to 1909",
+   "example": "Theodore Roosevelt loved horses and nature.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_roosevelt.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "theodore",
+   "keys": []
+  },
+  {
+   "word": "roosevelt",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

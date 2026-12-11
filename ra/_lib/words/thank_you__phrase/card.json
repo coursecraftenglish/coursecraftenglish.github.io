@@ -1,0 +1,48 @@
+{
+ "key": "thank_you__phrase",
+ "word": "thank you",
+ "exact_form": "thank you",
+ "headword": "thank you",
+ "part_of_speech": "phrase",
+ "definition": "what you say when someone helps you or gives you something",
+ "example": "\"Thank you for the gift!\"",
+ "sense_note": "Meaning: what you say when someone helps you or gives you something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1218,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "words you say when someone is kind to you",
+   "example": "Thank you for the gift!",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_thank.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "thank",
+   "keys": []
+  },
+  {
+   "word": "you",
+   "keys": [
+    "you__pron"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,33 @@
+{
+ "key": "dogs__noun",
+ "word": "dogs",
+ "exact_form": "dogs",
+ "headword": "dog",
+ "part_of_speech": "noun",
+ "definition": "an animal that barks; many people keep dogs as pets",
+ "example": "My dog likes to play ball.",
+ "sense_note": "Meaning: an animal that barks; many people keep dogs as pets",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 17
+ },
+ "rank": 1227,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_dog.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/dogs.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

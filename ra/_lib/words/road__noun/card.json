@@ -1,0 +1,33 @@
+{
+ "key": "road__noun",
+ "word": "road",
+ "exact_form": "road",
+ "headword": "road",
+ "part_of_speech": "noun",
+ "definition": "a long, hard path where people walk, ride or drive",
+ "example": "Look both ways before you cross the road.",
+ "sense_note": "Meaning: a long, hard path where people walk, ride or drive",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 18
+ },
+ "rank": 1226,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_road.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/road.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

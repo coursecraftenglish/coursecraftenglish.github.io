@@ -1,0 +1,33 @@
+{
+ "key": "stables__noun",
+ "word": "stables",
+ "exact_form": "stables",
+ "headword": "stable",
+ "part_of_speech": "noun",
+ "definition": "a building where horses live",
+ "example": "The horses sleep in the stable.",
+ "sense_note": "Meaning: a building where horses live",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 14
+ },
+ "rank": 1230,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stable.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/stables.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

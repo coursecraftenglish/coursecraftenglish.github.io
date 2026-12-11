@@ -1,0 +1,25 @@
+{
+ "key": "yours__pron",
+ "word": "yours",
+ "exact_form": "yours",
+ "headword": "yours",
+ "part_of_speech": "pronoun",
+ "definition": "the one that belongs to you",
+ "example": "Is this cup yours?",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1207,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

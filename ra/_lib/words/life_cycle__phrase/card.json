@@ -1,0 +1,48 @@
+{
+ "key": "life_cycle__phrase",
+ "word": "life cycle",
+ "exact_form": "life cycle",
+ "headword": "life cycle",
+ "part_of_speech": "noun",
+ "definition": "how a living thing starts life, grows, has young and dies",
+ "example": "A frog has an interesting life cycle.",
+ "sense_note": "Meaning: how a living thing starts life, grows, has young and dies",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1212,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "how a living thing is born, grows, has babies, and dies",
+   "example": "The life cycle of a chicken: egg, chick, hen.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_life_cycle.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "life",
+   "keys": [
+    "life__noun"
+   ]
+  },
+  {
+   "word": "cycle",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

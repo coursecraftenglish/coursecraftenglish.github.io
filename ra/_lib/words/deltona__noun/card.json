@@ -1,0 +1,33 @@
+{
+ "key": "deltona__noun",
+ "word": "deltona",
+ "exact_form": "deltona",
+ "headword": "deltona",
+ "part_of_speech": "proper noun (place)",
+ "definition": "a town in Florida, in the United States",
+ "example": "Deltona is north of Orlando.",
+ "sense_note": "Meaning: a town in Florida, in the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 13
+ },
+ "rank": 1232,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_deltona.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/deltona.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,48 @@
+{
+ "key": "make_sure__phrase",
+ "word": "make sure",
+ "exact_form": "make sure",
+ "headword": "make sure",
+ "part_of_speech": "verb",
+ "definition": "to check that something is done or is right",
+ "example": "I make sure my door is locked.",
+ "sense_note": "Meaning: to check that something is done or is right",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 0
+ },
+ "rank": 1215,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to check that something happens",
+   "example": "Make sure you lock the door.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_sure.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "make",
+   "keys": [
+    "make__verb"
+   ]
+  },
+  {
+   "word": "sure",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
