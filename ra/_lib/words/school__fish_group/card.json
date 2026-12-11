@@ -1,0 +1,33 @@
+{
+ "key": "school__fish_group",
+ "word": "school",
+ "exact_form": "school",
+ "headword": "school",
+ "part_of_speech": "noun",
+ "definition": "a big group of fish that swim together",
+ "example": "A school of fish swims in the sea.",
+ "sense_note": "Meaning: a big group of fish that swim together | Same spelling, other meaning(s) in the library: school__learning. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 37
+ },
+ "rank": 337,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_school_fish.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/school.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

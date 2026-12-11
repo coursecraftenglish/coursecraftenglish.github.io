@@ -1,0 +1,40 @@
+{
+ "key": "school__learning",
+ "word": "school",
+ "exact_form": "school",
+ "headword": "school",
+ "part_of_speech": "noun",
+ "definition": "the place where you learn",
+ "example": "I walk to school with my friend.",
+ "sense_note": "Meaning: the place where you learn | Same spelling, other meaning(s) in the library: school__fish_group. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 37
+ },
+ "rank": 338,
+ "source_sites": [
+  "allaboard-190c13",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a place where children go to learn",
+   "example": "I walk to school every day.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_school.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/school.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

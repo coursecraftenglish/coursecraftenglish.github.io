@@ -1,0 +1,52 @@
+{
+ "key": "climb__verb",
+ "word": "climb",
+ "exact_form": "climb",
+ "headword": "climb",
+ "part_of_speech": "verb",
+ "definition": "to go up",
+ "example": "I climb the stairs to my room.",
+ "sense_note": "Meaning: to go up",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 5
+ },
+ "rank": 333,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "mountain-454289",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to go up something using your hands and feet",
+   "example": "The cat can climb the tree.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to go up using your hands and feet",
+   "example": "I climb the ladder to the slide.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "going up a hill, a tree or a wall",
+   "example": "The climb to the top was hard.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_climb.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/climb.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

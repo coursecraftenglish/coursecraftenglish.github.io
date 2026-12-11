@@ -1,0 +1,46 @@
+{
+ "key": "shape__noun",
+ "word": "shape",
+ "exact_form": "shape",
+ "headword": "shape",
+ "part_of_speech": "noun",
+ "definition": "the form of something, like a circle or a square",
+ "example": "A circle is a round shape.",
+ "sense_note": "Meaning: the form of something, like a circle or a square",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 5
+ },
+ "rank": 335,
+ "source_sites": [
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the outside line of a thing, like a circle or a square",
+   "example": "A pizza has a round shape.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_shape.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/shape.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

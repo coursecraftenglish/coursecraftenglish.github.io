@@ -1,0 +1,46 @@
+{
+ "key": "dark__adj",
+ "word": "dark",
+ "exact_form": "dark",
+ "headword": "dark",
+ "part_of_speech": "adjective",
+ "definition": "with little or no light; also a deep color",
+ "example": "She has dark brown eyes.",
+ "sense_note": "Meaning: with little or no light; also a deep color",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 14
+ },
+ "rank": 353,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "near black; not light",
+   "example": "The room is dark at night.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "when there is no light, like at night",
+   "example": "It gets dark at night.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_dark.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/dark.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

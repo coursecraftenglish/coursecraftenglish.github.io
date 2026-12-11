@@ -1,0 +1,41 @@
+{
+ "key": "best__adj",
+ "word": "best",
+ "exact_form": "best",
+ "headword": "best",
+ "part_of_speech": "adjective",
+ "definition": "better than all the others",
+ "example": "She is the best singer in our class.",
+ "sense_note": "Meaning: better than all the others",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 17
+ },
+ "rank": 345,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalneeds-3ef9c9",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "more than all the others",
+   "example": "I like strawberries best.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_best.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/best.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

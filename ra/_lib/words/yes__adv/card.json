@@ -1,0 +1,33 @@
+{
+ "key": "yes__adv",
+ "word": "yes",
+ "exact_form": "yes",
+ "headword": "yes",
+ "part_of_speech": "adverb",
+ "definition": "a word you say when you agree",
+ "example": "Yes, I want to play!",
+ "sense_note": "Meaning: a word you say when you agree",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 16
+ },
+ "rank": 349,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_yes.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/yes.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

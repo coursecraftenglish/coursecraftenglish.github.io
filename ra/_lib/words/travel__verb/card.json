@@ -1,0 +1,52 @@
+{
+ "key": "travel__verb",
+ "word": "travel",
+ "exact_form": "travel",
+ "headword": "travel",
+ "part_of_speech": "verb",
+ "definition": "to go from one place to another place",
+ "example": "We travel by bus.",
+ "sense_note": "Meaning: to go from one place to another place",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 5
+ },
+ "rank": 336,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to go to a place that is far away",
+   "example": "We travel by plane to see Grandpa.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "to go from one place to another, often far away",
+   "example": "We travel by train to see Grandpa.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "going from one place to another",
+   "example": "Train travel is fun.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_travel.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/travel.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

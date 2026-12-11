@@ -1,0 +1,32 @@
+{
+ "key": "didn_t__verb",
+ "word": "didn't",
+ "exact_form": "didn't",
+ "headword": "didn't",
+ "part_of_speech": "verb (did not)",
+ "definition": "did not",
+ "example": "I didn't see the cat.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 27
+ },
+ "rank": 340,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/didn_t.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

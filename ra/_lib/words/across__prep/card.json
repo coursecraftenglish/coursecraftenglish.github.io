@@ -1,0 +1,35 @@
+{
+ "key": "across__prep",
+ "word": "across",
+ "exact_form": "across",
+ "headword": "across",
+ "part_of_speech": "preposition",
+ "definition": "from one side to the other side",
+ "example": "The duck swam across the pond.",
+ "sense_note": "Meaning: from one side to the other side",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 17
+ },
+ "rank": 344,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_across.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/across.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,52 @@
+{
+ "key": "wet__adj",
+ "word": "wet",
+ "exact_form": "wet",
+ "headword": "wet",
+ "part_of_speech": "adjective",
+ "definition": "covered with water; not dry",
+ "example": "My shoes are wet after the rain.",
+ "sense_note": "Meaning: covered with water; not dry",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 7
+ },
+ "rank": 327,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "with water on it; not dry",
+   "example": "My hair is wet after swimming.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "covered with water",
+   "example": "My shoes are wet from the rain.",
+   "site": "plantsplaces-624ed6"
+  },
+  {
+   "definition": "to put water on something",
+   "example": "Wet the sponge before you wash the car.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_wet.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/wet.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "needs__noun",
+ "word": "needs",
+ "exact_form": "needs",
+ "headword": "needs",
+ "part_of_speech": "noun",
+ "definition": "the things that a person or an animal must have to live, like food, water and air",
+ "example": "A cat's needs are food, water and a safe bed.",
+ "sense_note": "Meaning: the things that a person or an animal must have to live, like food, water and air | Same spelling, other meaning(s) in the library: needs__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 16
+ },
+ "rank": 347,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the things you must have to live",
+   "example": "A cat’s needs are food, water and a home.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "things you must have to live, like food, water, a home and clothes.",
+   "example": "Food and water are needs.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_needs_n.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/needs.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

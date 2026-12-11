@@ -1,0 +1,40 @@
+{
+ "key": "mountain__noun",
+ "word": "mountain",
+ "exact_form": "mountain",
+ "headword": "mountain",
+ "part_of_speech": "noun",
+ "definition": "a very big, very tall hill",
+ "example": "We climbed a mountain with Dad.",
+ "sense_note": "Meaning: a very big, very tall hill",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 15
+ },
+ "rank": 352,
+ "source_sites": [
+  "mountain-454289",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a very, very big and high hill",
+   "example": "There is snow on the mountain.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_mountain.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/mountain.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

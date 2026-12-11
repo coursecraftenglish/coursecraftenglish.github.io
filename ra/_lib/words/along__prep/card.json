@@ -1,0 +1,33 @@
+{
+ "key": "along__prep",
+ "word": "along",
+ "exact_form": "along",
+ "headword": "along",
+ "part_of_speech": "preposition",
+ "definition": "from one end toward the other end",
+ "example": "We rode our bikes along the river.",
+ "sense_note": "Meaning: from one end toward the other end",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 15
+ },
+ "rank": 350,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_along.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/along.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

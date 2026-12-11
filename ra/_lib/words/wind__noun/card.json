@@ -1,0 +1,41 @@
+{
+ "key": "wind__noun",
+ "word": "wind",
+ "exact_form": "wind",
+ "headword": "wind",
+ "part_of_speech": "noun",
+ "definition": "air that moves fast outside",
+ "example": "The wind blows my kite.",
+ "sense_note": "Meaning: air that moves fast outside",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 14
+ },
+ "rank": 355,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "plantsplaces-624ed6",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "air that moves fast",
+   "example": "The wind blows my kite high.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_wind.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/wind.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

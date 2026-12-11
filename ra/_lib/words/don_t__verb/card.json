@@ -1,0 +1,32 @@
+{
+ "key": "don_t__verb",
+ "word": "don't",
+ "exact_form": "don't",
+ "headword": "don't",
+ "part_of_speech": "verb (do not)",
+ "definition": "do not",
+ "example": "I don't like rain.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 32
+ },
+ "rank": 339,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/don_t.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

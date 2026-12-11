@@ -1,0 +1,41 @@
+{
+ "key": "love__verb",
+ "word": "love",
+ "exact_form": "love",
+ "headword": "love",
+ "part_of_speech": "verb",
+ "definition": "to like someone or something very, very much",
+ "example": "I love my family.",
+ "sense_note": "Meaning: to like someone or something very, very much",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 13
+ },
+ "rank": 357,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to like very, very much.",
+   "example": "I love my dog.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_love.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/love.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

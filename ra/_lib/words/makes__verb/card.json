@@ -1,0 +1,40 @@
+{
+ "key": "makes__verb",
+ "word": "makes",
+ "exact_form": "makes",
+ "headword": "make",
+ "part_of_speech": "verb",
+ "definition": "to build something or to do something new",
+ "example": "Mom and I make a cake.",
+ "sense_note": "Meaning: to build something or to do something new",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 5
+ },
+ "rank": 334,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to build or cause something; made = past of make",
+   "example": "We made a cake together.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_make.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/makes.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

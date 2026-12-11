@@ -1,0 +1,40 @@
+{
+ "key": "needs__verb",
+ "word": "needs",
+ "exact_form": "needs",
+ "headword": "need",
+ "part_of_speech": "verb",
+ "definition": "to have to have something; you cannot do without it",
+ "example": "Plants need water.",
+ "sense_note": "Meaning: to have to have something; you cannot do without it | Same spelling, other meaning(s) in the library: needs__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 16
+ },
+ "rank": 348,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have to have something",
+   "example": "Plants need sun and water.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_need.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/needs.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

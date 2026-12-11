@@ -1,0 +1,48 @@
+{
+ "key": "ready__adj",
+ "word": "ready",
+ "exact_form": "ready",
+ "headword": "ready",
+ "part_of_speech": "adjective",
+ "definition": "prepared to do something",
+ "example": "I am ready for school!",
+ "sense_note": "Meaning: prepared to do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 7
+ },
+ "rank": 325,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "energydebate-b9c81f",
+  "familiesworking-531dc5",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "able to start now.",
+   "example": "I am ready for school!",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "prepared; all set to do something",
+   "example": "I am ready for school.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_ready.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/ready.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

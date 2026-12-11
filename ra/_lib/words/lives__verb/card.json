@@ -1,0 +1,46 @@
+{
+ "key": "lives__verb",
+ "word": "lives",
+ "exact_form": "lives",
+ "headword": "live",
+ "part_of_speech": "verb",
+ "definition": "to have your home in a place; to be alive",
+ "example": "Fish live in water.",
+ "sense_note": "Meaning: to have your home in a place; to be alive | Same spelling, other meaning(s) in the library: lives__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 6
+ },
+ "rank": 329,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "fortmose-ac42aa",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to be alive; or to have your home in a place",
+   "example": "Fish live in water.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to have your home in a place",
+   "example": "I live in a big apartment.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_live.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/lives.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

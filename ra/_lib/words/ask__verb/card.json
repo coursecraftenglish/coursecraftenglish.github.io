@@ -1,0 +1,41 @@
+{
+ "key": "ask__verb",
+ "word": "ask",
+ "exact_form": "ask",
+ "headword": "ask",
+ "part_of_speech": "verb",
+ "definition": "to say a question",
+ "example": "Ask your teacher for help.",
+ "sense_note": "Meaning: to say a question",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 5
+ },
+ "rank": 332,
+ "source_sites": [
+  "deltona-c5f010",
+  "mountain-454289",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say a question to someone",
+   "example": "Ask your teacher for help.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_ask.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/ask.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

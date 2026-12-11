@@ -1,0 +1,46 @@
+{
+ "key": "boy__noun",
+ "word": "boy",
+ "exact_form": "boy",
+ "headword": "boy",
+ "part_of_speech": "noun",
+ "definition": "a child who will grow up to be a man",
+ "example": "The boy plays soccer.",
+ "sense_note": "Meaning: a child who will grow up to be a man",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 19
+ },
+ "rank": 343,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a male child",
+   "example": "The boy plays soccer after school.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a young male child",
+   "example": "The boy is flying a kite.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_boy.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/boy.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

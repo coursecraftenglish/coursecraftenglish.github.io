@@ -1,0 +1,46 @@
+{
+ "key": "baby__adj",
+ "word": "baby",
+ "exact_form": "baby",
+ "headword": "baby",
+ "part_of_speech": "noun",
+ "definition": "a very young child or animal",
+ "example": "The baby is sleeping.",
+ "sense_note": "Meaning: a very young child or animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 15
+ },
+ "rank": 351,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "very young; a very young animal or person",
+   "example": "The baby elephant walks with its mom.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "very young or small",
+   "example": "We eat baby carrots.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_baby.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/baby.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

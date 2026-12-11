@@ -1,0 +1,27 @@
+{
+ "key": "i_m__contr",
+ "word": "i'm",
+ "exact_form": "i'm",
+ "headword": "i'm",
+ "part_of_speech": "contraction",
+ "definition": "I am",
+ "example": "I'm hungry.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 21
+ },
+ "rank": 342,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

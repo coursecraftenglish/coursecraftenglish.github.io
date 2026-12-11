@@ -1,0 +1,46 @@
+{
+ "key": "face__noun",
+ "word": "face",
+ "exact_form": "face",
+ "headword": "face",
+ "part_of_speech": "noun",
+ "definition": "the front of your head with eyes, nose and mouth",
+ "example": "She has a big smile on her face.",
+ "sense_note": "Meaning: the front of your head with eyes, nose and mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 17
+ },
+ "rank": 346,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the front of your head with your eyes, nose and mouth",
+   "example": "She has a big smile on her face.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "the front of your head, with your eyes, nose and mouth",
+   "example": "She washed her face in the morning.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_face.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/face.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

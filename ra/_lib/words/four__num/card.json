@@ -1,0 +1,33 @@
+{
+ "key": "four__num",
+ "word": "four",
+ "exact_form": "four",
+ "headword": "four",
+ "part_of_speech": "number",
+ "definition": "the number after three",
+ "example": "A dog has four legs.",
+ "sense_note": "Meaning: the number after three",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 14
+ },
+ "rank": 354,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_four.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/four.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

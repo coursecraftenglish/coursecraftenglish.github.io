@@ -1,0 +1,41 @@
+{
+ "key": "friends__noun",
+ "word": "friends",
+ "exact_form": "friends",
+ "headword": "friend",
+ "part_of_speech": "noun",
+ "definition": "a person you like and play with",
+ "example": "My friend and I play every day.",
+ "sense_note": "Meaning: a person you like and play with",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 24
+ },
+ "rank": 341,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person you like and like to be with",
+   "example": "My friends and I play ball after school.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_friend.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/friends.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
