@@ -1,0 +1,33 @@
+{
+ "key": "locomotive__noun",
+ "word": "locomotive",
+ "exact_form": "locomotive",
+ "headword": "locomotive",
+ "part_of_speech": "noun",
+ "definition": "the front part of a train that pulls it",
+ "example": "The locomotive pulled ten cars.",
+ "sense_note": "Meaning: the front part of a train that pulls it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1395,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/9.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/locomotive.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

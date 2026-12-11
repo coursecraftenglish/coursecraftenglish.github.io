@@ -1,0 +1,33 @@
+{
+ "key": "jobs__noun",
+ "word": "jobs",
+ "exact_form": "jobs",
+ "headword": "jobs",
+ "part_of_speech": "noun",
+ "definition": "work that a person does. Some jobs are work for money. Some jobs are work you do at home.",
+ "example": "A doctor and a cook have different jobs.",
+ "sense_note": "Meaning: work that a person does. Some jobs are work for money. Some jobs are work you do at home.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1393,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_jobs.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/jobs.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

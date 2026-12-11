@@ -1,0 +1,33 @@
+{
+ "key": "sternly__adv",
+ "word": "sternly",
+ "exact_form": "sternly",
+ "headword": "sternly",
+ "part_of_speech": "adverb",
+ "definition": "in a serious, strict way",
+ "example": "\"Sit down,\" the teacher said sternly.",
+ "sense_note": "Meaning: in a serious, strict way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1420,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_sternly.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/sternly.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

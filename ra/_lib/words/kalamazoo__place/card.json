@@ -1,0 +1,33 @@
+{
+ "key": "kalamazoo__place",
+ "word": "kalamazoo",
+ "exact_form": "kalamazoo",
+ "headword": "kalamazoo",
+ "part_of_speech": "place",
+ "definition": "a city in Michigan, USA",
+ "example": "The train went to Kalamazoo.",
+ "sense_note": "Meaning: a city in Michigan, USA",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1394,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_kalamazoo.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/kalamazoo.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

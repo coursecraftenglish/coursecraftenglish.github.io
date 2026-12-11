@@ -1,0 +1,33 @@
+{
+ "key": "grandparents__noun",
+ "word": "grandparents",
+ "exact_form": "grandparents",
+ "headword": "grandparents",
+ "part_of_speech": "noun",
+ "definition": "your mother's or father's parents (grandma and grandpa)",
+ "example": "My grandparents live near us.",
+ "sense_note": "Meaning: your mother's or father's parents (grandma and grandpa)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1386,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_grandparents.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/grandparents.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

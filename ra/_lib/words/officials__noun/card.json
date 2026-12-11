@@ -1,0 +1,33 @@
+{
+ "key": "officials__noun",
+ "word": "officials",
+ "exact_form": "officials",
+ "headword": "official",
+ "part_of_speech": "noun",
+ "definition": "a person with an important job in a government",
+ "example": "The city officials met at City Hall.",
+ "sense_note": "Meaning: a person with an important job in a government",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1402,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_officials.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/officials.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

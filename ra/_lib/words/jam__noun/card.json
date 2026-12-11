@@ -1,0 +1,33 @@
+{
+ "key": "jam__noun",
+ "word": "jam",
+ "exact_form": "jam",
+ "headword": "jam",
+ "part_of_speech": "noun",
+ "definition": "a sweet food made from cooked fruit and sugar. You put it on bread.",
+ "example": "I eat bread with strawberry jam.",
+ "sense_note": "Meaning: a sweet food made from cooked fruit and sugar. You put it on bread.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1391,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_jam.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/jam.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

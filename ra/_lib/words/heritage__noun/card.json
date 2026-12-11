@@ -1,0 +1,33 @@
+{
+ "key": "heritage__noun",
+ "word": "heritage",
+ "exact_form": "heritage",
+ "headword": "heritage",
+ "part_of_speech": "noun",
+ "definition": "the old ways, stories and things a family or group keeps from long ago",
+ "example": "Making dumplings is part of our family heritage.",
+ "sense_note": "Meaning: the old ways, stories and things a family or group keeps from long ago",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1388,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_heritage.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/heritage.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

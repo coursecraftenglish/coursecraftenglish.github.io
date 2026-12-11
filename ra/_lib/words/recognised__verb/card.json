@@ -1,0 +1,33 @@
+{
+ "key": "recognised__verb",
+ "word": "recognised",
+ "exact_form": "recognised",
+ "headword": "recognise",
+ "part_of_speech": "verb",
+ "definition": "to know someone or something because you saw or heard it before",
+ "example": "I recognised my friend's voice.",
+ "sense_note": "Meaning: to know someone or something because you saw or heard it before",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1414,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/recognise.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/recognised.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

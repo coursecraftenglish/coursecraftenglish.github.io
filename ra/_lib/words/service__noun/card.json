@@ -1,0 +1,33 @@
+{
+ "key": "service__noun",
+ "word": "service",
+ "exact_form": "service",
+ "headword": "service",
+ "part_of_speech": "noun",
+ "definition": "work that a person does to help other people, like cutting hair or teaching. Services = more than one service.",
+ "example": "A haircut is a service.",
+ "sense_note": "Meaning: work that a person does to help other people, like cutting hair or teaching. Services = more than one service.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1415,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_services.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/service.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

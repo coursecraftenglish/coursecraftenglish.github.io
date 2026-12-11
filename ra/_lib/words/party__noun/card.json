@@ -1,0 +1,33 @@
+{
+ "key": "party__noun",
+ "word": "party",
+ "exact_form": "party",
+ "headword": "party",
+ "part_of_speech": "noun",
+ "definition": "a group of people who travel or work together; also a fun event",
+ "example": "The hiking party stopped for lunch.",
+ "sense_note": "Meaning: a group of people who travel or work together; also a fun event",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1404,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_party.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/party.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

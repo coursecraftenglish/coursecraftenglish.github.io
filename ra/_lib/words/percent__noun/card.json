@@ -1,0 +1,33 @@
+{
+ "key": "percent__noun",
+ "word": "percent",
+ "exact_form": "percent",
+ "headword": "percent",
+ "part_of_speech": "noun",
+ "definition": "a part of 100; 50 percent = 50 out of 100 = half",
+ "example": "The jug is fifty percent full.",
+ "sense_note": "Meaning: a part of 100; 50 percent = 50 out of 100 = half",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1406,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_percent.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/percent.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,24 @@
+{
+ "key": "hers__pron",
+ "word": "hers",
+ "exact_form": "hers",
+ "headword": "hers",
+ "part_of_speech": "pronoun",
+ "definition": "the one that belongs to her",
+ "example": "The red bag is hers.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1389,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

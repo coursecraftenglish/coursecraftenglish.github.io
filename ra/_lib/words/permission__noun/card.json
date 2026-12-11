@@ -1,0 +1,33 @@
+{
+ "key": "permission__noun",
+ "word": "permission",
+ "exact_form": "permission",
+ "headword": "permission",
+ "part_of_speech": "noun",
+ "definition": "when someone says \"yes, you can\"",
+ "example": "I asked for permission to go outside.",
+ "sense_note": "Meaning: when someone says \"yes, you can\"",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1407,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_permission.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/permission.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "mary__name",
+ "word": "mary",
+ "exact_form": "mary",
+ "headword": "mary",
+ "part_of_speech": "name",
+ "definition": "a name for a girl. In this story, Mary Gelder works on her family farm.",
+ "example": "Mary sells fruit at the market.",
+ "sense_note": "Meaning: a name for a girl. In this story, Mary Gelder works on her family farm.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1397,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_mary.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/mary.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

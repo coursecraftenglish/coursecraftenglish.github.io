@@ -1,0 +1,33 @@
+{
+ "key": "jasmine__name",
+ "word": "jasmine",
+ "exact_form": "jasmine",
+ "headword": "jasmine",
+ "part_of_speech": "name",
+ "definition": "a girl's name",
+ "example": "Jasmine wants to buy some fruit.",
+ "sense_note": "Meaning: a girl's name",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1392,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_jasmine.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/jasmine.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

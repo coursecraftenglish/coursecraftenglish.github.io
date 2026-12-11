@@ -1,0 +1,33 @@
+{
+ "key": "microscopes__noun",
+ "word": "microscopes",
+ "exact_form": "microscopes",
+ "headword": "microscope",
+ "part_of_speech": "noun",
+ "definition": "a tool that makes very small things look much bigger",
+ "example": "I look at a leaf with a microscope.",
+ "sense_note": "Meaning: a tool that makes very small things look much bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1399,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_microscope.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/microscopes.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

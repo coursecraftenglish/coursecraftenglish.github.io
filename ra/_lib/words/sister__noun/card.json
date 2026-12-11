@@ -1,0 +1,33 @@
+{
+ "key": "sister__noun",
+ "word": "sister",
+ "exact_form": "sister",
+ "headword": "sister",
+ "part_of_speech": "noun",
+ "definition": "a girl or woman who has the same parents as you",
+ "example": "My sister and I share a room.",
+ "sense_note": "Meaning: a girl or woman who has the same parents as you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1417,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_sister.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/sister.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

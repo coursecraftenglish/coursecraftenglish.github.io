@@ -1,0 +1,33 @@
+{
+ "key": "micrographs__noun",
+ "word": "micrographs",
+ "exact_form": "micrographs",
+ "headword": "micrograph",
+ "part_of_speech": "noun",
+ "definition": "a picture taken through a microscope; an electron micrograph is made with an electron microscope",
+ "example": "The electron micrograph shows the tiny hairs on a fly’s leg.",
+ "sense_note": "Meaning: a picture taken through a microscope; an electron micrograph is made with an electron microscope",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1398,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_micrograph.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/micrographs.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

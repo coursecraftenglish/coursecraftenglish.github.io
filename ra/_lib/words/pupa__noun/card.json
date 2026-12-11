@@ -1,0 +1,33 @@
+{
+ "key": "pupa__noun",
+ "word": "pupa",
+ "exact_form": "pupa",
+ "headword": "pupa",
+ "part_of_speech": "noun",
+ "definition": "the stage when an insect rests inside a hard case and changes",
+ "example": "The pupa hangs from a branch.",
+ "sense_note": "Meaning: the stage when an insect rests inside a hard case and changes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1412,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_pupa.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/pupa.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

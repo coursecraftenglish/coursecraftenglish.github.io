@@ -1,0 +1,33 @@
+{
+ "key": "prank__noun",
+ "word": "prank",
+ "exact_form": "prank",
+ "headword": "prank",
+ "part_of_speech": "noun",
+ "definition": "a trick to make people laugh",
+ "example": "They played a prank on the teacher.",
+ "sense_note": "Meaning: a trick to make people laugh",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1409,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/prank.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/prank.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
