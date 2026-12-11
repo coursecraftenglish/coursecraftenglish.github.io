@@ -1,0 +1,33 @@
+{
+ "key": "artifacts__noun",
+ "word": "artifacts",
+ "exact_form": "artifacts",
+ "headword": "artifacts",
+ "part_of_speech": "noun",
+ "definition": "old things made by people long ago",
+ "example": "The museum shows artifacts like old pots and tools.",
+ "sense_note": "Meaning: old things made by people long ago",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1440,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_artifacts.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/artifacts.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "agile__adj",
+ "word": "agile",
+ "exact_form": "agile",
+ "headword": "agile",
+ "part_of_speech": "adjective",
+ "definition": "able to move quickly and easily",
+ "example": "The monkey is very agile.",
+ "sense_note": "Meaning: able to move quickly and easily",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1432,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_agile.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/agile.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

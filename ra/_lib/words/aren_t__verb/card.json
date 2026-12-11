@@ -1,0 +1,24 @@
+{
+ "key": "aren_t__verb",
+ "word": "aren't",
+ "exact_form": "aren't",
+ "headword": "aren't",
+ "part_of_speech": "verb (are not)",
+ "definition": "are not",
+ "example": "They aren't here.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1439,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

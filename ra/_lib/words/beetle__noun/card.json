@@ -1,0 +1,33 @@
+{
+ "key": "beetle__noun",
+ "word": "beetle",
+ "exact_form": "beetle",
+ "headword": "beetle",
+ "part_of_speech": "noun",
+ "definition": "an insect with a hard shiny back",
+ "example": "A green beetle is on the leaf.",
+ "sense_note": "Meaning: an insect with a hard shiny back",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1446,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_beetle.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/beetle.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

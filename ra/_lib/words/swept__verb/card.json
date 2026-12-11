@@ -1,0 +1,33 @@
+{
+ "key": "swept__verb",
+ "word": "swept",
+ "exact_form": "swept",
+ "headword": "swept",
+ "part_of_speech": "verb",
+ "definition": "moved over something in a long, smooth way (sweep, swept)",
+ "example": "The bride's long dress swept the floor.",
+ "sense_note": "Meaning: moved over something in a long, smooth way (sweep, swept)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1422,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/swept.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/swept.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "terrarium__noun",
+ "word": "terrarium",
+ "exact_form": "terrarium",
+ "headword": "terrarium",
+ "part_of_speech": "noun",
+ "definition": "a clear box where you can keep small animals or plants and watch them",
+ "example": "We keep a small turtle in a terrarium.",
+ "sense_note": "Meaning: a clear box where you can keep small animals or plants and watch them",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1425,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_terrarium.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/terrarium.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

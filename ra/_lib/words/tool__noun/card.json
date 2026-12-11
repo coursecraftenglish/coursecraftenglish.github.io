@@ -1,0 +1,33 @@
+{
+ "key": "tool__noun",
+ "word": "tool",
+ "exact_form": "tool",
+ "headword": "tool",
+ "part_of_speech": "noun",
+ "definition": "a thing you hold and use to do a job",
+ "example": "Dad uses a tool to fix my bike.",
+ "sense_note": "Meaning: a thing you hold and use to do a job",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1426,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_tool.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/tool.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

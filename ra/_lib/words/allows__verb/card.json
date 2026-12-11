@@ -1,0 +1,33 @@
+{
+ "key": "allows__verb",
+ "word": "allows",
+ "exact_form": "allows",
+ "headword": "allow",
+ "part_of_speech": "verb",
+ "definition": "to let someone do something",
+ "example": "Mom allows me to play outside after my homework.",
+ "sense_note": "Meaning: to let someone do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1433,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_allow.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/allows.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

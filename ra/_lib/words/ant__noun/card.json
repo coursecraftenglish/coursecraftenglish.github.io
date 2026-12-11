@@ -1,0 +1,38 @@
+{
+ "key": "ant__noun",
+ "word": "ant",
+ "exact_form": "ant",
+ "headword": "ant",
+ "part_of_speech": "noun",
+ "definition": "a very small insect that lives in a big group",
+ "example": "An ant carries a crumb.",
+ "sense_note": "Meaning: a very small insect that lives in a big group",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1435,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_ant.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/ant.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

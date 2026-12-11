@@ -1,0 +1,28 @@
+{
+ "key": "whispering__verb",
+ "word": "whispering",
+ "exact_form": "whispering",
+ "headword": "whisper",
+ "part_of_speech": "verb",
+ "definition": "to speak very, very quietly",
+ "example": "She whispered a secret in my ear.",
+ "sense_note": "Meaning: to speak very, very quietly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1430,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/whisper.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,24 @@
+{
+ "key": "we_ve__contr",
+ "word": "we've",
+ "exact_form": "we've",
+ "headword": "we've",
+ "part_of_speech": "contraction",
+ "definition": "we have",
+ "example": "We've finished our work.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1429,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

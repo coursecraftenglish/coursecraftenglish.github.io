@@ -1,0 +1,33 @@
+{
+ "key": "books__noun",
+ "word": "books",
+ "exact_form": "books",
+ "headword": "books",
+ "part_of_speech": "noun",
+ "definition": "things you read. Books have pages with words and pictures.",
+ "example": "I read books before bed.",
+ "sense_note": "Meaning: things you read. Books have pages with words and pictures.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1454,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_books.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/books.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

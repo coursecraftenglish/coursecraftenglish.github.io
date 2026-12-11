@@ -1,0 +1,33 @@
+{
+ "key": "boiler__noun",
+ "word": "boiler",
+ "exact_form": "boiler",
+ "headword": "boiler",
+ "part_of_speech": "noun",
+ "definition": "a big tank where water is heated to make steam",
+ "example": "The boiler makes the train go.",
+ "sense_note": "Meaning: a big tank where water is heated to make steam",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1453,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/22.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/boiler.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "swirls__noun",
+ "word": "swirls",
+ "exact_form": "swirls",
+ "headword": "swirl",
+ "part_of_speech": "noun",
+ "definition": "a round, twisting shape",
+ "example": "The ice cream has chocolate swirls.",
+ "sense_note": "Meaning: a round, twisting shape",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1424,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/swirl.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/swirls.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
