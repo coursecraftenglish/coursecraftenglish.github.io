@@ -1,0 +1,33 @@
+{
+ "key": "colorful__adj",
+ "word": "colorful",
+ "exact_form": "colorful",
+ "headword": "colorful",
+ "part_of_speech": "adjective",
+ "definition": "having many colors",
+ "example": "My kite is colorful.",
+ "sense_note": "Meaning: having many colors",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1843,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_colorful.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/colorful.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

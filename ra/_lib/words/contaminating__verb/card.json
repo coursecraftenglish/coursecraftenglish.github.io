@@ -1,0 +1,33 @@
+{
+ "key": "contaminating__verb",
+ "word": "contaminating",
+ "exact_form": "contaminating",
+ "headword": "contaminate",
+ "part_of_speech": "verb",
+ "definition": "to make something dirty or poisonous",
+ "example": "Rubbish can contaminate the river.",
+ "sense_note": "Meaning: to make something dirty or poisonous",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1857,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/contaminate.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/contaminating.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

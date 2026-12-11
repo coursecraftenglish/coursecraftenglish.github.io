@@ -1,0 +1,33 @@
+{
+ "key": "colonists__noun",
+ "word": "colonists",
+ "exact_form": "colonists",
+ "headword": "colony",
+ "part_of_speech": "noun",
+ "definition": "a place where people from another country live and that country rules",
+ "example": "The colony was far from England.",
+ "sense_note": "Meaning: a place where people from another country live and that country rules",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1841,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_colony.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/colonists.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

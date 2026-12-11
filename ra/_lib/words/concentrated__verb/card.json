@@ -1,0 +1,33 @@
+{
+ "key": "concentrated__verb",
+ "word": "concentrated",
+ "exact_form": "concentrated",
+ "headword": "concentrate",
+ "part_of_speech": "verb",
+ "definition": "to think very hard about one thing",
+ "example": "I closed my eyes to concentrate.",
+ "sense_note": "Meaning: to think very hard about one thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1850,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/concentrate.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/concentrated.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

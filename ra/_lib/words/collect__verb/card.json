@@ -1,0 +1,33 @@
+{
+ "key": "collect__verb",
+ "word": "collect",
+ "exact_form": "collect",
+ "headword": "collect",
+ "part_of_speech": "verb",
+ "definition": "to pick up and bring things together",
+ "example": "We collected shells on the beach.",
+ "sense_note": "Meaning: to pick up and bring things together",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1837,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/collect.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/collect.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

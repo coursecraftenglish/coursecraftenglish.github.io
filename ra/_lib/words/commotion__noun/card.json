@@ -1,0 +1,33 @@
+{
+ "key": "commotion__noun",
+ "word": "commotion",
+ "exact_form": "commotion",
+ "headword": "commotion",
+ "part_of_speech": "noun",
+ "definition": "lots of noise and confusion",
+ "example": "What is all this commotion in the hallway?",
+ "sense_note": "Meaning: lots of noise and confusion",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1846,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/commotion.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/commotion.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

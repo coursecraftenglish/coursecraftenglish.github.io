@@ -1,0 +1,33 @@
+{
+ "key": "convert__verb",
+ "word": "convert",
+ "exact_form": "convert",
+ "headword": "convert",
+ "part_of_speech": "verb",
+ "definition": "to change something into a different form",
+ "example": "Solar panels convert sunlight into electricity.",
+ "sense_note": "Meaning: to change something into a different form",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1859,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_convert.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/convert.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

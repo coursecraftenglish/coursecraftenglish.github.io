@@ -1,0 +1,33 @@
+{
+ "key": "communities__noun",
+ "word": "communities",
+ "exact_form": "communities",
+ "headword": "community",
+ "part_of_speech": "noun",
+ "definition": "the people who live in the same place",
+ "example": "Our community has a big party in the park.",
+ "sense_note": "Meaning: the people who live in the same place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1847,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_community.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/communities.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

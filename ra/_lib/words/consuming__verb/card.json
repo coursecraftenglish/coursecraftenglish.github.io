@@ -1,0 +1,33 @@
+{
+ "key": "consuming__verb",
+ "word": "consuming",
+ "exact_form": "consuming",
+ "headword": "consume",
+ "part_of_speech": "verb",
+ "definition": "to use or eat things.",
+ "example": "Our family consumes a lot of milk.",
+ "sense_note": "Meaning: to use or eat things.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1856,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_consume.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/consuming.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

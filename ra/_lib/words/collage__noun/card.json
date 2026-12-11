@@ -1,0 +1,33 @@
+{
+ "key": "collage__noun",
+ "word": "collage",
+ "exact_form": "collage",
+ "headword": "collage",
+ "part_of_speech": "noun",
+ "definition": "a picture made by sticking many small pictures on paper",
+ "example": "We made a collage of animals from old magazines.",
+ "sense_note": "Meaning: a picture made by sticking many small pictures on paper",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1835,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_collage.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/collage.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

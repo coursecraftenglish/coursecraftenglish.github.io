@@ -1,0 +1,33 @@
+{
+ "key": "collective__adj",
+ "word": "collective",
+ "exact_form": "collective",
+ "headword": "collective",
+ "part_of_speech": "adjective",
+ "definition": "done by everyone in a group together",
+ "example": "There was a collective gasp from the crowd.",
+ "sense_note": "Meaning: done by everyone in a group together",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1839,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/collective.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/collective.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

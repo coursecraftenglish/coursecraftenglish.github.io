@@ -1,0 +1,33 @@
+{
+ "key": "consequences__noun",
+ "word": "consequences",
+ "exact_form": "consequences",
+ "headword": "consequence",
+ "part_of_speech": "noun",
+ "definition": "something that happens because of something else",
+ "example": "I stayed up late, and the consequence was being tired.",
+ "sense_note": "Meaning: something that happens because of something else",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1853,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_consequence.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/consequences.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "clothing__noun",
+ "word": "clothing",
+ "exact_form": "clothing",
+ "headword": "clothing",
+ "part_of_speech": "noun",
+ "definition": "clothes; things you wear, like shirts and pants.",
+ "example": "Put on warm clothing in winter.",
+ "sense_note": "Meaning: clothes; things you wear, like shirts and pants.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1831,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_clothing.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/clothing.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

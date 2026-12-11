@@ -1,0 +1,33 @@
+{
+ "key": "consume__verb",
+ "word": "consume",
+ "exact_form": "consume",
+ "headword": "consume",
+ "part_of_speech": "verb",
+ "definition": "to use or eat something",
+ "example": "Our family consumes a lot of milk.",
+ "sense_note": "Meaning: to use or eat something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1855,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_consume.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/consume.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

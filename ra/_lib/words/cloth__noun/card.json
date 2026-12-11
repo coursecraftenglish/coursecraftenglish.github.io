@@ -1,0 +1,33 @@
+{
+ "key": "cloth__noun",
+ "word": "cloth",
+ "exact_form": "cloth",
+ "headword": "cloth",
+ "part_of_speech": "noun",
+ "definition": "material made from cotton, wool or other threads",
+ "example": "Mom used blue cloth to make a dress.",
+ "sense_note": "Meaning: material made from cotton, wool or other threads",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1830,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_cloth.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/cloth.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}
