@@ -1,0 +1,47 @@
+{
+ "key": "world__noun",
+ "word": "world",
+ "exact_form": "world",
+ "headword": "world",
+ "part_of_speech": "noun",
+ "definition": "everything around you; the Earth",
+ "example": "The world is big.",
+ "sense_note": "Meaning: everything around you; the Earth",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 320,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "energydebate-b9c81f",
+  "sleddogs-42bde8",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the Earth and all the people and places on it",
+   "example": "There are many countries in the world.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "the Earth and everything on it; also, all the things around you",
+   "example": "I want to travel around the world one day.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_world.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/world.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,42 @@
+{
+ "key": "important__adj",
+ "word": "important",
+ "exact_form": "important",
+ "headword": "important",
+ "part_of_speech": "adjective",
+ "definition": "it matters a lot",
+ "example": "Sleep is important for kids.",
+ "sense_note": "Meaning: it matters a lot",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 305,
+ "source_sites": [
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "mattering very much",
+   "example": "Sleep is important for your body.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_important.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/important.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

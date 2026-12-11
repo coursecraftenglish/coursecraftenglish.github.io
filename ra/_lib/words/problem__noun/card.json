@@ -1,0 +1,47 @@
+{
+ "key": "problem__noun",
+ "word": "problem",
+ "exact_form": "problem",
+ "headword": "problem",
+ "part_of_speech": "noun",
+ "definition": "something that is wrong or hard that you need to fix",
+ "example": "My bike has a problem. The tire is flat.",
+ "sense_note": "Meaning: something that is wrong or hard that you need to fix",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 317,
+ "source_sites": [
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something that is wrong or hard, that you need to fix",
+   "example": "My bike has a flat tire. That is a problem!",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "something wrong that you need to fix",
+   "example": "My bike has a problem: a flat tire.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_problem.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/problem.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

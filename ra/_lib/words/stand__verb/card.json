@@ -1,0 +1,33 @@
+{
+ "key": "stand__verb",
+ "word": "stand",
+ "exact_form": "stand",
+ "headword": "stand",
+ "part_of_speech": "verb",
+ "definition": "to be on your feet",
+ "example": "Please stand up and say hello.",
+ "sense_note": "Meaning: to be on your feet | Same spelling, other meaning(s) in the library: stand__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 11
+ },
+ "rank": 298,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_stand.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/stand.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

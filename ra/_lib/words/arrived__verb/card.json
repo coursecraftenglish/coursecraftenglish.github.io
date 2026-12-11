@@ -1,0 +1,53 @@
+{
+ "key": "arrived__verb",
+ "word": "arrived",
+ "exact_form": "arrived",
+ "headword": "arrived",
+ "part_of_speech": "verb",
+ "definition": "got to a place",
+ "example": "We arrived at school at eight.",
+ "sense_note": "Meaning: got to a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 7
+ },
+ "rank": 321,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to come to a place at the end of a trip",
+   "example": "The train arrived at the station.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to get to a place",
+   "example": "We arrived at the airport.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to come to a place",
+   "example": "We arrived at school at eight o'clock.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_arrived.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/arrived.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "ran__verb",
+ "word": "ran",
+ "exact_form": "ran",
+ "headword": "run",
+ "part_of_speech": "verb",
+ "definition": "to move very fast on your feet; ran = past of run",
+ "example": "I run in the race.",
+ "sense_note": "Meaning: to move very fast on your feet; ran = past of run | Same spelling, other meaning(s) in the library: ran__lead. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 319,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move fast on your feet",
+   "example": "She ran to the bus.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "to move your legs very fast",
+   "example": "I run to the bus stop.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_run.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/ran.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

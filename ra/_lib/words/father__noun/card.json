@@ -1,0 +1,48 @@
+{
+ "key": "father__noun",
+ "word": "father",
+ "exact_form": "father",
+ "headword": "father",
+ "part_of_speech": "noun",
+ "definition": "a dad",
+ "example": "My father is tall.",
+ "sense_note": "Meaning: a dad",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 304,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "your dad",
+   "example": "My father cooks dinner on Sunday.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a man who has a child; dad",
+   "example": "My father makes pancakes on Sunday.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_father.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/father.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

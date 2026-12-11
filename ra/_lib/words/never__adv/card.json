@@ -1,0 +1,47 @@
+{
+ "key": "never__adv",
+ "word": "never",
+ "exact_form": "never",
+ "headword": "never",
+ "part_of_speech": "adverb",
+ "definition": "not at any time; not once",
+ "example": "I never eat broccoli!",
+ "sense_note": "Meaning: not at any time; not once",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 306,
+ "source_sites": [
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not ever; not one time",
+   "example": "I never eat broccoli.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "not at any time",
+   "example": "I never eat ice cream for breakfast.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_never.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/never.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

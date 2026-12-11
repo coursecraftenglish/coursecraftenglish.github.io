@@ -1,0 +1,52 @@
+{
+ "key": "gave__verb",
+ "word": "gave",
+ "exact_form": "gave",
+ "headword": "gave",
+ "part_of_speech": "verb",
+ "definition": "let someone have something (past of give)",
+ "example": "She gave me a flower.",
+ "sense_note": "Meaning: let someone have something (past of give)",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 11
+ },
+ "rank": 294,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put something in someone's hands to keep",
+   "example": "She gave me a flower.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to let someone have something",
+   "example": "Grandma gave me a book.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to hand something to someone; gave = past of give",
+   "example": "I gave my friend a present.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_gave.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/gave.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

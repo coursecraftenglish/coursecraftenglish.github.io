@@ -1,0 +1,33 @@
+{
+ "key": "care__noun",
+ "word": "care",
+ "exact_form": "care",
+ "headword": "care",
+ "part_of_speech": "noun",
+ "definition": "when you do something slowly and carefully so it is right",
+ "example": "Carry the eggs with care.",
+ "sense_note": "Meaning: when you do something slowly and carefully so it is right | Same spelling, other meaning(s) in the library: care__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 301,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_care.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/care.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

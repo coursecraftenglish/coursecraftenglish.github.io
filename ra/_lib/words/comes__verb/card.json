@@ -1,0 +1,52 @@
+{
+ "key": "comes__verb",
+ "word": "comes",
+ "exact_form": "comes",
+ "headword": "come",
+ "part_of_speech": "verb",
+ "definition": "to arrive; to start to happen. If you come from a place, you live there or you are from there.",
+ "example": "When winter comes, it gets cold.",
+ "sense_note": "Meaning: to arrive; to start to happen. If you come from a place, you live there or you are from there.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 7
+ },
+ "rank": 322,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "deltona-c5f010",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "come out: to go from inside to outside",
+   "example": "The sun comes out after the rain.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to move toward a person or place; came = past of come",
+   "example": "My dog comes when I call him.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to move to here",
+   "example": "Please come to my party.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_come.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/comes.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

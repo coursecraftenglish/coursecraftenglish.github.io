@@ -1,0 +1,40 @@
+{
+ "key": "soon__adv",
+ "word": "soon",
+ "exact_form": "soon",
+ "headword": "soon",
+ "part_of_speech": "adverb",
+ "definition": "in a short time from now",
+ "example": "Dinner will be ready soon.",
+ "sense_note": "Meaning: in a short time from now",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 11
+ },
+ "rank": 296,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [
+  {
+   "definition": "in a short time; not long from now",
+   "example": "Dinner will be ready soon.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_soon.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/soon.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

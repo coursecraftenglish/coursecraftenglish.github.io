@@ -1,0 +1,52 @@
+{
+ "key": "visit__verb",
+ "word": "visit",
+ "exact_form": "visit",
+ "headword": "visit",
+ "part_of_speech": "verb",
+ "definition": "to go to see a place or a person",
+ "example": "We visit Grandma on Sundays.",
+ "sense_note": "Meaning: to go to see a place or a person",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 308,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "mountain-454289",
+  "placestolive-e96309",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to go and see a person or a place.",
+   "example": "We visit Grandma on Sunday.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to go and see a person or a place",
+   "example": "We visit Grandma on Sunday.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "to go to see a person or place",
+   "example": "We visit Grandma on Sunday.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_visit.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/visit.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,48 @@
+{
+ "key": "mother__noun",
+ "word": "mother",
+ "exact_form": "mother",
+ "headword": "mother",
+ "part_of_speech": "noun",
+ "definition": "a mom",
+ "example": "My mother reads to me.",
+ "sense_note": "Meaning: a mom",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 7
+ },
+ "rank": 324,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "your mom",
+   "example": "My mother sings to me.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a woman who has a child; mom",
+   "example": "My mother reads to me.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_mother.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/mother.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

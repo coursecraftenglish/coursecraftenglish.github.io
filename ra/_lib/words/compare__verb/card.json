@@ -1,0 +1,48 @@
+{
+ "key": "compare__verb",
+ "word": "compare",
+ "exact_form": "compare",
+ "headword": "compare",
+ "part_of_speech": "verb",
+ "definition": "to look at two things to see how they are the same or different",
+ "example": "I compare my tall pencil with my short pencil.",
+ "sense_note": "Meaning: to look at two things to see how they are the same or different",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 303,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look at two things to see how they are the same or not the same",
+   "example": "Compare the two apples. One is big and one is small.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to look at how things are the same and different",
+   "example": "Compare the two apples.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_compare.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/compare.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

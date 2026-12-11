@@ -1,0 +1,33 @@
+{
+ "key": "ran__lead",
+ "word": "ran",
+ "exact_form": "ran",
+ "headword": "ran",
+ "part_of_speech": "verb",
+ "definition": "led a place or group; was the boss of it",
+ "example": "My aunt runs a small bakery.",
+ "sense_note": "Meaning: led a place or group; was the boss of it | Same spelling, other meaning(s) in the library: ran__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 318,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_ran.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/ran.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

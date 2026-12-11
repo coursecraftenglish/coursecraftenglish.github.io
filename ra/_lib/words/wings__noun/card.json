@@ -1,0 +1,47 @@
+{
+ "key": "wings__noun",
+ "word": "wings",
+ "exact_form": "wings",
+ "headword": "wing",
+ "part_of_speech": "noun",
+ "definition": "a part of a bird or an insect that it uses to fly",
+ "example": "The bird opens its wings.",
+ "sense_note": "Meaning: a part of a bird or an insect that it uses to fly",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 9
+ },
+ "rank": 309,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the parts a bird or an insect uses to fly",
+   "example": "The bird opens its wings.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "the part of a bird that it uses to fly",
+   "example": "The bird spread its wings.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_wing.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/wings.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

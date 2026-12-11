@@ -1,0 +1,53 @@
+{
+ "key": "land__noun",
+ "word": "land",
+ "exact_form": "land",
+ "headword": "land",
+ "part_of_speech": "noun",
+ "definition": "the ground, not water",
+ "example": "Frogs live on land and in water.",
+ "sense_note": "Meaning: the ground, not water",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 315,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the ground, not the water",
+   "example": "Frogs can live on land and in water.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "the ground; an area of earth",
+   "example": "The farmer has a lot of land.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "the ground, not the sea",
+   "example": "The land was dry and rocky.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_land.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/land.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

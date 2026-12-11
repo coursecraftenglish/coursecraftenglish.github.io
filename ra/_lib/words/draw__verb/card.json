@@ -1,0 +1,41 @@
+{
+ "key": "draw__verb",
+ "word": "draw",
+ "exact_form": "draw",
+ "headword": "draw",
+ "part_of_speech": "verb",
+ "definition": "to make a picture with a pencil or crayon",
+ "example": "I draw a house.",
+ "sense_note": "Meaning: to make a picture with a pencil or crayon",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 312,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalneeds-3ef9c9",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_draw.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/draw.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

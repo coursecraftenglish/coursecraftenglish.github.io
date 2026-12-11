@@ -1,0 +1,36 @@
+{
+ "key": "quickly__adv",
+ "word": "quickly",
+ "exact_form": "quickly",
+ "headword": "quickly",
+ "part_of_speech": "adverb",
+ "definition": "fast",
+ "example": "The rabbit ran quickly.",
+ "sense_note": "Meaning: fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 11
+ },
+ "rank": 295,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_quickly.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/quickly.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

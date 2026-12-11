@@ -1,0 +1,40 @@
+{
+ "key": "far__adv",
+ "word": "far",
+ "exact_form": "far",
+ "headword": "far",
+ "part_of_speech": "adverb",
+ "definition": "very much (far faster = much faster)",
+ "example": "A plane is far faster than a car.",
+ "sense_note": "Meaning: very much (far faster = much faster) | Same spelling, other meaning(s) in the library: far__adj. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 8
+ },
+ "rank": 314,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "(before a word like \"earlier\" or \"bigger\") much; a lot",
+   "example": "My new bike is far faster than my old one.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_far.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/far.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}
