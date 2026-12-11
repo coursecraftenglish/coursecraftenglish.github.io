@@ -1,0 +1,34 @@
+{
+ "key": "store__verb",
+ "word": "store",
+ "exact_form": "store",
+ "headword": "store",
+ "part_of_speech": "verb",
+ "definition": "to keep something to use later",
+ "example": "Squirrels store nuts for winter.",
+ "sense_note": "Meaning: to keep something to use later",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 952,
+ "source_sites": [
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_store.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/store.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

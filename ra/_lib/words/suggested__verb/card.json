@@ -1,0 +1,33 @@
+{
+ "key": "suggested__verb",
+ "word": "suggested",
+ "exact_form": "suggested",
+ "headword": "suggest",
+ "part_of_speech": "verb",
+ "definition": "to give an idea",
+ "example": "I suggested we play a game.",
+ "sense_note": "Meaning: to give an idea",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 953,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_suggest.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/suggested.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

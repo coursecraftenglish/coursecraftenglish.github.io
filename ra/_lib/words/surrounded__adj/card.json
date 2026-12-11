@@ -1,0 +1,40 @@
+{
+ "key": "surrounded__adj",
+ "word": "surrounded",
+ "exact_form": "surrounded",
+ "headword": "surrounded",
+ "part_of_speech": "adjective",
+ "definition": "with things all around",
+ "example": "Our house is surrounded by trees.",
+ "sense_note": "Meaning: with things all around",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 954,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to be all around something",
+   "example": "Kids surround the birthday cake.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/surrounded.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/surrounded.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

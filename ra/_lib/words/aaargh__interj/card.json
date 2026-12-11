@@ -1,0 +1,33 @@
+{
+ "key": "aaargh__interj",
+ "word": "aaargh",
+ "exact_form": "aaargh",
+ "headword": "aaargh",
+ "part_of_speech": "word",
+ "definition": "a sound you make when you are very upset",
+ "example": "Aaargh! My ice cream fell!",
+ "sense_note": "Meaning: a sound you make when you are very upset",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 966,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_aaargh.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/aaargh.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

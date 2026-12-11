@@ -1,0 +1,33 @@
+{
+ "key": "tipping__verb",
+ "word": "tipping",
+ "exact_form": "tipping",
+ "headword": "tipping",
+ "part_of_speech": "verb",
+ "definition": "pouring out a little, like from a cup",
+ "example": "The moon was tipping its light on the snow.",
+ "sense_note": "Meaning: pouring out a little, like from a cup",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 959,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_tip.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/tipping.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

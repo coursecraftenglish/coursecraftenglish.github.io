@@ -1,0 +1,40 @@
+{
+ "key": "art__noun",
+ "word": "art",
+ "exact_form": "art",
+ "headword": "art",
+ "part_of_speech": "noun",
+ "definition": "pictures that people draw or paint",
+ "example": "I like art class.",
+ "sense_note": "Meaning: pictures that people draw or paint",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 979,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "drawing, painting and making beautiful things",
+   "example": "We paint in art class.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_art.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/art.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

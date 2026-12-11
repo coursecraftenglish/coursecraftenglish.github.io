@@ -1,0 +1,40 @@
+{
+ "key": "spun__verb",
+ "word": "spun",
+ "exact_form": "spun",
+ "headword": "spun",
+ "part_of_speech": "verb",
+ "definition": "turned around quickly (spin, spun)",
+ "example": "She spun round when I called her name.",
+ "sense_note": "Meaning: turned around quickly (spin, spun)",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 949,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to turn around fast; spun = past of spin",
+   "example": "The top spun on the table.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/spun.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/spun.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

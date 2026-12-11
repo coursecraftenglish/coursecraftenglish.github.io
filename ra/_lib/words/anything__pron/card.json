@@ -1,0 +1,30 @@
+{
+ "key": "anything__pron",
+ "word": "anything",
+ "exact_form": "anything",
+ "headword": "anything",
+ "part_of_speech": "pronoun",
+ "definition": "any thing at all",
+ "example": "Do you want anything?",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 977,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/anything.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

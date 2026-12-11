@@ -1,0 +1,33 @@
+{
+ "key": "admitted__verb",
+ "word": "admitted",
+ "exact_form": "admitted",
+ "headword": "admit",
+ "part_of_speech": "verb",
+ "definition": "to say that something is true, even if it is hard to say",
+ "example": "He admitted, \"I broke the vase.\"",
+ "sense_note": "Meaning: to say that something is true, even if it is hard to say",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 970,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_admit.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/admitted.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

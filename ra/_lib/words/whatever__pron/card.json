@@ -1,0 +1,33 @@
+{
+ "key": "whatever__pron",
+ "word": "whatever",
+ "exact_form": "whatever",
+ "headword": "whatever",
+ "part_of_speech": "pronoun",
+ "definition": "anything that",
+ "example": "Take whatever you need.",
+ "sense_note": "Meaning: anything that",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 964,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_whatever.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/whatever.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

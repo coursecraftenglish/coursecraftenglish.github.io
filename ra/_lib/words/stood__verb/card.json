@@ -1,0 +1,33 @@
+{
+ "key": "stood__verb",
+ "word": "stood",
+ "exact_form": "stood",
+ "headword": "stand",
+ "part_of_speech": "verb",
+ "definition": "to be on your feet",
+ "example": "He stood next to his bike.",
+ "sense_note": "Meaning: to be on your feet",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 951,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_stand.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/stood.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

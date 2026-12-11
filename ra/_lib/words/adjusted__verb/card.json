@@ -1,0 +1,40 @@
+{
+ "key": "adjusted__verb",
+ "word": "adjusted",
+ "exact_form": "adjusted",
+ "headword": "adjust",
+ "part_of_speech": "verb",
+ "definition": "to change a little to get used to something",
+ "example": "My eyes adjusted to the dark room.",
+ "sense_note": "Meaning: to change a little to get used to something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 969,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to change a little so it works or feels right",
+   "example": "My eyes adjusted to the dark room.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/adjust.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/adjusted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "alligators__noun",
+ "word": "alligators",
+ "exact_form": "alligators",
+ "headword": "alligator",
+ "part_of_speech": "noun",
+ "definition": "a big reptile with a long mouth and sharp teeth that lives near water",
+ "example": "The alligator swims in the river.",
+ "sense_note": "Meaning: a big reptile with a long mouth and sharp teeth that lives near water",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 973,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big reptile with strong jaws and a long tail; it lives in rivers",
+   "example": "The alligator swims in the river.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_alligator.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/alligators.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

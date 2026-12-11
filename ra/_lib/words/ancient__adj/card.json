@@ -1,0 +1,33 @@
+{
+ "key": "ancient__adj",
+ "word": "ancient",
+ "exact_form": "ancient",
+ "headword": "ancient",
+ "part_of_speech": "adjective",
+ "definition": "very, very old; from a long time ago",
+ "example": "We saw an ancient castle.",
+ "sense_note": "Meaning: very, very old; from a long time ago",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 975,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_ancient.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/ancient.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

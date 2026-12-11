@@ -1,0 +1,33 @@
+{
+ "key": "trust__verb",
+ "word": "trust",
+ "exact_form": "trust",
+ "headword": "trust",
+ "part_of_speech": "verb",
+ "definition": "to believe someone is good and will help you",
+ "example": "I trust my best friend.",
+ "sense_note": "Meaning: to believe someone is good and will help you",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 961,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_trust.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/trust.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}
