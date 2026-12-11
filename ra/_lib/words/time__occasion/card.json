@@ -1,0 +1,45 @@
+{
+ "key": "time__occasion",
+ "word": "time",
+ "exact_form": "time",
+ "headword": "time",
+ "part_of_speech": "noun",
+ "definition": "one of the times you do something",
+ "example": "This is my first time on a plane.",
+ "sense_note": "Meaning: one of the times you do something | Same spelling, other meaning(s) in the library: time__noun, time__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 14,
+  "tokens": 32
+ },
+ "rank": 45,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "at a time: one after another, not all together",
+   "example": "Walk up the stairs one at a time.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_time.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/time.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

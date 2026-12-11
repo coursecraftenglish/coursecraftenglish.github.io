@@ -1,0 +1,41 @@
+{
+ "key": "but__conj",
+ "word": "but",
+ "exact_form": "but",
+ "headword": "but",
+ "part_of_speech": "conjunction",
+ "definition": "a word that joins two different ideas",
+ "example": "I am tired, but I am happy.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 13,
+  "tokens": 111
+ },
+ "rank": 51,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/but.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

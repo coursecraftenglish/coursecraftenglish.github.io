@@ -1,0 +1,50 @@
+{
+ "key": "read__verb",
+ "word": "read",
+ "exact_form": "read",
+ "headword": "read",
+ "part_of_speech": "verb",
+ "definition": "to look at words and understand them",
+ "example": "I read a book at night.",
+ "sense_note": "Meaning: to look at words and understand them",
+ "tier": "content",
+ "frequency": {
+  "sites": 15,
+  "tokens": 25
+ },
+ "rank": 38,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "stayingalive-672099",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_read.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/read.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

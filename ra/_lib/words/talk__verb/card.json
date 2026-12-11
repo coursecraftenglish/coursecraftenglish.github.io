@@ -1,0 +1,55 @@
+{
+ "key": "talk__verb",
+ "word": "talk",
+ "exact_form": "talk",
+ "headword": "talk",
+ "part_of_speech": "verb",
+ "definition": "to say words to someone",
+ "example": "We talk about our day.",
+ "sense_note": "Meaning: to say words to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 14,
+  "tokens": 20
+ },
+ "rank": 48,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say things to someone",
+   "example": "I talk to my friend every day.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_talk.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/talk.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

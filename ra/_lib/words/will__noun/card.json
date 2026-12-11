@@ -1,0 +1,33 @@
+{
+ "key": "will__noun",
+ "word": "will",
+ "exact_form": "will",
+ "headword": "will",
+ "part_of_speech": "proper noun (person)",
+ "definition": "the new boy at Fort Mose. Lucius wants to teach him to read.",
+ "example": "Will wants to learn to read.",
+ "sense_note": "Meaning: the new boy at Fort Mose. Lucius wants to teach him to read.",
+ "tier": "little",
+ "frequency": {
+  "sites": 13,
+  "tokens": 73
+ },
+ "rank": 52,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_will_name.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/will.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

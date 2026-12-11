@@ -1,0 +1,68 @@
+{
+ "key": "time__noun",
+ "word": "time",
+ "exact_form": "time",
+ "headword": "time",
+ "part_of_speech": "noun",
+ "definition": "minutes, hours and days; \"for a long time\" = for many minutes or hours",
+ "example": "We waited a long time for the bus.",
+ "sense_note": "Meaning: minutes, hours and days; \"for a long time\" = for many minutes or hours | Same spelling, other meaning(s) in the library: time__occasion, time__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 14,
+  "tokens": 32
+ },
+ "rank": 44,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one moment in the past",
+   "example": "Remember the time we went to the zoo?",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "minutes, hours and days",
+   "example": "It's time for bed.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "a period, like hours, days or years",
+   "example": "We had a great time at the beach.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "what we measure in minutes, hours and days; also a moment",
+   "example": "It is time to go to bed.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "minutes, hours, days and years",
+   "example": "We spent some time at the beach.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_time.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/time.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}
