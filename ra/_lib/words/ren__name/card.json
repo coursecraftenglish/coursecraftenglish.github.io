@@ -1,0 +1,28 @@
+{
+ "key": "ren__name",
+ "word": "ren",
+ "exact_form": "ren",
+ "headword": "rené",
+ "part_of_speech": "name",
+ "definition": "Mary's mom. René takes care of the farm money and the workers.",
+ "example": "René says, \"I'm proud of my family!\"",
+ "sense_note": "Meaning: Mary's mom. René takes care of the farm money and the workers.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1592,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_rene.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

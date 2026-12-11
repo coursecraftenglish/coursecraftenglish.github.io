@@ -1,0 +1,33 @@
+{
+ "key": "shyly__adv",
+ "word": "shyly",
+ "exact_form": "shyly",
+ "headword": "shyly",
+ "part_of_speech": "adverb",
+ "definition": "in a quiet way, a little afraid to talk to people",
+ "example": "The new girl smiled shyly.",
+ "sense_note": "Meaning: in a quiet way, a little afraid to talk to people",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1608,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shyly.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shyly.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "selection__noun",
+ "word": "selection",
+ "exact_form": "selection",
+ "headword": "selection",
+ "part_of_speech": "noun",
+ "definition": "a story or text that someone chose for you to read",
+ "example": "Our reading selection today is about bees.",
+ "sense_note": "Meaning: a story or text that someone chose for you to read",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1604,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_selection.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/selection.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

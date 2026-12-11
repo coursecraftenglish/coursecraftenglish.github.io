@@ -1,0 +1,33 @@
+{
+ "key": "slap__verb",
+ "word": "slap",
+ "exact_form": "slap",
+ "headword": "slap",
+ "part_of_speech": "verb",
+ "definition": "to hit fast with your open hand",
+ "example": "I slap the mosquito on my arm.",
+ "sense_note": "Meaning: to hit fast with your open hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1611,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_slap.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/slap.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

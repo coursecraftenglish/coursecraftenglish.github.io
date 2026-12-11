@@ -1,0 +1,33 @@
+{
+ "key": "squealed__verb",
+ "word": "squealed",
+ "exact_form": "squealed",
+ "headword": "squeal",
+ "part_of_speech": "verb",
+ "definition": "to make a long, high noise",
+ "example": "The kids squealed with joy on the roller coaster.",
+ "sense_note": "Meaning: to make a long, high noise",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1621,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/squeal.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/squealed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

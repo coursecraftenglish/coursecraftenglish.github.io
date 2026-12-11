@@ -1,0 +1,33 @@
+{
+ "key": "scales__noun",
+ "word": "scales",
+ "exact_form": "scales",
+ "headword": "scale",
+ "part_of_speech": "noun",
+ "definition": "one of the small, hard, flat pieces that cover the skin of a fish or snake",
+ "example": "A fish has shiny scales.",
+ "sense_note": "Meaning: one of the small, hard, flat pieces that cover the skin of a fish or snake",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1601,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_scale.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/scales.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

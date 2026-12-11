@@ -1,0 +1,33 @@
+{
+ "key": "smoke__noun",
+ "word": "smoke",
+ "exact_form": "smoke",
+ "headword": "smoke",
+ "part_of_speech": "noun",
+ "definition": "the gray cloud that comes from fire",
+ "example": "Smoke came out of the chimney.",
+ "sense_note": "Meaning: the gray cloud that comes from fire",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1614,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_smoke.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/smoke.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

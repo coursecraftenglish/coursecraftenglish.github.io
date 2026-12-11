@@ -1,0 +1,33 @@
+{
+ "key": "solar__adj",
+ "word": "solar",
+ "exact_form": "solar",
+ "headword": "solar",
+ "part_of_speech": "adjective",
+ "definition": "from the sun or using the sun",
+ "example": "Solar lights work with sunshine.",
+ "sense_note": "Meaning: from the sun or using the sun",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1618,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_solar.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/solar.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

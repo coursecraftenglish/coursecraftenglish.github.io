@@ -1,0 +1,33 @@
+{
+ "key": "sobbed__verb",
+ "word": "sobbed",
+ "exact_form": "sobbed",
+ "headword": "sob",
+ "part_of_speech": "verb",
+ "definition": "to cry loudly",
+ "example": "The little boy sobbed when he lost his balloon.",
+ "sense_note": "Meaning: to cry loudly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1616,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/sob.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sobbed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "sacagawea__noun",
+ "word": "sacagawea",
+ "exact_form": "sacagawea",
+ "headword": "sacagawea",
+ "part_of_speech": "proper noun",
+ "definition": "a Shoshone woman who helped Lewis and Clark on their trip",
+ "example": "Sacagawea helped the explorers talk to the Shoshone.",
+ "sense_note": "Meaning: a Shoshone woman who helped Lewis and Clark on their trip",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1596,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_sacagawea.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/sacagawea.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

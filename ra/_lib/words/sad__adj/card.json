@@ -1,0 +1,33 @@
+{
+ "key": "sad__adj",
+ "word": "sad",
+ "exact_form": "sad",
+ "headword": "sad",
+ "part_of_speech": "adjective",
+ "definition": "not happy",
+ "example": "The boy is sad because he lost his toy.",
+ "sense_note": "Meaning: not happy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1597,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_sad.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/sad.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

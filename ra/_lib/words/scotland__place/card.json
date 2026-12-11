@@ -1,0 +1,33 @@
+{
+ "key": "scotland__place",
+ "word": "scotland",
+ "exact_form": "scotland",
+ "headword": "scotland",
+ "part_of_speech": "place",
+ "definition": "a country in the north of the United Kingdom",
+ "example": "Scotland has many castles.",
+ "sense_note": "Meaning: a country in the north of the United Kingdom",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1602,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_scotland.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/scotland.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

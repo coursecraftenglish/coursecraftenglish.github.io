@@ -1,0 +1,33 @@
+{
+ "key": "smirked__verb",
+ "word": "smirked",
+ "exact_form": "smirked",
+ "headword": "smirk",
+ "part_of_speech": "verb",
+ "definition": "to smile in a rude way, like you know better",
+ "example": "He smirked when I dropped the ball.",
+ "sense_note": "Meaning: to smile in a rude way, like you know better",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1613,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/smirk.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/smirked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

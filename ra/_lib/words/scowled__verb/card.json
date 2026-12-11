@@ -1,0 +1,33 @@
+{
+ "key": "scowled__verb",
+ "word": "scowled",
+ "exact_form": "scowled",
+ "headword": "scowl",
+ "part_of_speech": "verb",
+ "definition": "to look at someone in an angry way",
+ "example": "He scowled when he lost the game.",
+ "sense_note": "Meaning: to look at someone in an angry way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1603,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/scowl.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/scowled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

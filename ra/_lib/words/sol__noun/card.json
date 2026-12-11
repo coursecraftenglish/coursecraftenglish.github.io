@@ -1,0 +1,33 @@
+{
+ "key": "sol__noun",
+ "word": "sol",
+ "exact_form": "sol",
+ "headword": "sol",
+ "part_of_speech": "proper noun (name)",
+ "definition": "Grandpa's name",
+ "example": "Grandma says, \"Sol, what are you telling that child?\"",
+ "sense_note": "Meaning: Grandpa's name",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1617,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_sol.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/sol.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

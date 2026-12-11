@@ -1,0 +1,33 @@
+{
+ "key": "snowflakes__noun",
+ "word": "snowflakes",
+ "exact_form": "snowflakes",
+ "headword": "snowflake",
+ "part_of_speech": "noun",
+ "definition": "one small piece of snow; it has six sides or six arms",
+ "example": "A snowflake landed on my black glove.",
+ "sense_note": "Meaning: one small piece of snow; it has six sides or six arms",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1615,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_snowflake.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/snowflakes.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
