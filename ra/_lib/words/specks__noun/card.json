@@ -1,0 +1,33 @@
+{
+ "key": "specks__noun",
+ "word": "specks",
+ "exact_form": "specks",
+ "headword": "speck",
+ "part_of_speech": "noun",
+ "definition": "a very, very small spot",
+ "example": "There is a speck of dirt on my white shirt.",
+ "sense_note": "Meaning: a very, very small spot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2677,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_speck.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/specks.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

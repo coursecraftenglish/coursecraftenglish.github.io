@@ -1,0 +1,33 @@
+{
+ "key": "stabbed__verb",
+ "word": "stabbed",
+ "exact_form": "stabbed",
+ "headword": "stab",
+ "part_of_speech": "verb",
+ "definition": "to push something sharp or pointed hard at something",
+ "example": "He stabbed his finger at the map.",
+ "sense_note": "Meaning: to push something sharp or pointed hard at something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2694,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stab.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/stabbed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "staring__verb",
+ "word": "staring",
+ "exact_form": "staring",
+ "headword": "stare",
+ "part_of_speech": "verb",
+ "definition": "to look at something for a long time",
+ "example": "The kids stared at the giant cake.",
+ "sense_note": "Meaning: to look at something for a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2702,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stare.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/staring.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

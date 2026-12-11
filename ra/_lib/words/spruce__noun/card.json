@@ -1,0 +1,33 @@
+{
+ "key": "spruce__noun",
+ "word": "spruce",
+ "exact_form": "spruce",
+ "headword": "spruce",
+ "part_of_speech": "noun",
+ "definition": "a tall tree with short sharp needles that stays green all year",
+ "example": "Spruce trees grow in the cold north.",
+ "sense_note": "Meaning: a tall tree with short sharp needles that stays green all year",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2691,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_spruce.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/spruce.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

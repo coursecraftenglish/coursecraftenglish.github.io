@@ -1,0 +1,33 @@
+{
+ "key": "spider__noun",
+ "word": "spider",
+ "exact_form": "spider",
+ "headword": "spider",
+ "part_of_speech": "noun",
+ "definition": "a small animal with eight legs that is not an insect",
+ "example": "A spider makes a web.",
+ "sense_note": "Meaning: a small animal with eight legs that is not an insect",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2679,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_spider.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/spider.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

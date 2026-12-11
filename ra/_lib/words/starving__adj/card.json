@@ -1,0 +1,33 @@
+{
+ "key": "starving__adj",
+ "word": "starving",
+ "exact_form": "starving",
+ "headword": "starving",
+ "part_of_speech": "adjective",
+ "definition": "very, very hungry",
+ "example": "I'm starving! What's for dinner?",
+ "sense_note": "Meaning: very, very hungry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2705,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/starving.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/starving.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

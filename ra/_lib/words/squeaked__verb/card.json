@@ -1,0 +1,33 @@
+{
+ "key": "squeaked__verb",
+ "word": "squeaked",
+ "exact_form": "squeaked",
+ "headword": "squeak",
+ "part_of_speech": "verb",
+ "definition": "to make a short, high sound",
+ "example": "The mouse squeaked.",
+ "sense_note": "Meaning: to make a short, high sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2692,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/squeak.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/squeaked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

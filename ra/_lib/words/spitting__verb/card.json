@@ -1,0 +1,33 @@
+{
+ "key": "spitting__verb",
+ "word": "spitting",
+ "exact_form": "spitting",
+ "headword": "spit",
+ "part_of_speech": "verb",
+ "definition": "to push water out of your mouth; it is rude",
+ "example": "Please do not spit on the floor.",
+ "sense_note": "Meaning: to push water out of your mouth; it is rude",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2684,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_spitting.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/spitting.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

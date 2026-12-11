@@ -1,0 +1,33 @@
+{
+ "key": "sprinkler__noun",
+ "word": "sprinkler",
+ "exact_form": "sprinkler",
+ "headword": "sprinkler",
+ "part_of_speech": "noun",
+ "definition": "a machine that sprays water on grass",
+ "example": "The kids ran through the sprinkler.",
+ "sense_note": "Meaning: a machine that sprays water on grass",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2690,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_sprinkler.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/sprinkler.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

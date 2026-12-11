@@ -1,0 +1,33 @@
+{
+ "key": "sporty_looking__adj",
+ "word": "sporty-looking",
+ "exact_form": "sporty-looking",
+ "headword": "sporty-looking",
+ "part_of_speech": "adjective",
+ "definition": "looking strong and good at sports",
+ "example": "The sporty-looking girl ran very fast.",
+ "sense_note": "Meaning: looking strong and good at sports",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2688,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/sporty-looking.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sporty_looking.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

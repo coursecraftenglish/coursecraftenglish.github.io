@@ -1,0 +1,33 @@
+{
+ "key": "sprig__noun",
+ "word": "sprig",
+ "exact_form": "sprig",
+ "headword": "sprig",
+ "part_of_speech": "noun",
+ "definition": "a small stem with leaves or flowers on it",
+ "example": "She put a sprig of mint in her drink.",
+ "sense_note": "Meaning: a small stem with leaves or flowers on it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2689,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/sprig.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sprig.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

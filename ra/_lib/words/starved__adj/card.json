@@ -1,0 +1,33 @@
+{
+ "key": "starved__adj",
+ "word": "starved",
+ "exact_form": "starved",
+ "headword": "starved",
+ "part_of_speech": "adjective",
+ "definition": "very, very hungry because you had no food for a long time",
+ "example": "After the long trip, the dog was starved.",
+ "sense_note": "Meaning: very, very hungry because you had no food for a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2704,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_starved.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/starved.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

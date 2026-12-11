@@ -1,0 +1,33 @@
+{
+ "key": "spirit__noun",
+ "word": "spirit",
+ "exact_form": "spirit",
+ "headword": "spirit",
+ "part_of_speech": "noun",
+ "definition": "a strong, brave, happy feeling inside you",
+ "example": "The team played with great spirit.",
+ "sense_note": "Meaning: a strong, brave, happy feeling inside you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2683,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_spirit.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/spirit.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "stagger__verb",
+ "word": "stagger",
+ "exact_form": "stagger",
+ "headword": "stagger",
+ "part_of_speech": "verb",
+ "definition": "to walk in a wobbly way, almost falling",
+ "example": "He staggered under the heavy box.",
+ "sense_note": "Meaning: to walk in a wobbly way, almost falling",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2696,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_stagger.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/stagger.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}
