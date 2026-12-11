@@ -1,0 +1,33 @@
+{
+ "key": "clay__noun",
+ "word": "clay",
+ "exact_form": "clay",
+ "headword": "clay",
+ "part_of_speech": "noun",
+ "definition": "soft, wet earth that you can shape and then let dry",
+ "example": "We made a bowl out of clay.",
+ "sense_note": "Meaning: soft, wet earth that you can shape and then let dry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1317,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_clay.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/clay.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

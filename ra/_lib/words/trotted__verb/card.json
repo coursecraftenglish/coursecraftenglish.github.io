@@ -1,0 +1,33 @@
+{
+ "key": "trotted__verb",
+ "word": "trotted",
+ "exact_form": "trotted",
+ "headword": "trot",
+ "part_of_speech": "verb",
+ "definition": "to run with short, quick steps, like a horse",
+ "example": "The pony trotted around the field.",
+ "sense_note": "Meaning: to run with short, quick steps, like a horse",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1348,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/trot.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/trotted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

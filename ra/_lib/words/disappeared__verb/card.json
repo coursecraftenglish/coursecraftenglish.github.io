@@ -1,0 +1,33 @@
+{
+ "key": "disappeared__verb",
+ "word": "disappeared",
+ "exact_form": "disappeared",
+ "headword": "disappear",
+ "part_of_speech": "verb",
+ "definition": "to go away so you cannot see it",
+ "example": "The sun disappeared behind a cloud.",
+ "sense_note": "Meaning: to go away so you cannot see it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1323,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/disappear.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/disappeared.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

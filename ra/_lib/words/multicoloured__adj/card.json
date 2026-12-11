@@ -1,0 +1,33 @@
+{
+ "key": "multicoloured__adj",
+ "word": "multicoloured",
+ "exact_form": "multicoloured",
+ "headword": "multicoloured",
+ "part_of_speech": "adjective",
+ "definition": "with many different colours",
+ "example": "I have a multicoloured umbrella.",
+ "sense_note": "Meaning: with many different colours",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1336,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/multicoloured.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/multicoloured.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "crickets__noun",
+ "word": "crickets",
+ "exact_form": "crickets",
+ "headword": "cricket",
+ "part_of_speech": "noun",
+ "definition": "a small jumping insect that makes a chirping sound",
+ "example": "A cricket sings at night.",
+ "sense_note": "Meaning: a small jumping insect that makes a chirping sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1319,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_cricket.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/crickets.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

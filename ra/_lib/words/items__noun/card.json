@@ -1,0 +1,33 @@
+{
+ "key": "items__noun",
+ "word": "items",
+ "exact_form": "items",
+ "headword": "items",
+ "part_of_speech": "noun",
+ "definition": "things. One thing is an item.",
+ "example": "There are five items in my lunch box.",
+ "sense_note": "Meaning: things. One thing is an item.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1332,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_items.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/items.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

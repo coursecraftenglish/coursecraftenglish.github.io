@@ -1,0 +1,33 @@
+{
+ "key": "curls__noun",
+ "word": "curls",
+ "exact_form": "curls",
+ "headword": "curl",
+ "part_of_speech": "noun",
+ "definition": "a piece of hair in a round, twisted shape",
+ "example": "She has long black curls.",
+ "sense_note": "Meaning: a piece of hair in a round, twisted shape",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1322,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/curl.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/curls.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

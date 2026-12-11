@@ -1,0 +1,33 @@
+{
+ "key": "meadow__noun",
+ "word": "meadow",
+ "exact_form": "meadow",
+ "headword": "meadow",
+ "part_of_speech": "noun",
+ "definition": "a field of grass and flowers",
+ "example": "Cows eat in the meadow.",
+ "sense_note": "Meaning: a field of grass and flowers",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1334,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_meadow.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/meadow.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

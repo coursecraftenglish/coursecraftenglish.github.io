@@ -1,0 +1,33 @@
+{
+ "key": "leapt__verb",
+ "word": "leapt",
+ "exact_form": "leapt",
+ "headword": "leapt",
+ "part_of_speech": "verb",
+ "definition": "jumped high or far (leap, leapt)",
+ "example": "The cat leapt onto the sofa.",
+ "sense_note": "Meaning: jumped high or far (leap, leapt)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1333,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/leapt.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/leapt.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

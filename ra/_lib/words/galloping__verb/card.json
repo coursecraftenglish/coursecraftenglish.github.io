@@ -1,0 +1,33 @@
+{
+ "key": "galloping__verb",
+ "word": "galloping",
+ "exact_form": "galloping",
+ "headword": "gallop",
+ "part_of_speech": "verb",
+ "definition": "to run very fast, like a horse",
+ "example": "The horse galloped across the field.",
+ "sense_note": "Meaning: to run very fast, like a horse",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1327,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gallop.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/galloping.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

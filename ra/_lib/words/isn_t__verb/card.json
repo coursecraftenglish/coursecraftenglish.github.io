@@ -1,0 +1,24 @@
+{
+ "key": "isn_t__verb",
+ "word": "isn't",
+ "exact_form": "isn't",
+ "headword": "isn't",
+ "part_of_speech": "verb (is not)",
+ "definition": "is not",
+ "example": "It isn't cold today.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1331,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "pupils__noun",
+ "word": "pupils",
+ "exact_form": "pupils",
+ "headword": "pupil",
+ "part_of_speech": "noun",
+ "definition": "a student at school",
+ "example": "There are thirty pupils in my class.",
+ "sense_note": "Meaning: a student at school",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1339,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/pupil.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/pupils.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

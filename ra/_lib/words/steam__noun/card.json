@@ -1,0 +1,33 @@
+{
+ "key": "steam__noun",
+ "word": "steam",
+ "exact_form": "steam",
+ "headword": "steam",
+ "part_of_speech": "noun",
+ "definition": "the hot cloud that comes from boiling water",
+ "example": "Steam comes out of the hot kettle.",
+ "sense_note": "Meaning: the hot cloud that comes from boiling water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1343,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/18.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/steam.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

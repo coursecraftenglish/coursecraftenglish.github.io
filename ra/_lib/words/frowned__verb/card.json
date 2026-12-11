@@ -1,0 +1,33 @@
+{
+ "key": "frowned__verb",
+ "word": "frowned",
+ "exact_form": "frowned",
+ "headword": "frown",
+ "part_of_speech": "verb",
+ "definition": "to move your eyebrows together because you are unhappy or thinking",
+ "example": "Dad frowned at the messy room.",
+ "sense_note": "Meaning: to move your eyebrows together because you are unhappy or thinking",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1326,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/frown.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/frowned.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

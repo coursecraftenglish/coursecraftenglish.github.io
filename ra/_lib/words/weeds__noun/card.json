@@ -1,0 +1,28 @@
+{
+ "key": "weeds__noun",
+ "word": "weeds",
+ "exact_form": "weeds",
+ "headword": "weed",
+ "part_of_speech": "noun",
+ "definition": "a wild plant that grows where you do not want it",
+ "example": "We pull the weeds out of the garden.",
+ "sense_note": "Meaning: a wild plant that grows where you do not want it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1350,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_weed.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

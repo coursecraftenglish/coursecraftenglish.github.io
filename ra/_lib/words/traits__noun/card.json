@@ -1,0 +1,37 @@
+{
+ "key": "traits__noun",
+ "word": "traits",
+ "exact_form": "traits",
+ "headword": "trait",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one trait; parts or habits that make an animal the way it is",
+ "example": "Stripes and a long tail are traits of a tiger.",
+ "sense_note": "Meaning: more than one trait; parts or habits that make an animal the way it is",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1347,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_trait.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/traits.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

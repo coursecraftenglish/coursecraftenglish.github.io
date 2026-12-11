@@ -1,0 +1,24 @@
+{
+ "key": "they_d__contr",
+ "word": "they'd",
+ "exact_form": "they'd",
+ "headword": "they'd",
+ "part_of_speech": "contraction",
+ "definition": "they had or they would",
+ "example": "They'd like to come.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1345,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

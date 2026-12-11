@@ -1,0 +1,33 @@
+{
+ "key": "settlement__noun",
+ "word": "settlement",
+ "exact_form": "settlement",
+ "headword": "settlement",
+ "part_of_speech": "noun",
+ "definition": "a new place where people come to live",
+ "example": "The settlement had ten small houses.",
+ "sense_note": "Meaning: a new place where people come to live",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1341,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_settlement.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/settlement.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

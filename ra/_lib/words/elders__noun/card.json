@@ -1,0 +1,33 @@
+{
+ "key": "elders__noun",
+ "word": "elders",
+ "exact_form": "elders",
+ "headword": "elders",
+ "part_of_speech": "noun",
+ "definition": "the older, wise people of a group",
+ "example": "The elders tell stories to the children.",
+ "sense_note": "Meaning: the older, wise people of a group",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1324,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_elder.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/elders.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

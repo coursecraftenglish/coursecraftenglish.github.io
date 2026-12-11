@@ -1,0 +1,33 @@
+{
+ "key": "purple__adj",
+ "word": "purple",
+ "exact_form": "purple",
+ "headword": "purple",
+ "part_of_speech": "adjective",
+ "definition": "a colour made from red and blue",
+ "example": "Grapes are purple.",
+ "sense_note": "Meaning: a colour made from red and blue",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1340,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/purple.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/purple.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

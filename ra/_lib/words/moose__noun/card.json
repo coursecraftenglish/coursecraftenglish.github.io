@@ -1,0 +1,33 @@
+{
+ "key": "moose__noun",
+ "word": "moose",
+ "exact_form": "moose",
+ "headword": "moose",
+ "part_of_speech": "noun",
+ "definition": "a very big animal with long legs; the males have big flat antlers",
+ "example": "A moose eats plants by the lake.",
+ "sense_note": "Meaning: a very big animal with long legs; the males have big flat antlers",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1335,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_moose.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/moose.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

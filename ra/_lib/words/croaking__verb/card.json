@@ -1,0 +1,33 @@
+{
+ "key": "croaking__verb",
+ "word": "croaking",
+ "exact_form": "croaking",
+ "headword": "croak",
+ "part_of_speech": "verb",
+ "definition": "to make a deep, rough sound like a frog",
+ "example": "The frogs croaked by the pond.",
+ "sense_note": "Meaning: to make a deep, rough sound like a frog",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1320,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/croak.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/croaking.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
