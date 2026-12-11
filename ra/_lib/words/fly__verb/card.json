@@ -55,5 +55,99 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "fl",
+    "say": "fl",
+    "ph": [
+     "F",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "y",
+    "say": "eye",
+    "ph": [
+     "AY"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "F",
+   "L",
+   "AY1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": -0.179,
+    "join": {
+     "whisper": "Fly.",
+     "parakeet": "Fly.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": -1.109,
+      "gop_alt": [
+       "F",
+       "V"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Do what",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": -0.317,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "Why?",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 \"fl\": no listener agrees (Whisper '[BLANK_AUDIO]', Parakeet 'Do what', closest other sound F->V)",
+   "part 2 \"y\": no listener agrees (Whisper 'Bye.', Parakeet 'Why?', closest other sound AY->AA)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0,
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }

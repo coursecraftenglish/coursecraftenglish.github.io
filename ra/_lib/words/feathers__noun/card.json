@@ -53,5 +53,166 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "feath",
+    "say": "FETH",
+    "ph": [
+     "F",
+     "EH",
+     "DH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ers",
+    "say": "erz",
+    "ph": [
+     "ER",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "F",
+   "EH1",
+   "DH",
+   "ER0",
+   "Z"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "cut+tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.393,
+    "join": {
+     "whisper": "Feathers.",
+     "parakeet": "Feathers",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.26,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Feather.",
+      "parakeet": "Feather",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.5,
+      "gop": -0.167,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "Evers.",
+      "parakeet": "There's",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.357,
+    "join": {
+     "whisper": "- That is.",
+     "parakeet": "Fairs",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.21,
+      "gop": -0.317,
+      "gop_alt": [
+       "DH",
+       "D"
+      ],
+      "whisper": "Fair.",
+      "parakeet": "Seven",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.61,
+      "gop": -0.055,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "Ers",
+      "parakeet": "Errors",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.646,
+    "join": {
+     "whisper": "Feather errors.",
+     "parakeet": "Feathers",
+     "heard_word": true,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.26,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Feather.",
+      "parakeet": "Feather",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.61,
+      "gop": -0.055,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "Ers",
+      "parakeet": "Errors",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

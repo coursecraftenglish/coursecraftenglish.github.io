@@ -40,5 +40,101 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "f",
+    "say": "f",
+    "ph": [
+     "F"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "all",
+    "say": "awl",
+    "ph": [
+     "AO",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "F",
+   "AO1",
+   "L"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": -0.531,
+    "join": {
+     "whisper": "Buh-bye.",
+     "parakeet": "Pabal.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.09,
+      "gop": -0.324,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.806,
+      "gop_alt": [
+       "AO",
+       "OW"
+      ],
+      "whisper": "Fall.",
+      "parakeet": "Ball",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 duration 0.09 s",
+   "part 1 \"f\": no listener agrees (Whisper '[BLANK_AUDIO]', Parakeet '', closest other sound F->TH)",
+   "part 2 \"all\": no listener agrees (Whisper 'Fall.', Parakeet 'Ball', closest other sound AO->OW)",
+   "joined parts not heard as the word (Whisper 'Buh-bye.', Parakeet 'Pabal.')"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0,
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }
