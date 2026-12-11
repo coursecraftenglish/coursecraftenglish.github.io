@@ -36,5 +36,137 @@
   "source_site": "energydebate-b9c81f",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "clas",
+    "say": "KLAS",
+    "ph": [
+     "K",
+     "L",
+     "AE",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "sroom",
+    "say": "sroom",
+    "ph": [
+     "S",
+     "R",
+     "UW",
+     "M"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "K",
+   "L",
+   "AE1",
+   "S",
+   "R",
+   "UW2",
+   "M"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Klas.",
+    "Sroom."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.159,
+    "join": {
+     "whisper": "classroom.",
+     "parakeet": "Classroom.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.23,
+      "gop": -1.011,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Bye!",
+      "parakeet": "Why",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.64,
+      "gop": -0.235,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "classroom.",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.504,
+    "join": {
+     "whisper": "Class, shrum.",
+     "parakeet": "classroom",
+     "heard_word": true,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.58,
+      "gop": -0.593,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Class.",
+      "parakeet": "Class",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.66,
+      "gop": -0.291,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "Surum",
+      "parakeet": "Sroom",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

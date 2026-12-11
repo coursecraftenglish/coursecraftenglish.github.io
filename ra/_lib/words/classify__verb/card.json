@@ -43,5 +43,218 @@
   "source_site": "animalneeds-3ef9c9",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "clas",
+    "say": "KLAS",
+    "ph": [
+     "K",
+     "L",
+     "AE",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "si",
+    "say": "suh",
+    "ph": [
+     "S",
+     "AH"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "fy",
+    "say": "fy",
+    "ph": [
+     "F",
+     "AY"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: KLAS · suh · fy.",
+  "pron": [
+   "K",
+   "L",
+   "AE1",
+   "S",
+   "AH0",
+   "F",
+   "AY2"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "tts+tts+cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.006,
+    "join": {
+     "whisper": "Class of Sify.",
+     "parakeet": "Classify",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.45,
+      "gop": -0.499,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Class of",
+      "parakeet": "Classic",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.23,
+      "gop": -0.065,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "So",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.882,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "Fi",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.367,
+    "join": {
+     "whisper": "Class, so fee.",
+     "parakeet": "Class s fee.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.61,
+      "gop": -0.501,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Class.",
+      "parakeet": "Class",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.559,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Sir.",
+      "parakeet": "Sir",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": -0.338,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "Fee",
+      "parakeet": "Fee.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.473,
+    "join": {
+     "whisper": "Class. So, bye.",
+     "parakeet": "Class Sir Fi",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.61,
+      "gop": -0.501,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Class.",
+      "parakeet": "Class",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.559,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Sir.",
+      "parakeet": "Sir",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.882,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "Fi",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
