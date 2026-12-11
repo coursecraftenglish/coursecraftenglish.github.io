@@ -33,5 +33,165 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "tar",
+    "say": "TAR",
+    "ph": [
+     "T",
+     "AA",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "si",
+    "say": "see",
+    "ph": [
+     "S",
+     "IY"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "er",
+    "say": "er",
+    "ph": [
+     "ER"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: TAR · see · er.",
+  "pron": [
+   "T",
+   "AA1",
+   "R",
+   "S",
+   "IY0",
+   "ER0"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Tar.",
+    "See.",
+    "Er."
+   ],
+   "per_part": null,
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.276,
+    "join": {
+     "whisper": "Tars here.",
+     "parakeet": "Tartasir",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": -0.358,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "Tarsi.",
+      "parakeet": "Target.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": 0.086,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "See you.",
+      "parakeet": "I see it.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.26,
+      "gop": 0.128,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Here.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.433,
+    "join": {
+     "whisper": "TAR, SEE, IR.",
+     "parakeet": "Tar, see, er.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.48,
+      "gop": -0.787,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "TAR!",
+      "parakeet": "Tar",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": -0.674,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "See",
+      "parakeet": "C",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": 0.99,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Urgh.",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
