@@ -1,0 +1,49 @@
+{
+ "key": "get__verb",
+ "word": "get",
+ "exact_form": "get",
+ "headword": "get",
+ "part_of_speech": "verb",
+ "definition": "to receive or have something",
+ "example": "I get a present on my birthday.",
+ "sense_note": "Meaning: to receive or have something",
+ "tier": "content",
+ "frequency": {
+  "sites": 11,
+  "tokens": 41
+ },
+ "rank": 80,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to take or have something",
+   "example": "Birds use their beaks to get food.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to take, find or receive something",
+   "example": "Birds get food from trees.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_get.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/get.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

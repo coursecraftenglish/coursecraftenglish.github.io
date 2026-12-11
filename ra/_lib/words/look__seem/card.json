@@ -1,0 +1,37 @@
+{
+ "key": "look__seem",
+ "word": "look",
+ "exact_form": "look",
+ "headword": "look",
+ "part_of_speech": "verb",
+ "definition": "to seem; to be like this when you see it",
+ "example": "The cake looks yummy!",
+ "sense_note": "Meaning: to seem; to be like this when you see it | Same spelling, other meaning(s) in the library: look__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 12,
+  "tokens": 41
+ },
+ "rank": 66,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_look_seem.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/look.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

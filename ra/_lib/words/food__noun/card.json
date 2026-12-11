@@ -1,0 +1,68 @@
+{
+ "key": "food__noun",
+ "word": "food",
+ "exact_form": "food",
+ "headword": "food",
+ "part_of_speech": "noun",
+ "definition": "what people and animals eat",
+ "example": "Bread is my favorite food.",
+ "sense_note": "Meaning: what people and animals eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 12,
+  "tokens": 43
+ },
+ "rank": 64,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "things you eat",
+   "example": "I like healthy food.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "the things that people and animals eat.",
+   "example": "Pizza is my favorite food.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "things that people and animals eat",
+   "example": "Rice is my favorite food.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "things we eat",
+   "example": "We bought food for the picnic.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_food.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/food.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "if__conj",
+ "word": "if",
+ "exact_form": "if",
+ "headword": "if",
+ "part_of_speech": "conjunction",
+ "definition": "a word for something that may happen",
+ "example": "If it rains, I use an umbrella.",
+ "sense_note": "Meaning: a word for something that may happen",
+ "tier": "little",
+ "frequency": {
+  "sites": 12,
+  "tokens": 41
+ },
+ "rank": 65,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_if.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/if.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

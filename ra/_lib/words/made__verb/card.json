@@ -1,0 +1,67 @@
+{
+ "key": "made__verb",
+ "word": "made",
+ "exact_form": "made",
+ "headword": "make",
+ "part_of_speech": "verb",
+ "definition": "to build or create something",
+ "example": "I make a card for my mom.",
+ "sense_note": "Meaning: to build or create something",
+ "tier": "content",
+ "frequency": {
+  "sites": 12,
+  "tokens": 32
+ },
+ "rank": 70,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalneeds-3ef9c9",
+  "familiesworking-531dc5",
+  "mountain-454289",
+  "placestolive-e96309",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to build or create something; made = past of make",
+   "example": "I made a paper airplane.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to build something or put things together, so you have something new. made = the past of make.",
+   "example": "I made a card for Mom.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to build or put something together",
+   "example": "I made a paper boat.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "to build or cause something; made = past of make",
+   "example": "We made a cake together.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to build something or to do something new",
+   "example": "Mom and I make a cake.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_make.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/made.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

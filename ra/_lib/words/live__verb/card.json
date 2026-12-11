@@ -1,0 +1,73 @@
+{
+ "key": "live__verb",
+ "word": "live",
+ "exact_form": "live",
+ "headword": "live",
+ "part_of_speech": "verb",
+ "definition": "to have your home in a place; to be alive",
+ "example": "Fish live in water.",
+ "sense_note": "Meaning: to have your home in a place; to be alive",
+ "tier": "content",
+ "frequency": {
+  "sites": 12,
+  "tokens": 65
+ },
+ "rank": 61,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to be alive; or to have your home in a place",
+   "example": "Fish live in water.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to have your home in a place",
+   "example": "Fish live in water.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "to be alive. People need food and water to live.",
+   "example": "Fish need water to live.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to be alive; to live for something = to love it most",
+   "example": "Fish live in water.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "alive; not dead",
+   "example": "A live bird sings in the tree.",
+   "site": "allkindsanimals-8bc3e1"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_live.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/live.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

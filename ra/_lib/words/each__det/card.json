@@ -1,0 +1,50 @@
+{
+ "key": "each__det",
+ "word": "each",
+ "exact_form": "each",
+ "headword": "each",
+ "part_of_speech": "determiner",
+ "definition": "every one of a group, one by one",
+ "example": "Each child has a ball.",
+ "sense_note": "Meaning: every one of a group, one by one",
+ "tier": "little",
+ "frequency": {
+  "sites": 12,
+  "tokens": 28
+ },
+ "rank": 72,
+ "source_sites": [
+  "deltona-c5f010",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "every one",
+   "example": "Each child got a sticker.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "every one, one by one",
+   "example": "Each child has a pencil.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_each.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/each.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

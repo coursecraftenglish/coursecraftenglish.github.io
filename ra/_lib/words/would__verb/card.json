@@ -1,0 +1,37 @@
+{
+ "key": "would__verb",
+ "word": "would",
+ "exact_form": "would",
+ "headword": "would",
+ "part_of_speech": "verb",
+ "definition": "a word to talk about something that could happen",
+ "example": "It would be fun to fly.",
+ "sense_note": "Meaning: a word to talk about something that could happen",
+ "tier": "little",
+ "frequency": {
+  "sites": 13,
+  "tokens": 43
+ },
+ "rank": 55,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_would.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/would.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

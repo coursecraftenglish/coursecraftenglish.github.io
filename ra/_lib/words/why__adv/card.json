@@ -1,0 +1,37 @@
+{
+ "key": "why__adv",
+ "word": "why",
+ "exact_form": "why",
+ "headword": "why",
+ "part_of_speech": "adverb",
+ "definition": "a word to ask for the reason",
+ "example": "Why is the sky blue?",
+ "sense_note": "Meaning: a word to ask for the reason",
+ "tier": "content",
+ "frequency": {
+  "sites": 12,
+  "tokens": 29
+ },
+ "rank": 71,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_why.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/why.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

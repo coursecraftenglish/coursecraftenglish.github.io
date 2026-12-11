@@ -1,0 +1,39 @@
+{
+ "key": "could__verb",
+ "word": "could",
+ "exact_form": "could",
+ "headword": "could",
+ "part_of_speech": "modal verb",
+ "definition": "was able to; past of can",
+ "example": "I could swim when I was five.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 11,
+  "tokens": 48
+ },
+ "rank": 78,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/could.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

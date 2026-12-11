@@ -1,0 +1,54 @@
+{
+ "key": "people__noun",
+ "word": "people",
+ "exact_form": "people",
+ "headword": "people",
+ "part_of_speech": "noun",
+ "definition": "men, women and children",
+ "example": "Many people are at the park.",
+ "sense_note": "Meaning: men, women and children",
+ "tier": "content",
+ "frequency": {
+  "sites": 12,
+  "tokens": 57
+ },
+ "rank": 62,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "men, women and children.",
+   "example": "Many people are at the park.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "men, women and children; persons",
+   "example": "Many people were at the park.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_people.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/people.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

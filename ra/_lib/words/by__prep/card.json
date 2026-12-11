@@ -1,0 +1,37 @@
+{
+ "key": "by__prep",
+ "word": "by",
+ "exact_form": "by",
+ "headword": "by",
+ "part_of_speech": "preposition",
+ "definition": "next to; or used to say who or what does something",
+ "example": "The dog sits by the door.",
+ "sense_note": "Meaning: next to; or used to say who or what does something",
+ "tier": "little",
+ "frequency": {
+  "sites": 11,
+  "tokens": 42
+ },
+ "rank": 79,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_by.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/by.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "key": "like__prep",
+ "word": "like",
+ "exact_form": "like",
+ "headword": "like",
+ "part_of_speech": "preposition",
+ "definition": "the same as; in the same way as",
+ "example": "She sings like a bird.",
+ "sense_note": "Meaning: the same as; in the same way as",
+ "tier": "little",
+ "frequency": {
+  "sites": 13,
+  "tokens": 58
+ },
+ "rank": 53,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the same as; almost the same as",
+   "example": "My sister sings like a bird.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "for example; such as.",
+   "example": "Farms have animals, like cows and pigs.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to enjoy something; to think it is good",
+   "example": "I like ice cream.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "would like: to want something in a polite way",
+   "example": "I would like some juice, please.",
+   "site": "plantsplaces-624ed6"
+  },
+  {
+   "definition": "to enjoy something or think it is good; \"did not like to\" = did not want to",
+   "example": "I like to swim.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_like.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/like.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

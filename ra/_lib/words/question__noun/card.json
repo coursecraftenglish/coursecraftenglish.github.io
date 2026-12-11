@@ -1,0 +1,63 @@
+{
+ "key": "question__noun",
+ "word": "question",
+ "exact_form": "question",
+ "headword": "question",
+ "part_of_speech": "noun",
+ "definition": "something you ask when you want to know something",
+ "example": "Can I ask a question?",
+ "sense_note": "Meaning: something you ask when you want to know something",
+ "tier": "content",
+ "frequency": {
+  "sites": 13,
+  "tokens": 22
+ },
+ "rank": 58,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something you ask to find out the answer",
+   "example": "The boy put up his hand to ask a question.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "something you ask to find out an answer",
+   "example": "Can I ask a question?",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "something you ask",
+   "example": "The teacher asked me a question.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_question.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/question.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

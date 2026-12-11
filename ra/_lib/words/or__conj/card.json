@@ -1,0 +1,37 @@
+{
+ "key": "or__conj",
+ "word": "or",
+ "exact_form": "or",
+ "headword": "or",
+ "part_of_speech": "conjunction",
+ "definition": "a word that gives a choice",
+ "example": "Do you want milk or juice?",
+ "sense_note": "Meaning: a word that gives a choice",
+ "tier": "little",
+ "frequency": {
+  "sites": 13,
+  "tokens": 50
+ },
+ "rank": 54,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_or.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/or.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

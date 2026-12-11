@@ -1,0 +1,39 @@
+{
+ "key": "we__pron",
+ "word": "we",
+ "exact_form": "we",
+ "headword": "we",
+ "part_of_speech": "pronoun",
+ "definition": "me and other people",
+ "example": "We play after school.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 11,
+  "tokens": 121
+ },
+ "rank": 76,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/we.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

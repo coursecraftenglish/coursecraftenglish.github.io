@@ -1,0 +1,40 @@
+{
+ "key": "then__adv",
+ "word": "then",
+ "exact_form": "then",
+ "headword": "then",
+ "part_of_speech": "adverb",
+ "definition": "after that; next",
+ "example": "We ate lunch, then we played.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 12,
+  "tokens": 41
+ },
+ "rank": 68,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/then.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
