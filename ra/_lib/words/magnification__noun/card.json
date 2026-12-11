@@ -1,0 +1,33 @@
+{
+ "key": "magnification__noun",
+ "word": "magnification",
+ "exact_form": "magnification",
+ "headword": "magnification",
+ "part_of_speech": "noun",
+ "definition": "how much bigger something looks under a microscope or magnifying glass",
+ "example": "With more magnification, a hair looks like a big tree trunk.",
+ "sense_note": "Meaning: how much bigger something looks under a microscope or magnifying glass",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2296,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_magnification.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/magnification.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

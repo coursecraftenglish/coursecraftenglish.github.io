@@ -1,0 +1,33 @@
+{
+ "key": "magazines__noun",
+ "word": "magazines",
+ "exact_form": "magazines",
+ "headword": "magazine",
+ "part_of_speech": "noun",
+ "definition": "a thin book with pictures and stories that comes out every week or month",
+ "example": "I look at animal pictures in a magazine.",
+ "sense_note": "Meaning: a thin book with pictures and stories that comes out every week or month",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2295,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_magazine.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/magazines.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

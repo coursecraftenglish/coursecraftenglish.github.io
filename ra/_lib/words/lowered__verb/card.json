@@ -1,0 +1,28 @@
+{
+ "key": "lowered__verb",
+ "word": "lowered",
+ "exact_form": "lowered",
+ "headword": "lower",
+ "part_of_speech": "verb",
+ "definition": "to move something down slowly",
+ "example": "Grandma lowered herself into the chair.",
+ "sense_note": "Meaning: to move something down slowly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2288,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_lower.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "longed__verb",
+ "word": "longed",
+ "exact_form": "longed",
+ "headword": "longed",
+ "part_of_speech": "verb",
+ "definition": "wanted something very much (long, longed)",
+ "example": "I longed for a puppy of my own.",
+ "sense_note": "Meaning: wanted something very much (long, longed)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2284,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/longed.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/longed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

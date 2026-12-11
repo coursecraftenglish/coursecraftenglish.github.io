@@ -1,0 +1,33 @@
+{
+ "key": "lives_n__noun",
+ "word": "lives-n",
+ "exact_form": "lives-n",
+ "headword": "life",
+ "part_of_speech": "noun",
+ "definition": "the time when something is alive; lives = more than one life",
+ "example": "Frogs begin their lives in water as tadpoles.",
+ "sense_note": "Meaning: the time when something is alive; lives = more than one life",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2282,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_lives_n.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/lives_n.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

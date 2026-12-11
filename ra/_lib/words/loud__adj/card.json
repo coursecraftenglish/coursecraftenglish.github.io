@@ -1,0 +1,33 @@
+{
+ "key": "loud__adj",
+ "word": "loud",
+ "exact_form": "loud",
+ "headword": "loud",
+ "part_of_speech": "adjective / adverb",
+ "definition": "making a big sound",
+ "example": "The music is too loud!",
+ "sense_note": "Meaning: making a big sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2286,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_loud.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/loud.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "magnificent__adj",
+ "word": "magnificent",
+ "exact_form": "magnificent",
+ "headword": "magnificent",
+ "part_of_speech": "adjective",
+ "definition": "very beautiful and impressive",
+ "example": "The palace was magnificent.",
+ "sense_note": "Meaning: very beautiful and impressive",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2297,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/magnificent.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/magnificent.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

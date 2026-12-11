@@ -1,0 +1,28 @@
+{
+ "key": "limped__verb",
+ "word": "limped",
+ "exact_form": "limped",
+ "headword": "limp",
+ "part_of_speech": "verb",
+ "definition": "to walk badly because one leg or foot hurts",
+ "example": "He limped after he hurt his foot.",
+ "sense_note": "Meaning: to walk badly because one leg or foot hurts",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2279,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_limp.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

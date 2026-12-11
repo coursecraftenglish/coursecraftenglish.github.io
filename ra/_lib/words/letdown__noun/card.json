@@ -1,0 +1,33 @@
+{
+ "key": "letdown__noun",
+ "word": "letdown",
+ "exact_form": "letdown",
+ "headword": "letdown",
+ "part_of_speech": "noun",
+ "definition": "something that makes you sad because it is not as good as you hoped",
+ "example": "The rainy picnic was a letdown.",
+ "sense_note": "Meaning: something that makes you sad because it is not as good as you hoped",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2275,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_letdown.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/letdown.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

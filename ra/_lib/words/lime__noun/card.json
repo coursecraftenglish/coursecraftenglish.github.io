@@ -1,0 +1,33 @@
+{
+ "key": "lime__noun",
+ "word": "lime",
+ "exact_form": "lime",
+ "headword": "lime",
+ "part_of_speech": "noun",
+ "definition": "a small green fruit that tastes sour",
+ "example": "A lime is green and sour.",
+ "sense_note": "Meaning: a small green fruit that tastes sour",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2278,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_lime.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/lime.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

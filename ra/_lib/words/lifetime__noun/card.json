@@ -1,0 +1,33 @@
+{
+ "key": "lifetime__noun",
+ "word": "lifetime",
+ "exact_form": "lifetime",
+ "headword": "lifetime",
+ "part_of_speech": "noun",
+ "definition": "all the years that a person is alive",
+ "example": "My grandma has seen many changes in her lifetime.",
+ "sense_note": "Meaning: all the years that a person is alive",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2277,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_lifetime.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/lifetime.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

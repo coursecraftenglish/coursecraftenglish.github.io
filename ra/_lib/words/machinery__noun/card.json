@@ -1,0 +1,33 @@
+{
+ "key": "machinery__noun",
+ "word": "machinery",
+ "exact_form": "machinery",
+ "headword": "machinery",
+ "part_of_speech": "noun",
+ "definition": "all the machine parts together",
+ "example": "The machinery in the factory is very loud.",
+ "sense_note": "Meaning: all the machine parts together",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2293,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/3.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/machinery.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

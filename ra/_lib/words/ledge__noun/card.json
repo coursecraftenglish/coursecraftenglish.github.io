@@ -1,0 +1,33 @@
+{
+ "key": "ledge__noun",
+ "word": "ledge",
+ "exact_form": "ledge",
+ "headword": "ledge",
+ "part_of_speech": "noun",
+ "definition": "a flat, narrow shelf of rock on the side of a hill or cliff",
+ "example": "A bird sat on a rock ledge.",
+ "sense_note": "Meaning: a flat, narrow shelf of rock on the side of a hill or cliff",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2271,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_ledge.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/ledge.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "leather__noun",
+ "word": "leather",
+ "exact_form": "leather",
+ "headword": "leather",
+ "part_of_speech": "noun",
+ "definition": "strong material made from animal skin, used for shoes and bags",
+ "example": "My shoes are made of leather.",
+ "sense_note": "Meaning: strong material made from animal skin, used for shoes and bags",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2270,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_leather.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/leather.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}
