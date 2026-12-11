@@ -30,3 +30,11 @@ Laptop: `Claude\ReadAlong Library\`. Website: `https://coursecraftenglish.com/ra
 
 ## Upload status (Dec 11, 2026)
 All 94 batches uploaded: every entry is on the website (pending list is empty). Website path: https://coursecraftenglish.com/ra/_lib/
+
+## Word parts (pronunciation chunks), added Dec 11, 2026
+Some entries carry **word parts** in `card.json` → `parts` (and `part1.mp3`, `part2.mp3`... in the word folder): the word split the way a teacher
+teaches it (es · sen · tial), a kid-friendly sound spelling per part (es · SEN · shul, CAPITALS = the strong part), one tip, and one clip per part.
+`say.json` → `ch` uses the same parts, so Say it colours the chunks the child sees. index.json entries with parts have `parts` / `parts_say`.
+Pages: show the parts as tappable chunks ("Play all parts" = parts in order, then `clip.mp3`). First used on Miao Miao's practice pages (20 words).
+To add parts to more words: `_build\parts\README.md` (word_parts.py + build_parts.py: CMUdict syllables + morphology, Remy clips per part and
+forced-alignment cuts, both checked by Whisper + Parakeet + pronunciation score, the better kept per word).
