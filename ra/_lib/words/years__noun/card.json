@@ -56,5 +56,95 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "year",
+    "say": "year",
+    "ph": [
+     "Y",
+     "IH",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "Y",
+   "IH1",
+   "R",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.704,
+    "join": {
+     "whisper": "Years!",
+     "parakeet": "Years",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.96,
+      "gop": -0.385,
+      "gop_alt": [
+       "Y",
+       "IY"
+      ],
+      "whisper": "YEAR",
+      "parakeet": "years.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.38,
+      "gop": -0.645,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Peace.",
+      "parakeet": "There's",
+      "hiss": {
+       "hi_ratio": 0.83,
+       "dur": 0.38,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
