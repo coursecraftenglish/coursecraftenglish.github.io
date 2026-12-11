@@ -1,0 +1,37 @@
+{
+ "key": "engage__verb",
+ "word": "engage",
+ "exact_form": "engage",
+ "headword": "engage",
+ "part_of_speech": "verb",
+ "definition": "to get interested and start to take part",
+ "example": "The fun game will engage the class.",
+ "sense_note": "Meaning: to get interested and start to take part",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2005,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_engage.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/engage.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

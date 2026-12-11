@@ -1,0 +1,33 @@
+{
+ "key": "expensive__adj",
+ "word": "expensive",
+ "exact_form": "expensive",
+ "headword": "expensive",
+ "part_of_speech": "adjective",
+ "definition": "costing a lot of money",
+ "example": "That diamond ring is very expensive.",
+ "sense_note": "Meaning: costing a lot of money",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2027,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_expensive.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/expensive.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

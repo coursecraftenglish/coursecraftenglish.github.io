@@ -1,0 +1,33 @@
+{
+ "key": "endure__verb",
+ "word": "endure",
+ "exact_form": "endure",
+ "headword": "endure",
+ "part_of_speech": "verb",
+ "definition": "to keep going when something is hard or hurts",
+ "example": "We endured the long, hot walk up the hill.",
+ "sense_note": "Meaning: to keep going when something is hard or hurts",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2004,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_endure.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/endure.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

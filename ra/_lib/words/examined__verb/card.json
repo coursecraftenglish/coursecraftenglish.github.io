@@ -1,0 +1,28 @@
+{
+ "key": "examined__verb",
+ "word": "examined",
+ "exact_form": "examined",
+ "headword": "examine",
+ "part_of_speech": "verb",
+ "definition": "to look at something very carefully",
+ "example": "The doctor examined my ear.",
+ "sense_note": "Meaning: to look at something very carefully",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2022,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_examine.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

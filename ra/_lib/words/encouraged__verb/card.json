@@ -1,0 +1,33 @@
+{
+ "key": "encouraged__verb",
+ "word": "encouraged",
+ "exact_form": "encouraged",
+ "headword": "encourage",
+ "part_of_speech": "verb",
+ "definition": "to help someone feel they can do something",
+ "example": "My teacher encouraged me to try again.",
+ "sense_note": "Meaning: to help someone feel they can do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2000,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_encouraged.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/encouraged.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "escaped__verb",
+ "word": "escaped",
+ "exact_form": "escaped",
+ "headword": "escape",
+ "part_of_speech": "verb",
+ "definition": "to get away from a place where you are not free",
+ "example": "The bird escaped from its cage.",
+ "sense_note": "Meaning: to get away from a place where you are not free",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2014,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_escape.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/escaped.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

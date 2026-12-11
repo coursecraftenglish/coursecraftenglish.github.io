@@ -1,0 +1,33 @@
+{
+ "key": "explode__verb",
+ "word": "explode",
+ "exact_form": "explode",
+ "headword": "explode",
+ "part_of_speech": "verb",
+ "definition": "to break apart very fast with a loud BOOM",
+ "example": "Fireworks explode in the sky.",
+ "sense_note": "Meaning: to break apart very fast with a loud BOOM",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2030,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/23.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/explode.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

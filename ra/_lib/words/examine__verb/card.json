@@ -1,0 +1,33 @@
+{
+ "key": "examine__verb",
+ "word": "examine",
+ "exact_form": "examine",
+ "headword": "examine",
+ "part_of_speech": "verb",
+ "definition": "to look at something very carefully",
+ "example": "The doctor examines my ears.",
+ "sense_note": "Meaning: to look at something very carefully",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2021,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_examine.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/examine.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

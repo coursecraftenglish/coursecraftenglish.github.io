@@ -1,0 +1,33 @@
+{
+ "key": "entire__adj",
+ "word": "entire",
+ "exact_form": "entire",
+ "headword": "entire",
+ "part_of_speech": "adjective",
+ "definition": "all of something; whole",
+ "example": "The entire class went on the trip.",
+ "sense_note": "Meaning: all of something; whole",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2010,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_entire.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/entire.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

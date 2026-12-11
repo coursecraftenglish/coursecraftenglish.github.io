@@ -1,0 +1,33 @@
+{
+ "key": "endurance__noun",
+ "word": "endurance",
+ "exact_form": "endurance",
+ "headword": "endurance",
+ "part_of_speech": "noun",
+ "definition": "the strength to keep going for a long time",
+ "example": "Runners need endurance to finish a long race.",
+ "sense_note": "Meaning: the strength to keep going for a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2003,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_endurance.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/endurance.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

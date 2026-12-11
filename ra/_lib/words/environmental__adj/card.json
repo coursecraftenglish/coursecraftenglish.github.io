@@ -1,0 +1,33 @@
+{
+ "key": "environmental__adj",
+ "word": "environmental",
+ "exact_form": "environmental",
+ "headword": "environmental",
+ "part_of_speech": "adjective",
+ "definition": "about the land, water, air, plants and animals around us",
+ "example": "Trash in the sea is an environmental problem.",
+ "sense_note": "Meaning: about the land, water, air, plants and animals around us",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2011,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_environmental.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/environmental.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

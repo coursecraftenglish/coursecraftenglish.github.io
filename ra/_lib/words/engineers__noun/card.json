@@ -1,0 +1,33 @@
+{
+ "key": "engineers__noun",
+ "word": "engineers",
+ "exact_form": "engineers",
+ "headword": "engineer",
+ "part_of_speech": "noun",
+ "definition": "here: a person who drives a train",
+ "example": "The engineer drove the train into the station.",
+ "sense_note": "Meaning: here: a person who drives a train",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2006,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_engineers.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/engineers.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

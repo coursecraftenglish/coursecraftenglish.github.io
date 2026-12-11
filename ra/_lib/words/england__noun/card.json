@@ -1,0 +1,33 @@
+{
+ "key": "england__noun",
+ "word": "england",
+ "exact_form": "england",
+ "headword": "england",
+ "part_of_speech": "noun (place)",
+ "definition": "a country in Europe; people there speak English",
+ "example": "My teacher visited England last summer.",
+ "sense_note": "Meaning: a country in Europe; people there speak English",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2007,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_england.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/england.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

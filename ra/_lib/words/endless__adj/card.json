@@ -1,0 +1,33 @@
+{
+ "key": "endless__adj",
+ "word": "endless",
+ "exact_form": "endless",
+ "headword": "endless",
+ "part_of_speech": "adjective",
+ "definition": "with no end; going on and on",
+ "example": "The beach looks endless.",
+ "sense_note": "Meaning: with no end; going on and on",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2002,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_endless.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/endless.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
