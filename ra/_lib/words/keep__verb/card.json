@@ -48,5 +48,135 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "k",
+    "say": "k",
+    "ph": [
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "eep",
+    "say": "eep",
+    "ph": [
+     "IY",
+     "P"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "K",
+   "IY1",
+   "P"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "K.",
+    "Eep."
+   ],
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.35,
+    "join": {
+     "whisper": "Keep!",
+     "parakeet": "Keep.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.09,
+      "gop": 0.287,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.45,
+      "gop": -1.176,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Keep.",
+      "parakeet": "Keep.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.15,
+    "join": {
+     "whisper": "Okay.",
+     "parakeet": "K. E.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.42,
+      "gop": -1.269,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "K.",
+      "parakeet": "K.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.15,
+      "gop": -0.922,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Eat!",
+      "parakeet": "Ex",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

@@ -41,5 +41,94 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "in",
+    "say": "IN",
+    "ph": [
+     "IH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "sect",
+    "say": "sekt",
+    "ph": [
+     "S",
+     "EH",
+     "K",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "IH1",
+   "N",
+   "S",
+   "EH2",
+   "K",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.797,
+    "join": {
+     "whisper": "insect.",
+     "parakeet": "Insect",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.195,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "in",
+      "parakeet": "In",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.64,
+      "gop": -0.417,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "sect.",
+      "parakeet": "Sect",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

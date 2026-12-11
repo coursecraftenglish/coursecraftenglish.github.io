@@ -30,5 +30,94 @@
   "source_site": "wolfwolf-3aa3cb",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hun",
+    "say": "HUNG",
+    "ph": [
+     "HH",
+     "AH",
+     "NG"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "gry",
+    "say": "gree",
+    "ph": [
+     "G",
+     "R",
+     "IY"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "The y at the end says ee.",
+  "pron": [
+   "HH",
+   "AH1",
+   "NG",
+   "G",
+   "R",
+   "IY0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.499,
+    "join": {
+     "whisper": "Hungry",
+     "parakeet": "Hungry",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": -0.057,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "Hong Kong.",
+      "parakeet": "Hung.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": 0.054,
+      "gop_alt": [
+       "IY",
+       "EY"
+      ],
+      "whisper": "Agree.",
+      "parakeet": "Great.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

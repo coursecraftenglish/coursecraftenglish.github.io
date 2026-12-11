@@ -40,5 +40,132 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hi",
+    "say": "HY",
+    "ph": [
+     "HH",
+     "AY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ding",
+    "say": "ding",
+    "ph": [
+     "D",
+     "IH",
+     "NG"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "HH",
+   "AY1",
+   "D",
+   "IH0",
+   "NG"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Hy.",
+    "Ding."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.293,
+    "join": {
+     "whisper": "Hi, eating.",
+     "parakeet": "Hiding.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.451,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Hi.",
+      "parakeet": "Friday",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.13,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Good evening.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.644,
+    "join": {
+     "whisper": "Hi, ding!",
+     "parakeet": "Hi. Ding.",
+     "heard_word": true,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.53,
+      "gop": 0.885,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Hi.",
+      "parakeet": "Hi.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.523,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Ding!",
+      "parakeet": "Jane",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
