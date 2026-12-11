@@ -1,0 +1,28 @@
+{
+ "key": "fumbled__verb",
+ "word": "fumbled",
+ "exact_form": "fumbled",
+ "headword": "fumble",
+ "part_of_speech": "verb",
+ "definition": "to use your hands in a clumsy way",
+ "example": "Dad fumbled with his keys.",
+ "sense_note": "Meaning: to use your hands in a clumsy way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2098,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_fumble.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

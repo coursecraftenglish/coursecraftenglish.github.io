@@ -1,0 +1,28 @@
+{
+ "key": "generations__noun",
+ "word": "generations",
+ "exact_form": "generations",
+ "headword": "generations",
+ "part_of_speech": "noun",
+ "definition": "all the people born at about the same time in a family, like grandparents, parents and children",
+ "example": "Three generations live in our house.",
+ "sense_note": "Meaning: all the people born at about the same time in a family, like grandparents, parents and children",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2111,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_generation.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "furious__adj",
+ "word": "furious",
+ "exact_form": "furious",
+ "headword": "furious",
+ "part_of_speech": "adjective",
+ "definition": "very, very angry",
+ "example": "Mum was furious when I broke the window.",
+ "sense_note": "Meaning: very, very angry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2099,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/furious.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/furious.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

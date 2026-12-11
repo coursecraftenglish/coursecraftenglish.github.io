@@ -1,0 +1,33 @@
+{
+ "key": "glittered__verb",
+ "word": "glittered",
+ "exact_form": "glittered",
+ "headword": "glitter",
+ "part_of_speech": "verb",
+ "definition": "to shine with many little flashes of light",
+ "example": "The snow glittered in the sun.",
+ "sense_note": "Meaning: to shine with many little flashes of light",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2121,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/glitter.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/glittered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

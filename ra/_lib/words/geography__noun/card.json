@@ -1,0 +1,33 @@
+{
+ "key": "geography__noun",
+ "word": "geography",
+ "exact_form": "geography",
+ "headword": "geography",
+ "part_of_speech": "noun",
+ "definition": "a school subject about countries, maps and places",
+ "example": "In geography, we learned about rivers.",
+ "sense_note": "Meaning: a school subject about countries, maps and places",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2114,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/geography.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/geography.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

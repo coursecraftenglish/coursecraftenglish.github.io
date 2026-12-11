@@ -1,0 +1,33 @@
+{
+ "key": "gossip__noun",
+ "word": "gossip",
+ "exact_form": "gossip",
+ "headword": "gossip",
+ "part_of_speech": "noun",
+ "definition": "talk about other people, often unkind or not true",
+ "example": "Don't listen to gossip.",
+ "sense_note": "Meaning: talk about other people, often unkind or not true",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2128,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gossip.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/gossip.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

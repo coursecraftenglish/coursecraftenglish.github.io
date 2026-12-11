@@ -1,0 +1,33 @@
+{
+ "key": "grab__verb",
+ "word": "grab",
+ "exact_form": "grab",
+ "headword": "grab",
+ "part_of_speech": "verb",
+ "definition": "to take something quickly with your hand",
+ "example": "Grab your coat. It's cold!",
+ "sense_note": "Meaning: to take something quickly with your hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2131,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_grab.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/grab.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

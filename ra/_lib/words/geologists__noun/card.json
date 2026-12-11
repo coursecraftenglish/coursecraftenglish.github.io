@@ -1,0 +1,33 @@
+{
+ "key": "geologists__noun",
+ "word": "geologists",
+ "exact_form": "geologists",
+ "headword": "geologist",
+ "part_of_speech": "noun",
+ "definition": "a scientist who studies rocks and the ground",
+ "example": "The geologist found an old rock.",
+ "sense_note": "Meaning: a scientist who studies rocks and the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2115,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_geologist.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/geologists.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

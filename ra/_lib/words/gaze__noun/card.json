@@ -1,0 +1,33 @@
+{
+ "key": "gaze__noun",
+ "word": "gaze",
+ "exact_form": "gaze",
+ "headword": "gaze",
+ "part_of_speech": "noun",
+ "definition": "a long look",
+ "example": "The cat kept its gaze on the bird.",
+ "sense_note": "Meaning: a long look",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2109,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gaze.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/gaze.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

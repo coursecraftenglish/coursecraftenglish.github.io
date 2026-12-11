@@ -1,0 +1,33 @@
+{
+ "key": "goodly__adj",
+ "word": "goodly",
+ "exact_form": "goodly",
+ "headword": "goodly",
+ "part_of_speech": "adjective",
+ "definition": "good and nice (an old word)",
+ "example": "They saw goodly trees, big and strong.",
+ "sense_note": "Meaning: good and nice (an old word)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2126,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_goodly.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/goodly.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

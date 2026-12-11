@@ -1,0 +1,33 @@
+{
+ "key": "gasp__verb",
+ "word": "gasp",
+ "exact_form": "gasp",
+ "headword": "gasp",
+ "part_of_speech": "verb",
+ "definition": "to breathe in quickly because you are surprised",
+ "example": "We gasped when the magician made the rabbit disappear.",
+ "sense_note": "Meaning: to breathe in quickly because you are surprised",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2105,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gasp.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/gasp.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "gain__verb",
+ "word": "gain",
+ "exact_form": "gain",
+ "headword": "gain",
+ "part_of_speech": "verb",
+ "definition": "to get something good, often by working hard",
+ "example": "She gained a medal by practicing every day.",
+ "sense_note": "Meaning: to get something good, often by working hard",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2102,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_gain.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/gain.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

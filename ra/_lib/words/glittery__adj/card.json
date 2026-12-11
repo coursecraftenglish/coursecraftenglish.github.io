@@ -1,0 +1,33 @@
+{
+ "key": "glittery__adj",
+ "word": "glittery",
+ "exact_form": "glittery",
+ "headword": "glittery",
+ "part_of_speech": "adjective",
+ "definition": "shining with tiny sparkles",
+ "example": "She wore glittery shoes to the party.",
+ "sense_note": "Meaning: shining with tiny sparkles",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2122,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/glittery.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/glittery.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

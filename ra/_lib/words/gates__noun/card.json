@@ -1,0 +1,33 @@
+{
+ "key": "gates__noun",
+ "word": "gates",
+ "exact_form": "gates",
+ "headword": "gate",
+ "part_of_speech": "noun",
+ "definition": "a door in a wall or a fence",
+ "example": "Please close the gate.",
+ "sense_note": "Meaning: a door in a wall or a fence",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2107,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_gates.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/gates.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
