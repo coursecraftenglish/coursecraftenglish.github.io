@@ -1,0 +1,33 @@
+{
+ "key": "choice__noun",
+ "word": "choice",
+ "exact_form": "choice",
+ "headword": "choice",
+ "part_of_speech": "noun",
+ "definition": "when you pick one thing; the thing you pick.",
+ "example": "The choice is yours: an apple or a banana?",
+ "sense_note": "Meaning: when you pick one thing; the thing you pick.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1817,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_choice.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/choice.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

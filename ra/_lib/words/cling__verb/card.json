@@ -1,0 +1,33 @@
+{
+ "key": "cling__verb",
+ "word": "cling",
+ "exact_form": "cling",
+ "headword": "cling",
+ "part_of_speech": "verb",
+ "definition": "to hold on very tightly",
+ "example": "The baby monkey clings to its mother.",
+ "sense_note": "Meaning: to hold on very tightly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1826,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_cling.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/cling.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "chicago__place",
+ "word": "chicago",
+ "exact_form": "chicago",
+ "headword": "chicago",
+ "part_of_speech": "place",
+ "definition": "a very big city in the United States, next to a big lake.",
+ "example": "Chicago has very tall buildings.",
+ "sense_note": "Meaning: a very big city in the United States, next to a big lake.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1813,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_chicago.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/chicago.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

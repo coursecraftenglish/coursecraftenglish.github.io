@@ -1,0 +1,33 @@
+{
+ "key": "class_s__noun",
+ "word": "class's",
+ "exact_form": "class's",
+ "headword": "class",
+ "part_of_speech": "noun",
+ "definition": "a group of children who learn together",
+ "example": "My class has twenty kids.",
+ "sense_note": "Meaning: a group of children who learn together",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1822,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_class.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/class_s.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

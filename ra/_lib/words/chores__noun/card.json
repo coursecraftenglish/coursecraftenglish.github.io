@@ -1,0 +1,33 @@
+{
+ "key": "chores__noun",
+ "word": "chores",
+ "exact_form": "chores",
+ "headword": "chores",
+ "part_of_speech": "noun",
+ "definition": "small jobs you do at home, like making your bed or feeding your pet.",
+ "example": "My chores are making my bed and feeding the cat.",
+ "sense_note": "Meaning: small jobs you do at home, like making your bed or feeding your pet.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1818,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_chores.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/chores.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

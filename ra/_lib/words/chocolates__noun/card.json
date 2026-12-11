@@ -1,0 +1,33 @@
+{
+ "key": "chocolates__noun",
+ "word": "chocolates",
+ "exact_form": "chocolates",
+ "headword": "chocolate",
+ "part_of_speech": "noun",
+ "definition": "a sweet brown food",
+ "example": "I love chocolate!",
+ "sense_note": "Meaning: a sweet brown food",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1816,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_chocolate.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/chocolates.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

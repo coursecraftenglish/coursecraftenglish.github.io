@@ -1,0 +1,33 @@
+{
+ "key": "chapter__noun",
+ "word": "chapter",
+ "exact_form": "chapter",
+ "headword": "chapter",
+ "part_of_speech": "noun",
+ "definition": "one big part of a book",
+ "example": "We read chapter one today.",
+ "sense_note": "Meaning: one big part of a book",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1806,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_chapter.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/chapter.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

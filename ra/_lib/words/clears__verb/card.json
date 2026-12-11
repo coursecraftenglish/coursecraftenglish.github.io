@@ -1,0 +1,33 @@
+{
+ "key": "clears__verb",
+ "word": "clears",
+ "exact_form": "clears",
+ "headword": "clears",
+ "part_of_speech": "verb",
+ "definition": "becomes clean and easy to see through",
+ "example": "The sky clears after the rain.",
+ "sense_note": "Meaning: becomes clean and easy to see through",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1825,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_clear.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/clears.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

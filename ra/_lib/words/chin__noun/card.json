@@ -1,0 +1,33 @@
+{
+ "key": "chin__noun",
+ "word": "chin",
+ "exact_form": "chin",
+ "headword": "chin",
+ "part_of_speech": "noun",
+ "definition": "the bottom part of your face, under your mouth",
+ "example": "He has jam on his chin.",
+ "sense_note": "Meaning: the bottom part of your face, under your mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1814,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/chin.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/chin.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

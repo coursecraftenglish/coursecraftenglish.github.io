@@ -1,0 +1,33 @@
+{
+ "key": "changes__verb",
+ "word": "changes",
+ "exact_form": "changes",
+ "headword": "change",
+ "part_of_speech": "verb, noun",
+ "definition": "to become different; a change = when something becomes different",
+ "example": "The leaves change color in the fall.",
+ "sense_note": "Meaning: to become different; a change = when something becomes different",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1804,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_change.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/changes.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

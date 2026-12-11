@@ -1,0 +1,33 @@
+{
+ "key": "chewed__verb",
+ "word": "chewed",
+ "exact_form": "chewed",
+ "headword": "chew",
+ "part_of_speech": "verb",
+ "definition": "to bite food many times before you swallow",
+ "example": "Chew your food slowly.",
+ "sense_note": "Meaning: to bite food many times before you swallow",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1812,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/chew.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/chewed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

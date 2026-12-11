@@ -1,0 +1,33 @@
+{
+ "key": "claws__noun",
+ "word": "claws",
+ "exact_form": "claws",
+ "headword": "claw",
+ "part_of_speech": "noun",
+ "definition": "a sharp, curved nail on an animal's foot",
+ "example": "The cat has sharp claws.",
+ "sense_note": "Meaning: a sharp, curved nail on an animal's foot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1824,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_claw.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/claws.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

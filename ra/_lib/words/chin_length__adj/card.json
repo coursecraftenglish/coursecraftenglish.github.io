@@ -1,0 +1,33 @@
+{
+ "key": "chin_length__adj",
+ "word": "chin-length",
+ "exact_form": "chin-length",
+ "headword": "chin-length",
+ "part_of_speech": "adjective",
+ "definition": "long enough to reach your chin",
+ "example": "My sister has chin-length hair.",
+ "sense_note": "Meaning: long enough to reach your chin",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1815,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/chin-length.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/chin_length.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

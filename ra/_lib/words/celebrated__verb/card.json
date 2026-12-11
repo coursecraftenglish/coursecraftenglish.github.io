@@ -1,0 +1,33 @@
+{
+ "key": "celebrated__verb",
+ "word": "celebrated",
+ "exact_form": "celebrated",
+ "headword": "celebrate",
+ "part_of_speech": "verb",
+ "definition": "to do something fun because something good happened",
+ "example": "We celebrated my birthday with cake.",
+ "sense_note": "Meaning: to do something fun because something good happened",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1797,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_celebrate.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/celebrated.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

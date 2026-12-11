@@ -1,0 +1,33 @@
+{
+ "key": "challenges__noun",
+ "word": "challenges",
+ "exact_form": "challenges",
+ "headword": "challenges",
+ "part_of_speech": "noun",
+ "definition": "things that are hard to do",
+ "example": "Climbing the rock wall and swimming far were big challenges.",
+ "sense_note": "Meaning: things that are hard to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1801,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_challenges.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/challenges.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

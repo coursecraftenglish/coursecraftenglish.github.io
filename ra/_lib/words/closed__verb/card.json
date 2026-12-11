@@ -1,0 +1,28 @@
+{
+ "key": "closed__verb",
+ "word": "closed",
+ "exact_form": "closed",
+ "headword": "close",
+ "part_of_speech": "verb",
+ "definition": "to shut something",
+ "example": "She closed her eyes and made a wish.",
+ "sense_note": "Meaning: to shut something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1828,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_close.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "chaos__noun",
+ "word": "chaos",
+ "exact_form": "chaos",
+ "headword": "chaos",
+ "part_of_speech": "noun",
+ "definition": "a big mess where nothing is in order",
+ "example": "There was chaos when the dog ran into the classroom.",
+ "sense_note": "Meaning: a big mess where nothing is in order",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1805,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/chaos.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/chaos.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

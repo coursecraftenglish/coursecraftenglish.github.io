@@ -1,0 +1,28 @@
+{
+ "key": "clambering__verb",
+ "word": "clambering",
+ "exact_form": "clambering",
+ "headword": "clamber",
+ "part_of_speech": "verb",
+ "definition": "to climb with your hands and feet, in a messy way",
+ "example": "The kids clambered up the rocks.",
+ "sense_note": "Meaning: to climb with your hands and feet, in a messy way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1820,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_clamber.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}
