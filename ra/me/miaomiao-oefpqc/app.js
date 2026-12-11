@@ -41,7 +41,7 @@ function sayItem(k){if(!SAYS[k])SAYS[k]=fetch(LIB+k+'/say.json').then(r=>r.ok?r.
 const pic=k=>LIB+k+'/picture.jpg', clip=k=>LIB+k+'/clip.mp3';
 const label=k=>k.split('__')[0].replace(/_/g,' ');
 const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
-function setKeys(d){return d.words.concat(d.sound.words).filter((k,i,a)=>a.indexOf(k)===i)}
+function setKeys(d){return d.words.concat(d.sound?d.sound.words:[]).filter((k,i,a)=>a.indexOf(k)===i)}
 
 /* ---------- views ---------- */
 const vHome=$('home'),vSet=$('set');
@@ -85,7 +85,7 @@ function current(){return D.words.concat(D.queue||[]).filter((k,i,a)=>a.indexOf(
 function drawWords(){const g=$('wgrid');g.innerHTML='';const c=current();
   if(!c.length){g.innerHTML='<p class="help">Wow! You mastered every word. 🎉 Teacher Omar will add new ones soon.</p>';return}
   c.forEach(k=>g.appendChild(wbtn(k)))}
-function drawSound(){const s=D.sound;$('sttl').textContent=s.title;$('show').textContent=s.how;$('stip').textContent=s.tip;$('sbig').textContent=s.big||'-s';
+function drawSound(){const s=D.sound;$('secSound').hidden=!s;let n=0;['secWords','secSound','secSent','secWall'].forEach(id=>{const e=$(id);if(e&&!e.hidden){const b=e.querySelector('.num');if(b)b.textContent=++n}});if(!s)return;$('sttl').textContent=s.title;$('show').textContent=s.how;$('stip').textContent=s.tip;$('sbig').textContent=s.big||'-s';
   const g=$('sgrid');g.innerHTML='';s.words.forEach(k=>g.appendChild(wbtn(k)))}
 function drawMine(){const p=setProgress(SID,D);$('mystars').innerHTML='<b>★ '+p.got+' / '+p.max+'</b> stars in this set';drawWall($('wall'),$('wallnote'))}
 function redraw(){if(!D)return;drawWords();drawSound();drawMine()}
@@ -124,7 +124,7 @@ function playPart(i){if(!selParts)return;stopAll();lightOnly(i);play(selParts.li
 function playAll(){if(!selParts)return;stopAll();const L=selParts.list;let i=0,dead=false,t=null;
   const me={cancel(){dead=true;clearTimeout(t);lightOnly(-1)}};
   function next(){if(dead)return;
-    if(i<L.length){const j=i++;lightOnly(j);au.src=L[j].clip;au.playbackRate=1;au.onended=au.onerror=()=>{if(dead)return;lightOnly(-1);t=setTimeout(next,320)};au.play().catch(()=>{t=setTimeout(next,320)})}
+    if(i<L.length){const j=i++;let g=[j];while(i<L.length&&L[i].clip===L[j].clip)g.push(i++);if(g.length>1)chunksEl.querySelectorAll('.chunk').forEach(b=>b.classList.toggle('lit',g.indexOf(+b.dataset.i)>=0));else lightOnly(j);au.src=L[j].clip;au.playbackRate=1;au.onended=au.onerror=()=>{if(dead)return;lightOnly(-1);t=setTimeout(next,320)};au.play().catch(()=>{t=setTimeout(next,320)})}
     else if(i===L.length){i++;lightOnly('all');au.src=clip(sel);au.onended=au.onerror=()=>{if(!dead){lightOnly(-1);seq=null}};au.play().catch(()=>{lightOnly(-1)})}}
   seq=me;try{au.pause()}catch(e){}next()}
 async function openCard(k){sel=k;selParts=null;resetSay();
@@ -315,7 +315,7 @@ function feedback(res,item,pr){
   return ['That sounded like a different word. Tap 🔊 Hear it, then try again.',false]}
 
 /* ---------- sound section ---------- */
-$('splay').onclick=()=>play(D.sound.audio,1);
+$('splay').onclick=()=>{if(D&&D.sound)play(D.sound.audio,1)};
 
 /* ---------- sentence ---------- */
 let S=null;const srec=$('srec'),sme=$('sme'),smsg2=$('smsg2');let sentRec=null,sentStarting=false;

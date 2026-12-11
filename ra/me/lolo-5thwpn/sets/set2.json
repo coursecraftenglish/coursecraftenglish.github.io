@@ -1,0 +1,449 @@
+{
+ "id": "2026-11-07-parts-of-plants",
+ "title": "Chapter 1 Lessons 2-3 · Parts of Plants",
+ "book": "A Closer Look G1 (pgs. 28-39)",
+ "date": "2026-11-07",
+ "recording": "",
+ "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "parts__noun",
+  "words__noun",
+  "observe__verb",
+  "infer__verb",
+  "roots__noun"
+ ],
+ "why": {
+  "parts__noun": "dropped the -s (parts -> part)",
+  "words__noun": "dropped the -s (words -> wrote)",
+  "observe__verb": "observe -> \"arbiters\"; comes back in every lesson",
+  "infer__verb": "infer -> \"explain\"; comes back in every lesson",
+  "roots__noun": "dropped the -s (roots -> root)"
+ },
+ "queue": [
+  "plants__noun",
+  "thick__adj",
+  "air__noun",
+  "water__noun",
+  "thin__adj",
+  "strawberry__noun",
+  "colored__adj",
+  "national__adj",
+  "sort__verb",
+  "nutrients__noun",
+  "thing__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "kinds__noun",
+   "leaves__plant",
+   "stems__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Some plants have roots close to the surface of the ground.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set2.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "Some",
+    "plants",
+    "have",
+    "roots",
+    "close",
+    "to",
+    "the",
+    "surface",
+    "of",
+    "the",
+    "ground."
+   ],
+   "ids": [
+    2773,
+    6134,
+    423,
+    11135,
+    1969,
+    284,
+    262,
+    4417,
+    286,
+    262,
+    2323,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      2773,
+      6419,
+      423,
+      11135,
+      1969,
+      284,
+      262,
+      4417,
+      286,
+      262,
+      2323,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      2773,
+      318,
+      423,
+      11135,
+      1969,
+      284,
+      262,
+      4417,
+      286,
+      262,
+      2323,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      2773,
+      4618,
+      423,
+      11135,
+      1969,
+      284,
+      262,
+      4417,
+      286,
+      262,
+      2323,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      2773,
+      1410,
+      423,
+      11135,
+      1969,
+      284,
+      262,
+      4417,
+      286,
+      262,
+      2323,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      2773,
+      1410,
+      265,
+      423,
+      11135,
+      1969,
+      284,
+      262,
+      4417,
+      286,
+      262,
+      2323,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      2773,
+      3352,
+      423,
+      11135,
+      1969,
+      284,
+      262,
+      4417,
+      286,
+      262,
+      2323,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 81.3,
+  "wcpm": 45
+ }
+}

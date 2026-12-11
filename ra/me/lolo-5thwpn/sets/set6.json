@@ -1,0 +1,282 @@
+{
+ "id": "2026-12-02-all-kinds-of-animals",
+ "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
+ "book": "A Closer Look G1 (pgs. 88-93)",
+ "date": "2026-12-02",
+ "recording": "",
+ "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "amphibians__noun",
+  "animals__noun",
+  "legs__noun",
+  "nests__noun",
+  "fins__noun"
+ ],
+ "why": {
+  "amphibians__noun": "dropped the -s (amphibians -> and)",
+  "animals__noun": "dropped the -s (animals -> in most)",
+  "legs__noun": "legs -> \"backs\" x2",
+  "nests__noun": "dropped the -s (nests -> nest)",
+  "fins__noun": "fins -> \"things\""
+ },
+ "queue": [
+  "coins__noun",
+  "rain__noun",
+  "forest__noun",
+  "extra__adj",
+  "roots__noun",
+  "lime__noun",
+  "soil__noun",
+  "cut__verb",
+  "giant__adj",
+  "seeds__noun",
+  "fruits__noun",
+  "parts__noun",
+  "words__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "reptiles__noun",
+   "eggs__noun",
+   "insects__noun",
+   "birds__noun",
+   "types__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Reptiles are animals that have dry skin covered with scales.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set6.mp3",
+  "source": "narration allkindsanimals-8bc3e1",
+  "check": {
+   "words": [
+    "Reptiles",
+    "are",
+    "animals",
+    "that",
+    "have",
+    "dry",
+    "skin",
+    "covered",
+    "with",
+    "scales."
+   ],
+   "ids": [
+    44319,
+    2915,
+    389,
+    4695,
+    326,
+    423,
+    5894,
+    4168,
+    5017,
+    351,
+    16252,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 2,
+     "ids": [
+      44319,
+      2915,
+      389,
+      287,
+      326,
+      423,
+      5894,
+      4168,
+      5017,
+      351,
+      16252,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      44319,
+      2915,
+      389,
+      4695,
+      326,
+      423,
+      5894,
+      4168,
+      16396,
+      351,
+      16252,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      44319,
+      2915,
+      389,
+      4695,
+      326,
+      423,
+      5894,
+      4168,
+      5017,
+      351,
+      4678,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 90.4,
+  "wcpm": 42
+ }
+}

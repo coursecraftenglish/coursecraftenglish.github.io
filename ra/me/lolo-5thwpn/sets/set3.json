@@ -1,0 +1,328 @@
+{
+ "id": "2026-11-13-flowers-fruits-seeds",
+ "title": "Chapter 2 Lesson 1 · Flowers, Fruits, and Seeds",
+ "book": "A Closer Look G1 (pgs. 54-57)",
+ "date": "2026-11-13",
+ "recording": "",
+ "lesson": "Flowers, Fruits, and Seeds, Chapter 2 Lesson 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "seeds__noun",
+  "fruits__noun"
+ ],
+ "why": {
+  "seeds__noun": "dropped the -s (seeds -> seed)",
+  "fruits__noun": "dropped the -s (fruits -> fruit)"
+ },
+ "queue": [
+  "parts__noun",
+  "words__noun",
+  "observe__verb",
+  "infer__verb",
+  "roots__noun",
+  "plants__noun",
+  "thick__adj",
+  "air__noun",
+  "water__noun",
+  "thin__adj",
+  "strawberry__noun",
+  "colored__adj",
+  "national__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "parts__noun",
+   "plants__noun",
+   "flowers__noun",
+   "things__noun",
+   "makes__verb"
+  ]
+ },
+ "sentence": {
+  "text": "Seeds have parts to help them grow.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set3.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "Seeds",
+    "have",
+    "parts",
+    "to",
+    "help",
+    "them",
+    "grow."
+   ],
+   "ids": [
+    41833,
+    423,
+    3354,
+    284,
+    1037,
+    606,
+    1663,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      9403,
+      423,
+      3354,
+      284,
+      1037,
+      606,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      9403,
+      423,
+      3354,
+      284,
+      1037,
+      606,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      9403,
+      423,
+      3354,
+      284,
+      1037,
+      606,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      9403,
+      423,
+      3354,
+      284,
+      1037,
+      606,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      9403,
+      423,
+      3354,
+      284,
+      1037,
+      606,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      9403,
+      423,
+      3354,
+      284,
+      1037,
+      606,
+      1663,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 84.6,
+  "wcpm": 64
+ }
+}

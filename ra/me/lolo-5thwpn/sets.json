@@ -1,0 +1,56 @@
+{
+ "student": "Lolo",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-12-08-what-animals-need",
+   "title": "Chapter 3 Lesson 2 · What Animals Need to Live",
+   "book": "A Closer Look G1 (pgs. 96-99)",
+   "date": "2026-12-08",
+   "file": "sets/set7.json"
+  },
+  {
+   "id": "2026-12-02-all-kinds-of-animals",
+   "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
+   "book": "A Closer Look G1 (pgs. 88-93)",
+   "date": "2026-12-02",
+   "file": "sets/set6.json"
+  },
+  {
+   "id": "2026-11-28-plants-many-places",
+   "title": "Chapter 2 Lesson 3 · Plants Live in Many Places",
+   "book": "A Closer Look G1 (pgs. 66-73)",
+   "date": "2026-11-28",
+   "file": "sets/set5.json"
+  },
+  {
+   "id": "2026-11-21-plants-grow-change",
+   "title": "Chapter 2 Lesson 2 · How Plants Grow and Change",
+   "book": "A Closer Look G1 (pgs. 60-65)",
+   "date": "2026-11-21",
+   "file": "sets/set4.json"
+  },
+  {
+   "id": "2026-11-13-flowers-fruits-seeds",
+   "title": "Chapter 2 Lesson 1 · Flowers, Fruits, and Seeds",
+   "book": "A Closer Look G1 (pgs. 54-57)",
+   "date": "2026-11-13",
+   "file": "sets/set3.json"
+  },
+  {
+   "id": "2026-11-07-parts-of-plants",
+   "title": "Chapter 1 Lessons 2-3 · Parts of Plants",
+   "book": "A Closer Look G1 (pgs. 28-39)",
+   "date": "2026-11-07",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-10-27-living-things",
+   "title": "Chapter 1 Lesson 1 · Learning About Living Things",
+   "book": "A Closer Look G1 (pgs. 23-26)",
+   "date": "2026-10-27",
+   "file": "sets/set1.json"
+  }
+ ]
+}
