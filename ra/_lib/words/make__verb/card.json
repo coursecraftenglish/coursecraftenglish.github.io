@@ -57,5 +57,169 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "m",
+    "say": "m",
+    "ph": [
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ake",
+    "say": "ayk",
+    "ph": [
+     "EY",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "M",
+   "EY1",
+   "K"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.028,
+    "join": {
+     "whisper": "Make.",
+     "parakeet": "Make",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.654,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "[MUSIC PLAYING]",
+      "parakeet": "No",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.29,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "Make.",
+      "parakeet": "Make",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.028,
+    "join": {
+     "whisper": "M8.",
+     "parakeet": "M H",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.42,
+      "gop": -0.402,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "M.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.18,
+      "gop": -0.387,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "Hey!",
+      "parakeet": "Hey!",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.102,
+    "join": {
+     "whisper": "M make.",
+     "parakeet": "M make",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.42,
+      "gop": -0.402,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "M.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.29,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "Make.",
+      "parakeet": "Make",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

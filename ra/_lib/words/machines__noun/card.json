@@ -29,5 +29,134 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ma",
+    "say": "muh",
+    "ph": [
+     "M",
+     "AH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "chines",
+    "say": "SHEENZ",
+    "ph": [
+     "SH",
+     "IY",
+     "N",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "M",
+   "AH0",
+   "SH",
+   "IY1",
+   "N",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": [
+    "Muh.",
+    "Sheenz."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.399,
+    "join": {
+     "whisper": "Machines.",
+     "parakeet": "Machines",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.23,
+      "gop": -1.272,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "Mersheen.",
+      "parakeet": "Mach",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 1.24,
+      "gop": 0.003,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Assumes!",
+      "parakeet": "Machines",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.86,
+    "join": {
+     "whisper": "Muh, sheens.",
+     "parakeet": "Mah sheens.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": -0.024,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "Muh.",
+      "parakeet": "Mah.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.7,
+      "gop": -0.136,
+      "gop_alt": [
+       "SH",
+       "S"
+      ],
+      "whisper": "Sheens.",
+      "parakeet": "Sheens",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

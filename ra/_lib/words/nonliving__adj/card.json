@@ -74,8 +74,8 @@
    "NG"
   ],
   "audio": {
-   "method": "tts",
-   "take": "tts",
+   "method": "mixed",
+   "take": "mixed",
    "voice": "Remy",
    "base_clip": null,
    "tts_text": [
@@ -142,50 +142,50 @@
     ]
    },
    "tts": {
-    "score": 0.573,
+    "score": 0.824,
     "join": {
-     "whisper": "None. Live.",
-     "parakeet": "Non live ng.",
+     "whisper": "NONE LIVE INGE",
+     "parakeet": "Non. Live.",
      "heard_word": false,
      "stars": 0
     },
     "parts": [
      {
       "dur": 0.54,
-      "gop": -0.387,
+      "gop": -0.032,
       "gop_alt": [
-       "AA",
-       "AH"
+       "N",
+       "M"
       ],
-      "whisper": "None.",
+      "whisper": "NONE",
       "parakeet": "None.",
       "whisper_ok": true,
       "parakeet_ok": true,
       "dur_ok": true
      },
      {
-      "dur": 0.29,
-      "gop": -0.422,
+      "dur": 0.39,
+      "gop": 0.037,
       "gop_alt": [
        "V",
        "DH"
       ],
       "whisper": "Live.",
-      "parakeet": "Liv.",
+      "parakeet": "Live",
       "whisper_ok": true,
       "parakeet_ok": true,
       "dur_ok": true
      },
      {
-      "dur": 0.4,
-      "gop": -0.256,
+      "dur": 0.41,
+      "gop": -0.462,
       "gop_alt": [
        "IH",
        "EH"
       ],
-      "whisper": "In.",
+      "whisper": "ing",
       "parakeet": "Ing.",
-      "whisper_ok": false,
+      "whisper_ok": true,
       "parakeet_ok": true,
       "dur_ok": true
      }

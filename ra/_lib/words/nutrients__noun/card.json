@@ -144,17 +144,17 @@
     ]
    },
    "tts": {
-    "score": 0.55,
+    "score": 0.536,
     "join": {
-     "whisper": "No. Tree. Oops.",
-     "parakeet": "No. Tree. Untz.",
+     "whisper": "No. Treats.",
+     "parakeet": "No treats.",
      "heard_word": false,
      "stars": 0
     },
     "parts": [
      {
-      "dur": 0.74,
-      "gop": -0.015,
+      "dur": 0.58,
+      "gop": -0.231,
       "gop_alt": [
        "UW",
        "UH"
@@ -166,27 +166,27 @@
       "dur_ok": true
      },
      {
-      "dur": 0.4,
-      "gop": 0.007,
+      "dur": 0.39,
+      "gop": -0.049,
       "gop_alt": [
        "T",
-       "K"
+       "CH"
       ],
       "whisper": "Tree.",
-      "parakeet": "Tree.",
+      "parakeet": "Tree",
       "whisper_ok": true,
       "parakeet_ok": true,
       "dur_ok": true
      },
      {
-      "dur": 0.52,
-      "gop": -0.294,
+      "dur": 0.5,
+      "gop": -0.104,
       "gop_alt": [
        "N",
        "NG"
       ],
-      "whisper": "Ooh, that's a good one.",
-      "parakeet": "Unt",
+      "whisper": "It's...",
+      "parakeet": "Ence.",
       "whisper_ok": false,
       "parakeet_ok": false,
       "dur_ok": true
@@ -196,13 +196,13 @@
   },
   "flags": [],
   "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py",
-  "fallback": {
-   "parts": [
-    2
-   ],
-   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
-   "file": "slow.mp3"
-  }
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   2
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

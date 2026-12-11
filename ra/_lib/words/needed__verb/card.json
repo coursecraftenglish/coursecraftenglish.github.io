@@ -30,5 +30,92 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "nee",
+    "say": "NEE",
+    "ph": [
+     "N",
+     "IY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ded",
+    "say": "dud",
+    "ph": [
+     "D",
+     "AH",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "N",
+   "IY1",
+   "D",
+   "AH0",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.566,
+    "join": {
+     "whisper": "Me did.",
+     "parakeet": "Me did.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.5,
+      "gop": -0.113,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Need.",
+      "parakeet": "Me",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.58,
+      "gop": -0.325,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Did",
+      "parakeet": "Dead.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
