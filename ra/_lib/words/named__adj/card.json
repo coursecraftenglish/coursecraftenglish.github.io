@@ -48,5 +48,99 @@
   "source_site": "wherebegan-e64cc0",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "n",
+    "say": "n",
+    "ph": [
+     "N"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "amed",
+    "say": "aymd",
+    "ph": [
+     "EY",
+     "M",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "N",
+   "EY1",
+   "M",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.177,
+    "join": {
+     "whisper": "Named.",
+     "parakeet": "Named",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.405,
+      "gop_alt": [
+       "N",
+       "L"
+      ],
+      "whisper": "[MUSIC PLAYING]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.59,
+      "gop": 0.014,
+      "gop_alt": [
+       "D",
+       "G"
+      ],
+      "whisper": "Named.",
+      "parakeet": "Jamed.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 \"n\": no listener agrees (Whisper '[MUSIC PLAYING]', Parakeet '', closest other sound N->L)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
 }

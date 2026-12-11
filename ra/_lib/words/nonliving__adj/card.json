@@ -1,0 +1,199 @@
+{
+ "key": "nonliving__adj",
+ "word": "nonliving",
+ "exact_form": "nonliving",
+ "headword": "nonliving",
+ "part_of_speech": "adjective",
+ "definition": "not alive; it does not eat, drink, breathe or grow",
+ "example": "A rock is nonliving.",
+ "sense_note": "Meaning: not alive; it does not eat, drink, breathe or grow",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full zoom: right objects, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "non",
+    "say": "nahn",
+    "ph": [
+     "N",
+     "AA",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "liv",
+    "say": "LIV",
+    "ph": [
+     "L",
+     "IH",
+     "V"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ing",
+    "say": "ing",
+    "ph": [
+     "IH",
+     "NG"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: nahn · LIV · ing.",
+  "pron": [
+   "N",
+   "AA0",
+   "N",
+   "L",
+   "IH1",
+   "V",
+   "IH0",
+   "NG"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Nahn.",
+    "Liv.",
+    "Ing."
+   ],
+   "per_part": [
+    "cut",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.197,
+    "join": {
+     "whisper": "Non-living.",
+     "parakeet": "Non-living.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.43,
+      "gop": 0.046,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "None.",
+      "parakeet": "Non-looking.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.28,
+      "gop": -0.64,
+      "gop_alt": [
+       "V",
+       "B"
+      ],
+      "whisper": "living.",
+      "parakeet": "Love it.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.33,
+      "gop": -0.363,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "thing.",
+      "parakeet": "thing",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.573,
+    "join": {
+     "whisper": "None. Live.",
+     "parakeet": "Non live ng.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.54,
+      "gop": -0.387,
+      "gop_alt": [
+       "AA",
+       "AH"
+      ],
+      "whisper": "None.",
+      "parakeet": "None.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.29,
+      "gop": -0.422,
+      "gop_alt": [
+       "V",
+       "DH"
+      ],
+      "whisper": "Live.",
+      "parakeet": "Liv.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.256,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "In.",
+      "parakeet": "Ing.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

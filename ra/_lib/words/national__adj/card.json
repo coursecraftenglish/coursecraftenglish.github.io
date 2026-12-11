@@ -29,5 +29,179 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "nat",
+    "say": "NASH",
+    "ph": [
+     "N",
+     "AE",
+     "SH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "io",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "nal",
+    "say": "nul",
+    "ph": [
+     "N",
+     "AH",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Here the t sounds like sh.",
+  "pron": [
+   "N",
+   "AE1",
+   "SH",
+   "AH0",
+   "N",
+   "AH0",
+   "L"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Nash.",
+    "Uh.",
+    "Nul."
+   ],
+   "per_part": [
+    "tts",
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.267,
+    "join": {
+     "whisper": "National.",
+     "parakeet": "National.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.48,
+      "gop": -0.011,
+      "gop_alt": [
+       "SH",
+       "ZH"
+      ],
+      "whisper": "National",
+      "parakeet": "National",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.1,
+      "gop": -1.246,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "To",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.31,
+      "gop": -0.09,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "No.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.308,
+    "join": {
+     "whisper": "Nash. No.",
+     "parakeet": "Nash. Ugh. No.",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.76,
+      "gop": -0.171,
+      "gop_alt": [
+       "SH",
+       "CH"
+      ],
+      "whisper": "Nash.",
+      "parakeet": "Mash.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": 0.929,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Ugh.",
+      "parakeet": "Um",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.61,
+      "gop": 0.02,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "No.",
+      "parakeet": "No.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    1,
+    2
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
 }
