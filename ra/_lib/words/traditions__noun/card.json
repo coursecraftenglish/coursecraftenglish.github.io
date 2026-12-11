@@ -1,0 +1,28 @@
+{
+ "key": "traditions__noun",
+ "word": "traditions",
+ "exact_form": "traditions",
+ "headword": "traditions",
+ "part_of_speech": "noun",
+ "definition": "things families or groups do the same way for a very long time",
+ "example": "Eating dumplings is a New Year tradition.",
+ "sense_note": "Meaning: things families or groups do the same way for a very long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2798,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_tradition.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

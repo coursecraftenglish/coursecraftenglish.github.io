@@ -1,0 +1,33 @@
+{
+ "key": "tough__adj",
+ "word": "tough",
+ "exact_form": "tough",
+ "headword": "tough",
+ "part_of_speech": "adjective",
+ "definition": "strict and strong; not soft",
+ "example": "Our coach is tough, but fair.",
+ "sense_note": "Meaning: strict and strong; not soft",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2794,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_tough.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/tough.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

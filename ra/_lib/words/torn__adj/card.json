@@ -1,0 +1,33 @@
+{
+ "key": "torn__adj",
+ "word": "torn",
+ "exact_form": "torn",
+ "headword": "torn",
+ "part_of_speech": "adjective",
+ "definition": "pulled in two different directions",
+ "example": "I was torn between pizza and pasta.",
+ "sense_note": "Meaning: pulled in two different directions",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2790,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/torn.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/torn.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

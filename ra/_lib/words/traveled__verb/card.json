@@ -1,0 +1,33 @@
+{
+ "key": "traveled__verb",
+ "word": "traveled",
+ "exact_form": "traveled",
+ "headword": "travel",
+ "part_of_speech": "verb",
+ "definition": "to go from one place to another, often far away",
+ "example": "We traveled to the beach by train.",
+ "sense_note": "Meaning: to go from one place to another, often far away",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2800,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_travel.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/traveled.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

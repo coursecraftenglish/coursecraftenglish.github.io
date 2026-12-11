@@ -1,0 +1,33 @@
+{
+ "key": "tingling__verb",
+ "word": "tingling",
+ "exact_form": "tingling",
+ "headword": "tingle",
+ "part_of_speech": "verb",
+ "definition": "to feel little, light, prickly feelings",
+ "example": "My fingers tingled in the cold.",
+ "sense_note": "Meaning: to feel little, light, prickly feelings",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2779,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/tingle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/tingling.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

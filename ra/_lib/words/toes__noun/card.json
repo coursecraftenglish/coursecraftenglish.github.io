@@ -1,0 +1,28 @@
+{
+ "key": "toes__noun",
+ "word": "toes",
+ "exact_form": "toes",
+ "headword": "toe",
+ "part_of_speech": "noun",
+ "definition": "one of the five small parts at the end of your foot",
+ "example": "I can wiggle my toes.",
+ "sense_note": "Meaning: one of the five small parts at the end of your foot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2785,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_toe.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

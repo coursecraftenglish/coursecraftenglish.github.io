@@ -1,0 +1,33 @@
+{
+ "key": "tie__verb",
+ "word": "tie",
+ "exact_form": "tie",
+ "headword": "tie",
+ "part_of_speech": "verb",
+ "definition": "to close or fix something with a string or rope",
+ "example": "I tie my shoes.",
+ "sense_note": "Meaning: to close or fix something with a string or rope",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2775,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_tie.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/tie.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

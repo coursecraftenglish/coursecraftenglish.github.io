@@ -1,0 +1,33 @@
+{
+ "key": "tremendous__adj",
+ "word": "tremendous",
+ "exact_form": "tremendous",
+ "headword": "tremendous",
+ "part_of_speech": "adjective",
+ "definition": "very, very big",
+ "example": "There was a tremendous wave at the beach.",
+ "sense_note": "Meaning: very, very big",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2804,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_tremendous.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/tremendous.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

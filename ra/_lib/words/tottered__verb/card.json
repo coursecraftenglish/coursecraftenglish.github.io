@@ -1,0 +1,33 @@
+{
+ "key": "tottered__verb",
+ "word": "tottered",
+ "exact_form": "tottered",
+ "headword": "totter",
+ "part_of_speech": "verb",
+ "definition": "to walk in a shaky way, almost falling",
+ "example": "The baby tottered across the room.",
+ "sense_note": "Meaning: to walk in a shaky way, almost falling",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2793,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_totter.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/tottered.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

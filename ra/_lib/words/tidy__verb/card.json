@@ -1,0 +1,33 @@
+{
+ "key": "tidy__verb",
+ "word": "tidy",
+ "exact_form": "tidy",
+ "headword": "tidy",
+ "part_of_speech": "verb",
+ "definition": "to make neat and clean",
+ "example": "Please tidy your room.",
+ "sense_note": "Meaning: to make neat and clean",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2774,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/tidy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/tidy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

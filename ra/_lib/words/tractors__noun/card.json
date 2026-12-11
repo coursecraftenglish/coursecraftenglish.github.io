@@ -1,0 +1,33 @@
+{
+ "key": "tractors__noun",
+ "word": "tractors",
+ "exact_form": "tractors",
+ "headword": "tractors",
+ "part_of_speech": "noun",
+ "definition": "big, strong farm trucks with very big wheels. They pull things in the fields.",
+ "example": "The farmer drives a green tractor.",
+ "sense_note": "Meaning: big, strong farm trucks with very big wheels. They pull things in the fields.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2797,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_tractors.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/tractors.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

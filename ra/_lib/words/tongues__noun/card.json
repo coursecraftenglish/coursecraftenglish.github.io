@@ -1,0 +1,33 @@
+{
+ "key": "tongues__noun",
+ "word": "tongues",
+ "exact_form": "tongues",
+ "headword": "tongue",
+ "part_of_speech": "noun",
+ "definition": "the soft part in your mouth that you taste with",
+ "example": "The dog licked me with its big tongue.",
+ "sense_note": "Meaning: the soft part in your mouth that you taste with",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2788,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/tongue.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/tongues.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

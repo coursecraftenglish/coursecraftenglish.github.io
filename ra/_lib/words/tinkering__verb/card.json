@@ -1,0 +1,33 @@
+{
+ "key": "tinkering__verb",
+ "word": "tinkering",
+ "exact_form": "tinkering",
+ "headword": "tinker",
+ "part_of_speech": "verb",
+ "definition": "to try to fix or change a machine by playing with its parts",
+ "example": "Grandpa likes tinkering with old radios.",
+ "sense_note": "Meaning: to try to fix or change a machine by playing with its parts",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2781,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/4.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/tinkering.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

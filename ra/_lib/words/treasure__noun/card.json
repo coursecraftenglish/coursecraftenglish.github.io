@@ -1,0 +1,33 @@
+{
+ "key": "treasure__noun",
+ "word": "treasure",
+ "exact_form": "treasure",
+ "headword": "treasure",
+ "part_of_speech": "noun",
+ "definition": "something very special that people want to keep safe",
+ "example": "The pirate found a box of treasure.",
+ "sense_note": "Meaning: something very special that people want to keep safe",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2803,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_treasure.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/treasure.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

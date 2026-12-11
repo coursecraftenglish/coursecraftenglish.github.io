@@ -1,0 +1,33 @@
+{
+ "key": "tip__noun",
+ "word": "tip",
+ "exact_form": "tip",
+ "headword": "tip",
+ "part_of_speech": "noun",
+ "definition": "the very end of something long and thin",
+ "example": "There is ink on the tip of the pen.",
+ "sense_note": "Meaning: the very end of something long and thin",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2782,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_tip.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/tip.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

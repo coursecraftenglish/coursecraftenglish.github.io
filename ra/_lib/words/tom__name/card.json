@@ -1,0 +1,33 @@
+{
+ "key": "tom__name",
+ "word": "tom",
+ "exact_form": "tom",
+ "headword": "tom",
+ "part_of_speech": "name",
+ "definition": "a boy's name; in our book Tom makes a bar graph",
+ "example": "Tom asks his friends about their pets.",
+ "sense_note": "Meaning: a boy's name; in our book Tom makes a bar graph",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2786,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_tom.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/tom.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

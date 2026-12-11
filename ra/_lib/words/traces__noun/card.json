@@ -1,0 +1,33 @@
+{
+ "key": "traces__noun",
+ "word": "traces",
+ "exact_form": "traces",
+ "headword": "trace",
+ "part_of_speech": "noun",
+ "definition": "small signs that show someone or something was there",
+ "example": "We found traces of a dog in the snow.",
+ "sense_note": "Meaning: small signs that show someone or something was there",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2796,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_traces.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/traces.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

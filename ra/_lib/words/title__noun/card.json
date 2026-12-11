@@ -1,0 +1,33 @@
+{
+ "key": "title__noun",
+ "word": "title",
+ "exact_form": "title",
+ "headword": "title",
+ "part_of_speech": "noun",
+ "definition": "the name of a book, story or movie",
+ "example": "The title is on the cover of the book.",
+ "sense_note": "Meaning: the name of a book, story or movie",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2784,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_title.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/title.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

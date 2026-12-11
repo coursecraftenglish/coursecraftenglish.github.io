@@ -1,0 +1,33 @@
+{
+ "key": "tribe__noun",
+ "word": "tribe",
+ "exact_form": "tribe",
+ "headword": "tribe",
+ "part_of_speech": "noun",
+ "definition": "a group of families who share the same language and ways of life",
+ "example": "The tribe gathered for a celebration.",
+ "sense_note": "Meaning: a group of families who share the same language and ways of life",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2805,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_tribe.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/tribe.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}
