@@ -40,5 +40,130 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pup",
+    "say": "PUP",
+    "ph": [
+     "P",
+     "AH",
+     "P"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "pies",
+    "say": "peez",
+    "ph": [
+     "P",
+     "IY",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "ies at the end says eez.",
+  "pron": [
+   "P",
+   "AH1",
+   "P",
+   "IY0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": null,
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.651,
+    "join": {
+     "whisper": "Puppy-bease.",
+     "parakeet": "Huppies",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.27,
+      "gop": -0.034,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Puppy!",
+      "parakeet": "Puppy",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.62,
+      "gop": -0.061,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Peace.",
+      "parakeet": "A piece",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.618,
+    "join": {
+     "whisper": "puppies",
+     "parakeet": "Pot peas",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": -0.371,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Puh!",
+      "parakeet": "Pop.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.67,
+      "gop": -0.056,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Peace.",
+      "parakeet": "P's",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "joined parts not heard as the word (Whisper 'Puppy-bease.', Parakeet 'Huppies')",
+   "part 1 \"pup\" (cut) is heard as \"Puppy\" by both listeners: it may carry a little of the next p; the Remy take of \"Pup\" lost its final p, so the cut was kept: listen"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
