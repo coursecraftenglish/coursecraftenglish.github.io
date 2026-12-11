@@ -1,0 +1,46 @@
+{
+ "key": "let__verb",
+ "word": "let",
+ "exact_form": "let",
+ "headword": "let",
+ "part_of_speech": "verb",
+ "definition": "to allow; to say \"yes, you can\"",
+ "example": "Mom let me stay up late.",
+ "sense_note": "Meaning: to allow; to say \"yes, you can\"",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 13
+ },
+ "rank": 223,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say yes to something; to allow",
+   "example": "Mom let me stay up late.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to say yes to something; to allow it",
+   "example": "Mom lets me play outside after homework.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_let.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/let.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,54 @@
+{
+ "key": "kinds__noun",
+ "word": "kinds",
+ "exact_form": "kinds",
+ "headword": "kind",
+ "part_of_speech": "noun",
+ "definition": "a type or sort of thing",
+ "example": "There are many kinds of fruit.",
+ "sense_note": "Meaning: a type or sort of thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 13
+ },
+ "rank": 222,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a group of things that are the same in some way",
+   "example": "There are many kinds of apples.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a group of things that are alike in some way",
+   "example": "There are many kinds of apples.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "a group of things that are the same in some way; a type",
+   "example": "A rose is a kind of flower.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_kind.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/kinds.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

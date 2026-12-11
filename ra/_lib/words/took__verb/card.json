@@ -1,0 +1,46 @@
+{
+ "key": "took__verb",
+ "word": "took",
+ "exact_form": "took",
+ "headword": "take",
+ "part_of_speech": "verb",
+ "definition": "to get or carry something with your hands; also to go a way; took = past of take",
+ "example": "I take my lunch to school.",
+ "sense_note": "Meaning: to get or carry something with your hands; also to go a way; took = past of take | Same spelling, other meaning(s) in the library: took__photo. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 19
+ },
+ "rank": 210,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to get something and have it; took = past of take",
+   "example": "I took a book from the shelf.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to get or hold something; to do something ('take a risk', 'it took me a long time')",
+   "example": "Take an umbrella. It's raining!",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_take.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/took.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "feet__measure",
+ "word": "feet",
+ "exact_form": "feet",
+ "headword": "feet",
+ "part_of_speech": "noun (one foot, two feet)",
+ "definition": "a way to measure how long or tall something is; 1 foot is about 30 cm",
+ "example": "The tree is twenty feet tall.",
+ "sense_note": "Meaning: a way to measure how long or tall something is; 1 foot is about 30 cm | Same spelling, other meaning(s) in the library: feet__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 12
+ },
+ "rank": 226,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_feet.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/feet.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

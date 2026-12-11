@@ -1,0 +1,48 @@
+{
+ "key": "inquiry__noun",
+ "word": "inquiry",
+ "exact_form": "inquiry",
+ "headword": "inquiry",
+ "part_of_speech": "noun",
+ "definition": "asking questions and looking for answers",
+ "example": "We did an inquiry about plants.",
+ "sense_note": "Meaning: asking questions and looking for answers",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 7
+ },
+ "rank": 199,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a question that you try to find the answer to",
+   "example": "Our class did an inquiry about bugs.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_inquiry.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/inquiry.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

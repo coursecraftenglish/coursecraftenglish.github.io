@@ -1,0 +1,58 @@
+{
+ "key": "stop__verb",
+ "word": "stop",
+ "exact_form": "stop",
+ "headword": "stop",
+ "part_of_speech": "verb",
+ "definition": "to not move anymore; stopped = past of stop",
+ "example": "The bus stopped at the corner.",
+ "sense_note": "Meaning: to not move anymore; stopped = past of stop",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 17
+ },
+ "rank": 217,
+ "source_sites": [
+  "allaboard-190c13",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to not move, or to not do something anymore.",
+   "example": "The bus stops at the red light.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to not do something anymore",
+   "example": "Stop running in the hall!",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to make something end",
+   "example": "Please stop the music.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to not move any more",
+   "example": "The bus stops here.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_stopped.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/stop.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

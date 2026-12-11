@@ -1,0 +1,53 @@
+{
+ "key": "parts__noun",
+ "word": "parts",
+ "exact_form": "parts",
+ "headword": "part",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one part; pieces of something bigger",
+ "example": "A bike has many parts.",
+ "sense_note": "Meaning: more than one part; pieces of something bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 16
+ },
+ "rank": 219,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one piece of something bigger",
+   "example": "A wheel is a part of a bike.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "one piece of a whole thing",
+   "example": "A wheel is a part of a bike.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_part.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/parts.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

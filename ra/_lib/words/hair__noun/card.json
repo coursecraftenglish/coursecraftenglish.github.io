@@ -1,0 +1,58 @@
+{
+ "key": "hair__noun",
+ "word": "hair",
+ "exact_form": "hair",
+ "headword": "hair",
+ "part_of_speech": "noun",
+ "definition": "thin threads that grow on your head and on some animals",
+ "example": "The girl has long hair.",
+ "sense_note": "Meaning: thin threads that grow on your head and on some animals",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 17
+ },
+ "rank": 216,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the thin threads that grow on your head and body",
+   "example": "She has long black hair.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "the soft, thin things that grow on your head and body",
+   "example": "Mom brushes my hair.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "what grows on your head",
+   "example": "She has long hair.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "the thin strands on your head or an animal's body",
+   "example": "The hair stands up on my cat's back.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_hair.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/hair.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

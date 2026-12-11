@@ -1,0 +1,52 @@
+{
+ "key": "body__noun",
+ "word": "body",
+ "exact_form": "body",
+ "headword": "body",
+ "part_of_speech": "noun",
+ "definition": "all the parts of a person or an animal",
+ "example": "Your body has two arms and two legs.",
+ "sense_note": "Meaning: all the parts of a person or an animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 17
+ },
+ "rank": 214,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "all of a person or an animal",
+   "example": "Running is good for your body.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "all of a person or animal: head, arms, legs and more",
+   "example": "Exercise is good for your body.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_body.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/body.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "key": "ground__noun",
+ "word": "ground",
+ "exact_form": "ground",
+ "headword": "ground",
+ "part_of_speech": "noun",
+ "definition": "the top of the land under your feet",
+ "example": "The ball is on the ground.",
+ "sense_note": "Meaning: the top of the land under your feet",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 12
+ },
+ "rank": 228,
+ "source_sites": [
+  "mountain-454289",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the top of the earth that you walk on outside",
+   "example": "The leaves fell to the ground.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "the earth you walk on",
+   "example": "The apple fell to the ground.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_ground.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/ground.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

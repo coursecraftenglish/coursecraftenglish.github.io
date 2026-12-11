@@ -1,0 +1,34 @@
+{
+ "key": "here__adv",
+ "word": "here",
+ "exact_form": "here",
+ "headword": "here",
+ "part_of_speech": "adverb",
+ "definition": "in this place",
+ "example": "Come here, please.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 6,
+  "tokens": 25
+ },
+ "rank": 203,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/here.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

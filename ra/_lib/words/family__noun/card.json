@@ -1,0 +1,62 @@
+{
+ "key": "family__noun",
+ "word": "family",
+ "exact_form": "family",
+ "headword": "family",
+ "part_of_speech": "noun",
+ "definition": "people who are related to you, like parents and children",
+ "example": "I love my family.",
+ "sense_note": "Meaning: people who are related to you, like parents and children",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 17
+ },
+ "rank": 215,
+ "source_sites": [
+  "allaboard-190c13",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the people you live with, like mom, dad and brothers",
+   "example": "My family eats dinner together.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a group of people like a mom, a dad, and their children. Families = more than one family.",
+   "example": "My family eats dinner together.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "a mother, a father, children and other people who are related",
+   "example": "My family eats dinner together.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "a mother, a father and their children",
+   "example": "My family eats dinner together.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_family.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/family.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

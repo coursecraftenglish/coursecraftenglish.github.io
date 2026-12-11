@@ -1,0 +1,53 @@
+{
+ "key": "air__noun",
+ "word": "air",
+ "exact_form": "air",
+ "headword": "air",
+ "part_of_speech": "noun",
+ "definition": "what we breathe; it is all around us, but we cannot see it",
+ "example": "The wind moves the air.",
+ "sense_note": "Meaning: what we breathe; it is all around us, but we cannot see it",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 18
+ },
+ "rank": 211,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "energydebate-b9c81f",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "what we breathe; we cannot see it",
+   "example": "I blow air into the red balloon.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "the space above the ground; what we breathe",
+   "example": "The kids threw their hats in the air.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "what we breathe; it is all around us",
+   "example": "The air is fresh in the mountains.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_air.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/air.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

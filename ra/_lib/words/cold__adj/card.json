@@ -1,0 +1,51 @@
+{
+ "key": "cold__adj",
+ "word": "cold",
+ "exact_form": "cold",
+ "headword": "cold",
+ "part_of_speech": "adjective",
+ "definition": "not warm; having a low temperature",
+ "example": "The ice is cold.",
+ "sense_note": "Meaning: not warm; having a low temperature",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 12
+ },
+ "rank": 224,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not warm; like ice and snow.",
+   "example": "Ice is very cold.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "not warm at all",
+   "example": "It is cold outside, so wear a hat.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_cold.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/cold.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

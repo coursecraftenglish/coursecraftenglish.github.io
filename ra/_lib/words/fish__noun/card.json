@@ -1,0 +1,53 @@
+{
+ "key": "fish__noun",
+ "word": "fish",
+ "exact_form": "fish",
+ "headword": "fish",
+ "part_of_speech": "noun",
+ "definition": "an animal that lives in water and uses gills to breathe",
+ "example": "The fish swims in the water.",
+ "sense_note": "Meaning: an animal that lives in water and uses gills to breathe",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 21
+ },
+ "rank": 205,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal that lives in water and swims with fins",
+   "example": "The fish swims in the river.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "an animal that lives and swims in water",
+   "example": "The fish swims in the pond.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_fish.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/fish.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

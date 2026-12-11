@@ -1,0 +1,33 @@
+{
+ "key": "right__adv",
+ "word": "right",
+ "exact_form": "right",
+ "headword": "right",
+ "part_of_speech": "adverb",
+ "definition": "toward the side of your right hand",
+ "example": "Turn right at the park.",
+ "sense_note": "Meaning: toward the side of your right hand | Same spelling, other meaning(s) in the library: right__adj. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 20
+ },
+ "rank": 208,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_right.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/right.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

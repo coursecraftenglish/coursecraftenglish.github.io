@@ -1,0 +1,52 @@
+{
+ "key": "new__adj",
+ "word": "new",
+ "exact_form": "new",
+ "headword": "new",
+ "part_of_speech": "adjective",
+ "definition": "just made or just got; not old",
+ "example": "I have new shoes!",
+ "sense_note": "Meaning: just made or just got; not old",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 14
+ },
+ "rank": 220,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not old; just made, or just here for the first time",
+   "example": "I have new shoes.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "just made or just bought; not old",
+   "example": "I have a new bike!",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "just made or just started; not old",
+   "example": "I have new shoes!",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_new.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/new.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

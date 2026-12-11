@@ -1,0 +1,52 @@
+{
+ "key": "feet__noun",
+ "word": "feet",
+ "exact_form": "feet",
+ "headword": "feet",
+ "part_of_speech": "noun",
+ "definition": "the parts at the end of your legs you stand on",
+ "example": "My feet are cold.",
+ "sense_note": "Meaning: the parts at the end of your legs you stand on | Same spelling, other meaning(s) in the library: feet__measure. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 12
+ },
+ "rank": 227,
+ "source_sites": [
+  "allaboard-190c13",
+  "placestolive-e96309",
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part at the end of your leg that you stand on (two are called feet)",
+   "example": "A duck has big flat feet.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "the parts at the end of your legs you stand on (one foot, two feet)",
+   "example": "My feet are cold.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "the part at the end of your leg that you stand on",
+   "example": "My feet are cold.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_feet.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/feet.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

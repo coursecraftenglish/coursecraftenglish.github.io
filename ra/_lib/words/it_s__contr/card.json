@@ -1,0 +1,34 @@
+{
+ "key": "it_s__contr",
+ "word": "it's",
+ "exact_form": "it's",
+ "headword": "it's",
+ "part_of_speech": "contraction",
+ "definition": "it is",
+ "example": "It's a sunny day.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 6,
+  "tokens": 25
+ },
+ "rank": 204,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/it_s.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "right__adj",
+ "word": "right",
+ "exact_form": "right",
+ "headword": "right",
+ "part_of_speech": "adjective / adverb",
+ "definition": "correct; also exactly (\"right on her back\")",
+ "example": "You got the right answer!",
+ "sense_note": "Meaning: correct; also exactly (\"right on her back\") | Same spelling, other meaning(s) in the library: right__adv. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 20
+ },
+ "rank": 207,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_right.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/right.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

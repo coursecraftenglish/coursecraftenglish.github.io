@@ -1,0 +1,58 @@
+{
+ "key": "old__adj",
+ "word": "old",
+ "exact_form": "old",
+ "headword": "old",
+ "part_of_speech": "adjective",
+ "definition": "has lived a long time; not young",
+ "example": "My grandpa is old. He has white hair.",
+ "sense_note": "Meaning: has lived a long time; not young",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 35
+ },
+ "rank": 202,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not new; used for a long time",
+   "example": "I wear old clothes when I paint.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "from a long time ago; not new",
+   "example": "This is an old car.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "not new; it has been here a long time.",
+   "example": "My grandpa has an old car.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "made long ago; not new; also, has lived many years",
+   "example": "My old shoes have holes.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_old.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/old.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

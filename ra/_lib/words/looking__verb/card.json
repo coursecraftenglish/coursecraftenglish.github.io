@@ -1,0 +1,40 @@
+{
+ "key": "looking__verb",
+ "word": "looking",
+ "exact_form": "looking",
+ "headword": "look",
+ "part_of_speech": "verb",
+ "definition": "to use your eyes to see",
+ "example": "Look at the rainbow!",
+ "sense_note": "Meaning: to use your eyes to see | Same spelling, other meaning(s) in the library: looking__seem. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 18
+ },
+ "rank": 213,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to use your eyes to see something",
+   "example": "Look at the bird in the tree!",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_look.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/looking.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
