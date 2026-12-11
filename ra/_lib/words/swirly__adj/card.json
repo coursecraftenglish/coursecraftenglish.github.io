@@ -1,0 +1,33 @@
+{
+ "key": "swirly__adj",
+ "word": "swirly",
+ "exact_form": "swirly",
+ "headword": "swirly",
+ "part_of_speech": "adjective",
+ "definition": "with round, twisting shapes",
+ "example": "She drew a swirly pattern on the card.",
+ "sense_note": "Meaning: with round, twisting shapes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2750,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/swirly.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/swirly.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "threatened__verb",
+ "word": "threatened",
+ "exact_form": "threatened",
+ "headword": "threaten",
+ "part_of_speech": "verb",
+ "definition": "to say or show that you will hurt someone",
+ "example": "The big dog threatened the cat by growling.",
+ "sense_note": "Meaning: to say or show that you will hurt someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2770,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_threaten.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/threatened.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

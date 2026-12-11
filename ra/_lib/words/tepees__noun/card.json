@@ -1,0 +1,33 @@
+{
+ "key": "tepees__noun",
+ "word": "tepees",
+ "exact_form": "tepees",
+ "headword": "tepee",
+ "part_of_speech": "noun",
+ "definition": "a tent shaped like a cone, made of long poles and animal skins; some Native Americans lived in them",
+ "example": "We saw a tepee at the museum.",
+ "sense_note": "Meaning: a tent shaped like a cone, made of long poles and animal skins; some Native Americans lived in them",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2764,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_tepees.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/tepees.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

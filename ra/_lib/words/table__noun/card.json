@@ -1,0 +1,33 @@
+{
+ "key": "table__noun",
+ "word": "table",
+ "exact_form": "table",
+ "headword": "table",
+ "part_of_speech": "noun",
+ "definition": "a thing with a flat top and legs. You eat or work at a table.",
+ "example": "We eat at the table.",
+ "sense_note": "Meaning: a thing with a flat top and legs. You eat or work at a table.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2752,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_table.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/table.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

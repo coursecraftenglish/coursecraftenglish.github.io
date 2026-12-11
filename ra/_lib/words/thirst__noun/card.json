@@ -1,0 +1,33 @@
+{
+ "key": "thirst__noun",
+ "word": "thirst",
+ "exact_form": "thirst",
+ "headword": "thirst",
+ "part_of_speech": "noun",
+ "definition": "the feeling that you need to drink",
+ "example": "After football, I had a big thirst.",
+ "sense_note": "Meaning: the feeling that you need to drink",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2767,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/thirst.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/thirst.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

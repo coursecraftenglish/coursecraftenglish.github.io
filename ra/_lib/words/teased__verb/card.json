@@ -1,0 +1,33 @@
+{
+ "key": "teased__verb",
+ "word": "teased",
+ "exact_form": "teased",
+ "headword": "tease",
+ "part_of_speech": "verb",
+ "definition": "to laugh at someone in a playful way",
+ "example": "My brother teased me about my funny hat.",
+ "sense_note": "Meaning: to laugh at someone in a playful way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2761,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/tease.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/teased.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

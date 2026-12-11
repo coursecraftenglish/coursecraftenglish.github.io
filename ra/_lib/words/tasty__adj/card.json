@@ -1,0 +1,33 @@
+{
+ "key": "tasty__adj",
+ "word": "tasty",
+ "exact_form": "tasty",
+ "headword": "tasty",
+ "part_of_speech": "adjective",
+ "definition": "with a good taste; yummy",
+ "example": "This soup is tasty!",
+ "sense_note": "Meaning: with a good taste; yummy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2758,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_tasty.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/tasty.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

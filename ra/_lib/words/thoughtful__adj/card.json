@@ -1,0 +1,33 @@
+{
+ "key": "thoughtful__adj",
+ "word": "thoughtful",
+ "exact_form": "thoughtful",
+ "headword": "thoughtful",
+ "part_of_speech": "adjective",
+ "definition": "thinking carefully about something",
+ "example": "He looked thoughtful before he answered.",
+ "sense_note": "Meaning: thinking carefully about something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2769,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/thoughtful.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/thoughtful.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

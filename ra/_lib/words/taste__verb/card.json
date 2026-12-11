@@ -1,0 +1,33 @@
+{
+ "key": "taste__verb",
+ "word": "taste",
+ "exact_form": "taste",
+ "headword": "taste",
+ "part_of_speech": "verb",
+ "definition": "to know if food is sweet, sour or salty with your tongue",
+ "example": "Taste the lemon. It is sour!",
+ "sense_note": "Meaning: to know if food is sweet, sour or salty with your tongue",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2757,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_taste.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/taste.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

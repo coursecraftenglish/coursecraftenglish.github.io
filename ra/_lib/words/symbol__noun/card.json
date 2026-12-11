@@ -1,0 +1,33 @@
+{
+ "key": "symbol__noun",
+ "word": "symbol",
+ "exact_form": "symbol",
+ "headword": "symbol",
+ "part_of_speech": "noun",
+ "definition": "a picture or thing that stands for an idea",
+ "example": "A heart is a symbol of love.",
+ "sense_note": "Meaning: a picture or thing that stands for an idea",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2751,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_symbol.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/symbol.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "teaching__verb",
+ "word": "teaching",
+ "exact_form": "teaching",
+ "headword": "teach",
+ "part_of_speech": "verb",
+ "definition": "to help someone learn",
+ "example": "My mom teaches me to cook.",
+ "sense_note": "Meaning: to help someone learn",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2760,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_teach.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/teaching.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

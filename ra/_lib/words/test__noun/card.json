@@ -1,0 +1,33 @@
+{
+ "key": "test__noun",
+ "word": "test",
+ "exact_form": "test",
+ "headword": "test",
+ "part_of_speech": "noun",
+ "definition": "a check to see if something is OK or if you know something",
+ "example": "I passed my spelling test.",
+ "sense_note": "Meaning: a check to see if something is OK or if you know something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2765,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_test.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/test.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
