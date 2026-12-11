@@ -1,0 +1,33 @@
+{
+ "key": "relationship__noun",
+ "word": "relationship",
+ "exact_form": "relationship",
+ "headword": "relationship",
+ "part_of_speech": "noun",
+ "definition": "the way two people or groups get along",
+ "example": "I have a good relationship with my teacher.",
+ "sense_note": "Meaning: the way two people or groups get along",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2519,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_relationship.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/relationship.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "remarkable__adj",
+ "word": "remarkable",
+ "exact_form": "remarkable",
+ "headword": "remarkable",
+ "part_of_speech": "adjective",
+ "definition": "very special and surprising",
+ "example": "The magic show was remarkable.",
+ "sense_note": "Meaning: very special and surprising",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2521,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_remarkable.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/remarkable.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

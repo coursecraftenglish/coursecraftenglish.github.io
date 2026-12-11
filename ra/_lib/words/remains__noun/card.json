@@ -1,0 +1,33 @@
+{
+ "key": "remains__noun",
+ "word": "remains",
+ "exact_form": "remains",
+ "headword": "remains",
+ "part_of_speech": "noun",
+ "definition": "the parts that are left after something dies or is gone",
+ "example": "We saw dinosaur remains at the museum.",
+ "sense_note": "Meaning: the parts that are left after something dies or is gone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2520,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_remains.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/remains.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

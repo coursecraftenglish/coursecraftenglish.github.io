@@ -1,0 +1,33 @@
+{
+ "key": "resolve__verb",
+ "word": "resolve",
+ "exact_form": "resolve",
+ "headword": "resolve",
+ "part_of_speech": "verb",
+ "definition": "to fix a problem",
+ "example": "We resolved the problem by talking.",
+ "sense_note": "Meaning: to fix a problem",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2531,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/resolve.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/resolve.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

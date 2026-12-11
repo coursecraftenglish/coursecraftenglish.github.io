@@ -1,0 +1,33 @@
+{
+ "key": "reed__noun",
+ "word": "reed",
+ "exact_form": "reed",
+ "headword": "reed",
+ "part_of_speech": "noun",
+ "definition": "a tall grass with a long, thin stem that grows near water",
+ "example": "Reeds grow by the pond.",
+ "sense_note": "Meaning: a tall grass with a long, thin stem that grows near water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2512,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_reed.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/reed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

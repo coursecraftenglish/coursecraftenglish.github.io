@@ -1,0 +1,33 @@
+{
+ "key": "remounted__verb",
+ "word": "remounted",
+ "exact_form": "remounted",
+ "headword": "remount",
+ "part_of_speech": "verb",
+ "definition": "to get back on a horse or bike",
+ "example": "She fell off, then remounted her bike.",
+ "sense_note": "Meaning: to get back on a horse or bike",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2525,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/remount.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/remounted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

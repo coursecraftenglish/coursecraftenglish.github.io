@@ -1,0 +1,33 @@
+{
+ "key": "reassurance__noun",
+ "word": "reassurance",
+ "exact_form": "reassurance",
+ "headword": "reassurance",
+ "part_of_speech": "noun",
+ "definition": "words or actions that make you feel less worried",
+ "example": "A hug from Dad gave me reassurance.",
+ "sense_note": "Meaning: words or actions that make you feel less worried",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2510,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/reassurance.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/reassurance.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

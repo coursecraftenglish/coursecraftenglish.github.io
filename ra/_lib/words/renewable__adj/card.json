@@ -1,0 +1,33 @@
+{
+ "key": "renewable__adj",
+ "word": "renewable",
+ "exact_form": "renewable",
+ "headword": "renewable",
+ "part_of_speech": "adjective",
+ "definition": "can come back again and will not run out, like wind and sun",
+ "example": "Wind is a renewable energy source.",
+ "sense_note": "Meaning: can come back again and will not run out, like wind and sun",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2526,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_renewable.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/renewable.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "resource__noun",
+ "word": "resource",
+ "exact_form": "resource",
+ "headword": "resource",
+ "part_of_speech": "noun",
+ "definition": "something useful that people use, like water, oil, wind or wood",
+ "example": "Water is an important resource.",
+ "sense_note": "Meaning: something useful that people use, like water, oil, wind or wood",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2532,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_resource.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/resource.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

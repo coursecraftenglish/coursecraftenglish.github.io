@@ -1,0 +1,33 @@
+{
+ "key": "remembering__verb",
+ "word": "remembering",
+ "exact_form": "remembering",
+ "headword": "remember",
+ "part_of_speech": "verb",
+ "definition": "to think about something from before",
+ "example": "I remember my first day of school.",
+ "sense_note": "Meaning: to think about something from before",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2523,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_remember.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/remembering.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

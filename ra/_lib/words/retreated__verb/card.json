@@ -1,0 +1,28 @@
+{
+ "key": "retreated__verb",
+ "word": "retreated",
+ "exact_form": "retreated",
+ "headword": "retreated",
+ "part_of_speech": "verb",
+ "definition": "went back or away from something",
+ "example": "The turtle retreated into its shell.",
+ "sense_note": "Meaning: went back or away from something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2537,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_retreat.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

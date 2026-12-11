@@ -1,0 +1,33 @@
+{
+ "key": "reef__noun",
+ "word": "reef",
+ "exact_form": "reef",
+ "headword": "reef",
+ "part_of_speech": "noun",
+ "definition": "a long line of rock or coral in a warm sea, where many fish live",
+ "example": "Many colorful fish swim around the reef.",
+ "sense_note": "Meaning: a long line of rock or coral in a warm sea, where many fish live",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2513,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_reef.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/reef.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

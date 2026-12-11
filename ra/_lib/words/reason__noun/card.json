@@ -1,0 +1,33 @@
+{
+ "key": "reason__noun",
+ "word": "reason",
+ "exact_form": "reason",
+ "headword": "reason",
+ "part_of_speech": "noun",
+ "definition": "why something happens; \"for this reason\" means \"because of this\"",
+ "example": "The reason I am happy is my new puppy.",
+ "sense_note": "Meaning: why something happens; \"for this reason\" means \"because of this\"",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2509,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_reason.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/reason.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

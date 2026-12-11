@@ -1,0 +1,33 @@
+{
+ "key": "replace__verb",
+ "word": "replace",
+ "exact_form": "replace",
+ "headword": "replace",
+ "part_of_speech": "verb",
+ "definition": "to put a new thing where an old one was",
+ "example": "Dad replaced the broken light bulb.",
+ "sense_note": "Meaning: to put a new thing where an old one was",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2528,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_replace.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/replace.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

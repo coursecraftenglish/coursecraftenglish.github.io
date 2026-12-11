@@ -1,0 +1,33 @@
+{
+ "key": "ripe__adj",
+ "word": "ripe",
+ "exact_form": "ripe",
+ "headword": "ripe",
+ "part_of_speech": "adjective",
+ "definition": "ready to eat",
+ "example": "The banana is yellow and ripe.",
+ "sense_note": "Meaning: ready to eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2540,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_ripe.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/ripe.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

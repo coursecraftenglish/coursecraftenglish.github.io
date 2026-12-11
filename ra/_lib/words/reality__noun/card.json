@@ -1,0 +1,33 @@
+{
+ "key": "reality__noun",
+ "word": "reality",
+ "exact_form": "reality",
+ "headword": "reality",
+ "part_of_speech": "noun",
+ "definition": "what is real, not a dream or what you imagine",
+ "example": "When the alarm rang, I came back to reality.",
+ "sense_note": "Meaning: what is real, not a dream or what you imagine",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2508,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_reality.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/reality.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

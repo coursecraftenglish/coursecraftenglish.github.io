@@ -1,0 +1,33 @@
+{
+ "key": "respond__verb",
+ "word": "respond",
+ "exact_form": "respond",
+ "headword": "respond",
+ "part_of_speech": "verb",
+ "definition": "to answer",
+ "example": "Please respond to my question.",
+ "sense_note": "Meaning: to answer",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2534,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_respond.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/respond.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

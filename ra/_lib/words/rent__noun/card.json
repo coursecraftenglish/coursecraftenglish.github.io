@@ -1,0 +1,33 @@
+{
+ "key": "rent__noun",
+ "word": "rent",
+ "exact_form": "rent",
+ "headword": "rent",
+ "part_of_speech": "noun",
+ "definition": "money you pay to live in a home that is not yours",
+ "example": "They pay rent every month.",
+ "sense_note": "Meaning: money you pay to live in a home that is not yours",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2527,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_rent.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/rent.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
