@@ -1,0 +1,37 @@
+{
+ "key": "fraction__noun",
+ "word": "fraction",
+ "exact_form": "fraction",
+ "headword": "fraction",
+ "part_of_speech": "noun",
+ "definition": "a number that tells about a part of a whole thing",
+ "example": "One half is a fraction.",
+ "sense_note": "Meaning: a number that tells about a part of a whole thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1381,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_fraction.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/fraction.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

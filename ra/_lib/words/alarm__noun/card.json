@@ -1,0 +1,33 @@
+{
+ "key": "alarm__noun",
+ "word": "alarm",
+ "exact_form": "alarm",
+ "headword": "alarm",
+ "part_of_speech": "noun",
+ "definition": "a sudden feeling of fear or worry",
+ "example": "The cat jumped up in alarm.",
+ "sense_note": "Meaning: a sudden feeling of fear or worry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1354,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/alarm.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/alarm.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

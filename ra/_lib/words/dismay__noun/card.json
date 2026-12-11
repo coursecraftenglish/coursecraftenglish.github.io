@@ -1,0 +1,33 @@
+{
+ "key": "dismay__noun",
+ "word": "dismay",
+ "exact_form": "dismay",
+ "headword": "dismay",
+ "part_of_speech": "noun",
+ "definition": "a feeling of shock and sadness",
+ "example": "She looked at her broken toy in dismay.",
+ "sense_note": "Meaning: a feeling of shock and sadness",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1369,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dismay.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/dismay.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

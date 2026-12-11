@@ -1,0 +1,33 @@
+{
+ "key": "eagerly__adv",
+ "word": "eagerly",
+ "exact_form": "eagerly",
+ "headword": "eagerly",
+ "part_of_speech": "adverb",
+ "definition": "in a way that shows you really want something",
+ "example": "The kids eagerly waited for the ice cream.",
+ "sense_note": "Meaning: in a way that shows you really want something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1372,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/eagerly.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/eagerly.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

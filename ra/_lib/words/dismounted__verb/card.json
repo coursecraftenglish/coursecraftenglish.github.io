@@ -1,0 +1,33 @@
+{
+ "key": "dismounted__verb",
+ "word": "dismounted",
+ "exact_form": "dismounted",
+ "headword": "dismount",
+ "part_of_speech": "verb",
+ "definition": "to get off a horse or bike",
+ "example": "She dismounted and patted her horse.",
+ "sense_note": "Meaning: to get off a horse or bike",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1370,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dismount.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/dismounted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

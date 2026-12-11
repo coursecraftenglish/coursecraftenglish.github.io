@@ -1,0 +1,33 @@
+{
+ "key": "fuss__noun",
+ "word": "fuss",
+ "exact_form": "fuss",
+ "headword": "fuss",
+ "part_of_speech": "noun",
+ "definition": "lots of attention and care",
+ "example": "Grandma always makes a big fuss of me.",
+ "sense_note": "Meaning: lots of attention and care",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1383,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fuss.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/fuss.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "ankle__noun",
+ "word": "ankle",
+ "exact_form": "ankle",
+ "headword": "ankle",
+ "part_of_speech": "noun",
+ "definition": "the joint between your foot and your leg",
+ "example": "I hurt my ankle playing football.",
+ "sense_note": "Meaning: the joint between your foot and your leg",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1355,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/ankle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/ankle.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

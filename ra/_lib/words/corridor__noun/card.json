@@ -1,0 +1,33 @@
+{
+ "key": "corridor__noun",
+ "word": "corridor",
+ "exact_form": "corridor",
+ "headword": "corridor",
+ "part_of_speech": "noun",
+ "definition": "a long passage in a building with doors on the sides",
+ "example": "Don't run in the corridor!",
+ "sense_note": "Meaning: a long passage in a building with doors on the sides",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1365,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/corridor.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/corridor.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

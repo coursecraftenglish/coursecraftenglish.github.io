@@ -1,0 +1,33 @@
+{
+ "key": "camp__noun",
+ "word": "camp",
+ "exact_form": "camp",
+ "headword": "camp",
+ "part_of_speech": "noun",
+ "definition": "a place where people live in tents or small homes for a time",
+ "example": "Our class set up a camp by the river.",
+ "sense_note": "Meaning: a place where people live in tents or small homes for a time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1360,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_camp.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/camp.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

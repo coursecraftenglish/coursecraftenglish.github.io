@@ -1,0 +1,24 @@
+{
+ "key": "you_d__contr",
+ "word": "you'd",
+ "exact_form": "you'd",
+ "headword": "you'd",
+ "part_of_speech": "contraction",
+ "definition": "you had or you would",
+ "example": "You'd like this book.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1353,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

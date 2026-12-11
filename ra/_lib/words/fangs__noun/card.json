@@ -1,0 +1,33 @@
+{
+ "key": "fangs__noun",
+ "word": "fangs",
+ "exact_form": "fangs",
+ "headword": "fang",
+ "part_of_speech": "noun",
+ "definition": "a long, sharp tooth of a snake or other animal",
+ "example": "A snake has two sharp fangs.",
+ "sense_note": "Meaning: a long, sharp tooth of a snake or other animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1378,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_fang.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/fangs.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

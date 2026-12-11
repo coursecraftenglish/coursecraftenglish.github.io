@@ -1,0 +1,44 @@
+{
+ "key": "detail__noun",
+ "word": "detail",
+ "exact_form": "detail",
+ "headword": "detail",
+ "part_of_speech": "noun",
+ "definition": "a small part of something; a small piece of information",
+ "example": "Draw a picture with many details.",
+ "sense_note": "Meaning: a small part of something; a small piece of information",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1367,
+ "source_sites": [
+  "stayingalive-672099",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a small part or fact that you see when you look carefully",
+   "example": "Look at all the details on the butterfly’s wings.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_detail.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/detail.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

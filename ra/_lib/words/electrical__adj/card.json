@@ -1,0 +1,33 @@
+{
+ "key": "electrical__adj",
+ "word": "electrical",
+ "exact_form": "electrical",
+ "headword": "electrical",
+ "part_of_speech": "adjective",
+ "definition": "using or about electricity",
+ "example": "A fan is an electrical machine.",
+ "sense_note": "Meaning: using or about electricity",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1374,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_electrical.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/electrical.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

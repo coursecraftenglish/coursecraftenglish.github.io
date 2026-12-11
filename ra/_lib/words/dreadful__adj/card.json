@@ -1,0 +1,33 @@
+{
+ "key": "dreadful__adj",
+ "word": "dreadful",
+ "exact_form": "dreadful",
+ "headword": "dreadful",
+ "part_of_speech": "adjective",
+ "definition": "very bad",
+ "example": "The weather was dreadful, so we stayed inside.",
+ "sense_note": "Meaning: very bad",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1371,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dreadful.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/dreadful.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

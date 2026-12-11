@@ -1,0 +1,33 @@
+{
+ "key": "fruits__noun",
+ "word": "fruits",
+ "exact_form": "fruits",
+ "headword": "fruit",
+ "part_of_speech": "noun",
+ "definition": "sweet food that grows on trees and plants, like apples and bananas. Fruits = more than one fruit.",
+ "example": "I eat fruit every day.",
+ "sense_note": "Meaning: sweet food that grows on trees and plants, like apples and bananas. Fruits = more than one fruit.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1382,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_fruit.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/fruits.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

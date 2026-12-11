@@ -1,0 +1,33 @@
+{
+ "key": "beside__prep",
+ "word": "beside",
+ "exact_form": "beside",
+ "headword": "beside",
+ "part_of_speech": "preposition",
+ "definition": "next to",
+ "example": "I sit beside my best friend in class.",
+ "sense_note": "Meaning: next to",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1357,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/beside.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/beside.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

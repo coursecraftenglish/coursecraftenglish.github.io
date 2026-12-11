@@ -1,0 +1,33 @@
+{
+ "key": "gathered__verb",
+ "word": "gathered",
+ "exact_form": "gathered",
+ "headword": "gather",
+ "part_of_speech": "verb",
+ "definition": "to come together in one place; also to pick up and collect",
+ "example": "The class gathered around the teacher.",
+ "sense_note": "Meaning: to come together in one place; also to pick up and collect",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1384,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_gather.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/gathered.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

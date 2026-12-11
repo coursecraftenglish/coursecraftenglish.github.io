@@ -1,0 +1,33 @@
+{
+ "key": "fizzed__verb",
+ "word": "fizzed",
+ "exact_form": "fizzed",
+ "headword": "fizz",
+ "part_of_speech": "verb",
+ "definition": "to make lots of tiny bubbles",
+ "example": "The soda fizzed in the glass.",
+ "sense_note": "Meaning: to make lots of tiny bubbles",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 3
+ },
+ "rank": 1380,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fizz.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/fizzed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
