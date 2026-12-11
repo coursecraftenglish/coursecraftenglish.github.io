@@ -10,6 +10,7 @@ const ENGINE_BASE=location.origin+'/ph/miaomiao-wb1-k7c2/';   // shared speech m
 let H;
 try{H=await (await fetch('sets.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){document.body.insertAdjacentHTML('afterbegin','<p style="padding:20px">Please check the internet and open the page again.</p>');return}
 const LIB=H.lib, first=H.student;
+document.querySelectorAll('.back,.backb').forEach(a=>a.textContent='← '+first+'’s home');{const d=document.getElementById('shdl');if(d)d.setAttribute('download',first.replace(/\s+/g,'-')+'-stars.png')}
 const SETS=H.sets.slice().sort((a,b)=>b.date<a.date?-1:b.date>a.date?1:0);   // newest first
 const K='pp-'+location.pathname.replace(/[^a-z0-9]/gi,'').slice(-24);
 let D=null, SID=null;            // the open set
@@ -164,6 +165,18 @@ function starsNote(){return IN_WECHAT?'Stars need Safari or Chrome: '+OPEN_IN_BR
 let AC0=null;
 function unlockAudio(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;
   try{if(!AC0||AC0.state==='closed')AC0=new AC();if(AC0.state!=='running'&&AC0.resume)AC0.resume().catch(()=>{})}catch(e){AC0=null}return AC0}
+/* ---------- feedback sounds (Dec 11): a soft chime per star earned, a small happy fanfare at ★★★, NEVER a wrong/buzzer sound.
+   Synthesized with WebAudio (no files). One-tap mute (🔔/🔕), saved on this phone. ---------- */
+const K_MUTE='pp-mute';let MUTED=lsGet(K_MUTE)==='1';window.__ppFxLog=[];
+function tone(ctx,t0,f,dur,vol,type){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t0);
+  g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(vol,t0+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t0+dur);
+  o.connect(g);g.connect(ctx.destination);o.start(t0);o.stop(t0+dur+0.05)}
+function chime(ctx,t,f){tone(ctx,t,f,0.5,0.10,'sine');tone(ctx,t,f*2,0.32,0.03,'sine');tone(ctx,t,f*3.01,0.18,0.01,'sine')}
+function fx(stars){window.__ppFxLog.push({stars,muted:MUTED});if(MUTED||!stars)return;const ctx=unlockAudio();if(!ctx)return;
+  try{const t=ctx.currentTime+0.05,N=[1046.5,1318.5,1568];for(let i=0;i<Math.min(3,stars);i++)chime(ctx,t+i*0.17,N[i]);
+    if(stars>=3){const s=t+0.66;[[523.25,0,.15],[659.25,.12,.15],[783.99,.24,.15],[1046.5,.38,.75]].forEach(([f,d,L])=>{tone(ctx,s+d,f,L,0.07,'triangle');tone(ctx,s+d,f*2,L*.7,0.018,'sine')})}}catch(e){}}
+function drawMute(){const b=$('mute');if(!b)return;b.textContent=MUTED?'🔕':'🔔';b.setAttribute('aria-label',MUTED?'Sounds are off. Tap to turn them on.':'Sounds are on. Tap to turn them off.');b.classList.toggle('off',MUTED)}
+if($('mute')){$('mute').onclick=()=>{MUTED=!MUTED;lsSet(K_MUTE,MUTED?'1':null);drawMute();toast(MUTED?'🔕 Sounds off':'🔔 Sounds on',1400);if(!MUTED){const c=unlockAudio();if(c)try{chime(c,c.currentTime+0.05,1046.5)}catch(e){}}};drawMute()}
 function recType(){if(typeof MediaRecorder==='undefined'||!MediaRecorder.isTypeSupported)return null;
   const T=['audio/mp4','audio/webm;codecs=opus','audio/webm','audio/ogg;codecs=opus'];for(const t of T){try{if(MediaRecorder.isTypeSupported(t))return t}catch(e){}}return null}
 function rms(buf){const x=buf.getChannelData(0);let s=0,n=0;for(let i=0;i<x.length;i+=8){s+=x[i]*x[i];n++}return n?Math.sqrt(s/n):0}
@@ -273,7 +286,7 @@ sayb.onclick=function(){
           showResult(k,item,res);
         }).catch(()=>{sayb.disabled=false;msg('Something went wrong. Tap 🎤 Say it and try again.')})})})},
   e=>{micStarting=false;msg(micMessage(e))})};
-function showResult(k,item,res){const pr=partRed(item,res.red);sayEl.hidden=false;if(selParts)drawChunks(selParts,pr);drawStars(res.stars);addStars(k,res.stars);msg(...feedback(res,item,pr))}
+function showResult(k,item,res){const pr=partRed(item,res.red);sayEl.hidden=false;if(selParts)drawChunks(selParts,pr);drawStars(res.stars);addStars(k,res.stars);msg(...feedback(res,item,pr));fx(res.stars)}
 meb.onclick=()=>playBuf(lastRec);
 function addStars(k,n){const st=S_();if(n>(st.b[k]||0)){st.b[k]=n;if(n>=3&&!P.m[k]){P.m[k]=Date.now();toast('⭐ “'+label(k)+'” mastered! It’s on your wall now.',2600)}save()}}
 

@@ -116,3 +116,9 @@ h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:8px}
  .top .back{background:rgba(0,0,0,.3);color:#fff}.setc{background:#2f2a3c}.setc.new{background:#3a2c22;border-color:#8a5530}.setc .sbar{background:#3d3750}.setc .ss{color:#ffcf4d}
  .backb{background:#2a2635}.chunk{background:#2f2a3c}.chunk.lit{background:#7a6510;border-color:#f0b400}.chunk.ok{background:#1f3a2b}.chunk.bad{background:#4a2020}.allp{background:#352d55}.ctip{color:#d6cde6}
 }
+
+/* one-tap mute for the feedback sounds (Dec 11) */
+.mute{position:fixed;top:10px;right:10px;z-index:30;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.85);box-shadow:0 2px 8px rgba(0,0,0,.15);font-size:22px;line-height:44px;padding:0;cursor:pointer}
+.mute.off{opacity:.75}
+@media (prefers-color-scheme:dark){.mute{background:rgba(40,34,56,.9)}}
+.top h1{padding:0 34px}
