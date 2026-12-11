@@ -1,0 +1,33 @@
+{
+ "key": "following__verb",
+ "word": "following",
+ "exact_form": "following",
+ "headword": "follow",
+ "part_of_speech": "verb",
+ "definition": "to go behind someone or something",
+ "example": "The ducklings follow their mother.",
+ "sense_note": "Meaning: to go behind someone or something | Same spelling, other meaning(s) in the library: following__adj. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 541,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_follow.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/following.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

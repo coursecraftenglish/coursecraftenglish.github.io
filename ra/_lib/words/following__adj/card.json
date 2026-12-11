@@ -1,0 +1,33 @@
+{
+ "key": "following__adj",
+ "word": "following",
+ "exact_form": "following",
+ "headword": "following",
+ "part_of_speech": "adjective",
+ "definition": "next; the one that comes after",
+ "example": "We went to the zoo the following day.",
+ "sense_note": "Meaning: next; the one that comes after | Same spelling, other meaning(s) in the library: following__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 540,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_following.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/following.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

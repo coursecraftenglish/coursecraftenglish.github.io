@@ -1,0 +1,46 @@
+{
+ "key": "shelter__noun",
+ "word": "shelter",
+ "exact_form": "shelter",
+ "headword": "shelter",
+ "part_of_speech": "noun",
+ "definition": "a place where animals can live and be safe",
+ "example": "The rabbit hides in its shelter.",
+ "sense_note": "Meaning: a place where animals can live and be safe",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 522,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a safe place to live, away from rain and cold",
+   "example": "A rabbit’s hole is its shelter.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a place that keeps you safe from rain, cold or danger",
+   "example": "A burrow is a shelter for rabbits.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_shelter.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/shelter.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

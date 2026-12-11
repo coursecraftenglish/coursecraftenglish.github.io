@@ -1,0 +1,33 @@
+{
+ "key": "lips__noun",
+ "word": "lips",
+ "exact_form": "lips",
+ "headword": "lip",
+ "part_of_speech": "noun",
+ "definition": "the soft parts around your mouth",
+ "example": "My lips are dry.",
+ "sense_note": "Meaning: the soft parts around your mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 549,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_lip.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/lips.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

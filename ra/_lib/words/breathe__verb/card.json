@@ -1,0 +1,41 @@
+{
+ "key": "breathe__verb",
+ "word": "breathe",
+ "exact_form": "breathe",
+ "headword": "breathe",
+ "part_of_speech": "verb",
+ "definition": "to take air in and let it out",
+ "example": "We breathe all day and all night.",
+ "sense_note": "Meaning: to take air in and let it out",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 531,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to take air into your body and let it out",
+   "example": "Take a deep breath. Breathe in and out.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_breathe.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/breathe.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

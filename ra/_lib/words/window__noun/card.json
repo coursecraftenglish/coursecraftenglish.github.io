@@ -1,0 +1,40 @@
+{
+ "key": "window__noun",
+ "word": "window",
+ "exact_form": "window",
+ "headword": "window",
+ "part_of_speech": "noun",
+ "definition": "the glass part in a wall that you look through",
+ "example": "Open the window, please.",
+ "sense_note": "Meaning: the glass part in a wall that you look through",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 527,
+ "source_sites": [
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "glass in a wall that you look through",
+   "example": "Look out the window.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_window.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/window.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

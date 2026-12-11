@@ -1,0 +1,40 @@
+{
+ "key": "changed__verb",
+ "word": "changed",
+ "exact_form": "changed",
+ "headword": "change",
+ "part_of_speech": "verb / noun",
+ "definition": "to make or become different",
+ "example": "The leaves change color in autumn.",
+ "sense_note": "Meaning: to make or become different",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 533,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to become different",
+   "example": "The leaves changed from green to orange.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_change.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/changed.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

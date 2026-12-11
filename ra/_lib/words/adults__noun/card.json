@@ -1,0 +1,41 @@
+{
+ "key": "adults__noun",
+ "word": "adults",
+ "exact_form": "adults",
+ "headword": "adult",
+ "part_of_speech": "noun",
+ "definition": "a grown-up person or animal",
+ "example": "Adults are taller than children.",
+ "sense_note": "Meaning: a grown-up person or animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 528,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalsgrow-0be8f3",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a grown-up person, not a child",
+   "example": "My parents are adults.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_adult.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/adults.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

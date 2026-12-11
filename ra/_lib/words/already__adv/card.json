@@ -1,0 +1,40 @@
+{
+ "key": "already__adv",
+ "word": "already",
+ "exact_form": "already",
+ "headword": "already",
+ "part_of_speech": "adverb",
+ "definition": "before now, sooner than you think",
+ "example": "I already finished my homework!",
+ "sense_note": "Meaning: before now, sooner than you think",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 529,
+ "source_sites": [
+  "allaboard-190c13",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "before now",
+   "example": "I already ate lunch.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_already.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/already.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,34 @@
+{
+ "key": "huge__adj",
+ "word": "huge",
+ "exact_form": "huge",
+ "headword": "huge",
+ "part_of_speech": "adjective",
+ "definition": "very, very big",
+ "example": "An elephant is huge.",
+ "sense_note": "Meaning: very, very big",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 547,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_huge.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/huge.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

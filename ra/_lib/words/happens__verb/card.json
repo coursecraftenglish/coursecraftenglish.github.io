@@ -1,0 +1,41 @@
+{
+ "key": "happens__verb",
+ "word": "happens",
+ "exact_form": "happens",
+ "headword": "happen",
+ "part_of_speech": "verb",
+ "definition": "to take place; to come about",
+ "example": "A fun thing happened at school today.",
+ "sense_note": "Meaning: to take place; to come about",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 545,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "energydebate-b9c81f",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to take place; to be done",
+   "example": "What happened to your knee?",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_happen.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/happens.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

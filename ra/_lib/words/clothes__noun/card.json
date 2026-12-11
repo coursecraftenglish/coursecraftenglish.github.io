@@ -1,0 +1,40 @@
+{
+ "key": "clothes__noun",
+ "word": "clothes",
+ "exact_form": "clothes",
+ "headword": "clothes",
+ "part_of_speech": "noun",
+ "definition": "the things you wear, like shirts and pants",
+ "example": "I put on my old clothes to paint.",
+ "sense_note": "Meaning: the things you wear, like shirts and pants",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 534,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "things you wear, like shirts and pants",
+   "example": "I put my clothes in the closet.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_clothes.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/clothes.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

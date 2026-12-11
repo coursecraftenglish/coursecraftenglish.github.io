@@ -1,0 +1,33 @@
+{
+ "key": "taking__verb",
+ "word": "taking",
+ "exact_form": "taking",
+ "headword": "take",
+ "part_of_speech": "verb",
+ "definition": "to get something and carry it away",
+ "example": "Who is taking my cookies?",
+ "sense_note": "Meaning: to get something and carry it away",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 524,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_taking.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/taking.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

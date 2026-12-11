@@ -1,0 +1,34 @@
+{
+ "key": "everywhere__adv",
+ "word": "everywhere",
+ "exact_form": "everywhere",
+ "headword": "everywhere",
+ "part_of_speech": "adverb",
+ "definition": "in every place",
+ "example": "There are toys everywhere in my room!",
+ "sense_note": "Meaning: in every place",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 537,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_everywhere.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/everywhere.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

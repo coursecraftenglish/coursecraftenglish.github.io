@@ -1,0 +1,40 @@
+{
+ "key": "racing__verb",
+ "word": "racing",
+ "exact_form": "racing",
+ "headword": "racing",
+ "part_of_speech": "verb",
+ "definition": "running very fast, to go faster than something else",
+ "example": "The kids are racing to the tree.",
+ "sense_note": "Meaning: running very fast, to go faster than something else",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 521,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to run very fast",
+   "example": "The dogs raced across the park.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_race.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/racing.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

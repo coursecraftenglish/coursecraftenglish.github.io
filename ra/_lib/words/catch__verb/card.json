@@ -1,0 +1,40 @@
+{
+ "key": "catch__verb",
+ "word": "catch",
+ "exact_form": "catch",
+ "headword": "catch",
+ "part_of_speech": "verb",
+ "definition": "to take and hold something that is moving",
+ "example": "I catch the ball.",
+ "sense_note": "Meaning: to take and hold something that is moving",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 532,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to get and hold something that is moving",
+   "example": "Can you catch the ball?",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_catch.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/catch.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

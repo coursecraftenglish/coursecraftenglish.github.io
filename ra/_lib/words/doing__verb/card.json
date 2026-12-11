@@ -1,0 +1,33 @@
+{
+ "key": "doing__verb",
+ "word": "doing",
+ "exact_form": "doing",
+ "headword": "do",
+ "part_of_speech": "verb",
+ "definition": "to make an action happen",
+ "example": "I do my homework after school.",
+ "sense_note": "Meaning: to make an action happen",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 535,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_do.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/doing.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

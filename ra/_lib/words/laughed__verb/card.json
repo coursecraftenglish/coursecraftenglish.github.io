@@ -1,0 +1,34 @@
+{
+ "key": "laughed__verb",
+ "word": "laughed",
+ "exact_form": "laughed",
+ "headword": "laugh",
+ "part_of_speech": "verb",
+ "definition": "to make a happy sound when something is funny",
+ "example": "We laughed at the funny clown.",
+ "sense_note": "Meaning: to make a happy sound when something is funny",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 548,
+ "source_sites": [
+  "allaboard-190c13",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_laughed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/laughed.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

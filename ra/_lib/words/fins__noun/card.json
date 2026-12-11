@@ -1,0 +1,41 @@
+{
+ "key": "fins__noun",
+ "word": "fins",
+ "exact_form": "fins",
+ "headword": "fins",
+ "part_of_speech": "noun",
+ "definition": "the flat parts on a fish that help it swim",
+ "example": "The fish moves its fins to swim.",
+ "sense_note": "Meaning: the flat parts on a fish that help it swim",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 539,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a flat part of a fish that helps it swim",
+   "example": "A fish moves its fins to swim.",
+   "site": "allkindsanimals-8bc3e1"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_fins.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/fins.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

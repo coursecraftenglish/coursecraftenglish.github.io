@@ -1,0 +1,40 @@
+{
+ "key": "smile__verb",
+ "word": "smile",
+ "exact_form": "smile",
+ "headword": "smile",
+ "part_of_speech": "verb",
+ "definition": "to make a happy face with your mouth",
+ "example": "She smiled at her new friend.",
+ "sense_note": "Meaning: to make a happy face with your mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 523,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a happy look with your mouth",
+   "example": "Grandma has a big smile.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_smile.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/smile.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

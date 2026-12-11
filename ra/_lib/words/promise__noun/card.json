@@ -1,0 +1,40 @@
+{
+ "key": "promise__noun",
+ "word": "promise",
+ "exact_form": "promise",
+ "headword": "promise",
+ "part_of_speech": "verb",
+ "definition": "to say that you will really do something",
+ "example": "I promise to clean my room.",
+ "sense_note": "Meaning: to say that you will really do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 551,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "words that say something will surely happen",
+   "example": "I made a promise to help Mom.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_promise.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/promise.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,41 @@
+{
+ "key": "team__noun",
+ "word": "team",
+ "exact_form": "team",
+ "headword": "team",
+ "part_of_speech": "noun",
+ "definition": "a group that works or plays together",
+ "example": "Our soccer team won!",
+ "sense_note": "Meaning: a group that works or plays together",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 525,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "sleddogs-42bde8",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a group of people who work or play together",
+   "example": "Our team won the game.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_team.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/team.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

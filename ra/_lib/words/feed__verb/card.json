@@ -1,0 +1,46 @@
+{
+ "key": "feed__verb",
+ "word": "feed",
+ "exact_form": "feed",
+ "headword": "feed",
+ "part_of_speech": "verb",
+ "definition": "to give food to something; here, to put coal in the fire",
+ "example": "I am feeding my fish.",
+ "sense_note": "Meaning: to give food to something; here, to put coal in the fire",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 538,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to give food to a person or an animal",
+   "example": "I feed my fish every morning.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to give food to a person or animal",
+   "example": "I feed my cat every day.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_feeding.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/feed.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

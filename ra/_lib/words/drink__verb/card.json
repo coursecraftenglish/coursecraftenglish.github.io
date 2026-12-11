@@ -1,0 +1,40 @@
+{
+ "key": "drink__verb",
+ "word": "drink",
+ "exact_form": "drink",
+ "headword": "drink",
+ "part_of_speech": "verb",
+ "definition": "to take water or milk into your mouth and swallow",
+ "example": "I drink milk at breakfast.",
+ "sense_note": "Meaning: to take water or milk into your mouth and swallow",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 536,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to take water, milk or juice into your mouth and swallow it",
+   "example": "I drink milk every morning.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_drink.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/drink.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

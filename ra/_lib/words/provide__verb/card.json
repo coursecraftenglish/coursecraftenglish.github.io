@@ -1,0 +1,46 @@
+{
+ "key": "provide__verb",
+ "word": "provide",
+ "exact_form": "provide",
+ "headword": "provide",
+ "part_of_speech": "verb",
+ "definition": "to give people something they need.",
+ "example": "The school provides lunch for us.",
+ "sense_note": "Meaning: to give people something they need.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 520,
+ "source_sites": [
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to give something that people need",
+   "example": "The school provides lunch.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to give people what they need",
+   "example": "The school provides lunch.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_provide.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/provide.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}
