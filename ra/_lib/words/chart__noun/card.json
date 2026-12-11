@@ -1,0 +1,40 @@
+{
+ "key": "chart__noun",
+ "word": "chart",
+ "exact_form": "chart",
+ "headword": "chart",
+ "part_of_speech": "noun",
+ "definition": "a picture with boxes or lines that shows facts",
+ "example": "We made a chart of our favorite fruits.",
+ "sense_note": "Meaning: a picture with boxes or lines that shows facts",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 996,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a picture with boxes, lines or columns that shows facts",
+   "example": "We make a chart of our favorite fruits.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_chart.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/chart.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

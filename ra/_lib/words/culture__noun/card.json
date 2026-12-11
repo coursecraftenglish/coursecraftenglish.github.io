@@ -1,0 +1,33 @@
+{
+ "key": "culture__noun",
+ "word": "culture",
+ "exact_form": "culture",
+ "headword": "culture",
+ "part_of_speech": "noun",
+ "definition": "the food, clothes, music, art and ways of a group of people",
+ "example": "The dragon dance is part of Chinese culture.",
+ "sense_note": "Meaning: the food, clothes, music, art and ways of a group of people",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1010,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_culture.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/culture.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

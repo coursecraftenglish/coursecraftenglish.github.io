@@ -1,0 +1,33 @@
+{
+ "key": "covering__noun",
+ "word": "covering",
+ "exact_form": "covering",
+ "headword": "covering",
+ "part_of_speech": "noun",
+ "definition": "something that covers the outside",
+ "example": "A turtle has a hard covering called a shell.",
+ "sense_note": "Meaning: something that covers the outside",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1007,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_covering.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/covering.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

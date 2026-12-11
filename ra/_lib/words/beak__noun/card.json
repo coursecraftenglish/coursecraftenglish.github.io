@@ -1,0 +1,40 @@
+{
+ "key": "beak__noun",
+ "word": "beak",
+ "exact_form": "beak",
+ "headword": "beak",
+ "part_of_speech": "noun",
+ "definition": "the hard mouth of a bird",
+ "example": "The bird holds a worm in its beak.",
+ "sense_note": "Meaning: the hard mouth of a bird",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 983,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the hard, pointy mouth of a bird",
+   "example": "The bird picks up seeds with its beak.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_beak.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/beak.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

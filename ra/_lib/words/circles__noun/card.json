@@ -1,0 +1,40 @@
+{
+ "key": "circles__noun",
+ "word": "circles",
+ "exact_form": "circles",
+ "headword": "circles",
+ "part_of_speech": "noun",
+ "definition": "round shapes; to run in circles = to run round and round",
+ "example": "We sit in a circle.",
+ "sense_note": "Meaning: round shapes; to run in circles = to run round and round",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 999,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a round shape",
+   "example": "We sat in a circle.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_circle.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/circles.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

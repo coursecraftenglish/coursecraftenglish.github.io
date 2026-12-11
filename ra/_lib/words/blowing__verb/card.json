@@ -1,0 +1,33 @@
+{
+ "key": "blowing__verb",
+ "word": "blowing",
+ "exact_form": "blowing",
+ "headword": "blowing",
+ "part_of_speech": "verb",
+ "definition": "moving air hard",
+ "example": "The wind is blowing the leaves.",
+ "sense_note": "Meaning: moving air hard",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 989,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_blow.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/blowing.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

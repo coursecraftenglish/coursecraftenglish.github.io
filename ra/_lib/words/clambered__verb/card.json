@@ -1,0 +1,40 @@
+{
+ "key": "clambered__verb",
+ "word": "clambered",
+ "exact_form": "clambered",
+ "headword": "clamber",
+ "part_of_speech": "verb",
+ "definition": "to climb with your hands and feet in a clumsy way",
+ "example": "The kids clambered over the big rocks.",
+ "sense_note": "Meaning: to climb with your hands and feet in a clumsy way",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1000,
+ "source_sites": [
+  "allaboard-190c13",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to climb using your hands and feet",
+   "example": "The kids clambered up the rocks.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_clambered.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/clambered.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

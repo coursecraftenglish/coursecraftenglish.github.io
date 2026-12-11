@@ -1,0 +1,40 @@
+{
+ "key": "carved__verb",
+ "word": "carved",
+ "exact_form": "carved",
+ "headword": "carved",
+ "part_of_speech": "verb",
+ "definition": "cut wood or stone to make a shape (carve, carved)",
+ "example": "Grandpa carved a little bird out of wood.",
+ "sense_note": "Meaning: cut wood or stone to make a shape (carve, carved)",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 994,
+ "source_sites": [
+  "castle-f8893a",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to cut wood or stone to make a shape",
+   "example": "He carved a bird from wood.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_carved.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/carved.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

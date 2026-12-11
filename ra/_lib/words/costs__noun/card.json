@@ -1,0 +1,40 @@
+{
+ "key": "costs__noun",
+ "word": "costs",
+ "exact_form": "costs",
+ "headword": "cost",
+ "part_of_speech": "noun",
+ "definition": "the money you need to pay for something",
+ "example": "The cost of the toy was too high.",
+ "sense_note": "Meaning: the money you need to pay for something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1006,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to need this much money to buy it. \"costs five dollars\" = you must pay five dollars to get it.",
+   "example": "This toy car costs five dollars.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_cost.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/costs.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "company__noun",
+ "word": "company",
+ "exact_form": "company",
+ "headword": "company",
+ "part_of_speech": "noun",
+ "definition": "a group of people who travel or work together",
+ "example": "A company of explorers walked into the hills.",
+ "sense_note": "Meaning: a group of people who travel or work together",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1004,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_company.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/company.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

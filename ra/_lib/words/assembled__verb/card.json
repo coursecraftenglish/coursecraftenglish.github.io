@@ -1,0 +1,40 @@
+{
+ "key": "assembled__verb",
+ "word": "assembled",
+ "exact_form": "assembled",
+ "headword": "assembled",
+ "part_of_speech": "adjective",
+ "definition": "gathered together in one place",
+ "example": "The assembled students listened to the head teacher.",
+ "sense_note": "Meaning: gathered together in one place",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 980,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to come together in one place; assembled = past of assemble",
+   "example": "All the students assembled in the hall.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/assembled.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/assembled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

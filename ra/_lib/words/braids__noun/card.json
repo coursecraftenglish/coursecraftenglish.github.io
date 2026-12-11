@@ -1,0 +1,40 @@
+{
+ "key": "braids__noun",
+ "word": "braids",
+ "exact_form": "braids",
+ "headword": "braids",
+ "part_of_speech": "noun",
+ "definition": "long hair put together in a rope-like shape",
+ "example": "Her braids are very long.",
+ "sense_note": "Meaning: long hair put together in a rope-like shape",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 991,
+ "source_sites": [
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "long hair cut into three parts and crossed over and over",
+   "example": "My sister wears her hair in two braids.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_braids.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/braids.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

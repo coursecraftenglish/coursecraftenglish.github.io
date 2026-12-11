@@ -1,0 +1,40 @@
+{
+ "key": "below__adv",
+ "word": "below",
+ "exact_form": "below",
+ "headword": "below",
+ "part_of_speech": "adverb",
+ "definition": "lower than something; under it",
+ "example": "The cat sleeps below the table.",
+ "sense_note": "Meaning: lower than something; under it",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 986,
+ "source_sites": [
+  "placestolive-e96309",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "lower down; under",
+   "example": "The cat sleeps below the table.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_below.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/below.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

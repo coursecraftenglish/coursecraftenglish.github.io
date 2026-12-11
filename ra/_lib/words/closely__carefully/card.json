@@ -1,0 +1,33 @@
+{
+ "key": "closely__carefully",
+ "word": "closely",
+ "exact_form": "closely",
+ "headword": "closely",
+ "part_of_speech": "adverb",
+ "definition": "carefully, looking at every small part",
+ "example": "Look closely at the ladybug on the leaf.",
+ "sense_note": "Meaning: carefully, looking at every small part | Same spelling, other meaning(s) in the library: closely__together. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1002,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_closely.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/closely.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

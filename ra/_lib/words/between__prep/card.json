@@ -1,0 +1,33 @@
+{
+ "key": "between__prep",
+ "word": "between",
+ "exact_form": "between",
+ "headword": "between",
+ "part_of_speech": "preposition",
+ "definition": "in the middle of two things",
+ "example": "The cat sits between two dogs.",
+ "sense_note": "Meaning: in the middle of two things",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 987,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_between.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/between.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

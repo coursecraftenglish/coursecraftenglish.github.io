@@ -1,0 +1,33 @@
+{
+ "key": "branches__noun",
+ "word": "branches",
+ "exact_form": "branches",
+ "headword": "branch",
+ "part_of_speech": "noun",
+ "definition": "a part of a tree that grows out like an arm",
+ "example": "A bird sat on the branch.",
+ "sense_note": "Meaning: a part of a tree that grows out like an arm",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 992,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_branch.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/branches.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

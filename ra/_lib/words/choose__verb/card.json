@@ -1,0 +1,33 @@
+{
+ "key": "choose__verb",
+ "word": "choose",
+ "exact_form": "choose",
+ "headword": "choose",
+ "part_of_speech": "verb",
+ "definition": "to pick one thing from many things.",
+ "example": "I choose the red balloon.",
+ "sense_note": "Meaning: to pick one thing from many things.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 998,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_choose.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/choose.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

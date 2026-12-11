@@ -1,0 +1,34 @@
+{
+ "key": "beaks__noun",
+ "word": "beaks",
+ "exact_form": "beaks",
+ "headword": "beak",
+ "part_of_speech": "noun",
+ "definition": "the hard, pointed mouth of a bird",
+ "example": "A parrot has a strong beak.",
+ "sense_note": "Meaning: the hard, pointed mouth of a bird",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 984,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_beak.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/beaks.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

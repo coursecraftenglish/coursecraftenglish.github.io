@@ -1,0 +1,40 @@
+{
+ "key": "classroom__noun",
+ "word": "classroom",
+ "exact_form": "classroom",
+ "headword": "classroom",
+ "part_of_speech": "noun",
+ "definition": "a room in a school where students learn",
+ "example": "Our classroom has big windows.",
+ "sense_note": "Meaning: a room in a school where students learn",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1001,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a room in a school where children learn",
+   "example": "Our classroom has big windows.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_classroom.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/classroom.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

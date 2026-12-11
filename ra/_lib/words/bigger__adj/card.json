@@ -1,0 +1,44 @@
+{
+ "key": "bigger__adj",
+ "word": "bigger",
+ "exact_form": "bigger",
+ "headword": "bigger",
+ "part_of_speech": "adjective",
+ "definition": "more big; larger",
+ "example": "An elephant is bigger than a dog.",
+ "sense_note": "Meaning: more big; larger",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 988,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "large; not small",
+   "example": "The elephant is big.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_bigger.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/bigger.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

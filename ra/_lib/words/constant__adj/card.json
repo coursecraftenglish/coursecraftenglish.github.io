@@ -1,0 +1,33 @@
+{
+ "key": "constant__adj",
+ "word": "constant",
+ "exact_form": "constant",
+ "headword": "constant",
+ "part_of_speech": "adjective",
+ "definition": "happening all the time, again and again",
+ "example": "The constant rain kept us inside.",
+ "sense_note": "Meaning: happening all the time, again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1005,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_constant.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/constant.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

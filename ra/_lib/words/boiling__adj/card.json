@@ -1,0 +1,40 @@
+{
+ "key": "boiling__adj",
+ "word": "boiling",
+ "exact_form": "boiling",
+ "headword": "boiling",
+ "part_of_speech": "adjective",
+ "definition": "so hot it bubbles",
+ "example": "Do not touch the boiling water!",
+ "sense_note": "Meaning: so hot it bubbles",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 990,
+ "source_sites": [
+  "allaboard-190c13",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to get very hot and bubble, or to feel very angry",
+   "example": "Anger boiled inside him.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_boiling.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/boiling.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

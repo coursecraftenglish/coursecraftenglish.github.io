@@ -1,0 +1,40 @@
+{
+ "key": "ate__verb",
+ "word": "ate",
+ "exact_form": "ate",
+ "headword": "eat",
+ "part_of_speech": "verb",
+ "definition": "to put food in your mouth; ate = past of eat",
+ "example": "I ate noodles for lunch.",
+ "sense_note": "Meaning: to put food in your mouth; ate = past of eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 981,
+ "source_sites": [
+  "allaboard-190c13",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put food in your mouth and swallow it",
+   "example": "I eat rice for lunch.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_ate.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/ate.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

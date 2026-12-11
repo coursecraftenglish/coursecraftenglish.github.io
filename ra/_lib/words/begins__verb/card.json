@@ -1,0 +1,40 @@
+{
+ "key": "begins__verb",
+ "word": "begins",
+ "exact_form": "begins",
+ "headword": "begins",
+ "part_of_speech": "verb",
+ "definition": "starts",
+ "example": "School begins at eight.",
+ "sense_note": "Meaning: starts",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 985,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to start",
+   "example": "The class begins, and the teacher says hello.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_begin.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/begins.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

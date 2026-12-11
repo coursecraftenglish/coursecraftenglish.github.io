@@ -1,0 +1,33 @@
+{
+ "key": "damage__verb",
+ "word": "damage",
+ "exact_form": "damage",
+ "headword": "damage",
+ "part_of_speech": "verb",
+ "definition": "to hurt or break something",
+ "example": "The storm damaged the fence.",
+ "sense_note": "Meaning: to hurt or break something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1011,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_damage.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/damage.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}
