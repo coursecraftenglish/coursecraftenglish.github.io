@@ -1,0 +1,33 @@
+{
+ "key": "hooray__interj",
+ "word": "hooray",
+ "exact_form": "hooray",
+ "headword": "hooray",
+ "part_of_speech": "exclamation",
+ "definition": "a word you shout when you are very happy",
+ "example": "Hooray! We won!",
+ "sense_note": "Meaning: a word you shout when you are very happy",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1070,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hooray.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/hooray.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

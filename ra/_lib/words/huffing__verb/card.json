@@ -1,0 +1,33 @@
+{
+ "key": "huffing__verb",
+ "word": "huffing",
+ "exact_form": "huffing",
+ "headword": "huffing",
+ "part_of_speech": "verb",
+ "definition": "breathing out hard and loud",
+ "example": "He was huffing after the race.",
+ "sense_note": "Meaning: breathing out hard and loud",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1072,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_huff.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/huffing.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

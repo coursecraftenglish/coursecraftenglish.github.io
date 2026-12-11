@@ -1,0 +1,40 @@
+{
+ "key": "include__verb",
+ "word": "include",
+ "exact_form": "include",
+ "headword": "include",
+ "part_of_speech": "verb",
+ "definition": "to have something as one part of the whole",
+ "example": "The lunch box includes an apple.",
+ "sense_note": "Meaning: to have something as one part of the whole",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1076,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have as one part of a group.",
+   "example": "My favorite fruits include apples and grapes.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_include.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/include.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "heads__noun",
+ "word": "heads",
+ "exact_form": "heads",
+ "headword": "head",
+ "part_of_speech": "noun",
+ "definition": "the top part of the body, with the face and hair",
+ "example": "I wear a hat on my head.",
+ "sense_note": "Meaning: the top part of the body, with the face and hair",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1064,
+ "source_sites": [
+  "mountain-454289",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the top part of your body with your eyes, ears and mouth; \"shook their heads\" = moved heads to say no",
+   "example": "She shook her head: \"No.\"",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_heads.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/heads.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

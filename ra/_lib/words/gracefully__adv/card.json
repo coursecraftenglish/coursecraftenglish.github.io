@@ -1,0 +1,34 @@
+{
+ "key": "gracefully__adv",
+ "word": "gracefully",
+ "exact_form": "gracefully",
+ "headword": "gracefully",
+ "part_of_speech": "adverb",
+ "definition": "in a smooth and beautiful way",
+ "example": "The ballet dancer moves gracefully.",
+ "sense_note": "Meaning: in a smooth and beautiful way",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1057,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_gracefully.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/gracefully.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "grand__adj",
+ "word": "grand",
+ "exact_form": "grand",
+ "headword": "grand",
+ "part_of_speech": "adjective",
+ "definition": "very big and wonderful",
+ "example": "The Forbidden City is grand and beautiful.",
+ "sense_note": "Meaning: very big and wonderful",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1058,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_grand.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/grand.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

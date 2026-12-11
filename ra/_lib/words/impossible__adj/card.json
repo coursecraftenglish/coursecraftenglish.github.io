@@ -1,0 +1,33 @@
+{
+ "key": "impossible__adj",
+ "word": "impossible",
+ "exact_form": "impossible",
+ "headword": "impossible",
+ "part_of_speech": "adjective",
+ "definition": "cannot happen or cannot be done",
+ "example": "It is impossible to touch the sky.",
+ "sense_note": "Meaning: cannot happen or cannot be done",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1075,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_impossible.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/impossible.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

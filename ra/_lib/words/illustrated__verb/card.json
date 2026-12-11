@@ -1,0 +1,33 @@
+{
+ "key": "illustrated__verb",
+ "word": "illustrated",
+ "exact_form": "illustrated",
+ "headword": "illustrated",
+ "part_of_speech": "verb",
+ "definition": "drew the pictures for a book",
+ "example": "My sister illustrated her own story book.",
+ "sense_note": "Meaning: drew the pictures for a book",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1074,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_illustrate.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/illustrated.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

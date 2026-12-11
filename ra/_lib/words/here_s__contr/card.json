@@ -1,0 +1,30 @@
+{
+ "key": "here_s__contr",
+ "word": "here's",
+ "exact_form": "here's",
+ "headword": "here's",
+ "part_of_speech": "contraction",
+ "definition": "here is",
+ "example": "Here's your pencil.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1068,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/here_s.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

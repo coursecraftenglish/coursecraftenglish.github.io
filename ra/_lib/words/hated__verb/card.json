@@ -1,0 +1,33 @@
+{
+ "key": "hated__verb",
+ "word": "hated",
+ "exact_form": "hated",
+ "headword": "hate",
+ "part_of_speech": "verb",
+ "definition": "to not like something at all; hated = past of hate",
+ "example": "I hated waiting in the long line.",
+ "sense_note": "Meaning: to not like something at all; hated = past of hate",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1063,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_hated.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/hated.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

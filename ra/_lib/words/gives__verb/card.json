@@ -1,0 +1,40 @@
+{
+ "key": "gives__verb",
+ "word": "gives",
+ "exact_form": "gives",
+ "headword": "gives",
+ "part_of_speech": "verb",
+ "definition": "hands something to someone",
+ "example": "Grandma gives me a gift.",
+ "sense_note": "Meaning: hands something to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1056,
+ "source_sites": [
+  "mountain-454289",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to hand something to someone",
+   "example": "I give my friend a gift.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_give.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/gives.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

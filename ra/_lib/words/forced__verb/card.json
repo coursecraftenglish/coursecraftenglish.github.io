@@ -1,0 +1,33 @@
+{
+ "key": "forced__verb",
+ "word": "forced",
+ "exact_form": "forced",
+ "headword": "force",
+ "part_of_speech": "verb",
+ "definition": "to make someone do something they do not want to do",
+ "example": "The storm forced us to stay inside.",
+ "sense_note": "Meaning: to make someone do something they do not want to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1047,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_force.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/forced.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

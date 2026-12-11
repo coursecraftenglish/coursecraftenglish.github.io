@@ -1,0 +1,33 @@
+{
+ "key": "formed__verb",
+ "word": "formed",
+ "exact_form": "formed",
+ "headword": "form",
+ "part_of_speech": "verb",
+ "definition": "to slowly make or become something",
+ "example": "Ice forms when water gets very cold.",
+ "sense_note": "Meaning: to slowly make or become something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1049,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_form.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/formed.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

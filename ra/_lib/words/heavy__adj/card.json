@@ -1,0 +1,33 @@
+{
+ "key": "heavy__adj",
+ "word": "heavy",
+ "exact_form": "heavy",
+ "headword": "heavy",
+ "part_of_speech": "adjective",
+ "definition": "weighs a lot; hard to lift",
+ "example": "This box is heavy.",
+ "sense_note": "Meaning: weighs a lot; hard to lift",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1066,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_heavy.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/heavy.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

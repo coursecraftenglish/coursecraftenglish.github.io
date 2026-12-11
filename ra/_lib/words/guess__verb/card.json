@@ -1,0 +1,33 @@
+{
+ "key": "guess__verb",
+ "word": "guess",
+ "exact_form": "guess",
+ "headword": "guess",
+ "part_of_speech": "verb",
+ "definition": "to give an answer when you are not sure",
+ "example": "I guess it is a cat.",
+ "sense_note": "Meaning: to give an answer when you are not sure",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1061,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_guess.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/guess.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "grimaced__verb",
+ "word": "grimaced",
+ "exact_form": "grimaced",
+ "headword": "grimace",
+ "part_of_speech": "verb",
+ "definition": "to make an ugly face because of pain or a bad taste",
+ "example": "He grimaced when he tasted the lemon.",
+ "sense_note": "Meaning: to make an ugly face because of pain or a bad taste",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1059,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to twist your face because of pain or because you do not like something",
+   "example": "He grimaced when he tasted the lemon.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/grimace.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/grimaced.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

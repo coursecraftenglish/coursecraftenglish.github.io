@@ -1,0 +1,40 @@
+{
+ "key": "footprints__noun",
+ "word": "footprints",
+ "exact_form": "footprints",
+ "headword": "footprint",
+ "part_of_speech": "noun",
+ "definition": "the mark a foot or a paw makes on the ground",
+ "example": "I see my footprints in the sand.",
+ "sense_note": "Meaning: the mark a foot or a paw makes on the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1046,
+ "source_sites": [
+  "placestolive-e96309",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the mark your foot leaves on the ground",
+   "example": "We saw footprints in the snow.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_footprint.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/footprints.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "flowers__noun",
+ "word": "flowers",
+ "exact_form": "flowers",
+ "headword": "flower",
+ "part_of_speech": "noun",
+ "definition": "the colorful part of a plant",
+ "example": "I picked a red flower for Grandma.",
+ "sense_note": "Meaning: the colorful part of a plant",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1045,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_flower.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/flowers.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

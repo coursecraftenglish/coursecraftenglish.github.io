@@ -1,0 +1,40 @@
+{
+ "key": "froze__verb",
+ "word": "froze",
+ "exact_form": "froze",
+ "headword": "freeze",
+ "part_of_speech": "verb",
+ "definition": "to stop moving and stand very still; froze = past of freeze",
+ "example": "The kids froze when the music stopped.",
+ "sense_note": "Meaning: to stop moving and stand very still; froze = past of freeze",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1051,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to stop moving, because you are scared or surprised",
+   "example": "The cat froze when it saw the dog.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_freeze.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/froze.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
