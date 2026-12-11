@@ -29,5 +29,95 @@
   "source_site": "sophiarainbow-2e4f17",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "seed",
+    "say": "seed",
+    "ph": [
+     "S",
+     "IY",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "S",
+   "IY1",
+   "D",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.779,
+    "join": {
+     "whisper": "Seeds.",
+     "parakeet": "Seeds",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.55,
+      "gop": -0.083,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Seeds.",
+      "parakeet": "Seed",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.3,
+      "gop": -999999961.09,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.97,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

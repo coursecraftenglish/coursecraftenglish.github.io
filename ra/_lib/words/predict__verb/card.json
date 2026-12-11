@@ -30,5 +30,136 @@
   "source_site": "animalsgrow-0be8f3",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pre",
+    "say": "prih",
+    "ph": [
+     "P",
+     "R",
+     "IH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "dict",
+    "say": "DIKT",
+    "ph": [
+     "D",
+     "IH",
+     "K",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "P",
+   "R",
+   "IH0",
+   "D",
+   "IH1",
+   "K",
+   "T"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": [
+    "Prih.",
+    "Dikt."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.105,
+    "join": {
+     "whisper": "Predict.",
+     "parakeet": "Predict.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.21,
+      "gop": -0.022,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Free",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": -0.649,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Dicked.",
+      "parakeet": "Reject.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.612,
+    "join": {
+     "whisper": "Pre-dict.",
+     "parakeet": "Pre dict.",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.39,
+      "gop": -0.375,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Three.",
+      "parakeet": "Pray",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.079,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "Dict.",
+      "parakeet": "Dict.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

@@ -45,5 +45,96 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sh",
+    "say": "sh",
+    "ph": [
+     "SH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ow",
+    "say": "oh",
+    "ph": [
+     "OW"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "SH",
+   "OW1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": -0.05,
+    "join": {
+     "whisper": "show",
+     "parakeet": "Shadow.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -999999903.339,
+      "gop_alt": [
+       "SH",
+       "ZH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Sure.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": 0.799,
+      "gop_alt": [
+       "OW",
+       "AO"
+      ],
+      "whisper": "No.",
+      "parakeet": "Joe.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 \"sh\": no listener agrees (Whisper '[BLANK_AUDIO]', Parakeet 'Sure.', closest other sound SH->ZH)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0,
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }

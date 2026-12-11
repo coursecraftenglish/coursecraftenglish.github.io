@@ -42,5 +42,97 @@
   "source_site": "sophiarainbow-2e4f17",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "snake",
+    "say": "snake",
+    "ph": [
+     "S",
+     "N",
+     "EY",
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end: sss!",
+  "pron": [
+   "S",
+   "N",
+   "EY1",
+   "K",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.715,
+    "join": {
+     "whisper": "Snakes.",
+     "parakeet": "Snakes",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.62,
+      "gop": -0.339,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "Snakes.",
+      "parakeet": "Snake",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.3,
+      "gop": -0.99,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "[SNAP]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.97,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
