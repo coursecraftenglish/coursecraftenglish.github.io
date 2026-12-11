@@ -1,0 +1,28 @@
+{
+ "key": "offered__verb",
+ "word": "offered",
+ "exact_form": "offered",
+ "headword": "offer",
+ "part_of_speech": "verb",
+ "definition": "to say you will give something to someone",
+ "example": "She offered me a cookie.",
+ "sense_note": "Meaning: to say you will give something to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2385,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_offer.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

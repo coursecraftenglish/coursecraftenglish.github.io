@@ -1,0 +1,33 @@
+{
+ "key": "oneness__noun",
+ "word": "oneness",
+ "exact_form": "oneness",
+ "headword": "oneness",
+ "part_of_speech": "noun",
+ "definition": "feeling like you are one with the world around you",
+ "example": "I feel oneness with the sea.",
+ "sense_note": "Meaning: feeling like you are one with the world around you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2390,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_oneness.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/oneness.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

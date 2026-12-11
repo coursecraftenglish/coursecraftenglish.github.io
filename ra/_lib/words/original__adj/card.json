@@ -1,0 +1,33 @@
+{
+ "key": "original__adj",
+ "word": "original",
+ "exact_form": "original",
+ "headword": "original",
+ "part_of_speech": "adjective",
+ "definition": "the first one, before any copies or changes",
+ "example": "This is the original painting. The others are copies.",
+ "sense_note": "Meaning: the first one, before any copies or changes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2396,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_original.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/original.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

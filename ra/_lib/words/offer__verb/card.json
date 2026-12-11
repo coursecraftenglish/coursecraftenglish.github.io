@@ -1,0 +1,33 @@
+{
+ "key": "offer__verb",
+ "word": "offer",
+ "exact_form": "offer",
+ "headword": "offer",
+ "part_of_speech": "verb",
+ "definition": "to say you will give or do something for someone.",
+ "example": "I offer my friend a cookie.",
+ "sense_note": "Meaning: to say you will give or do something for someone.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2384,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_offer.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/offer.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

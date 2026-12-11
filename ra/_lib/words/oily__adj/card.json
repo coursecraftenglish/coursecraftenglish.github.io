@@ -1,0 +1,33 @@
+{
+ "key": "oily__adj",
+ "word": "oily",
+ "exact_form": "oily",
+ "headword": "oily",
+ "part_of_speech": "adjective",
+ "definition": "covered with oil; greasy",
+ "example": "The oily pan was hard to clean.",
+ "sense_note": "Meaning: covered with oil; greasy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2386,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/oily.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/oily.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "paid__verb",
+ "word": "paid",
+ "exact_form": "paid",
+ "headword": "pay",
+ "part_of_speech": "verb",
+ "definition": "to give money for work or for something you buy; paid = past of pay",
+ "example": "Dad paid for our ice cream.",
+ "sense_note": "Meaning: to give money for work or for something you buy; paid = past of pay",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2404,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_paid.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/paid.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

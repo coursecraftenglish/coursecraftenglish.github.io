@@ -1,0 +1,33 @@
+{
+ "key": "nostrils__noun",
+ "word": "nostrils",
+ "exact_form": "nostrils",
+ "headword": "nostril",
+ "part_of_speech": "noun",
+ "definition": "one of the two holes in your nose",
+ "example": "Smoke came out of the dragon's nostrils.",
+ "sense_note": "Meaning: one of the two holes in your nose",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2375,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/nostril.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/nostrils.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

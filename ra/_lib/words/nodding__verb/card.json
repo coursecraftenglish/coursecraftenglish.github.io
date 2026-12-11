@@ -1,0 +1,33 @@
+{
+ "key": "nodding__verb",
+ "word": "nodding",
+ "exact_form": "nodding",
+ "headword": "nod",
+ "part_of_speech": "verb",
+ "definition": "to move your head up and down to say yes",
+ "example": "He nodded when I asked if he was hungry.",
+ "sense_note": "Meaning: to move your head up and down to say yes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2372,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/nod.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/nodding.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

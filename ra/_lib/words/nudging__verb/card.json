@@ -1,0 +1,33 @@
+{
+ "key": "nudging__verb",
+ "word": "nudging",
+ "exact_form": "nudging",
+ "headword": "nudge",
+ "part_of_speech": "verb",
+ "definition": "to push someone gently",
+ "example": "My friend nudged me to wake me up.",
+ "sense_note": "Meaning: to push someone gently",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2378,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/nudge.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/nudging.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "nonrenewable__adj",
+ "word": "nonrenewable",
+ "exact_form": "nonrenewable",
+ "headword": "nonrenewable",
+ "part_of_speech": "adjective",
+ "definition": "cannot be made again fast; when it is used up, it is gone",
+ "example": "Coal is nonrenewable.",
+ "sense_note": "Meaning: cannot be made again fast; when it is used up, it is gone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2374,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_nonrenewable.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/nonrenewable.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

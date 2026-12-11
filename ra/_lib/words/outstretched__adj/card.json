@@ -1,0 +1,33 @@
+{
+ "key": "outstretched__adj",
+ "word": "outstretched",
+ "exact_form": "outstretched",
+ "headword": "outstretched",
+ "part_of_speech": "adjective",
+ "definition": "reached out as far as possible",
+ "example": "The baby walked with outstretched arms.",
+ "sense_note": "Meaning: reached out as far as possible",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2399,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/outstretched.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/outstretched.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

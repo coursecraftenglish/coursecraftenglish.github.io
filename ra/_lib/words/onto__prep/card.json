@@ -1,0 +1,24 @@
+{
+ "key": "onto__prep",
+ "word": "onto",
+ "exact_form": "onto",
+ "headword": "onto",
+ "part_of_speech": "preposition",
+ "definition": "to a place on top of something",
+ "example": "The cat jumped onto the table.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2393,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

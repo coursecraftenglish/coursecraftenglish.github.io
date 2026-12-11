@@ -1,0 +1,33 @@
+{
+ "key": "order__noun",
+ "word": "order",
+ "exact_form": "order",
+ "headword": "order",
+ "part_of_speech": "noun",
+ "definition": "the way things are put: first, next, last",
+ "example": "Put the blocks in order from small to big.",
+ "sense_note": "Meaning: the way things are put: first, next, last",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2394,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_order.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/order.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

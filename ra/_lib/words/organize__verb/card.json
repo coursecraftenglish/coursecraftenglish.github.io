@@ -1,0 +1,33 @@
+{
+ "key": "organize__verb",
+ "word": "organize",
+ "exact_form": "organize",
+ "headword": "organize",
+ "part_of_speech": "verb",
+ "definition": "to put things in order so they are easy to find",
+ "example": "I organize my toys in boxes.",
+ "sense_note": "Meaning: to put things in order so they are easy to find",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2395,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_organize.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/organize.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "nowadays__adv",
+ "word": "nowadays",
+ "exact_form": "nowadays",
+ "headword": "nowadays",
+ "part_of_speech": "adverb",
+ "definition": "now; these days (not in the past)",
+ "example": "Nowadays, many people read books on tablets.",
+ "sense_note": "Meaning: now; these days (not in the past)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2376,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_nowadays.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/nowadays.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

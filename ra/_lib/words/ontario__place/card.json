@@ -1,0 +1,33 @@
+{
+ "key": "ontario__place",
+ "word": "ontario",
+ "exact_form": "ontario",
+ "headword": "ontario",
+ "part_of_speech": "place",
+ "definition": "a big part of Canada",
+ "example": "Toronto is a city in Ontario.",
+ "sense_note": "Meaning: a big part of Canada",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2392,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_ontario.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/ontario.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

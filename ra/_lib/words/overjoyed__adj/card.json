@@ -1,0 +1,33 @@
+{
+ "key": "overjoyed__adj",
+ "word": "overjoyed",
+ "exact_form": "overjoyed",
+ "headword": "overjoyed",
+ "part_of_speech": "adjective",
+ "definition": "very, very happy",
+ "example": "I was overjoyed to see my new puppy.",
+ "sense_note": "Meaning: very, very happy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2401,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_overjoyed.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/overjoyed.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

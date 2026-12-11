@@ -1,0 +1,28 @@
+{
+ "key": "occasions__noun",
+ "word": "occasions",
+ "exact_form": "occasions",
+ "headword": "occasions",
+ "part_of_speech": "noun",
+ "definition": "special times or events",
+ "example": "We wear nice clothes on special occasions.",
+ "sense_note": "Meaning: special times or events",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2382,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_occasion.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

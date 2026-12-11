@@ -1,0 +1,28 @@
+{
+ "key": "onions__noun",
+ "word": "onions",
+ "exact_form": "onions",
+ "headword": "onion",
+ "part_of_speech": "noun",
+ "definition": "a round vegetable with a strong smell; it can make you cry when you cut it",
+ "example": "Cutting onions makes Dad cry.",
+ "sense_note": "Meaning: a round vegetable with a strong smell; it can make you cry when you cut it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2391,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_onion.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}
