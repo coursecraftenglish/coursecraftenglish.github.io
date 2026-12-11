@@ -1,0 +1,47 @@
+{
+ "key": "half_an_hour__phrase",
+ "word": "half an hour",
+ "exact_form": "half an hour",
+ "headword": "half an hour",
+ "part_of_speech": "phrase",
+ "definition": "30 minutes",
+ "example": "The movie starts in half an hour.",
+ "sense_note": "Meaning: 30 minutes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3005,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_half.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "half",
+   "keys": []
+  },
+  {
+   "word": "an",
+   "keys": [
+    "an__art"
+   ]
+  },
+  {
+   "word": "hour",
+   "keys": [
+    "hour__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

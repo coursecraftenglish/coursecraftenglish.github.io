@@ -1,0 +1,49 @@
+{
+ "key": "from_now_on__phrase",
+ "word": "from now on",
+ "exact_form": "from now on",
+ "headword": "from now on",
+ "part_of_speech": "phrase",
+ "definition": "starting now and always after",
+ "example": "From now on, I will clean my room.",
+ "sense_note": "Meaning: starting now and always after",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2988,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_from_now_on.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "from",
+   "keys": [
+    "from__prep"
+   ]
+  },
+  {
+   "word": "now",
+   "keys": [
+    "now__adv"
+   ]
+  },
+  {
+   "word": "on",
+   "keys": [
+    "on__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

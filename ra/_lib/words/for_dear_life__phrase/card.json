@@ -1,0 +1,49 @@
+{
+ "key": "for_dear_life__phrase",
+ "word": "for dear life",
+ "exact_form": "for dear life",
+ "headword": "for dear life",
+ "part_of_speech": "phrase",
+ "definition": "very, very tightly because you are scared",
+ "example": "I held the rail for dear life.",
+ "sense_note": "Meaning: very, very tightly because you are scared",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2985,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_dear.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  },
+  {
+   "word": "dear",
+   "keys": [
+    "dear__noun"
+   ]
+  },
+  {
+   "word": "life",
+   "keys": [
+    "life__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

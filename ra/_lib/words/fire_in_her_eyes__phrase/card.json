@@ -1,0 +1,55 @@
+{
+ "key": "fire_in_her_eyes__phrase",
+ "word": "fire in her eyes",
+ "exact_form": "fire in her eyes",
+ "headword": "fire in her eyes",
+ "part_of_speech": "phrase",
+ "definition": "looking very angry",
+ "example": "There was fire in his eyes.",
+ "sense_note": "Meaning: looking very angry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2981,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_fire.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "fire",
+   "keys": [
+    "fire__noun"
+   ]
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "her",
+   "keys": [
+    "her__pron"
+   ]
+  },
+  {
+   "word": "eyes",
+   "keys": [
+    "eyes__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

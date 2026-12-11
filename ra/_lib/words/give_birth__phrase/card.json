@@ -1,0 +1,43 @@
+{
+ "key": "give_birth__phrase",
+ "word": "give birth",
+ "exact_form": "give birth",
+ "headword": "give birth",
+ "part_of_speech": "verb",
+ "definition": "to have a baby",
+ "example": "Our cat gave birth to four kittens.",
+ "sense_note": "Meaning: to have a baby",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2995,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_birth.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "give",
+   "keys": [
+    "give__verb"
+   ]
+  },
+  {
+   "word": "birth",
+   "keys": [
+    "birth__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

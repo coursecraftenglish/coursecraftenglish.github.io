@@ -1,0 +1,43 @@
+{
+ "key": "head_for__phrase",
+ "word": "head for",
+ "exact_form": "head for",
+ "headword": "head for",
+ "part_of_speech": "verb",
+ "definition": "to go toward a place",
+ "example": "We are heading for the beach.",
+ "sense_note": "Meaning: to go toward a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3007,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_heading.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "head",
+   "keys": [
+    "head__noun"
+   ]
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "got_it__phrase",
+ "word": "got it",
+ "exact_form": "got it",
+ "headword": "got it",
+ "part_of_speech": "verb",
+ "definition": "\"I've got it!\" = I can do it now; I understand",
+ "example": "\"I've got it!\" she said after many tries.",
+ "sense_note": "Meaning: \"I've got it!\" = I can do it now; I understand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3001,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_get.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "got",
+   "keys": []
+  },
+  {
+   "word": "it",
+   "keys": [
+    "it__pron"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

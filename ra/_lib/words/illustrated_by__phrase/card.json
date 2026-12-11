@@ -1,0 +1,43 @@
+{
+ "key": "illustrated_by__phrase",
+ "word": "illustrated by",
+ "exact_form": "illustrated by",
+ "headword": "illustrated by",
+ "part_of_speech": "phrase",
+ "definition": "the pictures were drawn by this person",
+ "example": "This book is illustrated by my uncle.",
+ "sense_note": "Meaning: the pictures were drawn by this person",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3015,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_illustrated.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "illustrated",
+   "keys": [
+    "illustrated__verb"
+   ]
+  },
+  {
+   "word": "by",
+   "keys": [
+    "by__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

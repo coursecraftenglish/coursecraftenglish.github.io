@@ -1,0 +1,41 @@
+{
+ "key": "food_server__phrase",
+ "word": "food server",
+ "exact_form": "food server",
+ "headword": "food server",
+ "part_of_speech": "noun",
+ "definition": "a person who brings food to your table at a restaurant.",
+ "example": "The food server brings us pizza.",
+ "sense_note": "Meaning: a person who brings food to your table at a restaurant.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2984,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_server.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "food",
+   "keys": [
+    "food__noun"
+   ]
+  },
+  {
+   "word": "server",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

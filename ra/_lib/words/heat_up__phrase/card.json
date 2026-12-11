@@ -1,0 +1,43 @@
+{
+ "key": "heat_up__phrase",
+ "word": "heat up",
+ "exact_form": "heat up",
+ "headword": "heat up",
+ "part_of_speech": "verb",
+ "definition": "to make something warm or hot",
+ "example": "Mom will heat up the soup.",
+ "sense_note": "Meaning: to make something warm or hot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3009,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_heat.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "heat",
+   "keys": [
+    "heat__noun"
+   ]
+  },
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,55 @@
+{
+ "key": "every_man_for_himself__phrase",
+ "word": "every man for himself",
+ "exact_form": "every man for himself",
+ "headword": "every man for himself",
+ "part_of_speech": "saying",
+ "definition": "each person only thinks about himself, not the group",
+ "example": "At the buffet it was every man for himself!",
+ "sense_note": "Meaning: each person only thinks about himself, not the group",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2973,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_every_man.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "every",
+   "keys": [
+    "every__det"
+   ]
+  },
+  {
+   "word": "man",
+   "keys": [
+    "man__noun"
+   ]
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  },
+  {
+   "word": "himself",
+   "keys": [
+    "himself__pron"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

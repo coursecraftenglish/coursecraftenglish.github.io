@@ -1,0 +1,41 @@
+{
+ "key": "fossil_fuel__phrase",
+ "word": "fossil fuel",
+ "exact_form": "fossil fuel",
+ "headword": "fossil fuel",
+ "part_of_speech": "noun",
+ "definition": "coal, oil or gas; they come from very old plants and animals under the ground",
+ "example": "Coal is a fossil fuel.",
+ "sense_note": "Meaning: coal, oil or gas; they come from very old plants and animals under the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2987,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_fossil_fuel.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "fossil",
+   "keys": []
+  },
+  {
+   "word": "fuel",
+   "keys": [
+    "fuel__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

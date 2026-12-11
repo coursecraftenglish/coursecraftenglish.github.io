@@ -1,0 +1,49 @@
+{
+ "key": "enough_is_enough__phrase",
+ "word": "enough is enough",
+ "exact_form": "enough is enough",
+ "headword": "enough is enough",
+ "part_of_speech": "phrase",
+ "definition": "stop now! That's too much",
+ "example": "Enough is enough! Time for bed.",
+ "sense_note": "Meaning: stop now! That's too much",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2972,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_enough.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "enough",
+   "keys": [
+    "enough__adv"
+   ]
+  },
+  {
+   "word": "is",
+   "keys": [
+    "is__verb"
+   ]
+  },
+  {
+   "word": "enough",
+   "keys": [
+    "enough__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

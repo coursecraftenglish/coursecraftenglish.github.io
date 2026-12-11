@@ -1,0 +1,49 @@
+{
+ "key": "get_used_to__phrase",
+ "word": "get used to",
+ "exact_form": "get used to",
+ "headword": "get used to",
+ "part_of_speech": "phrase",
+ "definition": "to feel OK with something after you do it many times",
+ "example": "I got used to my new school.",
+ "sense_note": "Meaning: to feel OK with something after you do it many times",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2993,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_used_to.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "get",
+   "keys": [
+    "get__verb"
+   ]
+  },
+  {
+   "word": "used",
+   "keys": [
+    "used__verb"
+   ]
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

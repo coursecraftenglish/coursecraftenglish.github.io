@@ -1,0 +1,39 @@
+{
+ "key": "hester_street__phrase",
+ "word": "hester street",
+ "exact_form": "hester street",
+ "headword": "hester street",
+ "part_of_speech": "proper noun (place)",
+ "definition": "a real street in New York City. Long ago, many new families from other countries lived there.",
+ "example": "Grandpa lived on Hester Street.",
+ "sense_note": "Meaning: a real street in New York City. Long ago, many new families from other countries lived there.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3010,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hester_street.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "hester",
+   "keys": []
+  },
+  {
+   "word": "street",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

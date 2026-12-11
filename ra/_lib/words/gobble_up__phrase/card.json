@@ -1,0 +1,41 @@
+{
+ "key": "gobble_up__phrase",
+ "word": "gobble up",
+ "exact_form": "gobble up",
+ "headword": "gobble up",
+ "part_of_speech": "verb",
+ "definition": "to eat something very fast",
+ "example": "The dog gobbled up its food.",
+ "sense_note": "Meaning: to eat something very fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2997,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_gobble.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "gobble",
+   "keys": []
+  },
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

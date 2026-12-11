@@ -1,0 +1,39 @@
+{
+ "key": "george_washington__phrase",
+ "word": "george washington",
+ "exact_form": "george washington",
+ "headword": "george washington",
+ "part_of_speech": "noun (person)",
+ "definition": "the first president of the United States, about 240 years ago",
+ "example": "George Washington is the first face on Mount Rushmore.",
+ "sense_note": "Meaning: the first president of the United States, about 240 years ago",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2991,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_washington.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "george",
+   "keys": []
+  },
+  {
+   "word": "washington",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,39 @@
+{
+ "key": "galapagos_islands__name",
+ "word": "galapagos islands",
+ "exact_form": "galapagos islands",
+ "headword": "galapagos islands",
+ "part_of_speech": "name",
+ "definition": "a group of islands in the ocean, west of South America; many special animals live there",
+ "example": "Giant turtles live on the Galapagos Islands.",
+ "sense_note": "Meaning: a group of islands in the ocean, west of South America; many special animals live there",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2989,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_galapagos.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "galapagos",
+   "keys": []
+  },
+  {
+   "word": "islands",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

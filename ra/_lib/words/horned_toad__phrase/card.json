@@ -1,0 +1,39 @@
+{
+ "key": "horned_toad__phrase",
+ "word": "horned toad",
+ "exact_form": "horned toad",
+ "headword": "horned toad",
+ "part_of_speech": "noun (animal)",
+ "definition": "a small, flat desert lizard with little spikes on its head",
+ "example": "A horned toad sat on the sand.",
+ "sense_note": "Meaning: a small, flat desert lizard with little spikes on its head",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3011,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hornedtoad.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "horned",
+   "keys": []
+  },
+  {
+   "word": "toad",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,44 @@
+{
+ "key": "hearing_aid__phrase",
+ "word": "hearing aid",
+ "exact_form": "hearing aid",
+ "headword": "hearing aid",
+ "part_of_speech": "noun",
+ "definition": "a small thing in the ear that helps a person hear better",
+ "example": "Grandpa wears a hearing aid.",
+ "sense_note": "Meaning: a small thing in the ear that helps a person hear better",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3008,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_hearing_aid.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/hearing_aid.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "hearing",
+   "keys": []
+  },
+  {
+   "word": "aid",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

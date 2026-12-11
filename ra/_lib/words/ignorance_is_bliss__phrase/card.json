@@ -1,0 +1,45 @@
+{
+ "key": "ignorance_is_bliss__phrase",
+ "word": "ignorance is bliss",
+ "exact_form": "ignorance is bliss",
+ "headword": "ignorance is bliss",
+ "part_of_speech": "proverb",
+ "definition": "if you do not know about a problem, you do not worry about it",
+ "example": "He did not know about the test, so he played happily. Ignorance is bliss!",
+ "sense_note": "Meaning: if you do not know about a problem, you do not worry about it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3014,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_ignorance_is_bliss.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "ignorance",
+   "keys": []
+  },
+  {
+   "word": "is",
+   "keys": [
+    "is__verb"
+   ]
+  },
+  {
+   "word": "bliss",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

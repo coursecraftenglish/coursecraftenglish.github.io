@@ -1,0 +1,55 @@
+{
+ "key": "give_it_a_try__phrase",
+ "word": "give it a try",
+ "exact_form": "give it a try",
+ "headword": "give it a try",
+ "part_of_speech": "phrase",
+ "definition": "to test something to see if it works",
+ "example": "This food is new. Give it a try!",
+ "sense_note": "Meaning: to test something to see if it works",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2996,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_try.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "give",
+   "keys": [
+    "give__verb"
+   ]
+  },
+  {
+   "word": "it",
+   "keys": [
+    "it__pron"
+   ]
+  },
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "try",
+   "keys": [
+    "try__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

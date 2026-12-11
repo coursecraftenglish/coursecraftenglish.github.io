@@ -1,0 +1,43 @@
+{
+ "key": "get_off__phrase",
+ "word": "get off",
+ "exact_form": "get off",
+ "headword": "get off",
+ "part_of_speech": "phrase",
+ "definition": "go away from (a place)",
+ "example": "Get off the grass, please.",
+ "sense_note": "Meaning: go away from (a place)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2992,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_getoff.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "get",
+   "keys": [
+    "get__verb"
+   ]
+  },
+  {
+   "word": "off",
+   "keys": [
+    "off__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

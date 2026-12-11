@@ -1,0 +1,44 @@
+{
+ "key": "gang_line__phrase",
+ "word": "gang line",
+ "exact_form": "gang line",
+ "headword": "gang line",
+ "part_of_speech": "noun",
+ "definition": "the long rope that joins all the sled dogs to the sled",
+ "example": "The dogs stand on the gang line.",
+ "sense_note": "Meaning: the long rope that joins all the sled dogs to the sled",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2990,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_gang_line.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/gang_line.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "gang",
+   "keys": []
+  },
+  {
+   "word": "line",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

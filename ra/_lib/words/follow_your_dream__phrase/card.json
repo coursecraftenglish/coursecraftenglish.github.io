@@ -1,0 +1,47 @@
+{
+ "key": "follow_your_dream__phrase",
+ "word": "follow your dream",
+ "exact_form": "follow your dream",
+ "headword": "follow your dream",
+ "part_of_speech": "phrase",
+ "definition": "to keep working to do what you really want to do",
+ "example": "She followed her dream and became a pilot.",
+ "sense_note": "Meaning: to keep working to do what you really want to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2982,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_followed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "follow",
+   "keys": []
+  },
+  {
+   "word": "your",
+   "keys": [
+    "your__det"
+   ]
+  },
+  {
+   "word": "dream",
+   "keys": [
+    "dream__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

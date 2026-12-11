@@ -1,0 +1,47 @@
+{
+ "key": "huffing_and_puffing__phrase",
+ "word": "huffing and puffing",
+ "exact_form": "huffing and puffing",
+ "headword": "huffing and puffing",
+ "part_of_speech": "phrase",
+ "definition": "breathing hard after running",
+ "example": "We were huffing and puffing after the race.",
+ "sense_note": "Meaning: breathing hard after running",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3013,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_huff_and_puff.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "huffing",
+   "keys": [
+    "huffing__verb"
+   ]
+  },
+  {
+   "word": "and",
+   "keys": [
+    "and__conj"
+   ]
+  },
+  {
+   "word": "puffing",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

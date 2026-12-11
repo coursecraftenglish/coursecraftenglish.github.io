@@ -1,0 +1,41 @@
+{
+ "key": "going_batty__phrase",
+ "word": "going batty",
+ "exact_form": "going batty",
+ "headword": "going batty",
+ "part_of_speech": "phrase (a joke)",
+ "definition": "'Batty' means a little bit silly. In this title it is also a joke: the town is getting bats!",
+ "example": "My brother goes batty when he eats too much candy.",
+ "sense_note": "Meaning: 'Batty' means a little bit silly. In this title it is also a joke: the town is getting bats!",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2998,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_batty.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "going",
+   "keys": [
+    "going__verb"
+   ]
+  },
+  {
+   "word": "batty",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

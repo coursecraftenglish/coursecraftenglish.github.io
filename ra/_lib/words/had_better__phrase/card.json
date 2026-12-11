@@ -1,0 +1,41 @@
+{
+ "key": "had_better__phrase",
+ "word": "had better",
+ "exact_form": "had better",
+ "headword": "had better",
+ "part_of_speech": "phrase",
+ "definition": "should; it is a warning",
+ "example": "You had better hurry, or you will miss the bus!",
+ "sense_note": "Meaning: should; it is a warning",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3004,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hadbetter.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "had",
+   "keys": [
+    "had__verb"
+   ]
+  },
+  {
+   "word": "better",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

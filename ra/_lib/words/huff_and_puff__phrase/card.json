@@ -1,0 +1,45 @@
+{
+ "key": "huff_and_puff__phrase",
+ "word": "huff and puff",
+ "exact_form": "huff and puff",
+ "headword": "huff and puff",
+ "part_of_speech": "verb",
+ "definition": "to breathe out hard and loud, many times",
+ "example": "The dog huffed and puffed up the hill.",
+ "sense_note": "Meaning: to breathe out hard and loud, many times",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3012,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_huffed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "huff",
+   "keys": []
+  },
+  {
+   "word": "and",
+   "keys": [
+    "and__conj"
+   ]
+  },
+  {
+   "word": "puff",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "fend_off__phrase",
+ "word": "fend off",
+ "exact_form": "fend off",
+ "headword": "fend off",
+ "part_of_speech": "verb",
+ "definition": "to push something away to protect yourself",
+ "example": "The goalkeeper fended off the ball.",
+ "sense_note": "Meaning: to push something away to protect yourself",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2980,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fend_off.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "fend",
+   "keys": []
+  },
+  {
+   "word": "off",
+   "keys": [
+    "off__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

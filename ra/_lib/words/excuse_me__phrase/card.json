@@ -1,0 +1,41 @@
+{
+ "key": "excuse_me__phrase",
+ "word": "excuse me",
+ "exact_form": "excuse me",
+ "headword": "excuse me",
+ "part_of_speech": "phrase",
+ "definition": "a polite way to say \"sorry\" or \"what did you say?\"",
+ "example": "Excuse me, where is the bathroom?",
+ "sense_note": "Meaning: a polite way to say \"sorry\" or \"what did you say?\"",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2974,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_excuse.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "excuse",
+   "keys": []
+  },
+  {
+   "word": "me",
+   "keys": [
+    "me__pron"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,39 @@
+{
+ "key": "gutzon_borglum__phrase",
+ "word": "gutzon borglum",
+ "exact_form": "gutzon borglum",
+ "headword": "gutzon borglum",
+ "part_of_speech": "noun (person)",
+ "definition": "the artist who planned Mount Rushmore",
+ "example": "Gutzon Borglum made small models of the faces first.",
+ "sense_note": "Meaning: the artist who planned Mount Rushmore",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3003,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_borglum.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "gutzon",
+   "keys": []
+  },
+  {
+   "word": "borglum",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

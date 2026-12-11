@@ -1,0 +1,41 @@
+{
+ "key": "in_addition__phrase",
+ "word": "in addition",
+ "exact_form": "in addition",
+ "headword": "in addition",
+ "part_of_speech": "phrase",
+ "definition": "also; and one more thing",
+ "example": "I have an apple. In addition, my friend gives me a banana.",
+ "sense_note": "Meaning: also; and one more thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3016,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_in_addition.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "addition",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

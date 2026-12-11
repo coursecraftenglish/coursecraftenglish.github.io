@@ -1,0 +1,41 @@
+{
+ "key": "good_fortune__phrase",
+ "word": "good fortune",
+ "exact_form": "good fortune",
+ "headword": "good fortune",
+ "part_of_speech": "phrase",
+ "definition": "good luck",
+ "example": "Good fortune! I found a coin.",
+ "sense_note": "Meaning: good luck",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3000,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_fortune.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "good",
+   "keys": [
+    "good__adj"
+   ]
+  },
+  {
+   "word": "fortune",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
