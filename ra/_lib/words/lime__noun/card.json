@@ -29,5 +29,88 @@
   "source_site": "plantsplaces-624ed6",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "l",
+    "say": "l",
+    "ph": [
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ime",
+    "say": "iem",
+    "ph": [
+     "AY",
+     "M"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "L",
+   "AY1",
+   "M"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.213,
+    "join": {
+     "whisper": "Lime.",
+     "parakeet": "Lime.",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.717,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "L",
+      "parakeet": "Not",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.54,
+      "gop": -0.548,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "I'm",
+      "parakeet": "Climb.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

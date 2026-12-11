@@ -33,5 +33,98 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "l",
+    "say": "l",
+    "ph": [
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "eaf",
+    "say": "eef",
+    "ph": [
+     "IY",
+     "F"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "L",
+   "IY1",
+   "F"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.125,
+    "join": {
+     "whisper": "Leave.",
+     "parakeet": "Leave.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.307,
+      "gop_alt": [
+       "L",
+       "W"
+      ],
+      "whisper": "L-",
+      "parakeet": "What",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.3,
+      "gop": -0.725,
+      "gop_alt": [
+       "IY",
+       "EY"
+      ],
+      "whisper": "Please!",
+      "parakeet": "Leaf.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 \"eaf\": no listener agrees (Whisper 'Please!', Parakeet 'Leaf.', closest other sound IY->EY)",
+   "joined parts not heard as the word (Whisper 'Leave.', Parakeet 'Leave.')"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }
