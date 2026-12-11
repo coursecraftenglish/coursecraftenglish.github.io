@@ -1,0 +1,33 @@
+{
+ "key": "barked__verb",
+ "word": "barked",
+ "exact_form": "barked",
+ "headword": "bark",
+ "part_of_speech": "verb",
+ "definition": "to make the loud sound a dog makes",
+ "example": "The dog barked at the mailman.",
+ "sense_note": "Meaning: to make the loud sound a dog makes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1722,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_bark.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/barked.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

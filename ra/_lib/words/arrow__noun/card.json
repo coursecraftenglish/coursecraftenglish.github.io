@@ -1,0 +1,33 @@
+{
+ "key": "arrow__noun",
+ "word": "arrow",
+ "exact_form": "arrow",
+ "headword": "arrow",
+ "part_of_speech": "noun",
+ "definition": "a sign with a pointed end that shows the way",
+ "example": "Follow the arrow to the playground.",
+ "sense_note": "Meaning: a sign with a pointed end that shows the way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1701,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/arrow.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/arrow.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

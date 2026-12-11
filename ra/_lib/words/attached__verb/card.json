@@ -1,0 +1,33 @@
+{
+ "key": "attached__verb",
+ "word": "attached",
+ "exact_form": "attached",
+ "headword": "attach",
+ "part_of_speech": "verb",
+ "definition": "to put one thing onto another thing",
+ "example": "I attached a photo to my letter.",
+ "sense_note": "Meaning: to put one thing onto another thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1709,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_attached.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/attached.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

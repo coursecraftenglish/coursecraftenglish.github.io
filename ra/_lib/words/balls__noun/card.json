@@ -1,0 +1,33 @@
+{
+ "key": "balls__noun",
+ "word": "balls",
+ "exact_form": "balls",
+ "headword": "ball",
+ "part_of_speech": "noun",
+ "definition": "a round thing; here, round little puppies that look like balls",
+ "example": "The cat sleeps in a ball.",
+ "sense_note": "Meaning: a round thing; here, round little puppies that look like balls",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1721,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_ball.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/balls.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

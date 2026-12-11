@@ -1,0 +1,33 @@
+{
+ "key": "astonished__adj",
+ "word": "astonished",
+ "exact_form": "astonished",
+ "headword": "astonished",
+ "part_of_speech": "adjective",
+ "definition": "very, very surprised",
+ "example": "I was astonished to see snow in May.",
+ "sense_note": "Meaning: very, very surprised",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1706,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/astonished.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/astonished.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

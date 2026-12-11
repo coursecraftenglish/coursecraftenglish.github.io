@@ -1,0 +1,33 @@
+{
+ "key": "barn__noun",
+ "word": "barn",
+ "exact_form": "barn",
+ "headword": "barn",
+ "part_of_speech": "noun",
+ "definition": "a big farm building for animals, food for animals and tools.",
+ "example": "The cows sleep in the barn.",
+ "sense_note": "Meaning: a big farm building for animals, food for animals and tools.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1723,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_barn.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/barn.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

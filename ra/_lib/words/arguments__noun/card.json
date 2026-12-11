@@ -1,0 +1,33 @@
+{
+ "key": "arguments__noun",
+ "word": "arguments",
+ "exact_form": "arguments",
+ "headword": "argument",
+ "part_of_speech": "noun",
+ "definition": "a reason you give to show your idea is right",
+ "example": "Her argument was strong: dogs are good friends.",
+ "sense_note": "Meaning: a reason you give to show your idea is right",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1699,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_argument.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/arguments.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

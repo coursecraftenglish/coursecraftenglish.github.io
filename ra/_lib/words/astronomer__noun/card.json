@@ -1,0 +1,33 @@
+{
+ "key": "astronomer__noun",
+ "word": "astronomer",
+ "exact_form": "astronomer",
+ "headword": "astronomer",
+ "part_of_speech": "noun",
+ "definition": "a scientist who studies the moon, the stars and the planets",
+ "example": "The astronomer looks at the stars.",
+ "sense_note": "Meaning: a scientist who studies the moon, the stars and the planets",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1707,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_astronomer.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/astronomer.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

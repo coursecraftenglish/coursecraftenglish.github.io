@@ -1,0 +1,33 @@
+{
+ "key": "arch__verb",
+ "word": "arch",
+ "exact_form": "arch",
+ "headword": "arch",
+ "part_of_speech": "verb",
+ "definition": "to make a curved shape, like a bridge",
+ "example": "The cat arched its back.",
+ "sense_note": "Meaning: to make a curved shape, like a bridge",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1696,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/arch.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/arch.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

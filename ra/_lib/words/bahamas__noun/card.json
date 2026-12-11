@@ -1,0 +1,33 @@
+{
+ "key": "bahamas__noun",
+ "word": "bahamas",
+ "exact_form": "bahamas",
+ "headword": "bahamas",
+ "part_of_speech": "noun (place)",
+ "definition": "a country made of many small islands in a warm sea, near the United States",
+ "example": "The sea near the Bahamas is warm and blue.",
+ "sense_note": "Meaning: a country made of many small islands in a warm sea, near the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1717,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_bahamas.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/bahamas.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

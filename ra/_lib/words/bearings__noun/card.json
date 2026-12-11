@@ -1,0 +1,33 @@
+{
+ "key": "bearings__noun",
+ "word": "bearings",
+ "exact_form": "bearings",
+ "headword": "bearings",
+ "part_of_speech": "noun",
+ "definition": "small round parts that help wheels turn smoothly",
+ "example": "The bearings in my skateboard make it fast.",
+ "sense_note": "Meaning: small round parts that help wheels turn smoothly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1727,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_bearings.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/bearings.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

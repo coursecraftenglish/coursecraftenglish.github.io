@@ -1,0 +1,33 @@
+{
+ "key": "bales__noun",
+ "word": "bales",
+ "exact_form": "bales",
+ "headword": "bale",
+ "part_of_speech": "noun",
+ "definition": "a big, tied-up block of hay or straw",
+ "example": "The farmer lifted a bale of hay.",
+ "sense_note": "Meaning: a big, tied-up block of hay or straw",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1720,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/bale.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/bales.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

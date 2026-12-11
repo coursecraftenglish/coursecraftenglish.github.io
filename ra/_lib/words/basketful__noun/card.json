@@ -1,0 +1,33 @@
+{
+ "key": "basketful__noun",
+ "word": "basketful",
+ "exact_form": "basketful",
+ "headword": "basketful",
+ "part_of_speech": "noun",
+ "definition": "as much as a basket can hold",
+ "example": "Grandma picked a basketful of apples.",
+ "sense_note": "Meaning: as much as a basket can hold",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1725,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_basketful.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/basketful.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

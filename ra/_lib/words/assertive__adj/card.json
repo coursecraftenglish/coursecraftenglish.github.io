@@ -1,0 +1,33 @@
+{
+ "key": "assertive__adj",
+ "word": "assertive",
+ "exact_form": "assertive",
+ "headword": "assertive",
+ "part_of_speech": "adjective",
+ "definition": "saying what you want or think in a strong, sure way",
+ "example": "Lily is assertive and shares her ideas in class.",
+ "sense_note": "Meaning: saying what you want or think in a strong, sure way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1705,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_assertive.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/assertive.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

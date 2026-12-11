@@ -1,0 +1,33 @@
+{
+ "key": "bah__interj",
+ "word": "bah",
+ "exact_form": "bah",
+ "headword": "bah",
+ "part_of_speech": "word",
+ "definition": "a sound people make when they are upset",
+ "example": "Bah! I lost my pencil again!",
+ "sense_note": "Meaning: a sound people make when they are upset",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1716,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_bah.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/bah.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}
