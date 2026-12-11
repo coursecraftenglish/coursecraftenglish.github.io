@@ -1,0 +1,33 @@
+{
+ "key": "zebras__noun",
+ "word": "zebras",
+ "exact_form": "zebras",
+ "headword": "zebra",
+ "part_of_speech": "noun",
+ "definition": "a wild animal like a horse with black and white stripes",
+ "example": "A zebra has black and white stripes.",
+ "sense_note": "Meaning: a wild animal like a horse with black and white stripes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1660,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_zebra.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/zebras.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

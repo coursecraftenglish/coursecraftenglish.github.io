@@ -1,0 +1,33 @@
+{
+ "key": "wagon__noun",
+ "word": "wagon",
+ "exact_form": "wagon",
+ "headword": "wagon",
+ "part_of_speech": "noun",
+ "definition": "a cart with four wheels that an animal or person pulls",
+ "example": "The goat pulls a wagon.",
+ "sense_note": "Meaning: a cart with four wheels that an animal or person pulls",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1646,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_wagon.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/wagon.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

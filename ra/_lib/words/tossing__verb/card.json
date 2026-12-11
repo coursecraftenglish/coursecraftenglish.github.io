@@ -1,0 +1,33 @@
+{
+ "key": "tossing__verb",
+ "word": "tossing",
+ "exact_form": "tossing",
+ "headword": "toss",
+ "part_of_speech": "verb",
+ "definition": "to throw or move quickly up",
+ "example": "The horse tossed its head.",
+ "sense_note": "Meaning: to throw or move quickly up",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1637,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/toss.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/tossing.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

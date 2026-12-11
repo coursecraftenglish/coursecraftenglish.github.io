@@ -1,0 +1,28 @@
+{
+ "key": "whizzed__verb",
+ "word": "whizzed",
+ "exact_form": "whizzed",
+ "headword": "whiz",
+ "part_of_speech": "verb",
+ "definition": "to go past very fast",
+ "example": "The weeks whizzed by.",
+ "sense_note": "Meaning: to go past very fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1652,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/whiz.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

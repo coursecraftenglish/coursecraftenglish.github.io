@@ -1,0 +1,24 @@
+{
+ "key": "they_ll__contr",
+ "word": "they'll",
+ "exact_form": "they'll",
+ "headword": "they'll",
+ "part_of_speech": "contraction",
+ "definition": "they will",
+ "example": "They'll come soon.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1631,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

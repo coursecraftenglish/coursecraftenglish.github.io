@@ -1,0 +1,33 @@
+{
+ "key": "world_s__noun",
+ "word": "world's",
+ "exact_form": "world's",
+ "headword": "world",
+ "part_of_speech": "noun",
+ "definition": "everything around you; the Earth",
+ "example": "The world is big.",
+ "sense_note": "Meaning: everything around you; the Earth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1655,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_world.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/world_s.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

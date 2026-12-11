@@ -1,0 +1,24 @@
+{
+ "key": "we_d__contr",
+ "word": "we'd",
+ "exact_form": "we'd",
+ "headword": "we'd",
+ "part_of_speech": "contraction",
+ "definition": "we had or we would",
+ "example": "We'd like to play.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1649,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

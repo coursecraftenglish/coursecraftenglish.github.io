@@ -1,0 +1,33 @@
+{
+ "key": "swooping__verb",
+ "word": "swooping",
+ "exact_form": "swooping",
+ "headword": "swoop",
+ "part_of_speech": "verb",
+ "definition": "to move down quickly through the air",
+ "example": "The bird swooped down to catch a fish.",
+ "sense_note": "Meaning: to move down quickly through the air",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1627,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/swoop.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/swooping.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

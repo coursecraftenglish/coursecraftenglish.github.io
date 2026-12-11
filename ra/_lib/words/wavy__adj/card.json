@@ -1,0 +1,28 @@
+{
+ "key": "wavy__adj",
+ "word": "wavy",
+ "exact_form": "wavy",
+ "headword": "wavy",
+ "part_of_speech": "adjective",
+ "definition": "with soft curves, like little waves (for hair)",
+ "example": "My mum has long wavy hair.",
+ "sense_note": "Meaning: with soft curves, like little waves (for hair)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1647,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/wavy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

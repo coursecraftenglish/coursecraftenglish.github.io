@@ -1,0 +1,33 @@
+{
+ "key": "yip__interj",
+ "word": "yip",
+ "exact_form": "yip",
+ "headword": "yip",
+ "part_of_speech": "interjection",
+ "definition": "a short, high sound that a coyote or small dog makes",
+ "example": "The puppy went, \"Yip, yip!\"",
+ "sense_note": "Meaning: a short, high sound that a coyote or small dog makes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1659,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_yip.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/yip.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

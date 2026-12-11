@@ -1,0 +1,33 @@
+{
+ "key": "wrapped__verb",
+ "word": "wrapped",
+ "exact_form": "wrapped",
+ "headword": "wrap",
+ "part_of_speech": "verb",
+ "definition": "to put something around something else",
+ "example": "I wrapped my arms around my dog.",
+ "sense_note": "Meaning: to put something around something else",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1657,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/wrap.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/wrapped.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

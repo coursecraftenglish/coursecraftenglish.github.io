@@ -1,0 +1,33 @@
+{
+ "key": "unhappiness__noun",
+ "word": "unhappiness",
+ "exact_form": "unhappiness",
+ "headword": "unhappiness",
+ "part_of_speech": "noun",
+ "definition": "the feeling of being sad",
+ "example": "I could see the unhappiness in her eyes.",
+ "sense_note": "Meaning: the feeling of being sad",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1644,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/unhappiness.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/unhappiness.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
