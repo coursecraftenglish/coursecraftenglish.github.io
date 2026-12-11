@@ -1,0 +1,33 @@
+{
+ "key": "royalty__noun",
+ "word": "royalty",
+ "exact_form": "royalty",
+ "headword": "royalty",
+ "part_of_speech": "noun",
+ "definition": "kings, queens, princes and princesses",
+ "example": "She sewed dresses for royalty.",
+ "sense_note": "Meaning: kings, queens, princes and princesses",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2549,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_royalty.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/royalty.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

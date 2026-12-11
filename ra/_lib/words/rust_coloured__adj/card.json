@@ -1,0 +1,33 @@
+{
+ "key": "rust_coloured__adj",
+ "word": "rust-coloured",
+ "exact_form": "rust-coloured",
+ "headword": "rust-coloured",
+ "part_of_speech": "adjective",
+ "definition": "reddish-brown, like old metal",
+ "example": "Rust-coloured leaves fell in autumn.",
+ "sense_note": "Meaning: reddish-brown, like old metal",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2562,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/rust-coloured.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/rust_coloured.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

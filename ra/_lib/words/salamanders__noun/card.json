@@ -1,0 +1,33 @@
+{
+ "key": "salamanders__noun",
+ "word": "salamanders",
+ "exact_form": "salamanders",
+ "headword": "salamander",
+ "part_of_speech": "noun",
+ "definition": "a small amphibian that looks like a lizard but has smooth, damp skin",
+ "example": "A salamander lives near water.",
+ "sense_note": "Meaning: a small amphibian that looks like a lizard but has smooth, damp skin",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2567,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_salamander.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/salamanders.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

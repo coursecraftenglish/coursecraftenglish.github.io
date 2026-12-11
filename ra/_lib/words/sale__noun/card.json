@@ -1,0 +1,33 @@
+{
+ "key": "sale__noun",
+ "word": "sale",
+ "exact_form": "sale",
+ "headword": "sale",
+ "part_of_speech": "noun",
+ "definition": "for sale: ready for people to buy",
+ "example": "The apples are for sale at the market.",
+ "sense_note": "Meaning: for sale: ready for people to buy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2568,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_sale.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/sale.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

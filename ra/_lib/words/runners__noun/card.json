@@ -1,0 +1,33 @@
+{
+ "key": "runners__noun",
+ "word": "runners",
+ "exact_form": "runners",
+ "headword": "runners",
+ "part_of_speech": "noun",
+ "definition": "the two long thin parts under a sled that slide on the snow",
+ "example": "The sled runners are made of wood.",
+ "sense_note": "Meaning: the two long thin parts under a sled that slide on the snow",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2560,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_runners.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/runners.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

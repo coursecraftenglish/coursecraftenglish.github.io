@@ -1,0 +1,33 @@
+{
+ "key": "sadness__noun",
+ "word": "sadness",
+ "exact_form": "sadness",
+ "headword": "sadness",
+ "part_of_speech": "noun",
+ "definition": "the feeling of being sad",
+ "example": "After my fish died, I felt sadness.",
+ "sense_note": "Meaning: the feeling of being sad",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2566,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_sadness.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/sadness.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "rocked__verb",
+ "word": "rocked",
+ "exact_form": "rocked",
+ "headword": "rock",
+ "part_of_speech": "verb",
+ "definition": "to move from side to side, again and again",
+ "example": "The boat rocked on the waves.",
+ "sense_note": "Meaning: to move from side to side, again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2546,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_rock.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/rocked.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

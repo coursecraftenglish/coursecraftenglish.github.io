@@ -1,0 +1,33 @@
+{
+ "key": "runaways__noun",
+ "word": "runaways",
+ "exact_form": "runaways",
+ "headword": "runaway",
+ "part_of_speech": "noun",
+ "definition": "a person who ran away from a place. In this story, runaways escaped from slavery to be free.",
+ "example": "The runaways walked at night to Fort Mose.",
+ "sense_note": "Meaning: a person who ran away from a place. In this story, runaways escaped from slavery to be free.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2559,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_runaways.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/runaways.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "riverbed__noun",
+ "word": "riverbed",
+ "exact_form": "riverbed",
+ "headword": "riverbed",
+ "part_of_speech": "noun",
+ "definition": "the ground at the bottom of a river",
+ "example": "We found pretty rocks in the riverbed.",
+ "sense_note": "Meaning: the ground at the bottom of a river",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2544,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_riverbed.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/riverbed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

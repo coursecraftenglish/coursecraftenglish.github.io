@@ -1,0 +1,33 @@
+{
+ "key": "sallow__adj",
+ "word": "sallow",
+ "exact_form": "sallow",
+ "headword": "sallow",
+ "part_of_speech": "adjective",
+ "definition": "a little yellow and unhealthy-looking (for skin)",
+ "example": "After being sick, his face looked sallow.",
+ "sense_note": "Meaning: a little yellow and unhealthy-looking (for skin)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2569,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/sallow.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sallow.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

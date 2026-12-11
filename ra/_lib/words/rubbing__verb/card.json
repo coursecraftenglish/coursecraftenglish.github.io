@@ -1,0 +1,28 @@
+{
+ "key": "rubbing__verb",
+ "word": "rubbing",
+ "exact_form": "rubbing",
+ "headword": "rub",
+ "part_of_speech": "verb",
+ "definition": "to move your hand on something again and again",
+ "example": "I rub my eyes when I am sleepy.",
+ "sense_note": "Meaning: to move your hand on something again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2553,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_rub.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

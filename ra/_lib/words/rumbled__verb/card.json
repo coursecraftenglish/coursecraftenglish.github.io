@@ -1,0 +1,33 @@
+{
+ "key": "rumbled__verb",
+ "word": "rumbled",
+ "exact_form": "rumbled",
+ "headword": "rumble",
+ "part_of_speech": "verb",
+ "definition": "to make a long, low, deep sound",
+ "example": "The thunder rumbled in the sky.",
+ "sense_note": "Meaning: to make a long, low, deep sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2558,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_rumbled.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/rumbled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "saturday__noun",
+ "word": "saturday",
+ "exact_form": "saturday",
+ "headword": "saturday",
+ "part_of_speech": "noun",
+ "definition": "a day of the week. It comes after Friday. Many kids have no school on Saturday.",
+ "example": "On Saturday, I play soccer.",
+ "sense_note": "Meaning: a day of the week. It comes after Friday. Many kids have no school on Saturday.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2572,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_saturday.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/saturday.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

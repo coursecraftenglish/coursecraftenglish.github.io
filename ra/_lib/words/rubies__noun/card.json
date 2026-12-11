@@ -1,0 +1,33 @@
+{
+ "key": "rubies__noun",
+ "word": "rubies",
+ "exact_form": "rubies",
+ "headword": "ruby",
+ "part_of_speech": "noun",
+ "definition": "a red stone that costs a lot",
+ "example": "She has a ruby ring.",
+ "sense_note": "Meaning: a red stone that costs a lot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2554,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_ruby.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/rubies.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

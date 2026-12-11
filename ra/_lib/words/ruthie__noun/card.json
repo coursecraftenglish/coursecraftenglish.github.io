@@ -1,0 +1,33 @@
+{
+ "key": "ruthie__noun",
+ "word": "ruthie",
+ "exact_form": "ruthie",
+ "headword": "ruthie",
+ "part_of_speech": "proper noun (name)",
+ "definition": "one of Grandma and Grandpa's children",
+ "example": "Ruthie loved to sing.",
+ "sense_note": "Meaning: one of Grandma and Grandpa's children",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2564,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_ruthie.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/ruthie.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
