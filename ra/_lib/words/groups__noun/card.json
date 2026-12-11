@@ -52,5 +52,94 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "group",
+    "say": "group",
+    "ph": [
+     "G",
+     "R",
+     "UW",
+     "P"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end: sss!",
+  "pron": [
+   "G",
+   "R",
+   "UW1",
+   "P",
+   "S"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Remy",
+   "base_clip": "group__noun",
+   "tts_text": null,
+   "per_part": null,
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.721,
+    "join": {
+     "whisper": "Groups.",
+     "parakeet": "Groups",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.52,
+      "gop": -0.318,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Group.",
+      "parakeet": "Group",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.29,
+      "gop": -1.229,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Pssss",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.29,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
