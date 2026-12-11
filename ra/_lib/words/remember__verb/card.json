@@ -1,0 +1,54 @@
+{
+ "key": "remember__verb",
+ "word": "remember",
+ "exact_form": "remember",
+ "headword": "remember",
+ "part_of_speech": "verb",
+ "definition": "to keep something in your mind",
+ "example": "I remember my friend's name.",
+ "sense_note": "Meaning: to keep something in your mind",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 17
+ },
+ "rank": 154,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "plantsplaces-624ed6",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have something still in your mind",
+   "example": "I remember my first day of school.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to keep something in your mind; to think of something from the past",
+   "example": "I remember my first day of school.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_remember.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/remember.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

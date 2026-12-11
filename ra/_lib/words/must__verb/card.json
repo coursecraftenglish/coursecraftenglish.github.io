@@ -1,0 +1,33 @@
+{
+ "key": "must__verb",
+ "word": "must",
+ "exact_form": "must",
+ "headword": "must",
+ "part_of_speech": "verb",
+ "definition": "to have to do something",
+ "example": "You must wear a seat belt.",
+ "sense_note": "Meaning: to have to do something",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 20
+ },
+ "rank": 151,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_must.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/must.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

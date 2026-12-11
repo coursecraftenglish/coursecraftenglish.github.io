@@ -1,0 +1,33 @@
+{
+ "key": "because__conj",
+ "word": "because",
+ "exact_form": "because",
+ "headword": "because",
+ "part_of_speech": "conjunction",
+ "definition": "for this reason",
+ "example": "I wear a coat because it is cold.",
+ "sense_note": "Meaning: for this reason",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 10
+ },
+ "rank": 162,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_because.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/because.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

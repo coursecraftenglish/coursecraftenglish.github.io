@@ -1,0 +1,43 @@
+{
+ "key": "most__adj",
+ "word": "most",
+ "exact_form": "most",
+ "headword": "most",
+ "part_of_speech": "adjective",
+ "definition": "almost all",
+ "example": "Most apples are red.",
+ "sense_note": "Meaning: almost all",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 13
+ },
+ "rank": 160,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "deltona-c5f010",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "more than half of",
+   "example": "Most kids like ice cream.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_most.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/most.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

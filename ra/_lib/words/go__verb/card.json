@@ -1,0 +1,42 @@
+{
+ "key": "go__verb",
+ "word": "go",
+ "exact_form": "go",
+ "headword": "go",
+ "part_of_speech": "verb",
+ "definition": "to move from one place to another",
+ "example": "Let's go to the park!",
+ "sense_note": "Meaning: to move from one place to another",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 39
+ },
+ "rank": 167,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move from one place to another; went = past of go",
+   "example": "We go to the park on Saturday.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_go.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/go.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

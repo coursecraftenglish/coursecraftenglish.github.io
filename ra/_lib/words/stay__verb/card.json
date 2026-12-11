@@ -1,0 +1,68 @@
+{
+ "key": "stay__verb",
+ "word": "stay",
+ "exact_form": "stay",
+ "headword": "stay",
+ "part_of_speech": "verb",
+ "definition": "to be in the same place or in the same way",
+ "example": "Please stay in your seat.",
+ "sense_note": "Meaning: to be in the same place or in the same way",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 25
+ },
+ "rank": 148,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to not change; to be the same",
+   "example": "Stay safe! Hold my hand.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to keep being in a place or a way",
+   "example": "Stay close to me in the store.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to not go away; to remain",
+   "example": "Stay here, please.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to not leave a place",
+   "example": "We stayed home because I was sick.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to keep being the same; to not leave",
+   "example": "Stay safe and wear a helmet.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_stay.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/stay.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "key": "years__noun",
+ "word": "years",
+ "exact_form": "years",
+ "headword": "years",
+ "part_of_speech": "noun",
+ "definition": "times of 12 months",
+ "example": "I am ten years old.",
+ "sense_note": "Meaning: times of 12 months",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 13
+ },
+ "rank": 161,
+ "source_sites": [
+  "allaboard-190c13",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "12 months",
+   "example": "I am eight years old.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a time of 12 months",
+   "example": "I go to school every year.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "twelve months; the time from one birthday to the next",
+   "example": "I am seven years old.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "groups of twelve months",
+   "example": "My sister is seven years old.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_year.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/years.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

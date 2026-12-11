@@ -1,0 +1,60 @@
+{
+ "key": "animal__noun",
+ "word": "animal",
+ "exact_form": "animal",
+ "headword": "animal",
+ "part_of_speech": "noun",
+ "definition": "a living thing that can move and needs food, like a dog, a bird or a fish",
+ "example": "A dog is an animal.",
+ "sense_note": "Meaning: a living thing that can move and needs food, like a dog, a bird or a fish",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 30
+ },
+ "rank": 141,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "energydebate-b9c81f",
+  "placestolive-e96309",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a living thing that can move and eat, like a dog, a fish or a bird",
+   "example": "My favorite animal is the panda.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a living thing that can move, like a dog or a bird",
+   "example": "My favorite animal is a dog.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "a living thing that can move, like a dog, a bird or a snake",
+   "example": "My favorite animal is the panda.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_animal.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/animal.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "key": "asked__verb",
+ "word": "asked",
+ "exact_form": "asked",
+ "headword": "ask",
+ "part_of_speech": "verb",
+ "definition": "to say a question",
+ "example": "I asked my teacher for help.",
+ "sense_note": "Meaning: to say a question",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 26
+ },
+ "rank": 147,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say a question; asked = past of ask",
+   "example": "I asked my teacher a question.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to say a question to get an answer, or to tell someone to do something",
+   "example": "The teacher asked us to stand up.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "to say something because you want an answer or help",
+   "example": "I asked my mom for water.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_ask.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/asked.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

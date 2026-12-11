@@ -1,0 +1,36 @@
+{
+ "key": "through__prep",
+ "word": "through",
+ "exact_form": "through",
+ "headword": "through",
+ "part_of_speech": "preposition",
+ "definition": "in one side and out the other side",
+ "example": "The train goes through the tunnel.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 29
+ },
+ "rank": 143,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/through.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

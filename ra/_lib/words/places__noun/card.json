@@ -1,0 +1,75 @@
+{
+ "key": "places__noun",
+ "word": "places",
+ "exact_form": "places",
+ "headword": "place",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one place; parts of the world or spots",
+ "example": "The park and the zoo are fun places.",
+ "sense_note": "Meaning: more than one place; parts of the world or spots",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 14
+ },
+ "rank": 157,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a space or area where something is",
+   "example": "This is my favorite place to read.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "where something is",
+   "example": "A park is a fun place to play.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a part of the world, like a town, a park or a room",
+   "example": "The park is my favorite place.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "where something is, like a town, a room or a park",
+   "example": "The park is my favorite place.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "a spot or an area",
+   "example": "This is a good place for a picnic.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "a space or area where something is or happens",
+   "example": "The park is my favorite place to play.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_place.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/places.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

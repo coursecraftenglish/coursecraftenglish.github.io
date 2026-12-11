@@ -1,0 +1,58 @@
+{
+ "key": "things__noun",
+ "word": "things",
+ "exact_form": "things",
+ "headword": "things",
+ "part_of_speech": "noun",
+ "definition": "anything you can see and hold, like toys, cups and books.",
+ "example": "Put your things in your bag.",
+ "sense_note": "Meaning: anything you can see and hold, like toys, cups and books.",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 20
+ },
+ "rank": 152,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5",
+  "placestolive-e96309",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an object or an idea that you do not name exactly",
+   "example": "I put my things in my bag.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "an object; something",
+   "example": "Put your things in your bag.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "an object, or anything you can name",
+   "example": "There are many things in my bag.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "an object; something you can see or touch",
+   "example": "Put your things in your bag.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_things.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/things.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

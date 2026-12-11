@@ -1,0 +1,58 @@
+{
+ "key": "came__verb",
+ "word": "came",
+ "exact_form": "came",
+ "headword": "come",
+ "part_of_speech": "verb",
+ "definition": "to move to here; to arrive",
+ "example": "Come to my house!",
+ "sense_note": "Meaning: to move to here; to arrive",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 27
+ },
+ "rank": 145,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move toward here; to arrive",
+   "example": "Come here, puppy!",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to move toward a person or place; came = past of come",
+   "example": "My dog comes when I call him.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to move toward a person or place",
+   "example": "Come here and see my drawing!",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "to move to here",
+   "example": "Please come to my party.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_come.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/came.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,45 @@
+{
+ "key": "small__adj",
+ "word": "small",
+ "exact_form": "small",
+ "headword": "small",
+ "part_of_speech": "adjective",
+ "definition": "little; not big",
+ "example": "The mouse is small.",
+ "sense_note": "Meaning: little; not big",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 17
+ },
+ "rank": 155,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "mountain-454289",
+  "plantsplaces-624ed6",
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "little, not big",
+   "example": "The mouse is small.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_small.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/small.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

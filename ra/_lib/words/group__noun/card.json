@@ -1,0 +1,59 @@
+{
+ "key": "group__noun",
+ "word": "group",
+ "exact_form": "group",
+ "headword": "group",
+ "part_of_speech": "noun",
+ "definition": "a number of things or people that are together",
+ "example": "A group of kids plays soccer.",
+ "sense_note": "Meaning: a number of things or people that are together",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 23
+ },
+ "rank": 149,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "deltona-c5f010",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "some people or things that are together; to group = to put things together that are the same in some way",
+   "example": "We put the red blocks in one group and the blue blocks in another group.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "some people or things together",
+   "example": "A group of kids played soccer.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "some people or animals together",
+   "example": "A group of ducks swims in the pond.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_group.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/group.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

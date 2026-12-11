@@ -1,0 +1,46 @@
+{
+ "key": "two__num",
+ "word": "two",
+ "exact_form": "two",
+ "headword": "two",
+ "part_of_speech": "number",
+ "definition": "the number 2",
+ "example": "I have two hands.",
+ "sense_note": "Meaning: the number 2",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 20
+ },
+ "rank": 153,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "stayingalive-672099",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the number after one: 1, 2",
+   "example": "A bird has two wings.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_two.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/two.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

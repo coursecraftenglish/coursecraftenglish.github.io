@@ -1,0 +1,33 @@
+{
+ "key": "just__adv",
+ "word": "just",
+ "exact_form": "just",
+ "headword": "just",
+ "part_of_speech": "adverb",
+ "definition": "only",
+ "example": "I just want one cookie, please.",
+ "sense_note": "Meaning: only",
+ "tier": "little",
+ "frequency": {
+  "sites": 7,
+  "tokens": 42
+ },
+ "rank": 166,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_just.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/just.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

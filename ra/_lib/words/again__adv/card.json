@@ -1,0 +1,49 @@
+{
+ "key": "again__adv",
+ "word": "again",
+ "exact_form": "again",
+ "headword": "again",
+ "part_of_speech": "adverb",
+ "definition": "one more time",
+ "example": "Sing the song again!",
+ "sense_note": "Meaning: one more time",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 26
+ },
+ "rank": 146,
+ "source_sites": [
+  "allaboard-190c13",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one more time.",
+   "example": "Let's go down the slide again!",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_again.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/again.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "key": "said__verb",
+ "word": "said",
+ "exact_form": "said",
+ "headword": "say",
+ "part_of_speech": "verb",
+ "definition": "to tell something with words; said = past of say",
+ "example": "She said, \"Good morning!\"",
+ "sense_note": "Meaning: to tell something with words; said = past of say",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 170
+ },
+ "rank": 165,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to speak words; said = past of say",
+   "example": "She said, \"Good morning!\"",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to speak words",
+   "example": "\"Good morning,\" said the teacher.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "speaks words",
+   "example": "Mom says, 'Time for bed.'",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_say.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/said.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

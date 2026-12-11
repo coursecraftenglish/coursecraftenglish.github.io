@@ -1,0 +1,37 @@
+{
+ "key": "does__verb",
+ "word": "does",
+ "exact_form": "does",
+ "headword": "does",
+ "part_of_speech": "verb (do + es)",
+ "definition": "a form of \"do\" for he, she and it",
+ "example": "She does her homework.",
+ "sense_note": "Meaning: a form of \"do\" for he, she and it",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 13
+ },
+ "rank": 159,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_does.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/does.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

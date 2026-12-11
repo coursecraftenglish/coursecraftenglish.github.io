@@ -1,0 +1,33 @@
+{
+ "key": "been__verb",
+ "word": "been",
+ "exact_form": "been",
+ "headword": "been",
+ "part_of_speech": "verb",
+ "definition": "a form of be, used with have or had",
+ "example": "I have been to the zoo.",
+ "sense_note": "Meaning: a form of be, used with have or had",
+ "tier": "little",
+ "frequency": {
+  "sites": 7,
+  "tokens": 32
+ },
+ "rank": 169,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_have_been.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/been.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}
