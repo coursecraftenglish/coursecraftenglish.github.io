@@ -1,0 +1,40 @@
+{
+ "key": "patted__verb",
+ "word": "patted",
+ "exact_form": "patted",
+ "headword": "pat",
+ "part_of_speech": "verb",
+ "definition": "to touch gently with your open hand",
+ "example": "I patted the dog on the head.",
+ "sense_note": "Meaning: to touch gently with your open hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 824,
+ "source_sites": [
+  "castle-f8893a",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to touch gently with your hand again and again",
+   "example": "She patted the dog.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/pat.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/patted.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

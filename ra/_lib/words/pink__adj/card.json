@@ -1,0 +1,33 @@
+{
+ "key": "pink__adj",
+ "word": "pink",
+ "exact_form": "pink",
+ "headword": "pink",
+ "part_of_speech": "adjective",
+ "definition": "a light red color",
+ "example": "She has a pink hat.",
+ "sense_note": "Meaning: a light red color",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 825,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_pink.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/pink.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

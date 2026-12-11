@@ -1,0 +1,33 @@
+{
+ "key": "seemed__verb",
+ "word": "seemed",
+ "exact_form": "seemed",
+ "headword": "seem",
+ "part_of_speech": "verb",
+ "definition": "to look like; to appear",
+ "example": "The puppy seems tired.",
+ "sense_note": "Meaning: to look like; to appear",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 831,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_seem.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/seemed.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

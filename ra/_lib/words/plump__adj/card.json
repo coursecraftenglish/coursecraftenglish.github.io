@@ -1,0 +1,40 @@
+{
+ "key": "plump__adj",
+ "word": "plump",
+ "exact_form": "plump",
+ "headword": "plump",
+ "part_of_speech": "adjective",
+ "definition": "a little fat and round",
+ "example": "The plump cat sleeps all day.",
+ "sense_note": "Meaning: a little fat and round",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 826,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a little round and fat in a nice way",
+   "example": "The plump puppy rolled on the grass.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_plump.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/plump.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

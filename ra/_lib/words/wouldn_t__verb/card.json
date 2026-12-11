@@ -1,0 +1,30 @@
+{
+ "key": "wouldn_t__verb",
+ "word": "wouldn't",
+ "exact_form": "wouldn't",
+ "headword": "wouldn't",
+ "part_of_speech": "modal verb (would not)",
+ "definition": "would not",
+ "example": "He wouldn't eat his peas.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 846,
+ "source_sites": [
+  "allaboard-190c13",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/wouldn_t.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

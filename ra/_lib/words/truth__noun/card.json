@@ -1,0 +1,33 @@
+{
+ "key": "truth__noun",
+ "word": "truth",
+ "exact_form": "truth",
+ "headword": "truth",
+ "part_of_speech": "noun",
+ "definition": "what is true and real",
+ "example": "Always tell the truth.",
+ "sense_note": "Meaning: what is true and real",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 842,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_truth.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/truth.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

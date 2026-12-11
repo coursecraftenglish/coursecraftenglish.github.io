@@ -1,0 +1,33 @@
+{
+ "key": "objects__noun",
+ "word": "objects",
+ "exact_form": "objects",
+ "headword": "object",
+ "part_of_speech": "noun",
+ "definition": "a thing you can see and touch",
+ "example": "There are many objects on my desk.",
+ "sense_note": "Meaning: a thing you can see and touch",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 823,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_object.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/objects.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

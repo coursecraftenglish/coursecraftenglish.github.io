@@ -1,0 +1,40 @@
+{
+ "key": "works__verb",
+ "word": "works",
+ "exact_form": "works",
+ "headword": "work",
+ "part_of_speech": "verb",
+ "definition": "to do a job; also, to go well (a plan that works is a plan that is good)",
+ "example": "We worked together to build a sandcastle.",
+ "sense_note": "Meaning: to do a job; also, to go well (a plan that works is a plan that is good)",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 845,
+ "source_sites": [
+  "deltona-c5f010",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do a job; work = the things you do at a job. It also means to go well. \"How does a family farm work?\" = how the people on a farm do all the farm jobs.",
+   "example": "Mom works in a big office. My new toy car works well.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_work.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/works.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

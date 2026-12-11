@@ -1,0 +1,33 @@
+{
+ "key": "probably__adv",
+ "word": "probably",
+ "exact_form": "probably",
+ "headword": "probably",
+ "part_of_speech": "adverb",
+ "definition": "almost sure; very likely",
+ "example": "It will probably rain. Look at the clouds!",
+ "sense_note": "Meaning: almost sure; very likely",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 827,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_probably.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/probably.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

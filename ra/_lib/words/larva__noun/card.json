@@ -1,0 +1,40 @@
+{
+ "key": "larva__noun",
+ "word": "larva",
+ "exact_form": "larva",
+ "headword": "larva",
+ "part_of_speech": "noun",
+ "definition": "the young stage of an insect after it comes out of the egg, like a caterpillar",
+ "example": "A caterpillar is a larva.",
+ "sense_note": "Meaning: the young stage of an insect after it comes out of the egg, like a caterpillar",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 814,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a baby insect after it comes out of the egg; it looks like a worm",
+   "example": "A caterpillar is a larva. It will become a butterfly.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_larva.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/larva.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

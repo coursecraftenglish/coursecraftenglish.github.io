@@ -1,0 +1,33 @@
+{
+ "key": "several__adj",
+ "word": "several",
+ "exact_form": "several",
+ "headword": "several",
+ "part_of_speech": "adjective",
+ "definition": "more than two, but not many",
+ "example": "I have several pencils in my bag.",
+ "sense_note": "Meaning: more than two, but not many",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 832,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_several.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/several.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

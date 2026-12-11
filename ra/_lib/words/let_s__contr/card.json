@@ -1,0 +1,25 @@
+{
+ "key": "let_s__contr",
+ "word": "let's",
+ "exact_form": "let's",
+ "headword": "let's",
+ "part_of_speech": "contraction",
+ "definition": "let us; we say it to start something together",
+ "example": "Let's play!",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 816,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

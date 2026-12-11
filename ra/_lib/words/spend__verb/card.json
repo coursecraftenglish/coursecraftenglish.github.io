@@ -1,0 +1,33 @@
+{
+ "key": "spend__verb",
+ "word": "spend",
+ "exact_form": "spend",
+ "headword": "spend",
+ "part_of_speech": "verb",
+ "definition": "to use money to buy things.",
+ "example": "I spend my money on books.",
+ "sense_note": "Meaning: to use money to buy things.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 837,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_spend.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/spend.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

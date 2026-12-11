@@ -1,0 +1,33 @@
+{
+ "key": "loudly__adv",
+ "word": "loudly",
+ "exact_form": "loudly",
+ "headword": "loudly",
+ "part_of_speech": "adverb",
+ "definition": "in a loud way; with a big sound",
+ "example": "The dog barked loudly.",
+ "sense_note": "Meaning: in a loud way; with a big sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 817,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_loudly.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/loudly.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

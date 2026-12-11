@@ -1,0 +1,33 @@
+{
+ "key": "shadows__noun",
+ "word": "shadows",
+ "exact_form": "shadows",
+ "headword": "shadow",
+ "part_of_speech": "noun",
+ "definition": "the dark shape made when something blocks the light",
+ "example": "My shadow is long in the evening.",
+ "sense_note": "Meaning: the dark shape made when something blocks the light",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 833,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_shadow.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/shadows.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

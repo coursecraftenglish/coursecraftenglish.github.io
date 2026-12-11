@@ -1,0 +1,33 @@
+{
+ "key": "nothing__pron",
+ "word": "nothing",
+ "exact_form": "nothing",
+ "headword": "nothing",
+ "part_of_speech": "pronoun",
+ "definition": "not anything",
+ "example": "There is nothing in the box.",
+ "sense_note": "Meaning: not anything",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 822,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_nothing.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/nothing.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

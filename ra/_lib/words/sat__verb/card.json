@@ -1,0 +1,40 @@
+{
+ "key": "sat__verb",
+ "word": "sat",
+ "exact_form": "sat",
+ "headword": "sit",
+ "part_of_speech": "verb",
+ "definition": "to rest on a chair or the floor",
+ "example": "We sat on the bench.",
+ "sense_note": "Meaning: to rest on a chair or the floor",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 830,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to rest on a chair or the ground",
+   "example": "Please sit down.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_sit.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/sat.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

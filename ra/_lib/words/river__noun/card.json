@@ -1,0 +1,34 @@
+{
+ "key": "river__noun",
+ "word": "river",
+ "exact_form": "river",
+ "headword": "river",
+ "part_of_speech": "noun",
+ "definition": "a long line of water that moves across the land",
+ "example": "We fished in the river.",
+ "sense_note": "Meaning: a long line of water that moves across the land",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 829,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_river.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/river.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

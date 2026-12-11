@@ -1,0 +1,40 @@
+{
+ "key": "milk__noun",
+ "word": "milk",
+ "exact_form": "milk",
+ "headword": "milk",
+ "part_of_speech": "noun",
+ "definition": "a white drink; mother mammals make it for their babies",
+ "example": "The baby goat drinks milk from its mother.",
+ "sense_note": "Meaning: a white drink; mother mammals make it for their babies",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 820,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a white drink that comes from mothers and cows",
+   "example": "Babies drink milk.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_milk.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/milk.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

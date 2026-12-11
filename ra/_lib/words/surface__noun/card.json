@@ -1,0 +1,33 @@
+{
+ "key": "surface__noun",
+ "word": "surface",
+ "exact_form": "surface",
+ "headword": "surface",
+ "part_of_speech": "noun",
+ "definition": "the top or outside part of something",
+ "example": "A leaf floats on the surface of the pond.",
+ "sense_note": "Meaning: the top or outside part of something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 838,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_surface.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/surface.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

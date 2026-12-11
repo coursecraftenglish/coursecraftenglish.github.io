@@ -1,0 +1,40 @@
+{
+ "key": "lungs__noun",
+ "word": "lungs",
+ "exact_form": "lungs",
+ "headword": "lungs",
+ "part_of_speech": "noun",
+ "definition": "the two parts inside your chest that help you breathe air",
+ "example": "My lungs fill with air when I breathe in.",
+ "sense_note": "Meaning: the two parts inside your chest that help you breathe air",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 818,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the two parts inside your chest that fill with air when you breathe",
+   "example": "We breathe with our lungs.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_lung.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/lungs.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

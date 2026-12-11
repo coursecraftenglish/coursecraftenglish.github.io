@@ -1,0 +1,40 @@
+{
+ "key": "virginia__noun",
+ "word": "virginia",
+ "exact_form": "virginia",
+ "headword": "virginia",
+ "part_of_speech": "noun (place)",
+ "definition": "a state on the east side of the United States",
+ "example": "Virginia has mountains and beaches.",
+ "sense_note": "Meaning: a state on the east side of the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 843,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a state in the east of the United States, far north of Florida",
+   "example": "Virginia has big green mountains.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_virginia.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/virginia.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

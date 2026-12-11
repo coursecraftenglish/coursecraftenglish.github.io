@@ -1,0 +1,33 @@
+{
+ "key": "less__pron",
+ "word": "less",
+ "exact_form": "less",
+ "headword": "less",
+ "part_of_speech": "pronoun",
+ "definition": "not as much.",
+ "example": "Sometimes we eat less than we have.",
+ "sense_note": "Meaning: not as much.",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 815,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_less.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/less.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "smelled__verb",
+ "word": "smelled",
+ "exact_form": "smelled",
+ "headword": "smell",
+ "part_of_speech": "verb",
+ "definition": "to notice something with your nose; smelled = past of smell",
+ "example": "The kitchen smelled like cookies.",
+ "sense_note": "Meaning: to notice something with your nose; smelled = past of smell",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 834,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_smelled.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/smelled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

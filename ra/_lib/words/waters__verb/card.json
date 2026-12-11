@@ -1,0 +1,33 @@
+{
+ "key": "waters__verb",
+ "word": "waters",
+ "exact_form": "waters",
+ "headword": "waters",
+ "part_of_speech": "verb",
+ "definition": "gives water to plants. waters = he waters / she waters.",
+ "example": "Grandpa waters the flowers every morning.",
+ "sense_note": "Meaning: gives water to plants. waters = he waters / she waters.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 844,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_waters.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/waters.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

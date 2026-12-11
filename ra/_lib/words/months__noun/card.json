@@ -1,0 +1,40 @@
+{
+ "key": "months__noun",
+ "word": "months",
+ "exact_form": "months",
+ "headword": "months",
+ "part_of_speech": "noun",
+ "definition": "a year has twelve months, like January and May.",
+ "example": "Winter is three months long.",
+ "sense_note": "Meaning: a year has twelve months, like January and May.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 821,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "about four weeks; there are 12 in a year",
+   "example": "My birthday is next month.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_months.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/months.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}
