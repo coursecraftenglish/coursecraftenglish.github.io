@@ -33,5 +33,219 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ptar",
+    "say": "TAR",
+    "ph": [
+     "T",
+     "AA",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "mi",
+    "say": "mih",
+    "ph": [
+     "M",
+     "IH"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "gan",
+    "say": "gun",
+    "ph": [
+     "G",
+     "AH",
+     "N"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "The p is silent. Start with the t.",
+  "pron": [
+   "T",
+   "AA1",
+   "R",
+   "M",
+   "IH0",
+   "G",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts2",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Tar.",
+    "Mih.",
+    "Gun."
+   ],
+   "per_part": null,
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.034,
+    "join": {
+     "whisper": ">> Harrim again.",
+     "parakeet": "Tarmigan",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.357,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "TARP.",
+      "parakeet": "Target.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.2,
+      "gop": -0.519,
+      "gop_alt": [
+       "IH",
+       "IY"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "I'm like",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.227,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "again.",
+      "parakeet": "Again",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.593,
+    "join": {
+     "whisper": "TAR ME GUN",
+     "parakeet": "Tar me gun.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.5,
+      "gop": -0.247,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "TAR!",
+      "parakeet": "Tar",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -0.836,
+      "gop_alt": [
+       "IH",
+       "IY"
+      ],
+      "whisper": "Me.",
+      "parakeet": "Me.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.094,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "Good.",
+      "parakeet": "Gun",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts2": {
+    "score": 0.753,
+    "join": {
+     "whisper": "TAR ME GUN",
+     "parakeet": "Tar, me, gun.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.48,
+      "gop": -0.184,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "TAR!",
+      "parakeet": "Tar",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.35,
+      "gop": -0.4,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "Me.",
+      "parakeet": "Me.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.297,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "Gun!",
+      "parakeet": "Gun",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
