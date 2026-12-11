@@ -1,0 +1,33 @@
+{
+ "key": "power__noun",
+ "word": "power",
+ "exact_form": "power",
+ "headword": "power",
+ "part_of_speech": "noun",
+ "definition": "energy that can make machines work",
+ "example": "The storm cut the power, so the lights went out.",
+ "sense_note": "Meaning: energy that can make machines work",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 710,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_power.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/power.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "saw__verb",
+ "word": "saw",
+ "exact_form": "saw",
+ "headword": "see",
+ "part_of_speech": "verb",
+ "definition": "to use your eyes",
+ "example": "I see a bird in the tree.",
+ "sense_note": "Meaning: to use your eyes",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 14
+ },
+ "rank": 678,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_see.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "hurt__verb",
+ "word": "hurt",
+ "exact_form": "hurt",
+ "headword": "hurt",
+ "part_of_speech": "verb",
+ "definition": "to get a pain in your body",
+ "example": "He fell and hurt his knee.",
+ "sense_note": "Meaning: to get a pain in your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 9
+ },
+ "rank": 697,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_hurt.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/hurt.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

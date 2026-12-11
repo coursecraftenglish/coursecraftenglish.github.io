@@ -1,0 +1,33 @@
+{
+ "key": "reached__verb",
+ "word": "reached",
+ "exact_form": "reached",
+ "headword": "reach",
+ "part_of_speech": "verb",
+ "definition": "to arrive at a place",
+ "example": "We reached the top of the mountain.",
+ "sense_note": "Meaning: to arrive at a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 10
+ },
+ "rank": 692,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_reached.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/reached.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "everything__pron",
+ "word": "everything",
+ "exact_form": "everything",
+ "headword": "everything",
+ "part_of_speech": "pronoun",
+ "definition": "all things",
+ "example": "I packed everything for the trip.",
+ "sense_note": "Meaning: all things",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 707,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_everything.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/everything.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

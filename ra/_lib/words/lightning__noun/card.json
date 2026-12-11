@@ -1,0 +1,33 @@
+{
+ "key": "lightning__noun",
+ "word": "lightning",
+ "exact_form": "lightning",
+ "headword": "lightning",
+ "part_of_speech": "noun",
+ "definition": "a bright flash of light in the sky in a storm",
+ "example": "Lightning lit up the sky.",
+ "sense_note": "Meaning: a bright flash of light in the sky in a storm",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 9
+ },
+ "rank": 699,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_lightning.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/lightning.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

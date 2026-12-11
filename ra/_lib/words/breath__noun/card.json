@@ -1,0 +1,34 @@
+{
+ "key": "breath__noun",
+ "word": "breath",
+ "exact_form": "breath",
+ "headword": "breath",
+ "part_of_speech": "noun",
+ "definition": "the air that goes in and out of your body",
+ "example": "Take a deep breath before you jump.",
+ "sense_note": "Meaning: the air that goes in and out of your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 706,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/breath.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/breath.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

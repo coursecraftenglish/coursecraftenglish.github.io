@@ -1,0 +1,33 @@
+{
+ "key": "gardens__noun",
+ "word": "gardens",
+ "exact_form": "gardens",
+ "headword": "garden",
+ "part_of_speech": "noun",
+ "definition": "a place where people grow flowers or vegetables",
+ "example": "We grow tomatoes in our garden.",
+ "sense_note": "Meaning: a place where people grow flowers or vegetables",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 9
+ },
+ "rank": 695,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_garden.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/gardens.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

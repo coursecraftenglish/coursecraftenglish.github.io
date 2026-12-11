@@ -1,0 +1,34 @@
+{
+ "key": "city__noun",
+ "word": "city",
+ "exact_form": "city",
+ "headword": "city",
+ "part_of_speech": "noun",
+ "definition": "a big town where many people live and work",
+ "example": "My city has tall buildings.",
+ "sense_note": "Meaning: a big town where many people live and work",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 12
+ },
+ "rank": 682,
+ "source_sites": [
+  "deltona-c5f010",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_city.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/city.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

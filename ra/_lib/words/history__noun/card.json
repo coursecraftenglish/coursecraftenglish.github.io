@@ -1,0 +1,33 @@
+{
+ "key": "history__noun",
+ "word": "history",
+ "exact_form": "history",
+ "headword": "history",
+ "part_of_speech": "noun",
+ "definition": "things that happened a long time ago",
+ "example": "Grandpa tells me stories about history.",
+ "sense_note": "Meaning: things that happened a long time ago",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 10
+ },
+ "rank": 690,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_history.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/history.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "feel__verb",
+ "word": "feel",
+ "exact_form": "feel",
+ "headword": "feel",
+ "part_of_speech": "verb",
+ "definition": "to touch something to know what it is like",
+ "example": "Feel this soft blanket.",
+ "sense_note": "Meaning: to touch something to know what it is like",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 14
+ },
+ "rank": 677,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_feel.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/feel.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

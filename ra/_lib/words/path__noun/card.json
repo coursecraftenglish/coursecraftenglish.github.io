@@ -1,0 +1,33 @@
+{
+ "key": "path__noun",
+ "word": "path",
+ "exact_form": "path",
+ "headword": "path",
+ "part_of_speech": "noun",
+ "definition": "a small, narrow way to walk",
+ "example": "We walked on a path in the forest.",
+ "sense_note": "Meaning: a small, narrow way to walk",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 10
+ },
+ "rank": 691,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_path.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/path.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,34 @@
+{
+ "key": "goat__noun",
+ "word": "goat",
+ "exact_form": "goat",
+ "headword": "goat",
+ "part_of_speech": "noun",
+ "definition": "a farm animal with horns and a little beard",
+ "example": "The goat eats grass.",
+ "sense_note": "Meaning: a farm animal with horns and a little beard",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 11
+ },
+ "rank": 686,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_goat.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/goat.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

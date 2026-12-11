@@ -1,0 +1,33 @@
+{
+ "key": "maybe__adv",
+ "word": "maybe",
+ "exact_form": "maybe",
+ "headword": "maybe",
+ "part_of_speech": "adverb",
+ "definition": "it is possible; it may happen",
+ "example": "Maybe it will rain today.",
+ "sense_note": "Meaning: it is possible; it may happen",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 709,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_maybe.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/maybe.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

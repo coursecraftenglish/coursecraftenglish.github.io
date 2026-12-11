@@ -1,0 +1,33 @@
+{
+ "key": "room__noun",
+ "word": "room",
+ "exact_form": "room",
+ "headword": "room",
+ "part_of_speech": "noun",
+ "definition": "a part of a house with walls and a door",
+ "example": "This is my room.",
+ "sense_note": "Meaning: a part of a house with walls and a door",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 11
+ },
+ "rank": 687,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_room.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/room.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

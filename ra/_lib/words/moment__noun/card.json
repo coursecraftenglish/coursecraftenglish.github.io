@@ -1,0 +1,33 @@
+{
+ "key": "moment__noun",
+ "word": "moment",
+ "exact_form": "moment",
+ "headword": "moment",
+ "part_of_speech": "noun",
+ "definition": "a very short time",
+ "example": "Wait a moment, please.",
+ "sense_note": "Meaning: a very short time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 9
+ },
+ "rank": 701,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_moment.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/moment.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

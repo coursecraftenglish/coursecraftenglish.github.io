@@ -1,0 +1,40 @@
+{
+ "key": "excitement__noun",
+ "word": "excitement",
+ "exact_form": "excitement",
+ "headword": "excitement",
+ "part_of_speech": "noun",
+ "definition": "a happy feeling when something great is happening",
+ "example": "There was a lot of excitement on the first day of the holiday.",
+ "sense_note": "Meaning: a happy feeling when something great is happening",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 13
+ },
+ "rank": 680,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a happy feeling when something fun is coming",
+   "example": "The kids jumped with excitement.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/excitement.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/excitement.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

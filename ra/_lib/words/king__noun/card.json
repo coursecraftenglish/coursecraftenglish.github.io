@@ -1,0 +1,40 @@
+{
+ "key": "king__noun",
+ "word": "king",
+ "exact_form": "king",
+ "headword": "king",
+ "part_of_speech": "noun",
+ "definition": "a man who rules a country; here: the boss who says what everyone must do",
+ "example": "The king wore a gold crown.",
+ "sense_note": "Meaning: a man who rules a country; here: the boss who says what everyone must do",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 9
+ },
+ "rank": 698,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a man who rules a country",
+   "example": "The king wore a gold crown.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_king.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/king.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

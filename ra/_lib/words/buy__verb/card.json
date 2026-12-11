@@ -1,0 +1,40 @@
+{
+ "key": "buy__verb",
+ "word": "buy",
+ "exact_form": "buy",
+ "headword": "buy",
+ "part_of_speech": "verb",
+ "definition": "to give money to get something. bought = the past of buy.",
+ "example": "Mom bought me new shoes.",
+ "sense_note": "Meaning: to give money to get something. bought = the past of buy.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 10
+ },
+ "rank": 688,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to get something by giving money",
+   "example": "We buy bread at the bakery.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_buy.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/buy.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "government__noun",
+ "word": "government",
+ "exact_form": "government",
+ "headword": "government",
+ "part_of_speech": "noun",
+ "definition": "the group of people who lead a town or a country and make its rules",
+ "example": "Our government builds roads and schools.",
+ "sense_note": "Meaning: the group of people who lead a town or a country and make its rules",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 8
+ },
+ "rank": 708,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_government.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/government.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}
