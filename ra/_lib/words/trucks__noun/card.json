@@ -1,0 +1,33 @@
+{
+ "key": "trucks__noun",
+ "word": "trucks",
+ "exact_form": "trucks",
+ "headword": "trucks",
+ "part_of_speech": "noun",
+ "definition": "big cars that carry heavy things.",
+ "example": "The truck carries apples to the city.",
+ "sense_note": "Meaning: big cars that carry heavy things.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2814,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_trucks.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/trucks.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

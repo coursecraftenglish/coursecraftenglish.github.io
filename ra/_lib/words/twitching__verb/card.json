@@ -1,0 +1,33 @@
+{
+ "key": "twitching__verb",
+ "word": "twitching",
+ "exact_form": "twitching",
+ "headword": "twitch",
+ "part_of_speech": "verb",
+ "definition": "to move a little, suddenly",
+ "example": "The rabbit's nose twitched.",
+ "sense_note": "Meaning: to move a little, suddenly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2828,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/twitch.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/twitching.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

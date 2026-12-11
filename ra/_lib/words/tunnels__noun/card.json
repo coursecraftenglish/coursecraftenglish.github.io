@@ -1,0 +1,28 @@
+{
+ "key": "tunnels__noun",
+ "word": "tunnels",
+ "exact_form": "tunnels",
+ "headword": "tunnel",
+ "part_of_speech": "noun",
+ "definition": "a long hole that goes under the ground",
+ "example": "The rabbit runs into its tunnel.",
+ "sense_note": "Meaning: a long hole that goes under the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2819,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_tunnel.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

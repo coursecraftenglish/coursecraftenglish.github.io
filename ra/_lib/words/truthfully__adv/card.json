@@ -1,0 +1,33 @@
+{
+ "key": "truthfully__adv",
+ "word": "truthfully",
+ "exact_form": "truthfully",
+ "headword": "truthfully",
+ "part_of_speech": "adverb",
+ "definition": "in an honest way",
+ "example": "Answer the question truthfully.",
+ "sense_note": "Meaning: in an honest way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2816,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/truthfully.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/truthfully.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

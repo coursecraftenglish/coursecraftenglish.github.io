@@ -1,0 +1,28 @@
+{
+ "key": "untied__verb",
+ "word": "untied",
+ "exact_form": "untied",
+ "headword": "untie",
+ "part_of_speech": "verb",
+ "definition": "to open a knot",
+ "example": "Can you untie my shoe?",
+ "sense_note": "Meaning: to open a knot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2839,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_untie.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

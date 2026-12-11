@@ -1,0 +1,33 @@
+{
+ "key": "twister__noun",
+ "word": "twister",
+ "exact_form": "twister",
+ "headword": "twister",
+ "part_of_speech": "noun",
+ "definition": "a tornado; strong wind that spins very fast",
+ "example": "The twister spun across the field.",
+ "sense_note": "Meaning: a tornado; strong wind that spins very fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2826,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_twister.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/twister.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

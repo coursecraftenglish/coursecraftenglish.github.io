@@ -1,0 +1,33 @@
+{
+ "key": "tutor__noun",
+ "word": "tutor",
+ "exact_form": "tutor",
+ "headword": "tutor",
+ "part_of_speech": "noun",
+ "definition": "a teacher who looks after a group of students",
+ "example": "My form tutor helps me with problems.",
+ "sense_note": "Meaning: a teacher who looks after a group of students",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2821,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/tutor.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/tutor.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

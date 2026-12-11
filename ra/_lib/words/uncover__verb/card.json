@@ -1,0 +1,33 @@
+{
+ "key": "uncover__verb",
+ "word": "uncover",
+ "exact_form": "uncover",
+ "headword": "uncover",
+ "part_of_speech": "verb",
+ "definition": "to find something that was hidden or covered",
+ "example": "We uncover shells in the sand.",
+ "sense_note": "Meaning: to find something that was hidden or covered",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2830,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_uncover.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/uncover.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

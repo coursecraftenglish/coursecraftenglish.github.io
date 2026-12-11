@@ -1,0 +1,28 @@
+{
+ "key": "tricks__noun",
+ "word": "tricks",
+ "exact_form": "tricks",
+ "headword": "trick",
+ "part_of_speech": "noun",
+ "definition": "something you do to fool someone",
+ "example": "My brother played a trick on me.",
+ "sense_note": "Meaning: something you do to fool someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2807,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_trick.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

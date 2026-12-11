@@ -1,0 +1,33 @@
+{
+ "key": "twinkle__noun",
+ "word": "twinkle",
+ "exact_form": "twinkle",
+ "headword": "twinkle",
+ "part_of_speech": "noun",
+ "definition": "a happy little shine in someone's eyes",
+ "example": "Grandpa had a twinkle in his eye when he told the joke.",
+ "sense_note": "Meaning: a happy little shine in someone's eyes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2824,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/twinkle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/twinkle.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

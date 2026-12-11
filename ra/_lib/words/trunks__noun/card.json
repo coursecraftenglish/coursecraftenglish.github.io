@@ -1,0 +1,33 @@
+{
+ "key": "trunks__noun",
+ "word": "trunks",
+ "exact_form": "trunks",
+ "headword": "trunk",
+ "part_of_speech": "noun",
+ "definition": "the thick main stem of a tree",
+ "example": "We sat against the trunk of an old tree.",
+ "sense_note": "Meaning: the thick main stem of a tree",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2815,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/trunk.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/trunks.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

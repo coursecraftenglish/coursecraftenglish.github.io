@@ -1,0 +1,33 @@
+{
+ "key": "tricky__adj",
+ "word": "tricky",
+ "exact_form": "tricky",
+ "headword": "tricky",
+ "part_of_speech": "adjective",
+ "definition": "hard to do; you must be careful",
+ "example": "This puzzle is tricky.",
+ "sense_note": "Meaning: hard to do; you must be careful",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2809,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_tricky.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/tricky.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

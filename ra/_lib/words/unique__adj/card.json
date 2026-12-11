@@ -1,0 +1,33 @@
+{
+ "key": "unique__adj",
+ "word": "unique",
+ "exact_form": "unique",
+ "headword": "unique",
+ "part_of_speech": "adjective",
+ "definition": "the only one like it; different from all others",
+ "example": "My drawing is unique. Nobody has one like it.",
+ "sense_note": "Meaning: the only one like it; different from all others",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2835,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_unique.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/unique.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

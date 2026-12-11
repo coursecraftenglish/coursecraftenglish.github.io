@@ -1,0 +1,33 @@
+{
+ "key": "trickster__noun",
+ "word": "trickster",
+ "exact_form": "trickster",
+ "headword": "trickster",
+ "part_of_speech": "noun",
+ "definition": "a person who likes to play tricks on others",
+ "example": "My little brother is a trickster.",
+ "sense_note": "Meaning: a person who likes to play tricks on others",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2808,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_trickster.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/trickster.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

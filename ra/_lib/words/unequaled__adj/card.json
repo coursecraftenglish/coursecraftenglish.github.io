@@ -1,0 +1,33 @@
+{
+ "key": "unequaled__adj",
+ "word": "unequaled",
+ "exact_form": "unequaled",
+ "headword": "unequaled",
+ "part_of_speech": "adjective",
+ "definition": "better than all the others",
+ "example": "Her drawing skills are unequaled in our class.",
+ "sense_note": "Meaning: better than all the others",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2833,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_unequaled.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/unequaled.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

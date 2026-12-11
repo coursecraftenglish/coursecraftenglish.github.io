@@ -1,0 +1,33 @@
+{
+ "key": "twirling__verb",
+ "word": "twirling",
+ "exact_form": "twirling",
+ "headword": "twirl",
+ "part_of_speech": "verb",
+ "definition": "to spin around and around",
+ "example": "She twirled in her new dress.",
+ "sense_note": "Meaning: to spin around and around",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2825,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_twirl.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/twirling.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

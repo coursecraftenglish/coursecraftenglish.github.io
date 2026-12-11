@@ -1,0 +1,33 @@
+{
+ "key": "twelve_year_old__adj",
+ "word": "twelve-year-old",
+ "exact_form": "twelve-year-old",
+ "headword": "twelve-year-old",
+ "part_of_speech": "adjective",
+ "definition": "12 years old",
+ "example": "My twelve-year-old cousin plays the guitar.",
+ "sense_note": "Meaning: 12 years old",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2822,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_twelve_year_old.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/twelve_year_old.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

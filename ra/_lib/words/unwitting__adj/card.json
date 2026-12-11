@@ -1,0 +1,33 @@
+{
+ "key": "unwitting__adj",
+ "word": "unwitting",
+ "exact_form": "unwitting",
+ "headword": "unwitting",
+ "part_of_speech": "adjective",
+ "definition": "not knowing what you are doing or helping with",
+ "example": "The dog was an unwitting helper when it found my lost key.",
+ "sense_note": "Meaning: not knowing what you are doing or helping with",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2841,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_unwitting.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/unwitting.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

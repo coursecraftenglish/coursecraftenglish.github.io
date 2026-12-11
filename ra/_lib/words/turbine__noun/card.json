@@ -1,0 +1,33 @@
+{
+ "key": "turbine__noun",
+ "word": "turbine",
+ "exact_form": "turbine",
+ "headword": "turbine",
+ "part_of_speech": "noun",
+ "definition": "a big machine with blades that turn in wind or water to make electricity",
+ "example": "The wind turbine turns slowly.",
+ "sense_note": "Meaning: a big machine with blades that turn in wind or water to make electricity",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2820,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_turbine.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/turbine.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

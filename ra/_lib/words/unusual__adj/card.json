@@ -1,0 +1,33 @@
+{
+ "key": "unusual__adj",
+ "word": "unusual",
+ "exact_form": "unusual",
+ "headword": "unusual",
+ "part_of_speech": "adjective",
+ "definition": "strange; not normal",
+ "example": "A purple cat is very unusual!",
+ "sense_note": "Meaning: strange; not normal",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2840,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_unusual.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/unusual.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

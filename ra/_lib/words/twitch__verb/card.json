@@ -1,0 +1,33 @@
+{
+ "key": "twitch__verb",
+ "word": "twitch",
+ "exact_form": "twitch",
+ "headword": "twitch",
+ "part_of_speech": "verb",
+ "definition": "to move a little bit, very fast, without trying",
+ "example": "The rabbit's nose twitches.",
+ "sense_note": "Meaning: to move a little bit, very fast, without trying",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2827,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_twitch.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/twitch.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

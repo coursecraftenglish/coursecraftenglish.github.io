@@ -1,0 +1,33 @@
+{
+ "key": "unfair__adj",
+ "word": "unfair",
+ "exact_form": "unfair",
+ "headword": "unfair",
+ "part_of_speech": "adjective",
+ "definition": "not right or not equal",
+ "example": "It's unfair that he got more cake!",
+ "sense_note": "Meaning: not right or not equal",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2834,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/unfair.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/unfair.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
