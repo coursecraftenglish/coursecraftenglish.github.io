@@ -1,0 +1,28 @@
+{
+ "key": "vigilant__adj",
+ "word": "vigilant",
+ "exact_form": "vigilant",
+ "headword": "vigilant",
+ "part_of_speech": "adjective",
+ "definition": "watching carefully for danger",
+ "example": "Be vigilant when you cross the road.",
+ "sense_note": "Meaning: watching carefully for danger",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2853,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/vigilant.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "voters__noun",
+ "word": "voters",
+ "exact_form": "voters",
+ "headword": "voter",
+ "part_of_speech": "noun",
+ "definition": "a person who votes (chooses a leader)",
+ "example": "Voters put their papers in the box.",
+ "sense_note": "Meaning: a person who votes (chooses a leader)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2857,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_voters.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/voters.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

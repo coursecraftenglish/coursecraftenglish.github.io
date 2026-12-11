@@ -1,0 +1,24 @@
+{
+ "key": "wherever__conj",
+ "word": "wherever",
+ "exact_form": "wherever",
+ "headword": "wherever",
+ "part_of_speech": "conjunction",
+ "definition": "in any place",
+ "example": "My dog follows me wherever I go.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2872,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

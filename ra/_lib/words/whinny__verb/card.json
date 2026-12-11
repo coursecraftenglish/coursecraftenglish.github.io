@@ -1,0 +1,28 @@
+{
+ "key": "whinny__verb",
+ "word": "whinny",
+ "exact_form": "whinny",
+ "headword": "whinny",
+ "part_of_speech": "verb",
+ "definition": "to make a soft, high sound (a horse sound)",
+ "example": "The horse whinnied when it saw the apple.",
+ "sense_note": "Meaning: to make a soft, high sound (a horse sound)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2873,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/whinny.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

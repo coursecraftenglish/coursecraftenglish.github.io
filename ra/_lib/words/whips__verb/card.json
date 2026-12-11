@@ -1,0 +1,33 @@
+{
+ "key": "whips__verb",
+ "word": "whips",
+ "exact_form": "whips",
+ "headword": "whips",
+ "part_of_speech": "verb",
+ "definition": "moves very quickly from side to side",
+ "example": "The flag whips in the wind.",
+ "sense_note": "Meaning: moves very quickly from side to side",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2874,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_whip.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/whips.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

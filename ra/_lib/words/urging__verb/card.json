@@ -1,0 +1,28 @@
+{
+ "key": "urging__verb",
+ "word": "urging",
+ "exact_form": "urging",
+ "headword": "urge",
+ "part_of_speech": "verb",
+ "definition": "to try hard to make someone do something",
+ "example": "The crowd urged the runner on.",
+ "sense_note": "Meaning: to try hard to make someone do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2845,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/urge.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

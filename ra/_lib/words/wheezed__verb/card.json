@@ -1,0 +1,28 @@
+{
+ "key": "wheezed__verb",
+ "word": "wheezed",
+ "exact_form": "wheezed",
+ "headword": "wheeze",
+ "part_of_speech": "verb",
+ "definition": "to breathe with a whistling sound, when you are very tired",
+ "example": "He wheezed after running up the stairs.",
+ "sense_note": "Meaning: to breathe with a whistling sound, when you are very tired",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2870,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_wheeze.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

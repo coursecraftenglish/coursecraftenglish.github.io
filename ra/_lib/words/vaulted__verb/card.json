@@ -1,0 +1,28 @@
+{
+ "key": "vaulted__verb",
+ "word": "vaulted",
+ "exact_form": "vaulted",
+ "headword": "vault",
+ "part_of_speech": "verb",
+ "definition": "to jump over or onto something using your hands",
+ "example": "He vaulted over the fence.",
+ "sense_note": "Meaning: to jump over or onto something using your hands",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2850,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/vault.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

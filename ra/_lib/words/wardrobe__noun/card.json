@@ -1,0 +1,28 @@
+{
+ "key": "wardrobe__noun",
+ "word": "wardrobe",
+ "exact_form": "wardrobe",
+ "headword": "wardrobe",
+ "part_of_speech": "noun",
+ "definition": "a tall cupboard for clothes",
+ "example": "Hang your coat in the wardrobe.",
+ "sense_note": "Meaning: a tall cupboard for clothes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2862,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/wardrobe.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

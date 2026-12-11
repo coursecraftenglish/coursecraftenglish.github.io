@@ -1,0 +1,29 @@
+{
+ "key": "upon__prep",
+ "word": "upon",
+ "exact_form": "upon",
+ "headword": "upon",
+ "part_of_speech": "preposition",
+ "definition": "on; also used in 'once upon a time'",
+ "example": "Once upon a time, there was a king.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2843,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/upon.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

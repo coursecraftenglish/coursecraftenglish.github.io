@@ -1,0 +1,33 @@
+{
+ "key": "version__noun",
+ "word": "version",
+ "exact_form": "version",
+ "headword": "version",
+ "part_of_speech": "noun",
+ "definition": "one form of something that is a little different from the others",
+ "example": "My new bike is a better version of my old one.",
+ "sense_note": "Meaning: one form of something that is a little different from the others",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2852,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_version.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/version.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

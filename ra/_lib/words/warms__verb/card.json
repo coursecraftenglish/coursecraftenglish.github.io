@@ -1,0 +1,33 @@
+{
+ "key": "warms__verb",
+ "word": "warms",
+ "exact_form": "warms",
+ "headword": "warms",
+ "part_of_speech": "verb",
+ "definition": "makes something a little hot. warms = it warms.",
+ "example": "Hot cocoa warms my hands.",
+ "sense_note": "Meaning: makes something a little hot. warms = it warms.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2863,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_warms.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/warms.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

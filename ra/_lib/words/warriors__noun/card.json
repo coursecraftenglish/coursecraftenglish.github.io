@@ -1,0 +1,28 @@
+{
+ "key": "warriors__noun",
+ "word": "warriors",
+ "exact_form": "warriors",
+ "headword": "warriors",
+ "part_of_speech": "noun",
+ "definition": "people who are trained to fight and protect their group",
+ "example": "The warriors guarded the camp.",
+ "sense_note": "Meaning: people who are trained to fight and protect their group",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2866,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_warrior.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

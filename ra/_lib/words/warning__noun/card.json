@@ -1,0 +1,33 @@
+{
+ "key": "warning__noun",
+ "word": "warning",
+ "exact_form": "warning",
+ "headword": "warning",
+ "part_of_speech": "noun",
+ "definition": "something that tells you to be careful",
+ "example": "The sign is a warning: \"Wet floor!\"",
+ "sense_note": "Meaning: something that tells you to be careful",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2865,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_warning.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/warning.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

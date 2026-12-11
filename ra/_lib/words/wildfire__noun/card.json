@@ -1,0 +1,28 @@
+{
+ "key": "wildfire__noun",
+ "word": "wildfire",
+ "exact_form": "wildfire",
+ "headword": "wildfire",
+ "part_of_speech": "noun",
+ "definition": "a big fire that spreads very fast (like wildfire means very fast)",
+ "example": "The news spread like wildfire.",
+ "sense_note": "Meaning: a big fire that spreads very fast (like wildfire means very fast)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2881,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/wildfire.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

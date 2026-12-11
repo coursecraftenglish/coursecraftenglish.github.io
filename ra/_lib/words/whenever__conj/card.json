@@ -1,0 +1,24 @@
+{
+ "key": "whenever__conj",
+ "word": "whenever",
+ "exact_form": "whenever",
+ "headword": "whenever",
+ "part_of_speech": "conjunction",
+ "definition": "every time that",
+ "example": "I smile whenever I see my dog.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2871,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "welcomed__verb",
+ "word": "welcomed",
+ "exact_form": "welcomed",
+ "headword": "welcome",
+ "part_of_speech": "verb",
+ "definition": "to greet someone in a friendly way",
+ "example": "They welcomed us with a big smile.",
+ "sense_note": "Meaning: to greet someone in a friendly way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2868,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_welcome.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

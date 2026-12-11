@@ -1,0 +1,33 @@
+{
+ "key": "wall__noun",
+ "word": "wall",
+ "exact_form": "wall",
+ "headword": "wall",
+ "part_of_speech": "noun",
+ "definition": "the side of a room or a tall fence made of stone, wood or bricks",
+ "example": "There is a painting on the wall.",
+ "sense_note": "Meaning: the side of a room or a tall fence made of stone, wood or bricks",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2861,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_wall.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/wall.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

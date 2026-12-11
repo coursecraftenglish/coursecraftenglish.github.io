@@ -1,0 +1,28 @@
+{
+ "key": "warmth__noun",
+ "word": "warmth",
+ "exact_form": "warmth",
+ "headword": "warmth",
+ "part_of_speech": "noun",
+ "definition": "a nice warm feeling",
+ "example": "I felt the warmth of the fire.",
+ "sense_note": "Meaning: a nice warm feeling",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2864,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/warmth.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

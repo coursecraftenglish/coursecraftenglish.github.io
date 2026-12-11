@@ -1,0 +1,33 @@
+{
+ "key": "useful__adj",
+ "word": "useful",
+ "exact_form": "useful",
+ "headword": "useful",
+ "part_of_speech": "adjective",
+ "definition": "helping you do something",
+ "example": "A flashlight is useful in the dark.",
+ "sense_note": "Meaning: helping you do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2846,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_useful.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/useful.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

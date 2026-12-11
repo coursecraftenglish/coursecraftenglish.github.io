@@ -1,0 +1,33 @@
+{
+ "key": "wearing__verb",
+ "word": "wearing",
+ "exact_form": "wearing",
+ "headword": "wear",
+ "part_of_speech": "verb",
+ "definition": "to have clothes on your body",
+ "example": "I wear a hat in the sun.",
+ "sense_note": "Meaning: to have clothes on your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2867,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_wear.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/wearing.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
