@@ -1,0 +1,33 @@
+{
+ "key": "sculpture__noun",
+ "word": "sculpture",
+ "exact_form": "sculpture",
+ "headword": "sculpture",
+ "part_of_speech": "noun",
+ "definition": "art made by cutting or shaping stone, wood or clay",
+ "example": "We saw a sculpture of a horse at the museum.",
+ "sense_note": "Meaning: art made by cutting or shaping stone, wood or clay",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2588,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_sculpture.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/sculpture.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

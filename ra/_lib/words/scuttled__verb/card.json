@@ -1,0 +1,33 @@
+{
+ "key": "scuttled__verb",
+ "word": "scuttled",
+ "exact_form": "scuttled",
+ "headword": "scuttle",
+ "part_of_speech": "verb",
+ "definition": "to run with short, quick steps",
+ "example": "The crab scuttled across the sand.",
+ "sense_note": "Meaning: to run with short, quick steps",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2589,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/scuttle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/scuttled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

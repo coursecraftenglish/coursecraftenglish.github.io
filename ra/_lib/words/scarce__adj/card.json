@@ -1,0 +1,33 @@
+{
+ "key": "scarce__adj",
+ "word": "scarce",
+ "exact_form": "scarce",
+ "headword": "scarce",
+ "part_of_speech": "adjective",
+ "definition": "very hard to find; there is not much",
+ "example": "Water is scarce in the desert.",
+ "sense_note": "Meaning: very hard to find; there is not much",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2577,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_scarce.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/scarce.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

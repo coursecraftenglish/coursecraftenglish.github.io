@@ -1,0 +1,33 @@
+{
+ "key": "secret__noun",
+ "word": "secret",
+ "exact_form": "secret",
+ "headword": "secret",
+ "part_of_speech": "noun",
+ "definition": "something that only a few people know",
+ "example": "Can you keep a secret?",
+ "sense_note": "Meaning: something that only a few people know",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2593,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_secret.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/secret.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

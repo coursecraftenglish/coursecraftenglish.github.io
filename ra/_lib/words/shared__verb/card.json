@@ -1,0 +1,33 @@
+{
+ "key": "shared__verb",
+ "word": "shared",
+ "exact_form": "shared",
+ "headword": "share",
+ "part_of_speech": "verb",
+ "definition": "to have or use something with other people",
+ "example": "I share my room with my brother.",
+ "sense_note": "Meaning: to have or use something with other people",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2605,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_share.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/shared.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "shaggy__adj",
+ "word": "shaggy",
+ "exact_form": "shaggy",
+ "headword": "shaggy",
+ "part_of_speech": "adjective",
+ "definition": "with long, thick, messy hair",
+ "example": "The shaggy dog needed a haircut.",
+ "sense_note": "Meaning: with long, thick, messy hair",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2603,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/shaggy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/shaggy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

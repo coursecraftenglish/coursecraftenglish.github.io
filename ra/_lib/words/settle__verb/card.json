@@ -1,0 +1,33 @@
+{
+ "key": "settle__verb",
+ "word": "settle",
+ "exact_form": "settle",
+ "headword": "settle",
+ "part_of_speech": "verb",
+ "definition": "to make someone calm and comfortable",
+ "example": "Mum settled the baby in her bed.",
+ "sense_note": "Meaning: to make someone calm and comfortable",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2599,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/settle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/settle.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

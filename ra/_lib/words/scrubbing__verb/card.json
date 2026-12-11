@@ -1,0 +1,33 @@
+{
+ "key": "scrubbing__verb",
+ "word": "scrubbing",
+ "exact_form": "scrubbing",
+ "headword": "scrub",
+ "part_of_speech": "verb",
+ "definition": "to rub hard to clean or dry",
+ "example": "He scrubbed away his tears.",
+ "sense_note": "Meaning: to rub hard to clean or dry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2586,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/scrub.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/scrubbing.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "send__verb",
+ "word": "send",
+ "exact_form": "send",
+ "headword": "send",
+ "part_of_speech": "verb",
+ "definition": "to make someone or something go to a place",
+ "example": "Mom will send me to summer camp.",
+ "sense_note": "Meaning: to make someone or something go to a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2596,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_send.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/send.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

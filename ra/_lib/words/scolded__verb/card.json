@@ -1,0 +1,28 @@
+{
+ "key": "scolded__verb",
+ "word": "scolded",
+ "exact_form": "scolded",
+ "headword": "scold",
+ "part_of_speech": "verb",
+ "definition": "to talk to someone in an angry way because they did something wrong",
+ "example": "Mom scolded me for being late.",
+ "sense_note": "Meaning: to talk to someone in an angry way because they did something wrong",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2579,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_scold.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

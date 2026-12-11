@@ -1,0 +1,33 @@
+{
+ "key": "seeds__noun",
+ "word": "seeds",
+ "exact_form": "seeds",
+ "headword": "seed",
+ "part_of_speech": "noun",
+ "definition": "a small thing that a new plant grows from",
+ "example": "We planted sunflower seeds.",
+ "sense_note": "Meaning: a small thing that a new plant grows from",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2594,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/seed.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/seeds.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

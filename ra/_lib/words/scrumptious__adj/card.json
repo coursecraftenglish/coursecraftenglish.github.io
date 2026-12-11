@@ -1,0 +1,33 @@
+{
+ "key": "scrumptious__adj",
+ "word": "scrumptious",
+ "exact_form": "scrumptious",
+ "headword": "scrumptious",
+ "part_of_speech": "adjective",
+ "definition": "very, very tasty",
+ "example": "The cake is scrumptious!",
+ "sense_note": "Meaning: very, very tasty",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2587,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_scrumptious.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/scrumptious.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

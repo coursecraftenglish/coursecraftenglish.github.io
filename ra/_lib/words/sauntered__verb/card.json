@@ -1,0 +1,33 @@
+{
+ "key": "sauntered__verb",
+ "word": "sauntered",
+ "exact_form": "sauntered",
+ "headword": "saunter",
+ "part_of_speech": "verb",
+ "definition": "to walk slowly, like you have no worries",
+ "example": "He sauntered into class late.",
+ "sense_note": "Meaning: to walk slowly, like you have no worries",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2574,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/saunter.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sauntered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

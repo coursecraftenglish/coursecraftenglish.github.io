@@ -1,0 +1,28 @@
+{
+ "key": "scrambled__verb",
+ "word": "scrambled",
+ "exact_form": "scrambled",
+ "headword": "scramble",
+ "part_of_speech": "verb",
+ "definition": "to move fast using your hands and feet",
+ "example": "He scrambled up the ladder.",
+ "sense_note": "Meaning: to move fast using your hands and feet",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2581,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_scramble.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

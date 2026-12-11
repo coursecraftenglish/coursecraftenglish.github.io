@@ -1,0 +1,33 @@
+{
+ "key": "secluded__adj",
+ "word": "secluded",
+ "exact_form": "secluded",
+ "headword": "secluded",
+ "part_of_speech": "adjective",
+ "definition": "quiet and hidden from other people",
+ "example": "We found a secluded spot in the park.",
+ "sense_note": "Meaning: quiet and hidden from other people",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2592,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/secluded.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/secluded.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
