@@ -1,0 +1,40 @@
+{
+ "key": "hole__noun",
+ "word": "hole",
+ "exact_form": "hole",
+ "headword": "hole",
+ "part_of_speech": "noun",
+ "definition": "an empty space in the ground or in something",
+ "example": "The rabbit jumped into its hole.",
+ "sense_note": "Meaning: an empty space in the ground or in something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 886,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an open space in something",
+   "example": "There is a hole in my sock.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hole.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/hole.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "noticed__verb",
+ "word": "noticed",
+ "exact_form": "noticed",
+ "headword": "notice",
+ "part_of_speech": "verb",
+ "definition": "to see something for the first time",
+ "example": "I noticed a ladybug on my arm.",
+ "sense_note": "Meaning: to see something for the first time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 907,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_notice.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

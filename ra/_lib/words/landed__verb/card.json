@@ -1,0 +1,33 @@
+{
+ "key": "landed__verb",
+ "word": "landed",
+ "exact_form": "landed",
+ "headword": "land",
+ "part_of_speech": "verb",
+ "definition": "to come down onto something after jumping or flying",
+ "example": "The plane landed safely.",
+ "sense_note": "Meaning: to come down onto something after jumping or flying",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 898,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_land.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/landed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "happened__verb",
+ "word": "happened",
+ "exact_form": "happened",
+ "headword": "happen",
+ "part_of_speech": "verb",
+ "definition": "to take place; to be done",
+ "example": "What happened to your knee?",
+ "sense_note": "Meaning: to take place; to be done",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 882,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_happen.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/happened.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

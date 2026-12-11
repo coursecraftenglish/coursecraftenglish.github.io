@@ -1,0 +1,40 @@
+{
+ "key": "ideas__noun",
+ "word": "ideas",
+ "exact_form": "ideas",
+ "headword": "idea",
+ "part_of_speech": "noun",
+ "definition": "a new thought or plan",
+ "example": "I have an idea for a game!",
+ "sense_note": "Meaning: a new thought or plan",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 893,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something new you think of",
+   "example": "I have an idea! Let's make a fort.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_ideas.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/ideas.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

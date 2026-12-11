@@ -1,0 +1,40 @@
+{
+ "key": "owl_s__noun",
+ "word": "owl's",
+ "exact_form": "owl's",
+ "headword": "owl",
+ "part_of_speech": "noun",
+ "definition": "a bird with big eyes that is awake at night",
+ "example": "The owl says hoo-hoo.",
+ "sense_note": "Meaning: a bird with big eyes that is awake at night",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 910,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a bird with big round eyes that is awake at night",
+   "example": "The owl sleeps in a tree in the day.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_owl.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/owl_s.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

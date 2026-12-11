@@ -1,0 +1,40 @@
+{
+ "key": "pass__verb",
+ "word": "pass",
+ "exact_form": "pass",
+ "headword": "pass",
+ "part_of_speech": "verb",
+ "definition": "to go by something",
+ "example": "We pass the school on our way home.",
+ "sense_note": "Meaning: to go by something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 912,
+ "source_sites": [
+  "castle-f8893a",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "(about time) to go by",
+   "example": "The days pass quickly in summer.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_pass.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/pass.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "laughing__verb",
+ "word": "laughing",
+ "exact_form": "laughing",
+ "headword": "laugh",
+ "part_of_speech": "verb",
+ "definition": "to make sounds because something is funny",
+ "example": "We laughed at the funny clown.",
+ "sense_note": "Meaning: to make sounds because something is funny",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 899,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_laugh.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

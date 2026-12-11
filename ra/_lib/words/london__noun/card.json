@@ -1,0 +1,33 @@
+{
+ "key": "london__noun",
+ "word": "london",
+ "exact_form": "london",
+ "headword": "london",
+ "part_of_speech": "noun (place)",
+ "definition": "the biggest city in England",
+ "example": "London has a famous big clock tower.",
+ "sense_note": "Meaning: the biggest city in England",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 902,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_london.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/london.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

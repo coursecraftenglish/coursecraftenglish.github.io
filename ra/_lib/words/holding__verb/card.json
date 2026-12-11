@@ -1,0 +1,33 @@
+{
+ "key": "holding__verb",
+ "word": "holding",
+ "exact_form": "holding",
+ "headword": "hold",
+ "part_of_speech": "verb",
+ "definition": "to have something in your hands or arms",
+ "example": "I hold my baby brother.",
+ "sense_note": "Meaning: to have something in your hands or arms",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 885,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_hold.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/holding.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

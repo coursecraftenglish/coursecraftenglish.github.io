@@ -1,0 +1,40 @@
+{
+ "key": "job__noun",
+ "word": "job",
+ "exact_form": "job",
+ "headword": "job",
+ "part_of_speech": "noun",
+ "definition": "the work you do to get money",
+ "example": "My mom has a job at the hospital.",
+ "sense_note": "Meaning: the work you do to get money",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 896,
+ "source_sites": [
+  "allaboard-190c13",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "work that you do",
+   "example": "My job at home is to feed the cat.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_job.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/job.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

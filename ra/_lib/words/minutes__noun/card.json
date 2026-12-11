@@ -1,0 +1,33 @@
+{
+ "key": "minutes__noun",
+ "word": "minutes",
+ "exact_form": "minutes",
+ "headword": "minutes",
+ "part_of_speech": "noun",
+ "definition": "small parts of time (60 minutes = 1 hour)",
+ "example": "The bus comes in five minutes.",
+ "sense_note": "Meaning: small parts of time (60 minutes = 1 hour)",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 903,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_minutes.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/minutes.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

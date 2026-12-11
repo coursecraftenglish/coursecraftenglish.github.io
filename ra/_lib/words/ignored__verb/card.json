@@ -1,0 +1,33 @@
+{
+ "key": "ignored__verb",
+ "word": "ignored",
+ "exact_form": "ignored",
+ "headword": "ignore",
+ "part_of_speech": "verb",
+ "definition": "to not look at or listen to someone on purpose",
+ "example": "My brother ignored me and kept playing his game.",
+ "sense_note": "Meaning: to not look at or listen to someone on purpose",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 894,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_ignored.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/ignored.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

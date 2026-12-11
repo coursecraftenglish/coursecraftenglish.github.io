@@ -1,0 +1,33 @@
+{
+ "key": "immediately__adv",
+ "word": "immediately",
+ "exact_form": "immediately",
+ "headword": "immediately",
+ "part_of_speech": "adverb",
+ "definition": "right now, with no waiting",
+ "example": "When the bell rang, we immediately stood up.",
+ "sense_note": "Meaning: right now, with no waiting",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 895,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_immediately.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/immediately.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

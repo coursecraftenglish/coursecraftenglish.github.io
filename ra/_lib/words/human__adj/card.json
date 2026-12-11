@@ -1,0 +1,33 @@
+{
+ "key": "human__adj",
+ "word": "human",
+ "exact_form": "human",
+ "headword": "human",
+ "part_of_speech": "adjective",
+ "definition": "about people",
+ "example": "A human hand has five fingers.",
+ "sense_note": "Meaning: about people | Same spelling, other meaning(s) in the library: human__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 890,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_human.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/human.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

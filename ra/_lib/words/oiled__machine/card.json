@@ -1,0 +1,33 @@
+{
+ "key": "oiled__machine",
+ "word": "oiled",
+ "exact_form": "oiled",
+ "headword": "oil",
+ "part_of_speech": "noun / verb",
+ "definition": "a slippery liquid that helps machine parts move; to oil = to put oil on something",
+ "example": "Dad put oil on my squeaky bike.",
+ "sense_note": "Meaning: a slippery liquid that helps machine parts move; to oil = to put oil on something | Same spelling, other meaning(s) in the library: oiled__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 908,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/16.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/oiled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

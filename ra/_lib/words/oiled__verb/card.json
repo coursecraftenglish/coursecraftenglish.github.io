@@ -1,0 +1,33 @@
+{
+ "key": "oiled__verb",
+ "word": "oiled",
+ "exact_form": "oiled",
+ "headword": "oil",
+ "part_of_speech": "verb",
+ "definition": "to rub oil on something to make it soft or shiny",
+ "example": "Dad oiled the squeaky door.",
+ "sense_note": "Meaning: to rub oil on something to make it soft or shiny | Same spelling, other meaning(s) in the library: oiled__machine. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 909,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_oil.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/oiled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "moon__noun",
+ "word": "moon",
+ "exact_form": "moon",
+ "headword": "moon",
+ "part_of_speech": "noun",
+ "definition": "the big round light in the sky at night",
+ "example": "The moon is round tonight.",
+ "sense_note": "Meaning: the big round light in the sky at night",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 904,
+ "source_sites": [
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the big light in the sky at night",
+   "example": "Look at the moon tonight!",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_moon.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/moon.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,34 @@
+{
+ "key": "glared__verb",
+ "word": "glared",
+ "exact_form": "glared",
+ "headword": "glare",
+ "part_of_speech": "verb",
+ "definition": "to look at someone in an angry way",
+ "example": "My sister glared at me when I took her pen.",
+ "sense_note": "Meaning: to look at someone in an angry way",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 880,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/glare.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/glared.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

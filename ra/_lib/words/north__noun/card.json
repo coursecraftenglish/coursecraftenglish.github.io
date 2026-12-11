@@ -1,0 +1,33 @@
+{
+ "key": "north__noun",
+ "word": "north",
+ "exact_form": "north",
+ "headword": "north",
+ "part_of_speech": "noun",
+ "definition": "the direction to the top of a map; the North is very cold",
+ "example": "Polar bears live in the far north.",
+ "sense_note": "Meaning: the direction to the top of a map; the North is very cold",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 906,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_north.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/north.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

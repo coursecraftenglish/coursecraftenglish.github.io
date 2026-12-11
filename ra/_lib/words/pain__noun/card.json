@@ -1,0 +1,33 @@
+{
+ "key": "pain__noun",
+ "word": "pain",
+ "exact_form": "pain",
+ "headword": "pain",
+ "part_of_speech": "noun",
+ "definition": "the feeling when part of your body or heart hurts",
+ "example": "I had pain in my knee after I fell.",
+ "sense_note": "Meaning: the feeling when part of your body or heart hurts",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 911,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_pain.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/pain.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

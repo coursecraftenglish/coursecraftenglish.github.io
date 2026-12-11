@@ -1,0 +1,34 @@
+{
+ "key": "grassy__adj",
+ "word": "grassy",
+ "exact_form": "grassy",
+ "headword": "grassy",
+ "part_of_speech": "adjective",
+ "definition": "covered with grass",
+ "example": "The cows eat on a grassy hill.",
+ "sense_note": "Meaning: covered with grass",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 3
+ },
+ "rank": 881,
+ "source_sites": [
+  "placestolive-e96309",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_grassy.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/grassy.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}
