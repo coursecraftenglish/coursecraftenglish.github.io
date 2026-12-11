@@ -1,0 +1,33 @@
+{
+ "key": "hoots__noun",
+ "word": "hoots",
+ "exact_form": "hoots",
+ "headword": "hoot",
+ "part_of_speech": "noun",
+ "definition": "the sound an owl makes",
+ "example": "An owl gave a loud hoot.",
+ "sense_note": "Meaning: the sound an owl makes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2200,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/hoot.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/hoots.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

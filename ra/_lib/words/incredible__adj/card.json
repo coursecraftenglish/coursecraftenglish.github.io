@@ -1,0 +1,33 @@
+{
+ "key": "incredible__adj",
+ "word": "incredible",
+ "exact_form": "incredible",
+ "headword": "incredible",
+ "part_of_speech": "adjective",
+ "definition": "very, very good or surprising; hard to believe",
+ "example": "The magic show was incredible!",
+ "sense_note": "Meaning: very, very good or surprising; hard to believe",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2220,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_incredible.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/incredible.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

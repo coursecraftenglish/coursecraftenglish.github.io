@@ -1,0 +1,33 @@
+{
+ "key": "interfere__verb",
+ "word": "interfere",
+ "exact_form": "interfere",
+ "headword": "interfere",
+ "part_of_speech": "verb",
+ "definition": "to get into other people's business when they did not ask you",
+ "example": "Don't interfere when your friends are playing their game.",
+ "sense_note": "Meaning: to get into other people's business when they did not ask you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2229,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_interfere.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/interfere.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

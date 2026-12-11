@@ -1,0 +1,33 @@
+{
+ "key": "hypercritical__adj",
+ "word": "hypercritical",
+ "exact_form": "hypercritical",
+ "headword": "hypercritical",
+ "part_of_speech": "adjective",
+ "definition": "saying too many bad things about something, more than is fair",
+ "example": "Don't be hypercritical of your sister's cake. It looks great!",
+ "sense_note": "Meaning: saying too many bad things about something, more than is fair",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2210,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_hypercritical.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/hypercritical.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "horses__noun",
+ "word": "horses",
+ "exact_form": "horses",
+ "headword": "horses",
+ "part_of_speech": "noun",
+ "definition": "big animals that people ride or use to carry things",
+ "example": "The horses ran across the field.",
+ "sense_note": "Meaning: big animals that people ride or use to carry things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2203,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_horse.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

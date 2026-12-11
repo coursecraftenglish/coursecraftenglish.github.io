@@ -1,0 +1,33 @@
+{
+ "key": "indian__noun",
+ "word": "indian",
+ "exact_form": "indian",
+ "headword": "indians",
+ "part_of_speech": "noun",
+ "definition": "an old name for Native Americans, the first people who lived in America",
+ "example": "Native Americans lived in America long before the settlers came.",
+ "sense_note": "Meaning: an old name for Native Americans, the first people who lived in America",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2222,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_indians.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/indian.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

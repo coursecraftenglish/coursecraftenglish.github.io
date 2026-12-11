@@ -1,0 +1,33 @@
+{
+ "key": "insist__verb",
+ "word": "insist",
+ "exact_form": "insist",
+ "headword": "insist",
+ "part_of_speech": "verb",
+ "definition": "to say strongly that something must happen",
+ "example": "Mom insists that I eat vegetables.",
+ "sense_note": "Meaning: to say strongly that something must happen",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2224,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_insist.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/insist.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

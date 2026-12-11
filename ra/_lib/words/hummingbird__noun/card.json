@@ -1,0 +1,37 @@
+{
+ "key": "hummingbird__noun",
+ "word": "hummingbird",
+ "exact_form": "hummingbird",
+ "headword": "hummingbird",
+ "part_of_speech": "noun",
+ "definition": "a very small bird that can hover while it drinks from flowers",
+ "example": "A hummingbird drinks from a flower.",
+ "sense_note": "Meaning: a very small bird that can hover while it drinks from flowers",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2207,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_hummingbird.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/hummingbird.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

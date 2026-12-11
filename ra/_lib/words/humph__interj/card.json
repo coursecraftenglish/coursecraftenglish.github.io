@@ -1,0 +1,33 @@
+{
+ "key": "humph__interj",
+ "word": "humph",
+ "exact_form": "humph",
+ "headword": "humph",
+ "part_of_speech": "word",
+ "definition": "a sound people make when they are not happy",
+ "example": "Humph! I don't want to go to bed.",
+ "sense_note": "Meaning: a sound people make when they are not happy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2208,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_humph.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/humph.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

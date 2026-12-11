@@ -1,0 +1,33 @@
+{
+ "key": "iguanas__noun",
+ "word": "iguanas",
+ "exact_form": "iguanas",
+ "headword": "iguana",
+ "part_of_speech": "noun",
+ "definition": "a big lizard (a kind of reptile) with spikes on its back",
+ "example": "The iguana sits in the sun on a rock.",
+ "sense_note": "Meaning: a big lizard (a kind of reptile) with spikes on its back",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2213,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_iguana.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/iguanas.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

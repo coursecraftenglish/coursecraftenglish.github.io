@@ -1,0 +1,33 @@
+{
+ "key": "installed__verb",
+ "word": "installed",
+ "exact_form": "installed",
+ "headword": "install",
+ "part_of_speech": "verb",
+ "definition": "to put a machine in its place so it can work",
+ "example": "Dad installed a new light in the kitchen.",
+ "sense_note": "Meaning: to put a machine in its place so it can work",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2225,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_install.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/installed.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

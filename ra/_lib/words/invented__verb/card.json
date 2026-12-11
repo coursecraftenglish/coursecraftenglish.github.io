@@ -1,0 +1,33 @@
+{
+ "key": "invented__verb",
+ "word": "invented",
+ "exact_form": "invented",
+ "headword": "invent",
+ "part_of_speech": "verb",
+ "definition": "to make something new that nobody made before",
+ "example": "I want to invent a flying bike.",
+ "sense_note": "Meaning: to make something new that nobody made before",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2232,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_invent.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/invented.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

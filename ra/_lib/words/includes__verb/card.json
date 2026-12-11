@@ -1,0 +1,33 @@
+{
+ "key": "includes__verb",
+ "word": "includes",
+ "exact_form": "includes",
+ "headword": "include",
+ "part_of_speech": "verb",
+ "definition": "to have something as one part",
+ "example": "My lunch box includes an apple.",
+ "sense_note": "Meaning: to have something as one part",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2219,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_includes.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/includes.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

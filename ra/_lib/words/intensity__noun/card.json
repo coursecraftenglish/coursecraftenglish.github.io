@@ -1,0 +1,33 @@
+{
+ "key": "intensity__noun",
+ "word": "intensity",
+ "exact_form": "intensity",
+ "headword": "intensity",
+ "part_of_speech": "noun",
+ "definition": "great strength or power in a feeling, look or action",
+ "example": "She looked at the puzzle with intensity.",
+ "sense_note": "Meaning: great strength or power in a feeling, look or action",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2228,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_intensity.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/intensity.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

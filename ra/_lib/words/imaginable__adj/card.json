@@ -1,0 +1,33 @@
+{
+ "key": "imaginable__adj",
+ "word": "imaginable",
+ "exact_form": "imaginable",
+ "headword": "imaginable",
+ "part_of_speech": "adjective",
+ "definition": "that you can think of",
+ "example": "The shop had every toy imaginable.",
+ "sense_note": "Meaning: that you can think of",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2215,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/imaginable.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/imaginable.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
