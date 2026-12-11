@@ -1,0 +1,40 @@
+{
+ "key": "successful__adj",
+ "word": "successful",
+ "exact_form": "successful",
+ "headword": "successful",
+ "part_of_speech": "adjective",
+ "definition": "doing very well; getting what you wanted",
+ "example": "Our lemonade stand was successful!",
+ "sense_note": "Meaning: doing very well; getting what you wanted",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1166,
+ "source_sites": [
+  "deltona-c5f010",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "doing well; it works the way you want",
+   "example": "Our class bake sale was very successful.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_successful.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/successful.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

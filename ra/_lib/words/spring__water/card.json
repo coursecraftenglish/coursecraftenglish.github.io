@@ -1,0 +1,33 @@
+{
+ "key": "spring__water",
+ "word": "spring",
+ "exact_form": "spring",
+ "headword": "spring",
+ "part_of_speech": "noun",
+ "definition": "a place where water comes up from the ground",
+ "example": "We drank cool water from a spring.",
+ "sense_note": "Meaning: a place where water comes up from the ground | Same spelling, other meaning(s) in the library: spring__season. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1159,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_spring.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/spring.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

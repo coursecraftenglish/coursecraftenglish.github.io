@@ -1,0 +1,33 @@
+{
+ "key": "simple__adj",
+ "word": "simple",
+ "exact_form": "simple",
+ "headword": "simple",
+ "part_of_speech": "adjective",
+ "definition": "easy; not hard",
+ "example": "This game is simple to play.",
+ "sense_note": "Meaning: easy; not hard",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1142,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_simple.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/simple.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

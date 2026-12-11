@@ -1,0 +1,33 @@
+{
+ "key": "slow__adj",
+ "word": "slow",
+ "exact_form": "slow",
+ "headword": "slow",
+ "part_of_speech": "adjective",
+ "definition": "not fast; it takes a long time",
+ "example": "The turtle is slow.",
+ "sense_note": "Meaning: not fast; it takes a long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1147,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_slow.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/slow.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

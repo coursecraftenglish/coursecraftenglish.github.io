@@ -1,0 +1,40 @@
+{
+ "key": "smooth__adj",
+ "word": "smooth",
+ "exact_form": "smooth",
+ "headword": "smooth",
+ "part_of_speech": "adjective",
+ "definition": "flat and soft to touch, not rough",
+ "example": "The stone is smooth.",
+ "sense_note": "Meaning: flat and soft to touch, not rough",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1148,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [
+  {
+   "definition": "flat and nice to touch, with no bumps",
+   "example": "The glass is smooth.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_smooth.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/smooth.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

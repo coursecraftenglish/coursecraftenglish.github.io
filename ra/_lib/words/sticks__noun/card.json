@@ -1,0 +1,40 @@
+{
+ "key": "sticks__noun",
+ "word": "sticks",
+ "exact_form": "sticks",
+ "headword": "stick",
+ "part_of_speech": "noun",
+ "definition": "a long, thin piece of wood",
+ "example": "The dog found a big stick.",
+ "sense_note": "Meaning: a long, thin piece of wood",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1162,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a long thin piece of wood",
+   "example": "The dog runs after the stick.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_stick.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/sticks.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

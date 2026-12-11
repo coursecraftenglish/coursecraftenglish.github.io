@@ -1,0 +1,40 @@
+{
+ "key": "supply__noun",
+ "word": "supply",
+ "exact_form": "supply",
+ "headword": "supply",
+ "part_of_speech": "noun",
+ "definition": "the things you have and can use, ready for later.",
+ "example": "We have a big supply of snacks for the trip.",
+ "sense_note": "Meaning: the things you have and can use, ready for later.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1168,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "things you need for a job or a trip, like food and tools",
+   "example": "We bought school supplies.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_supply.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/supply.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

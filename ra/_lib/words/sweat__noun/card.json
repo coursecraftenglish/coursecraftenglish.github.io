@@ -1,0 +1,34 @@
+{
+ "key": "sweat__noun",
+ "word": "sweat",
+ "exact_form": "sweat",
+ "headword": "sweat",
+ "part_of_speech": "noun",
+ "definition": "water that comes out of your skin when you are hot",
+ "example": "After the race, sweat ran down his face.",
+ "sense_note": "Meaning: water that comes out of your skin when you are hot",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1170,
+ "source_sites": [
+  "allaboard-190c13",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_sweat.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/sweat.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

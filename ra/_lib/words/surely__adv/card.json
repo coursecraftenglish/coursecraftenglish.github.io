@@ -1,0 +1,40 @@
+{
+ "key": "surely__adv",
+ "word": "surely",
+ "exact_form": "surely",
+ "headword": "surely",
+ "part_of_speech": "adverb",
+ "definition": "for sure; with no doubt",
+ "example": "Surely you can help me!",
+ "sense_note": "Meaning: for sure; with no doubt",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1169,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "I am sure; certainly",
+   "example": "Surely you are hungry after school!",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_surely.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/surely.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

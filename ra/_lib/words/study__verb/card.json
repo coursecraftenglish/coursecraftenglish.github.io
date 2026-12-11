@@ -1,0 +1,34 @@
+{
+ "key": "study__verb",
+ "word": "study",
+ "exact_form": "study",
+ "headword": "study",
+ "part_of_speech": "verb",
+ "definition": "to learn about something",
+ "example": "I study English every day.",
+ "sense_note": "Meaning: to learn about something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1165,
+ "source_sites": [
+  "allaboard-190c13",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_study.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/study.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

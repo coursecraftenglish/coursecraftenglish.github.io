@@ -1,0 +1,33 @@
+{
+ "key": "stick__noun",
+ "word": "stick",
+ "exact_form": "stick",
+ "headword": "stick",
+ "part_of_speech": "noun",
+ "definition": "a long thin piece of wood",
+ "example": "The dog runs after the stick.",
+ "sense_note": "Meaning: a long thin piece of wood | Same spelling, other meaning(s) in the library: stick__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1160,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_stick.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/stick.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

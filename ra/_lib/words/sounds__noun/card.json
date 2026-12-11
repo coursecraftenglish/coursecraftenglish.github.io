@@ -1,0 +1,40 @@
+{
+ "key": "sounds__noun",
+ "word": "sounds",
+ "exact_form": "sounds",
+ "headword": "sound",
+ "part_of_speech": "noun",
+ "definition": "something that you hear",
+ "example": "A bell makes a loud sound.",
+ "sense_note": "Meaning: something that you hear",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1152,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something you hear",
+   "example": "I like the sounds of birds in the morning.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_sound.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/sounds.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

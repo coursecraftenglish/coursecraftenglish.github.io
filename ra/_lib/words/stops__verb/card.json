@@ -1,0 +1,40 @@
+{
+ "key": "stops__verb",
+ "word": "stops",
+ "exact_form": "stops",
+ "headword": "stop",
+ "part_of_speech": "verb",
+ "definition": "to not move or not do something anymore",
+ "example": "The car stops at the red light.",
+ "sense_note": "Meaning: to not move or not do something anymore",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1164,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to not move any more",
+   "example": "The bus stops here.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_stop.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/stops.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

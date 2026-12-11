@@ -1,0 +1,34 @@
+{
+ "key": "skinny__adj",
+ "word": "skinny",
+ "exact_form": "skinny",
+ "headword": "skinny",
+ "part_of_speech": "adjective",
+ "definition": "very thin",
+ "example": "The skinny cat ate a big dinner.",
+ "sense_note": "Meaning: very thin",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1144,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_skinny.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/skinny.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

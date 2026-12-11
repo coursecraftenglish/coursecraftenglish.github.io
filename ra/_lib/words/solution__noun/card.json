@@ -1,0 +1,34 @@
+{
+ "key": "solution__noun",
+ "word": "solution",
+ "exact_form": "solution",
+ "headword": "solution",
+ "part_of_speech": "noun",
+ "definition": "the answer to a problem",
+ "example": "The solution is to pump up the tire.",
+ "sense_note": "Meaning: the answer to a problem",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1150,
+ "source_sites": [
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_solution.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/solution.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

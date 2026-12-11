@@ -1,0 +1,40 @@
+{
+ "key": "summarize__verb",
+ "word": "summarize",
+ "exact_form": "summarize",
+ "headword": "summarize",
+ "part_of_speech": "verb",
+ "definition": "to tell only the most important parts in a few words",
+ "example": "Can you summarize the movie in one sentence?",
+ "sense_note": "Meaning: to tell only the most important parts in a few words",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1167,
+ "source_sites": [
+  "mountain-454289",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to tell the most important parts in a few words",
+   "example": "I summarize the story for my friend.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_summarize.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/summarize.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

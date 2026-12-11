@@ -1,0 +1,33 @@
+{
+ "key": "smoothly__adv",
+ "word": "smoothly",
+ "exact_form": "smoothly",
+ "headword": "smoothly",
+ "part_of_speech": "adverb",
+ "definition": "easily, with no problems or bumps",
+ "example": "The skater moves smoothly on the ice.",
+ "sense_note": "Meaning: easily, with no problems or bumps",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1149,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_smoothly.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/smoothly.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
