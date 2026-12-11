@@ -1,0 +1,208 @@
+{
+ "key": "nutrients__noun",
+ "word": "nutrients",
+ "exact_form": "nutrients",
+ "headword": "nutrient",
+ "part_of_speech": "noun",
+ "definition": "good things in food, soil and water that help living things grow",
+ "example": "Plants get nutrients from the soil.",
+ "sense_note": "Meaning: good things in food, soil and water that help living things grow",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full zoom: right objects, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "nu",
+    "say": "NOO",
+    "ph": [
+     "N",
+     "UW"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "tri",
+    "say": "tree",
+    "ph": [
+     "T",
+     "R",
+     "IY"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ents",
+    "say": "unts",
+    "ph": [
+     "AH",
+     "N",
+     "T",
+     "S"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: NOO · tree · unts.",
+  "pron": [
+   "N",
+   "UW1",
+   "T",
+   "R",
+   "IY0",
+   "AH0",
+   "N",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Noo.",
+    "Tree.",
+    "Unts."
+   ],
+   "per_part": [
+    "tts",
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.504,
+    "join": {
+     "whisper": "New treatments.",
+     "parakeet": "Nutrients",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -0.316,
+      "gop_alt": [
+       "UW",
+       "UH"
+      ],
+      "whisper": "New.",
+      "parakeet": "No",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.38,
+      "gop": -0.242,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Tree.",
+      "parakeet": "True",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.315,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "[MUSIC PLAYING]",
+      "parakeet": "Hence",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.55,
+    "join": {
+     "whisper": "No. Tree. Oops.",
+     "parakeet": "No. Tree. Untz.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.74,
+      "gop": -0.015,
+      "gop_alt": [
+       "UW",
+       "UH"
+      ],
+      "whisper": "No.",
+      "parakeet": "No.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": 0.007,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Tree.",
+      "parakeet": "Tree.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.294,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "Ooh, that's a good one.",
+      "parakeet": "Unt",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    2
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
+}

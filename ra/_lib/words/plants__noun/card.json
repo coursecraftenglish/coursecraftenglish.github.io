@@ -37,5 +37,98 @@
   "source_site": "plantsplaces-624ed6",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "plant",
+    "say": "plant",
+    "ph": [
+     "P",
+     "L",
+     "AE",
+     "N",
+     "T"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end: sss!",
+  "pron": [
+   "P",
+   "L",
+   "AE1",
+   "N",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Remy",
+   "base_clip": "plant__noun",
+   "tts_text": null,
+   "per_part": [
+    "word",
+    "word"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.876,
+    "join": {
+     "whisper": "Plant.",
+     "parakeet": "Plant",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.53,
+      "gop": -0.095,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "Plant.",
+      "parakeet": "Plant",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": 0.0,
+      "gop_alt": null,
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "joined parts not heard as the word (Whisper 'Plant.', Parakeet 'Plant')"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

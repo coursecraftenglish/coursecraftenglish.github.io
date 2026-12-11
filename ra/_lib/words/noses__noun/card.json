@@ -37,5 +37,141 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "no",
+    "say": "NOH",
+    "ph": [
+     "N",
+     "OW"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ses",
+    "say": "ziz",
+    "ph": [
+     "Z",
+     "IH",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "N",
+   "OW1",
+   "Z",
+   "IH0",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Noh.",
+    "Ziz."
+   ],
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.247,
+    "join": {
+     "whisper": "Noises.",
+     "parakeet": "Noses",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": 0.967,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "No.",
+      "parakeet": "Nose",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": -0.311,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Exercises.",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.342,
+    "join": {
+     "whisper": "No, this.",
+     "parakeet": "No, this.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.58,
+      "gop": 0.167,
+      "gop_alt": [
+       "OW",
+       "UW"
+      ],
+      "whisper": "No.",
+      "parakeet": "No.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.62,
+      "gop": -0.98,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "Zzzz",
+      "parakeet": "This",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 \"ses\": no listener agrees (Whisper 'Zzzz', Parakeet 'This', closest other sound Z->ZH)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
 }

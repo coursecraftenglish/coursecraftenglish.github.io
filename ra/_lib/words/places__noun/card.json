@@ -71,5 +71,143 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pla",
+    "say": "PLAY",
+    "ph": [
+     "P",
+     "L",
+     "EY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ces",
+    "say": "suz",
+    "ph": [
+     "S",
+     "AH",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "P",
+   "L",
+   "EY1",
+   "S",
+   "AH0",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Play.",
+    "Suz."
+   ],
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.096,
+    "join": {
+     "whisper": "places.",
+     "parakeet": "places.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.24,
+      "gop": -0.115,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Please.",
+      "parakeet": "Place",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.63,
+      "gop": -0.682,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "He says.",
+      "parakeet": "Pieces.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.282,
+    "join": {
+     "whisper": "Play, Seuss.",
+     "parakeet": "Play Suze",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": -0.07,
+      "gop_alt": [
+       "EY",
+       "EH"
+      ],
+      "whisper": "Play.",
+      "parakeet": "Play.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.63,
+      "gop": -1.375,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Sews",
+      "parakeet": "Suze.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 \"ces\": no listener agrees (Whisper 'Sews', Parakeet 'Suze.', closest other sound AH->IH)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }
