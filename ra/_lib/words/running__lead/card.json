@@ -1,0 +1,33 @@
+{
+ "key": "running__lead",
+ "word": "running",
+ "exact_form": "running",
+ "headword": "running",
+ "part_of_speech": "verb",
+ "definition": "running a farm = being the boss of a farm and making all the work happen.",
+ "example": "Mom is running a small bakery.",
+ "sense_note": "Meaning: running a farm = being the boss of a farm and making all the work happen. | Same spelling, other meaning(s) in the library: running__adj, running__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 8
+ },
+ "rank": 195,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_running.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/running.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

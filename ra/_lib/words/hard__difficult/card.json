@@ -1,0 +1,50 @@
+{
+ "key": "hard__difficult",
+ "word": "hard",
+ "exact_form": "hard",
+ "headword": "hard",
+ "part_of_speech": "adjective",
+ "definition": "not easy to do; also not soft",
+ "example": "Math can be hard.",
+ "sense_note": "Meaning: not easy to do; also not soft | Same spelling, other meaning(s) in the library: hard__not_soft, hard__adv. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 13
+ },
+ "rank": 183,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not easy",
+   "example": "This puzzle is hard!",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "difficult; not easy",
+   "example": "This puzzle is hard.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_hard.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/hard.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "key": "summer__noun",
+ "word": "summer",
+ "exact_form": "summer",
+ "headword": "summer",
+ "part_of_speech": "noun",
+ "definition": "the hottest time of the year",
+ "example": "We swim in summer.",
+ "sense_note": "Meaning: the hottest time of the year",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 8
+ },
+ "rank": 197,
+ "source_sites": [
+  "allaboard-190c13",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the hot time of the year",
+   "example": "We swim in the pool every summer.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "the hot time of the year.",
+   "example": "We swim in the summer.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "the hottest season of the year",
+   "example": "We swim a lot in summer.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "the hot time of year, after spring",
+   "example": "We swim in summer.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_summer.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/summer.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

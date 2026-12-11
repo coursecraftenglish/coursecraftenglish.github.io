@@ -1,0 +1,44 @@
+{
+ "key": "grow__verb",
+ "word": "grow",
+ "exact_form": "grow",
+ "headword": "grow",
+ "part_of_speech": "verb",
+ "definition": "to get bigger",
+ "example": "My little sister grows so fast!",
+ "sense_note": "Meaning: to get bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 21
+ },
+ "rank": 173,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5",
+  "mountain-454289",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put plants in the ground and help them get bigger.",
+   "example": "We grow tomatoes in our garden.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_grow.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/grow.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,59 @@
+{
+ "key": "called__verb",
+ "word": "called",
+ "exact_form": "called",
+ "headword": "called",
+ "part_of_speech": "verb",
+ "definition": "having this name. \"are called consumers\" = their name is consumers.",
+ "example": "My dog is called Max.",
+ "sense_note": "Meaning: having this name. \"are called consumers\" = their name is consumers.",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 18
+ },
+ "rank": 176,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to give a name to something",
+   "example": "We called our dog Max.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to give a name to someone or something",
+   "example": "We call our dog Max.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to shout to someone so they come; also to give a name",
+   "example": "Mom called me for dinner.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "gave someone a name to use",
+   "example": "They called the baby Max.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_called.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/called.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

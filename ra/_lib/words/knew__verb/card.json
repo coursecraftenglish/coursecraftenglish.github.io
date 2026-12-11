@@ -1,0 +1,64 @@
+{
+ "key": "knew__verb",
+ "word": "knew",
+ "exact_form": "knew",
+ "headword": "knew",
+ "part_of_speech": "verb",
+ "definition": "had the facts in your head (past of know)",
+ "example": "I knew the answer!",
+ "sense_note": "Meaning: had the facts in your head (past of know)",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 21
+ },
+ "rank": 174,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have something in your head; to be sure",
+   "example": "I knew the answer!",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to have something in your head; to be sure about it",
+   "example": "I know the answer!",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to have something in your mind; knew = past of know",
+   "example": "I know the answer!",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to have something in your mind; to understand or remember",
+   "example": "She knows the answer.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "to have something in your mind",
+   "example": "I know the answer.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_knew.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/knew.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

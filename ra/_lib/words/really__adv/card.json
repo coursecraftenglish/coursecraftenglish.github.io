@@ -1,0 +1,64 @@
+{
+ "key": "really__adv",
+ "word": "really",
+ "exact_form": "really",
+ "headword": "really",
+ "part_of_speech": "adverb",
+ "definition": "truly; in fact",
+ "example": "Is it really you?",
+ "sense_note": "Meaning: truly; in fact",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 23
+ },
+ "rank": 171,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "very.",
+   "example": "I am really happy today!",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "very",
+   "example": "It is really hot today!",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "truly; for real",
+   "example": "Can I really go to the zoo?",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "truly; very",
+   "example": "Is it really you?",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "in fact; truly",
+   "example": "I really like pizza.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_really.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/really.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

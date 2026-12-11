@@ -1,0 +1,54 @@
+{
+ "key": "activity__noun",
+ "word": "activity",
+ "exact_form": "activity",
+ "headword": "activity",
+ "part_of_speech": "noun",
+ "definition": "something fun that you do",
+ "example": "Drawing is my favorite activity.",
+ "sense_note": "Meaning: something fun that you do",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 8
+ },
+ "rank": 192,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something you do, often for fun or to learn",
+   "example": "Painting is my favorite activity.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "something you do, like a game or a job",
+   "example": "Painting is my favorite activity.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_activity.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/activity.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

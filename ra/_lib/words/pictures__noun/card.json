@@ -1,0 +1,64 @@
+{
+ "key": "pictures__noun",
+ "word": "pictures",
+ "exact_form": "pictures",
+ "headword": "pictures",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one picture; drawings or photos",
+ "example": "I draw pictures of my family.",
+ "sense_note": "Meaning: more than one picture; drawings or photos",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 9
+ },
+ "rank": 191,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "placestolive-e96309",
+  "roadrunner-e1251c",
+  "stayingalive-672099",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a drawing or photo that you look at",
+   "example": "I draw a picture of my dog.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "a photo or a drawing",
+   "example": "I drew a picture of my cat.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a drawing or a photo; also, an image in your mind",
+   "example": "She drew a picture of a cat.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "a drawing, painting or photo",
+   "example": "She drew a picture of her cat.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_pictures.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/pictures.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

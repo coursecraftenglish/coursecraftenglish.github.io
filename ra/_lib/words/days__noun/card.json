@@ -1,0 +1,64 @@
+{
+ "key": "days__noun",
+ "word": "days",
+ "exact_form": "days",
+ "headword": "day",
+ "part_of_speech": "noun",
+ "definition": "one day has 24 hours",
+ "example": "I go to school five days a week.",
+ "sense_note": "Meaning: one day has 24 hours",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 14
+ },
+ "rank": 179,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one time from morning to night",
+   "example": "Today is a sunny day.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "a time of 24 hours; also, a time in your life ('my days at school')",
+   "example": "We played all day.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "a time of 24 hours; also the time when it is light",
+   "example": "We went to the zoo on a sunny day.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "one day is 24 hours",
+   "example": "There are seven days in a week.",
+   "site": "wolfwolf-3aa3cb"
+  },
+  {
+   "definition": "a time of 24 hours; also, the time when it is light",
+   "example": "It is a sunny day.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_days.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/days.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

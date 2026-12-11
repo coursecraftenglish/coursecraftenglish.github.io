@@ -1,0 +1,37 @@
+{
+ "key": "hard__adv",
+ "word": "hard",
+ "exact_form": "hard",
+ "headword": "hard",
+ "part_of_speech": "adverb",
+ "definition": "with a lot of work; trying very much.",
+ "example": "She works hard in the garden.",
+ "sense_note": "Meaning: with a lot of work; trying very much. | Same spelling, other meaning(s) in the library: hard__difficult, hard__not_soft. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 13
+ },
+ "rank": 182,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_hard.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/hard.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "key": "others__pron",
+ "word": "others",
+ "exact_form": "others",
+ "headword": "others",
+ "part_of_speech": "pronoun",
+ "definition": "other people or animals; not the ones we just talked about",
+ "example": "Some kids swim. Others play ball.",
+ "sense_note": "Meaning: other people or animals; not the ones we just talked about | Same spelling, other meaning(s) in the library: others__adj. Check which one fits the text.",
+ "tier": "little",
+ "frequency": {
+  "sites": 7,
+  "tokens": 12
+ },
+ "rank": 189,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "other people",
+   "example": "Be kind to others.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "other people.",
+   "example": "It is good to help others.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_others.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/others.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

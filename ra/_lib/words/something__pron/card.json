@@ -1,0 +1,50 @@
+{
+ "key": "something__pron",
+ "word": "something",
+ "exact_form": "something",
+ "headword": "something",
+ "part_of_speech": "pronoun",
+ "definition": "a thing, but we do not say which one",
+ "example": "There is something in the box.",
+ "sense_note": "Meaning: a thing, but we do not say which one",
+ "tier": "little",
+ "frequency": {
+  "sites": 7,
+  "tokens": 26
+ },
+ "rank": 170,
+ "source_sites": [
+  "castle-f8893a",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a thing (you don't say which one)",
+   "example": "There's something in the box!",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "a thing",
+   "example": "There is something in my shoe.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_something.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/something.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "key": "big__adj",
+ "word": "big",
+ "exact_form": "big",
+ "headword": "big",
+ "part_of_speech": "adjective",
+ "definition": "large in size",
+ "example": "An elephant is big.",
+ "sense_note": "Meaning: large in size",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 12
+ },
+ "rank": 186,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "large; not small",
+   "example": "An elephant is big.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_big.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/big.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

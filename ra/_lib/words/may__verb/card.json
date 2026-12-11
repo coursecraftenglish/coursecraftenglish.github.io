@@ -1,0 +1,35 @@
+{
+ "key": "may__verb",
+ "word": "may",
+ "exact_form": "may",
+ "headword": "may",
+ "part_of_speech": "modal verb",
+ "definition": "maybe will; also: is allowed to",
+ "example": "It may rain today.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 7,
+  "tokens": 12
+ },
+ "rank": 187,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/may.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

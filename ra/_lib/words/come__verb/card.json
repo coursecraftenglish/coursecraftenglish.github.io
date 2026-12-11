@@ -1,0 +1,64 @@
+{
+ "key": "come__verb",
+ "word": "come",
+ "exact_form": "come",
+ "headword": "come",
+ "part_of_speech": "verb",
+ "definition": "to move toward here; to arrive",
+ "example": "Come here, puppy!",
+ "sense_note": "Meaning: to move toward here; to arrive",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 22
+ },
+ "rank": 172,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move to where someone is",
+   "example": "Come here, please!",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to move to here; to arrive",
+   "example": "Come to my house!",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to move toward a person or place; came = past of come",
+   "example": "My dog comes when I call him.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to move to here",
+   "example": "Please come to my party.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "to move toward a person or place",
+   "example": "Come here and see my drawing!",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_come.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/come.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

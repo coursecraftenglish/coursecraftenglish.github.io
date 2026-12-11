@@ -1,0 +1,59 @@
+{
+ "key": "fly__verb",
+ "word": "fly",
+ "exact_form": "fly",
+ "headword": "fly",
+ "part_of_speech": "verb",
+ "definition": "to move through the air",
+ "example": "Birds can fly.",
+ "sense_note": "Meaning: to move through the air",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 10
+ },
+ "rank": 190,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move in the air",
+   "example": "Birds fly in the sky.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to move through the air with wings",
+   "example": "Birds fly in the sky.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to move through the air; here, to go very, very fast",
+   "example": "Birds fly in the sky.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_fly.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/fly.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

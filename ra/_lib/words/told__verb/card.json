@@ -1,0 +1,49 @@
+{
+ "key": "told__verb",
+ "word": "told",
+ "exact_form": "told",
+ "headword": "told",
+ "part_of_speech": "verb",
+ "definition": "said something to someone (past of tell)",
+ "example": "Mom told me a story.",
+ "sense_note": "Meaning: said something to someone (past of tell)",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 20
+ },
+ "rank": 175,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to say something to someone; told = past of tell",
+   "example": "She told me a secret.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to say something to someone",
+   "example": "Tell me a story, please!",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_told.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/told.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

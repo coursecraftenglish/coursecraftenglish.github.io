@@ -1,0 +1,57 @@
+{
+ "key": "next__adj",
+ "word": "next",
+ "exact_form": "next",
+ "headword": "next",
+ "part_of_speech": "adjective / adverb",
+ "definition": "coming right after this one",
+ "example": "We read the next page.",
+ "sense_note": "Meaning: coming right after this one",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 14
+ },
+ "rank": 180,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "fortmose-ac42aa",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "coming right after",
+   "example": "You are next in line.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "the one that comes after this one",
+   "example": "See you next week!",
+   "site": "wolfwolf-3aa3cb"
+  },
+  {
+   "definition": "right after that",
+   "example": "Next, I eat my lunch.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_next.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/next.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

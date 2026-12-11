@@ -1,0 +1,63 @@
+{
+ "key": "legs__noun",
+ "word": "legs",
+ "exact_form": "legs",
+ "headword": "leg",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one leg; the body parts you use to walk",
+ "example": "A dog has four legs.",
+ "sense_note": "Meaning: more than one leg; the body parts you use to walk",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 16
+ },
+ "rank": 178,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "roadrunner-e1251c",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a part of the body that you use to walk",
+   "example": "A chair has four legs.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "the parts of the body you walk with",
+   "example": "A dog has four legs.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "the long part of the body you stand and walk on",
+   "example": "A bird has two legs.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "the long part of your body you walk with",
+   "example": "A spider has eight legs.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_leg.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/legs.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

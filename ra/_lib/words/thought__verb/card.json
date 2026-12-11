@@ -1,0 +1,64 @@
+{
+ "key": "thought__verb",
+ "word": "thought",
+ "exact_form": "thought",
+ "headword": "thought",
+ "part_of_speech": "noun",
+ "definition": "an idea in your mind",
+ "example": "I had a happy thought.",
+ "sense_note": "Meaning: an idea in your mind",
+ "tier": "content",
+ "frequency": {
+  "sites": 7,
+  "tokens": 18
+ },
+ "rank": 177,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have an idea in your mind; thought = past of think",
+   "example": "I thought about my birthday party.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "had an idea in your mind (past of think)",
+   "example": "I thought it was Monday.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to use your mind; to believe",
+   "example": "I think it will rain.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to use your mind; thought = past of think",
+   "example": "I thought about the answer.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "had an idea in your head (past of think)",
+   "example": "I thought it would rain, so I took an umbrella.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_thought.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/thought.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}
