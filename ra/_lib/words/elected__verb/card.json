@@ -1,0 +1,33 @@
+{
+ "key": "elected__verb",
+ "word": "elected",
+ "exact_form": "elected",
+ "headword": "elect",
+ "part_of_speech": "verb",
+ "definition": "to choose a leader by voting",
+ "example": "Our class elected Ana as class leader.",
+ "sense_note": "Meaning: to choose a leader by voting",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1995,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_elected.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/elected.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

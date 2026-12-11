@@ -1,0 +1,33 @@
+{
+ "key": "drop__noun",
+ "word": "drop",
+ "exact_form": "drop",
+ "headword": "drop",
+ "part_of_speech": "noun",
+ "definition": "a very small round bit of a liquid",
+ "example": "A drop of rain fell on my nose.",
+ "sense_note": "Meaning: a very small round bit of a liquid",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1972,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_drop.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/drop.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

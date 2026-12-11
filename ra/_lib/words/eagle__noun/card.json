@@ -1,0 +1,33 @@
+{
+ "key": "eagle__noun",
+ "word": "eagle",
+ "exact_form": "eagle",
+ "headword": "eagle",
+ "part_of_speech": "noun (animal)",
+ "definition": "a very big, strong bird that flies high",
+ "example": "An eagle flew over the mountain.",
+ "sense_note": "Meaning: a very big, strong bird that flies high",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1983,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_eagle.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/eagle.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

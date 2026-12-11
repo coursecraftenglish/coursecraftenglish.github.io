@@ -1,0 +1,33 @@
+{
+ "key": "embarrassed__adj",
+ "word": "embarrassed",
+ "exact_form": "embarrassed",
+ "headword": "embarrassed",
+ "part_of_speech": "adjective",
+ "definition": "feeling silly or shy because of something you did",
+ "example": "I was embarrassed when I fell in front of everyone.",
+ "sense_note": "Meaning: feeling silly or shy because of something you did",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1997,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/embarrassed.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/embarrassed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "edge__noun",
+ "word": "edge",
+ "exact_form": "edge",
+ "headword": "edge",
+ "part_of_speech": "noun",
+ "definition": "the end or side of something",
+ "example": "Don't stand on the edge of the bed!",
+ "sense_note": "Meaning: the end or side of something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1989,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_edge.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/edge.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

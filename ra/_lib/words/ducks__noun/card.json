@@ -1,0 +1,33 @@
+{
+ "key": "ducks__noun",
+ "word": "ducks",
+ "exact_form": "ducks",
+ "headword": "duck",
+ "part_of_speech": "noun",
+ "definition": "a bird that swims on water and has a flat beak",
+ "example": "The duck swims on the lake.",
+ "sense_note": "Meaning: a bird that swims on water and has a flat beak",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1976,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_duck.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/ducks.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

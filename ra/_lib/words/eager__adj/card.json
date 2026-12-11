@@ -1,0 +1,33 @@
+{
+ "key": "eager__adj",
+ "word": "eager",
+ "exact_form": "eager",
+ "headword": "eager",
+ "part_of_speech": "adjective",
+ "definition": "wanting to do something very much, right now",
+ "example": "The dog is eager to play.",
+ "sense_note": "Meaning: wanting to do something very much, right now",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1982,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_eager.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/eager.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

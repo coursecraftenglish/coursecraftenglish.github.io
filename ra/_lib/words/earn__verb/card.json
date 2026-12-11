@@ -1,0 +1,33 @@
+{
+ "key": "earn__verb",
+ "word": "earn",
+ "exact_form": "earn",
+ "headword": "earn",
+ "part_of_speech": "verb",
+ "definition": "to get money for your work.",
+ "example": "I earn money when I wash Dad's car.",
+ "sense_note": "Meaning: to get money for your work.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1984,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_earn.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/earn.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

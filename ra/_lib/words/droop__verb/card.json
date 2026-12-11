@@ -1,0 +1,33 @@
+{
+ "key": "droop__verb",
+ "word": "droop",
+ "exact_form": "droop",
+ "headword": "droop",
+ "part_of_speech": "verb",
+ "definition": "to hang down because you are tired or weak",
+ "example": "My eyes started to droop at bedtime.",
+ "sense_note": "Meaning: to hang down because you are tired or weak",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1970,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/droop.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/droop.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

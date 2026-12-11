@@ -1,0 +1,33 @@
+{
+ "key": "echoed__verb",
+ "word": "echoed",
+ "exact_form": "echoed",
+ "headword": "echo",
+ "part_of_speech": "verb",
+ "definition": "to make a sound that comes back again",
+ "example": "Our voices echoed in the cave.",
+ "sense_note": "Meaning: to make a sound that comes back again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1988,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/echo.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/echoed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

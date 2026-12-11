@@ -1,0 +1,33 @@
+{
+ "key": "drawing__noun",
+ "word": "drawing",
+ "exact_form": "drawing",
+ "headword": "drawing",
+ "part_of_speech": "noun",
+ "definition": "a picture made with a pencil or pen",
+ "example": "I made a drawing of my cat.",
+ "sense_note": "Meaning: a picture made with a pencil or pen",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1964,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_drawings.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/drawing.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

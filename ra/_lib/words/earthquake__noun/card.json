@@ -1,0 +1,33 @@
+{
+ "key": "earthquake__noun",
+ "word": "earthquake",
+ "exact_form": "earthquake",
+ "headword": "earthquake",
+ "part_of_speech": "noun",
+ "definition": "when the ground shakes very strongly",
+ "example": "The earthquake made the buildings shake.",
+ "sense_note": "Meaning: when the ground shakes very strongly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1985,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/earthquake.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/earthquake.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

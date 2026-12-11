@@ -1,0 +1,33 @@
+{
+ "key": "drown__verb",
+ "word": "drown",
+ "exact_form": "drown",
+ "headword": "drown",
+ "part_of_speech": "verb",
+ "definition": "to die under water because you cannot breathe",
+ "example": "Always wear a life jacket so you don't drown.",
+ "sense_note": "Meaning: to die under water because you cannot breathe",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1973,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_drown.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/drown.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

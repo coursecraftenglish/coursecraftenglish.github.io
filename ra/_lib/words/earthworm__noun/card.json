@@ -1,0 +1,33 @@
+{
+ "key": "earthworm__noun",
+ "word": "earthworm",
+ "exact_form": "earthworm",
+ "headword": "earthworm",
+ "part_of_speech": "noun",
+ "definition": "a long, thin, soft animal that lives in the soil; it has no legs",
+ "example": "The earthworm comes out after the rain.",
+ "sense_note": "Meaning: a long, thin, soft animal that lives in the soil; it has no legs",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1986,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_earthworm.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/earthworm.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

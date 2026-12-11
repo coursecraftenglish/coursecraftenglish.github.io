@@ -1,0 +1,28 @@
+{
+ "key": "dreaming__verb",
+ "word": "dreaming",
+ "exact_form": "dreaming",
+ "headword": "dream",
+ "part_of_speech": "verb",
+ "definition": "to see pictures in your mind when you sleep",
+ "example": "I dream about flying.",
+ "sense_note": "Meaning: to see pictures in your mind when you sleep",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1966,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_dream.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

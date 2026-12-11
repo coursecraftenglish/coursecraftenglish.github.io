@@ -1,0 +1,28 @@
+{
+ "key": "drooled__verb",
+ "word": "drooled",
+ "exact_form": "drooled",
+ "headword": "drool",
+ "part_of_speech": "verb",
+ "definition": "to have water come out of your mouth when you see yummy food",
+ "example": "My dog drools when I eat.",
+ "sense_note": "Meaning: to have water come out of your mouth when you see yummy food",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1969,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_drool.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

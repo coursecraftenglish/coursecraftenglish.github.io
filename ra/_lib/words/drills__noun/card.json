@@ -1,0 +1,33 @@
+{
+ "key": "drills__noun",
+ "word": "drills",
+ "exact_form": "drills",
+ "headword": "drills",
+ "part_of_speech": "noun",
+ "definition": "tools that make holes in wood or walls. The end turns very fast.",
+ "example": "Mom uses a drill to make a hole.",
+ "sense_note": "Meaning: tools that make holes in wood or walls. The end turns very fast.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1967,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_drills.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/drills.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

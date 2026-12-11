@@ -1,0 +1,33 @@
+{
+ "key": "eggplant__noun",
+ "word": "eggplant",
+ "exact_form": "eggplant",
+ "headword": "eggplant",
+ "part_of_speech": "noun",
+ "definition": "a big purple vegetable",
+ "example": "Eggplant is purple.",
+ "sense_note": "Meaning: a big purple vegetable",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1993,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_eggplant.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/eggplant.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

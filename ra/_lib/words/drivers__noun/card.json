@@ -1,0 +1,33 @@
+{
+ "key": "drivers__noun",
+ "word": "drivers",
+ "exact_form": "drivers",
+ "headword": "drivers",
+ "part_of_speech": "noun",
+ "definition": "people who drive cars, buses or trucks.",
+ "example": "The bus driver says hello.",
+ "sense_note": "Meaning: people who drive cars, buses or trucks.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1968,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_drivers.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/drivers.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

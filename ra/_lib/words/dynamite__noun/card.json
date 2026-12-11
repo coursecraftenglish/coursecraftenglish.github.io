@@ -1,0 +1,33 @@
+{
+ "key": "dynamite__noun",
+ "word": "dynamite",
+ "exact_form": "dynamite",
+ "headword": "dynamite",
+ "part_of_speech": "noun",
+ "definition": "a strong thing that goes BOOM and breaks big rocks",
+ "example": "The workers used dynamite to break the rock.",
+ "sense_note": "Meaning: a strong thing that goes BOOM and breaks big rocks",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1981,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_dynamite.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/dynamite.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}
