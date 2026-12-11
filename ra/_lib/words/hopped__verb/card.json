@@ -1,0 +1,40 @@
+{
+ "key": "hopped__verb",
+ "word": "hopped",
+ "exact_form": "hopped",
+ "headword": "hop",
+ "part_of_speech": "verb",
+ "definition": "to jump a short way; hopped = past of hop",
+ "example": "The bunny hopped across the grass.",
+ "sense_note": "Meaning: to jump a short way; hopped = past of hop",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 589,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to jump in a small way",
+   "example": "The bunny hopped away.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_hopped.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/hopped.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

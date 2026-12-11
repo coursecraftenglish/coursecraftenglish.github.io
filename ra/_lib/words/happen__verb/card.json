@@ -1,0 +1,34 @@
+{
+ "key": "happen__verb",
+ "word": "happen",
+ "exact_form": "happen",
+ "headword": "happen",
+ "part_of_speech": "verb",
+ "definition": "to take place; to come about",
+ "example": "A fun thing happened at school today.",
+ "sense_note": "Meaning: to take place; to come about",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 585,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_happen.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/happen.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

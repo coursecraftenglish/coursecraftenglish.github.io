@@ -1,0 +1,40 @@
+{
+ "key": "walking__verb",
+ "word": "walking",
+ "exact_form": "walking",
+ "headword": "walk",
+ "part_of_speech": "verb",
+ "definition": "to move on your feet",
+ "example": "We walk to school.",
+ "sense_note": "Meaning: to move on your feet",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 613,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move on your feet, not fast",
+   "example": "I walk to school with my friend.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_walk.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/walking.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

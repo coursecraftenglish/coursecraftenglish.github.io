@@ -1,0 +1,41 @@
+{
+ "key": "horse__noun",
+ "word": "horse",
+ "exact_form": "horse",
+ "headword": "horse",
+ "part_of_speech": "noun",
+ "definition": "a big animal people can ride",
+ "example": "The horse runs very fast.",
+ "sense_note": "Meaning: a big animal people can ride",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 590,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "big animals that people ride or use to carry things",
+   "example": "The horses ran across the field.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/19.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/horse.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

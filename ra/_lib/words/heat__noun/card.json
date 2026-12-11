@@ -1,0 +1,40 @@
+{
+ "key": "heat__noun",
+ "word": "heat",
+ "exact_form": "heat",
+ "headword": "heat",
+ "part_of_speech": "noun",
+ "definition": "the hot feeling from a fire or the sun.",
+ "example": "The heat from the fire keeps us warm.",
+ "sense_note": "Meaning: the hot feeling from a fire or the sun.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 586,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the feeling of something being hot",
+   "example": "I can feel the heat from the fire.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_heat.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/heat.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

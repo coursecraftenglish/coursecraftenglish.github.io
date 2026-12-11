@@ -1,0 +1,41 @@
+{
+ "key": "noses__noun",
+ "word": "noses",
+ "exact_form": "noses",
+ "headword": "nose",
+ "part_of_speech": "noun",
+ "definition": "the part of your face you smell with",
+ "example": "I smell the flowers with my nose.",
+ "sense_note": "Meaning: the part of your face you smell with",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 599,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "mountain-454289",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part of the face that you smell and breathe with",
+   "example": "A dog has a wet nose.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_noses.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/noses.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

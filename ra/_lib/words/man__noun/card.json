@@ -1,0 +1,46 @@
+{
+ "key": "man__noun",
+ "word": "man",
+ "exact_form": "man",
+ "headword": "man",
+ "part_of_speech": "noun",
+ "definition": "a grown-up male person",
+ "example": "The man has a red hat.",
+ "sense_note": "Meaning: a grown-up male person",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 596,
+ "source_sites": [
+  "deltona-c5f010",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an adult boy; men means more than one",
+   "example": "Two men carried the table.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "an adult male person",
+   "example": "The man is reading a newspaper.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_man.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/man.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

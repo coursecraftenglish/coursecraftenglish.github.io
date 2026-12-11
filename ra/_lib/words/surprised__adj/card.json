@@ -1,0 +1,40 @@
+{
+ "key": "surprised__adj",
+ "word": "surprised",
+ "exact_form": "surprised",
+ "headword": "surprised",
+ "part_of_speech": "adjective",
+ "definition": "feeling shock when something happens that you did not expect",
+ "example": "I was surprised by the party!",
+ "sense_note": "Meaning: feeling shock when something happens that you did not expect",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 607,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "feeling a little shock because something happened that you did not expect",
+   "example": "She was surprised by the party.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_surprised.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/surprised.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

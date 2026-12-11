@@ -1,0 +1,33 @@
+{
+ "key": "taken__verb",
+ "word": "taken",
+ "exact_form": "taken",
+ "headword": "take",
+ "part_of_speech": "verb",
+ "definition": "to get something and carry it away",
+ "example": "Someone has taken my pencil!",
+ "sense_note": "Meaning: to get something and carry it away | Same spelling, other meaning(s) in the library: taken__photo. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 610,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_take.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/taken.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

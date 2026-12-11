@@ -1,0 +1,34 @@
+{
+ "key": "however__adv",
+ "word": "however",
+ "exact_form": "however",
+ "headword": "however",
+ "part_of_speech": "adverb",
+ "definition": "but; something different happened",
+ "example": "I wanted to play. However, it was raining.",
+ "sense_note": "Meaning: but; something different happened",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 591,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_however.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/however.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

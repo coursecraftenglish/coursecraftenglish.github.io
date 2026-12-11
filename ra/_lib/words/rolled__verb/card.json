@@ -1,0 +1,40 @@
+{
+ "key": "rolled__verb",
+ "word": "rolled",
+ "exact_form": "rolled",
+ "headword": "roll",
+ "part_of_speech": "verb",
+ "definition": "to move by turning over and over",
+ "example": "The ball rolled down the hill.",
+ "sense_note": "Meaning: to move by turning over and over",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 603,
+ "source_sites": [
+  "allaboard-190c13",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move on wheels",
+   "example": "The ball rolled under the bed.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_roll.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/rolled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

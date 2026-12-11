@@ -1,0 +1,40 @@
+{
+ "key": "games__noun",
+ "word": "games",
+ "exact_form": "games",
+ "headword": "games",
+ "part_of_speech": "noun",
+ "definition": "activities you play for fun, with rules",
+ "example": "We play board games on Sunday.",
+ "sense_note": "Meaning: activities you play for fun, with rules",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 584,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "things you play for fun, like board games and ball games.",
+   "example": "We play games after dinner.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_game.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/games.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

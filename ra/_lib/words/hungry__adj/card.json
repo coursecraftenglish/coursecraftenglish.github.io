@@ -1,0 +1,34 @@
+{
+ "key": "hungry__adj",
+ "word": "hungry",
+ "exact_form": "hungry",
+ "headword": "hungry",
+ "part_of_speech": "adjective",
+ "definition": "wanting to eat",
+ "example": "I am hungry. Let's eat!",
+ "sense_note": "Meaning: wanting to eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 592,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_hungry.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/hungry.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

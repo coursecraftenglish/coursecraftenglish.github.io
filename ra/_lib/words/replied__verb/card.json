@@ -1,0 +1,40 @@
+{
+ "key": "replied__verb",
+ "word": "replied",
+ "exact_form": "replied",
+ "headword": "reply",
+ "part_of_speech": "verb",
+ "definition": "to answer; replied = past of reply",
+ "example": "\"Yes,\" she replied.",
+ "sense_note": "Meaning: to answer; replied = past of reply",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 602,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to answer",
+   "example": "She replied, \"Yes, please!\"",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_reply.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/replied.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

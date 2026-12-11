@@ -1,0 +1,33 @@
+{
+ "key": "studies__verb",
+ "word": "studies",
+ "exact_form": "studies",
+ "headword": "study",
+ "part_of_speech": "verb",
+ "definition": "to learn about something by reading and looking carefully",
+ "example": "My sister studies for her test.",
+ "sense_note": "Meaning: to learn about something by reading and looking carefully",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 606,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_study.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/studies.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

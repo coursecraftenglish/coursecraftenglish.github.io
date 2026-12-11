@@ -1,0 +1,45 @@
+{
+ "key": "swim__verb",
+ "word": "swim",
+ "exact_form": "swim",
+ "headword": "swim",
+ "part_of_speech": "verb",
+ "definition": "to move through water",
+ "example": "I swim in the pool.",
+ "sense_note": "Meaning: to move through water",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 608,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move in water with your arms, legs or fins",
+   "example": "I swim in the pool in summer.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_swim.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/swim.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

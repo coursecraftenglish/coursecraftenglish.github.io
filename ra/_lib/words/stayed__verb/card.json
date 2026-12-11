@@ -1,0 +1,40 @@
+{
+ "key": "stayed__verb",
+ "word": "stayed",
+ "exact_form": "stayed",
+ "headword": "stay",
+ "part_of_speech": "verb",
+ "definition": "to not go away; to remain",
+ "example": "Stay here, please.",
+ "sense_note": "Meaning: to not go away; to remain",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 605,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to not move; to keep being in a place",
+   "example": "Stay here, please.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_stay.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/stayed.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

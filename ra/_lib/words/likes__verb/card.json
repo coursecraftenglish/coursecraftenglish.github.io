@@ -1,0 +1,33 @@
+{
+ "key": "likes__verb",
+ "word": "likes",
+ "exact_form": "likes",
+ "headword": "like",
+ "part_of_speech": "verb",
+ "definition": "to enjoy something or think it is nice",
+ "example": "I like ice cream.",
+ "sense_note": "Meaning: to enjoy something or think it is nice",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 595,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_like.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/likes.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,45 @@
+{
+ "key": "fur__noun",
+ "word": "fur",
+ "exact_form": "fur",
+ "headword": "fur",
+ "part_of_speech": "noun",
+ "definition": "the soft hair that covers an animal",
+ "example": "The cat has soft fur.",
+ "sense_note": "Meaning: the soft hair that covers an animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 583,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the soft thick hair on an animal",
+   "example": "My rabbit has soft white fur.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_fur.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/fur.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

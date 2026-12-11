@@ -1,0 +1,46 @@
+{
+ "key": "leaned__verb",
+ "word": "leaned",
+ "exact_form": "leaned",
+ "headword": "lean",
+ "part_of_speech": "verb",
+ "definition": "to bend your body in one direction",
+ "example": "I leaned over to look into the pond.",
+ "sense_note": "Meaning: to bend your body in one direction",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 593,
+ "source_sites": [
+  "castle-f8893a",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move your body to one side or forward",
+   "example": "He leaned closer to hear.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to bend your body to one side",
+   "example": "She leaned forward to see the fish.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/lean.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/leaned.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

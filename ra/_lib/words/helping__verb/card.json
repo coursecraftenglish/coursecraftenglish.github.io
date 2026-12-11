@@ -1,0 +1,40 @@
+{
+ "key": "helping__verb",
+ "word": "helping",
+ "exact_form": "helping",
+ "headword": "help",
+ "part_of_speech": "verb",
+ "definition": "to do something good for someone so it is easier for them. helped = the past of help.",
+ "example": "I help my dad wash the car.",
+ "sense_note": "Meaning: to do something good for someone so it is easier for them. helped = the past of help.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 587,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make something easier for someone",
+   "example": "I help my mom carry the bags.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_help.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/helping.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

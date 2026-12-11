@@ -1,0 +1,33 @@
+{
+ "key": "past__noun",
+ "word": "past",
+ "exact_form": "past",
+ "headword": "past",
+ "part_of_speech": "noun",
+ "definition": "the time before now",
+ "example": "In the past, people rode horses to town.",
+ "sense_note": "Meaning: the time before now",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 600,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_past.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/past.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

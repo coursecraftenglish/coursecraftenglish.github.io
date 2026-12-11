@@ -1,0 +1,33 @@
+{
+ "key": "taken__photo",
+ "word": "taken",
+ "exact_form": "taken",
+ "headword": "take",
+ "part_of_speech": "verb",
+ "definition": "to make a photo with a camera",
+ "example": "Dad took a picture of me at the park.",
+ "sense_note": "Meaning: to make a photo with a camera | Same spelling, other meaning(s) in the library: taken__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 609,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_take.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/taken.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

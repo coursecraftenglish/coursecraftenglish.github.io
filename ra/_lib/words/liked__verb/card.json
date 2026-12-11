@@ -1,0 +1,40 @@
+{
+ "key": "liked__verb",
+ "word": "liked",
+ "exact_form": "liked",
+ "headword": "like",
+ "part_of_speech": "verb",
+ "definition": "to enjoy something; to think it is good",
+ "example": "I like ice cream.",
+ "sense_note": "Meaning: to enjoy something; to think it is good",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 594,
+ "source_sites": [
+  "deltona-c5f010",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to enjoy; to think something is good",
+   "example": "I would have liked to see the show.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_like.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/liked.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

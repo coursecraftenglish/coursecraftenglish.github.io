@@ -1,0 +1,46 @@
+{
+ "key": "free__adj",
+ "word": "free",
+ "exact_form": "free",
+ "headword": "free",
+ "part_of_speech": "adjective",
+ "definition": "not owned or controlled by anyone; able to do what you choose",
+ "example": "The bird is free to fly.",
+ "sense_note": "Meaning: not owned or controlled by anyone; able to do what you choose",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 582,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "able to do what you want",
+   "example": "Birds are free to fly.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "able to go and do what you want",
+   "example": "The bird is free to fly.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_free.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/free.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

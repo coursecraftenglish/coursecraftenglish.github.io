@@ -1,0 +1,35 @@
+{
+ "key": "playing__verb",
+ "word": "playing",
+ "exact_form": "playing",
+ "headword": "play",
+ "part_of_speech": "verb",
+ "definition": "to have fun with toys or games",
+ "example": "We played tag after lunch.",
+ "sense_note": "Meaning: to have fun with toys or games",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 601,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do something for fun",
+   "example": "We play games after school.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_play.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

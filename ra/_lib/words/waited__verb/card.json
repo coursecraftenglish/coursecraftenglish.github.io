@@ -1,0 +1,40 @@
+{
+ "key": "waited__verb",
+ "word": "waited",
+ "exact_form": "waited",
+ "headword": "wait",
+ "part_of_speech": "verb",
+ "definition": "to stay until something happens; waited = past of wait",
+ "example": "We waited for the rain to stop.",
+ "sense_note": "Meaning: to stay until something happens; waited = past of wait",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 612,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to stay until something happens",
+   "example": "We waited for the bus.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_waited.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/waited.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,31 @@
+{
+ "key": "himself__pron",
+ "word": "himself",
+ "exact_form": "himself",
+ "headword": "himself",
+ "part_of_speech": "pronoun",
+ "definition": "the same boy or man (he did it to his own self)",
+ "example": "He made it himself.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 588,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/himself.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}
