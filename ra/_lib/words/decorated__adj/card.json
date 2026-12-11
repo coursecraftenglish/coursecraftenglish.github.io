@@ -1,0 +1,33 @@
+{
+ "key": "decorated__adj",
+ "word": "decorated",
+ "exact_form": "decorated",
+ "headword": "decorated",
+ "part_of_speech": "adjective",
+ "definition": "made pretty with extra things",
+ "example": "The cake was decorated with stars.",
+ "sense_note": "Meaning: made pretty with extra things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1911,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/decorated.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/decorated.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

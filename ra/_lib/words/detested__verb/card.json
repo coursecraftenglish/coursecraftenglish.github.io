@@ -1,0 +1,33 @@
+{
+ "key": "detested__verb",
+ "word": "detested",
+ "exact_form": "detested",
+ "headword": "detest",
+ "part_of_speech": "verb",
+ "definition": "to hate; to not like at all",
+ "example": "My cat detests baths.",
+ "sense_note": "Meaning: to hate; to not like at all",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1926,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_detested.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/detested.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

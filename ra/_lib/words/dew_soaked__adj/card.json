@@ -1,0 +1,33 @@
+{
+ "key": "dew_soaked__adj",
+ "word": "dew-soaked",
+ "exact_form": "dew-soaked",
+ "headword": "dew-soaked",
+ "part_of_speech": "adjective",
+ "definition": "wet with tiny drops of morning water",
+ "example": "My shoes got wet on the dew-soaked grass.",
+ "sense_note": "Meaning: wet with tiny drops of morning water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1928,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dew-soaked.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/dew_soaked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

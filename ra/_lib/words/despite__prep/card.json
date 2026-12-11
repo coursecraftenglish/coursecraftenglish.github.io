@@ -1,0 +1,24 @@
+{
+ "key": "despite__prep",
+ "word": "despite",
+ "exact_form": "despite",
+ "headword": "despite",
+ "part_of_speech": "preposition",
+ "definition": "even though there is something",
+ "example": "We played despite the rain.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1925,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

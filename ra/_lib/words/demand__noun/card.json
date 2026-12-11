@@ -1,0 +1,33 @@
+{
+ "key": "demand__noun",
+ "word": "demand",
+ "exact_form": "demand",
+ "headword": "demand",
+ "part_of_speech": "noun",
+ "definition": "how much people want to buy something.",
+ "example": "On hot days, there is a big demand for ice cream.",
+ "sense_note": "Meaning: how much people want to buy something.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1916,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_demand.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/demand.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

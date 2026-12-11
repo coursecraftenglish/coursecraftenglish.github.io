@@ -1,0 +1,33 @@
+{
+ "key": "delicately__adv",
+ "word": "delicately",
+ "exact_form": "delicately",
+ "headword": "delicately",
+ "part_of_speech": "adverb",
+ "definition": "in a soft and careful way",
+ "example": "She delicately picked up the butterfly.",
+ "sense_note": "Meaning: in a soft and careful way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1914,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/delicately.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/delicately.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

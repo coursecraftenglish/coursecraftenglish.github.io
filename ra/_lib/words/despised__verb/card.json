@@ -1,0 +1,28 @@
+{
+ "key": "despised__verb",
+ "word": "despised",
+ "exact_form": "despised",
+ "headword": "despised",
+ "part_of_speech": "verb",
+ "definition": "hated very much",
+ "example": "Tony despised the smell of old socks.",
+ "sense_note": "Meaning: hated very much",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1924,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_despise.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

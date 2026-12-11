@@ -1,0 +1,28 @@
+{
+ "key": "dandelions__noun",
+ "word": "dandelions",
+ "exact_form": "dandelions",
+ "headword": "dandelion",
+ "part_of_speech": "noun",
+ "definition": "a small yellow flower; it becomes a white fluffy ball",
+ "example": "I blow on the dandelion.",
+ "sense_note": "Meaning: a small yellow flower; it becomes a white fluffy ball",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1898,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_dandelion.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

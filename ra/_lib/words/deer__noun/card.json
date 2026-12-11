@@ -1,0 +1,33 @@
+{
+ "key": "deer__noun",
+ "word": "deer",
+ "exact_form": "deer",
+ "headword": "deer",
+ "part_of_speech": "noun (animal)",
+ "definition": "a gentle animal with thin legs; the males have antlers",
+ "example": "A deer ran into the forest.",
+ "sense_note": "Meaning: a gentle animal with thin legs; the males have antlers",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1912,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_deer.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/deer.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

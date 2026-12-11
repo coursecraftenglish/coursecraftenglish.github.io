@@ -1,0 +1,33 @@
+{
+ "key": "decisions__noun",
+ "word": "decisions",
+ "exact_form": "decisions",
+ "headword": "decision",
+ "part_of_speech": "noun",
+ "definition": "a choice you make after you think",
+ "example": "It was a hard decision: chocolate or vanilla?",
+ "sense_note": "Meaning: a choice you make after you think",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1910,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_decision.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/decisions.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "data__noun",
+ "word": "data",
+ "exact_form": "data",
+ "headword": "data",
+ "part_of_speech": "noun",
+ "definition": "facts that you collect to learn something",
+ "example": "We collect data about our pets.",
+ "sense_note": "Meaning: facts that you collect to learn something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1903,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_data.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/data.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "decays__verb",
+ "word": "decays",
+ "exact_form": "decays",
+ "headword": "decay",
+ "part_of_speech": "verb",
+ "definition": "to go bad and slowly break into pieces",
+ "example": "The old apple on the ground is decaying.",
+ "sense_note": "Meaning: to go bad and slowly break into pieces",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1908,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_decay.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/decays.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "darkness__noun",
+ "word": "darkness",
+ "exact_form": "darkness",
+ "headword": "darkness",
+ "part_of_speech": "noun",
+ "definition": "when there is no light",
+ "example": "I can't see in the darkness.",
+ "sense_note": "Meaning: when there is no light",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1900,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/darkness.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/darkness.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

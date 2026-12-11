@@ -1,0 +1,33 @@
+{
+ "key": "depended__verb",
+ "word": "depended",
+ "exact_form": "depended",
+ "headword": "depend",
+ "part_of_speech": "verb",
+ "definition": "to need something to live or work",
+ "example": "Plants depend on water and sunlight.",
+ "sense_note": "Meaning: to need something to live or work",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1919,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/depend.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/depended.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

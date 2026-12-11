@@ -1,0 +1,33 @@
+{
+ "key": "demanding__adj",
+ "word": "demanding",
+ "exact_form": "demanding",
+ "headword": "demanding",
+ "part_of_speech": "adjective",
+ "definition": "asking for a lot of things or a lot of attention",
+ "example": "My baby sister is demanding when she is hungry.",
+ "sense_note": "Meaning: asking for a lot of things or a lot of attention",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1917,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_demanding.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/demanding.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

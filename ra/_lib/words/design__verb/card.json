@@ -1,0 +1,33 @@
+{
+ "key": "design__verb",
+ "word": "design",
+ "exact_form": "design",
+ "headword": "design",
+ "part_of_speech": "verb",
+ "definition": "to draw a plan before you make something",
+ "example": "I design my own paper airplanes.",
+ "sense_note": "Meaning: to draw a plan before you make something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1922,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_design.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/design.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
