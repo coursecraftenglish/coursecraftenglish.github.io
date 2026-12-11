@@ -26,3 +26,7 @@ Laptop: `Claude\ReadAlong Library\`. Website: `https://coursecraftenglish.com/ra
 1. After a new site passes its checks, copy each new card into `words/<form>__<sense>/` (card.json, picture.jpg, clip.mp3, say.json if any).
 2. If the spelling already exists with another meaning, give the new one its own sense id and mention the other key in both sense notes.
 3. Add the entry to `index.json` (`entries` and `byForm`), then upload the new folders to `ra/_lib/words/` and the new index.json (GitHub web upload), and remove them from `pending`.
+
+
+## Upload status (Dec 11, 2026)
+All 94 batches uploaded: every entry is on the website (pending list is empty). Website path: https://coursecraftenglish.com/ra/_lib/
