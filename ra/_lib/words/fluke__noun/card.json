@@ -1,0 +1,33 @@
+{
+ "key": "fluke__noun",
+ "word": "fluke",
+ "exact_form": "fluke",
+ "headword": "fluke",
+ "part_of_speech": "noun",
+ "definition": "a lucky thing that happened by chance",
+ "example": "Scoring that goal was a fluke.",
+ "sense_note": "Meaning: a lucky thing that happened by chance",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2077,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fluke.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/fluke.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

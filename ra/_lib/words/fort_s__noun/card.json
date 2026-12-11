@@ -1,0 +1,33 @@
+{
+ "key": "fort_s__noun",
+ "word": "fort's",
+ "exact_form": "fort's",
+ "headword": "fort",
+ "part_of_speech": "noun",
+ "definition": "a strong place with walls to keep people safe",
+ "example": "We made a pillow fort in the living room.",
+ "sense_note": "Meaning: a strong place with walls to keep people safe",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2087,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_fort.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/fort_s.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

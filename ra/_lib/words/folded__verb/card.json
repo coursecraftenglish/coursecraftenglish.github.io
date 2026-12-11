@@ -1,0 +1,33 @@
+{
+ "key": "folded__verb",
+ "word": "folded",
+ "exact_form": "folded",
+ "headword": "fold",
+ "part_of_speech": "verb",
+ "definition": "to bend paper or cloth over itself",
+ "example": "Fold the paper in half.",
+ "sense_note": "Meaning: to bend paper or cloth over itself",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2080,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fold.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/folded.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

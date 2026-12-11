@@ -1,0 +1,33 @@
+{
+ "key": "freezes__verb",
+ "word": "freezes",
+ "exact_form": "freezes",
+ "headword": "freezes",
+ "part_of_speech": "verb",
+ "definition": "turns hard and cold like ice",
+ "example": "Water freezes in the freezer.",
+ "sense_note": "Meaning: turns hard and cold like ice",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2094,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_freeze.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/freezes.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

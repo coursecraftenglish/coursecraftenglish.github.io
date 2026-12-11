@@ -1,0 +1,33 @@
+{
+ "key": "flourish__verb",
+ "word": "flourish",
+ "exact_form": "flourish",
+ "headword": "flourish",
+ "part_of_speech": "verb",
+ "definition": "to grow strong and healthy",
+ "example": "The plants flourished in the sunny garden.",
+ "sense_note": "Meaning: to grow strong and healthy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2074,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/flourish.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/flourish.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

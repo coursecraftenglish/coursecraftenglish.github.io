@@ -1,0 +1,33 @@
+{
+ "key": "folktale__noun",
+ "word": "folktale",
+ "exact_form": "folktale",
+ "headword": "folktale",
+ "part_of_speech": "noun",
+ "definition": "an old story that people told again and again for a long, long time",
+ "example": "Grandma told me a folktale about a clever fox.",
+ "sense_note": "Meaning: an old story that people told again and again for a long, long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2082,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_folktale.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/folktale.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

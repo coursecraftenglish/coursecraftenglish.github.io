@@ -1,0 +1,33 @@
+{
+ "key": "forfeit__verb",
+ "word": "forfeit",
+ "exact_form": "forfeit",
+ "headword": "forfeit",
+ "part_of_speech": "verb",
+ "definition": "to lose or give up something because you broke a rule or could not play",
+ "example": "Our team had to forfeit the game.",
+ "sense_note": "Meaning: to lose or give up something because you broke a rule or could not play",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2086,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_forfeit.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/forfeit.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

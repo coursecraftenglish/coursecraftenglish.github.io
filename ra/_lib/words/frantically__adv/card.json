@@ -1,0 +1,33 @@
+{
+ "key": "frantically__adv",
+ "word": "frantically",
+ "exact_form": "frantically",
+ "headword": "frantically",
+ "part_of_speech": "adverb",
+ "definition": "in a fast, wild, worried way",
+ "example": "He searched frantically for his keys.",
+ "sense_note": "Meaning: in a fast, wild, worried way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2092,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/frantically.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/frantically.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

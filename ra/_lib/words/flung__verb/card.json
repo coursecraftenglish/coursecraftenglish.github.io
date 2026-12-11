@@ -1,0 +1,33 @@
+{
+ "key": "flung__verb",
+ "word": "flung",
+ "exact_form": "flung",
+ "headword": "flung",
+ "part_of_speech": "verb",
+ "definition": "threw quickly and strongly (fling, flung)",
+ "example": "She flung her arms around her mum.",
+ "sense_note": "Meaning: threw quickly and strongly (fling, flung)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2078,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/flung.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/flung.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

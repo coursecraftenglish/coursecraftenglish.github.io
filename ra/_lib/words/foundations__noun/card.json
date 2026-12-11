@@ -1,0 +1,33 @@
+{
+ "key": "foundations__noun",
+ "word": "foundations",
+ "exact_form": "foundations",
+ "headword": "foundations",
+ "part_of_speech": "noun",
+ "definition": "the strong bottom parts that hold up buildings",
+ "example": "Workers poured the foundations for the new houses.",
+ "sense_note": "Meaning: the strong bottom parts that hold up buildings",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2089,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_foundations.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/foundations.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

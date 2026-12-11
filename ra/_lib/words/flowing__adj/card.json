@@ -1,0 +1,33 @@
+{
+ "key": "flowing__adj",
+ "word": "flowing",
+ "exact_form": "flowing",
+ "headword": "flowing",
+ "part_of_speech": "adjective",
+ "definition": "long and moving softly, like water",
+ "example": "She had a long, flowing dress.",
+ "sense_note": "Meaning: long and moving softly, like water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2076,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_flowing.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/flowing.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

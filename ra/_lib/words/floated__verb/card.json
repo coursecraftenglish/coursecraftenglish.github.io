@@ -1,0 +1,33 @@
+{
+ "key": "floated__verb",
+ "word": "floated",
+ "exact_form": "floated",
+ "headword": "float",
+ "part_of_speech": "verb",
+ "definition": "to stay on top of water or move in the air",
+ "example": "The leaf floated on the water.",
+ "sense_note": "Meaning: to stay on top of water or move in the air",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2069,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/float.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/floated.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

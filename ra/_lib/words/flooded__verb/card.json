@@ -1,0 +1,33 @@
+{
+ "key": "flooded__verb",
+ "word": "flooded",
+ "exact_form": "flooded",
+ "headword": "flood",
+ "part_of_speech": "verb",
+ "definition": "to fill a place completely",
+ "example": "Sunlight flooded the room when I opened the curtains.",
+ "sense_note": "Meaning: to fill a place completely",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2071,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/flood.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/flooded.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
