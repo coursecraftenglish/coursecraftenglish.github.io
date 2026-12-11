@@ -57,5 +57,268 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "es",
+    "say": "es",
+    "ph": [
+     "EH",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "sen",
+    "say": "SEN",
+    "ph": [
+     "S",
+     "EH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "tial",
+    "say": "shul",
+    "ph": [
+     "SH",
+     "AH",
+     "L"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Here the t sounds like sh.",
+  "pron": [
+   "EH0",
+   "S",
+   "EH1",
+   "N",
+   "SH",
+   "AH0",
+   "L"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "tts+tts+cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.086,
+    "join": {
+     "whisper": "Is essential.",
+     "parakeet": "is essential.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.823,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "It's...",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": 0.045,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": ">> Assembly.",
+      "parakeet": "Descent",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.129,
+      "gop_alt": [
+       "SH",
+       "CH"
+      ],
+      "whisper": "Shall.",
+      "parakeet": "So",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.561,
+    "join": {
+     "whisper": "Essen shul",
+     "parakeet": "Sen sho.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.46,
+      "gop": -0.154,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "S",
+      "parakeet": "S",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.049,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "SEN",
+      "parakeet": "Sen.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.59,
+      "gop": -0.033,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Sure.",
+      "parakeet": "Sure.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts2": {
+    "score": 0.362,
+    "join": {
+     "whisper": "S, Sen, Shul.",
+     "parakeet": "Sen sho.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.5,
+      "gop": -0.518,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "S.",
+      "parakeet": "Yes.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": 0.028,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Sen",
+      "parakeet": "Sen.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.58,
+      "gop": -0.039,
+      "gop_alt": [
+       "SH",
+       "CH"
+      ],
+      "whisper": "Sure.",
+      "parakeet": "Sure.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.745,
+    "join": {
+     "whisper": "Essential",
+     "parakeet": "Es sencho.",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.46,
+      "gop": -0.154,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "S",
+      "parakeet": "S",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.049,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "SEN",
+      "parakeet": "Sen.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.129,
+      "gop_alt": [
+       "SH",
+       "CH"
+      ],
+      "whisper": "Shall.",
+      "parakeet": "So",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
