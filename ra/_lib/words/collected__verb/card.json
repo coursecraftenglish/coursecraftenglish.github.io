@@ -29,5 +29,174 @@
   "source_site": "sophiarainbow-2e4f17",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "col",
+    "say": "kul",
+    "ph": [
+     "K",
+     "AH",
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "lec",
+    "say": "LEK",
+    "ph": [
+     "L",
+     "EH",
+     "K"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ted",
+    "say": "tud",
+    "ph": [
+     "T",
+     "AH",
+     "D"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: kul · LEK · tud.",
+  "pron": [
+   "K",
+   "AH0",
+   "L",
+   "EH1",
+   "K",
+   "T",
+   "AH0",
+   "D"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": [
+    "Kul.",
+    "Lek.",
+    "Tud."
+   ],
+   "per_part": [
+    "tts",
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.013,
+    "join": {
+     "whisper": "Collected.",
+     "parakeet": "Collected.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -0.619,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "[Music]",
+      "parakeet": "Collect",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.32,
+      "gop": -0.426,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.35,
+      "gop": -0.253,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Did.",
+      "parakeet": "Fed.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.55,
+    "join": {
+     "whisper": "Cool, latched.",
+     "parakeet": "Cool lectude.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -0.23,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "Cool.",
+      "parakeet": "Cool.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.649,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Like.",
+      "parakeet": "Lek",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.373,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Tood.",
+      "parakeet": "Tud.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

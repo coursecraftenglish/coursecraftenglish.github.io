@@ -29,5 +29,92 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "en",
+    "say": "EN",
+    "ph": [
+     "EH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "gine",
+    "say": "jun",
+    "ph": [
+     "JH",
+     "AH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "EH1",
+   "N",
+   "JH",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.353,
+    "join": {
+     "whisper": "ENJIN!",
+     "parakeet": "Engine",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.49,
+      "gop": -0.267,
+      "gop_alt": [
+       "N",
+       "L"
+      ],
+      "whisper": "End.",
+      "parakeet": "N",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.85,
+      "gop": -0.319,
+      "gop_alt": [
+       "N",
+       "L"
+      ],
+      "whisper": "Jin",
+      "parakeet": "Juan",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

@@ -36,5 +36,178 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "dan",
+    "say": "DAYN",
+    "ph": [
+     "D",
+     "EY",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ger",
+    "say": "jer",
+    "ph": [
+     "JH",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ous",
+    "say": "us",
+    "ph": [
+     "AH",
+     "S"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: DAYN · jer · us.",
+  "pron": [
+   "D",
+   "EY1",
+   "N",
+   "JH",
+   "ER0",
+   "AH0",
+   "S"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": [
+    "Dayn.",
+    "Jer.",
+    "Us."
+   ],
+   "per_part": [
+    "tts",
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.195,
+    "join": {
+     "whisper": "dangerous.",
+     "parakeet": "Dangerous.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.48,
+      "gop": -0.268,
+      "gop_alt": [
+       "D",
+       "G"
+      ],
+      "whisper": "DANG!",
+      "parakeet": "Strange",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": -0.617,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "jurid.",
+      "parakeet": "Jurid.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": -0.979,
+      "gop_alt": [
+       "S",
+       "SH"
+      ],
+      "whisper": "This.",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.562,
+    "join": {
+     "whisper": "Dain, JUR. US.",
+     "parakeet": "Dane jur us.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.57,
+      "gop": -0.188,
+      "gop_alt": [
+       "D",
+       "G"
+      ],
+      "whisper": "Dane.",
+      "parakeet": "Dane",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.5,
+      "gop": 0.024,
+      "gop_alt": [
+       "JH",
+       "CH"
+      ],
+      "whisper": "JUR",
+      "parakeet": "Jur",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": -0.064,
+      "gop_alt": [
+       "S",
+       "SH"
+      ],
+      "whisper": "Us.",
+      "parakeet": "Us.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

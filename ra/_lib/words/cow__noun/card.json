@@ -1,0 +1,152 @@
+{
+ "key": "cow__noun",
+ "word": "cow",
+ "exact_form": "cow",
+ "headword": "cow",
+ "part_of_speech": "noun",
+ "definition": "a big farm animal that gives us milk",
+ "example": "The cow eats grass on the farm.",
+ "sense_note": "Meaning: a big farm animal that gives us milk",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full view: right object, counts, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "c",
+    "say": "k",
+    "ph": [
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ow",
+    "say": "ow",
+    "ph": [
+     "AW"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "K",
+   "AW1"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "K.",
+    "Ow."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.25,
+    "join": {
+     "whisper": "Cau.",
+     "parakeet": "Cow.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": -3.569,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Cow.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -999999985.05,
+      "gop_alt": [
+       "AW",
+       "AA"
+      ],
+      "whisper": "How?",
+      "parakeet": "How?",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.523,
+    "join": {
+     "whisper": "Cuh, ow.",
+     "parakeet": "K ow.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": -0.01,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Cuh.",
+      "parakeet": "K.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -999999976.347,
+      "gop_alt": [
+       "AW",
+       "OW"
+      ],
+      "whisper": "Ow.",
+      "parakeet": "Ow.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

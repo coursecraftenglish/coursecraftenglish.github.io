@@ -29,5 +29,178 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "en",
+    "say": "EN",
+    "ph": [
+     "EH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "gin",
+    "say": "jun",
+    "ph": [
+     "JH",
+     "AH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "eer",
+    "say": "ir",
+    "ph": [
+     "IH",
+     "R"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: EN · jun · ir.",
+  "pron": [
+   "EH1",
+   "N",
+   "JH",
+   "AH0",
+   "N",
+   "IH1",
+   "R"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": [
+    "En.",
+    "Jun.",
+    "Ir."
+   ],
+   "per_part": [
+    "tts",
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.007,
+    "join": {
+     "whisper": "Engine here.",
+     "parakeet": "Engineer.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.32,
+      "gop": -0.041,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "And",
+      "parakeet": "Mm-hmm",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.35,
+      "gop": 0.078,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[Music]",
+      "parakeet": "Genius.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.7,
+      "gop": -0.295,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Here.",
+      "parakeet": "Near.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.373,
+    "join": {
+     "whisper": "And, Jun, Ur.",
+     "parakeet": "N jun er.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.46,
+      "gop": -0.161,
+      "gop_alt": [
+       "EH",
+       "IH"
+      ],
+      "whisper": "N.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.56,
+      "gop": -0.697,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "JUN!",
+      "parakeet": "Jun",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -1.434,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Urr",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   2
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

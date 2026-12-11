@@ -29,5 +29,176 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "e",
+    "say": "ih",
+    "ph": [
+     "IH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "lev",
+    "say": "LEV",
+    "ph": [
+     "L",
+     "EH",
+     "V"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "en",
+    "say": "un",
+    "ph": [
+     "AH",
+     "N"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: ih · LEV · un.",
+  "pron": [
+   "IH0",
+   "L",
+   "EH1",
+   "V",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": [
+    "Ih.",
+    "Lev.",
+    "Un."
+   ],
+   "per_part": [
+    "slow",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.261,
+    "join": {
+     "whisper": "11",
+     "parakeet": "Eleven",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.08,
+      "gop": 0.512,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "The",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.55,
+      "gop": -0.781,
+      "gop_alt": [
+       "V",
+       "F"
+      ],
+      "whisper": "Love it.",
+      "parakeet": "Eleven.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": -0.266,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Then...",
+      "parakeet": "Then",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.497,
+    "join": {
+     "whisper": "I love un!",
+     "parakeet": "Ih lev un",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.27,
+      "gop": 0.151,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Yeah.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.167,
+      "gop_alt": [
+       "V",
+       "B"
+      ],
+      "whisper": "Love.",
+      "parakeet": "Lead",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -0.629,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Un!",
+      "parakeet": "Un.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

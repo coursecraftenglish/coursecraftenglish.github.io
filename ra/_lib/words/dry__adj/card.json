@@ -48,5 +48,128 @@
   "source_site": "placestolive-e96309",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "dr",
+    "say": "dr",
+    "ph": [
+     "D",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "y",
+    "say": "eye",
+    "ph": [
+     "AY"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "D",
+   "R",
+   "AY1"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Dr.",
+    "Eye."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.14,
+    "join": {
+     "whisper": "Dry.",
+     "parakeet": "Dry",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.32,
+      "gop": -0.235,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Drop.",
+      "parakeet": "Dr",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.307,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "Bye.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.263,
+    "join": {
+     "whisper": "Dr. I.",
+     "parakeet": "Dr. I",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": -0.455,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Dre.",
+      "parakeet": "Dr",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.292,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "I",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

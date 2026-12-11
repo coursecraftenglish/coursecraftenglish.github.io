@@ -36,5 +36,134 @@
   "source_site": "familiesworking-531dc5",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "chick",
+    "say": "CHIK",
+    "ph": [
+     "CH",
+     "IH",
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ens",
+    "say": "unz",
+    "ph": [
+     "AH",
+     "N",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "CH",
+   "IH1",
+   "K",
+   "AH0",
+   "N",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Chik.",
+    "Unz."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.154,
+    "join": {
+     "whisper": "Chickens.",
+     "parakeet": "Chickens",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.3,
+      "gop": -0.216,
+      "gop_alt": [
+       "CH",
+       "JH"
+      ],
+      "whisper": "Shicky.",
+      "parakeet": "Chicken.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.635,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "GINS.",
+      "parakeet": "Gins.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.574,
+    "join": {
+     "whisper": "Cheers!",
+     "parakeet": "Che uns",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -0.032,
+      "gop_alt": [
+       "CH",
+       "T"
+      ],
+      "whisper": "Check.",
+      "parakeet": "Chick",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": -0.374,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Buns.",
+      "parakeet": "Uns.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

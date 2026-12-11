@@ -29,5 +29,224 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "dy",
+    "say": "DY",
+    "ph": [
+     "D",
+     "AY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "na",
+    "say": "nuh",
+    "ph": [
+     "N",
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "mite",
+    "say": "miet",
+    "ph": [
+     "M",
+     "AY",
+     "T"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: DY · nuh · miet.",
+  "pron": [
+   "D",
+   "AY1",
+   "N",
+   "AH0",
+   "M",
+   "AY2",
+   "T"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.341,
+    "join": {
+     "whisper": "Dine in a might.",
+     "parakeet": "Dynamite",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.36,
+      "gop": -0.159,
+      "gop_alt": [
+       "D",
+       "T"
+      ],
+      "whisper": "Dine.",
+      "parakeet": "Diet",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.18,
+      "gop": 0.246,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "In a",
+      "parakeet": "In a",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.093,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "might.",
+      "parakeet": "Might.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.254,
+    "join": {
+     "whisper": "Die, nah, meant.",
+     "parakeet": "Die niet.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.54,
+      "gop": -0.046,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Die.",
+      "parakeet": "Die.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -0.528,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "No.",
+      "parakeet": "No.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": -2.152,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Meeit.",
+      "parakeet": "Miet",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.61,
+    "join": {
+     "whisper": "Die! In a might.",
+     "parakeet": "Die in a might.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.54,
+      "gop": -0.046,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Die.",
+      "parakeet": "Die.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.18,
+      "gop": 0.246,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "In a",
+      "parakeet": "In a",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.093,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "might.",
+      "parakeet": "Might.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

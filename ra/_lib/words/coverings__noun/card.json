@@ -29,5 +29,174 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "cov",
+    "say": "KUV",
+    "ph": [
+     "K",
+     "AH",
+     "V"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "er",
+    "say": "er",
+    "ph": [
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ings",
+    "say": "ingz",
+    "ph": [
+     "IH",
+     "NG",
+     "Z"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: KUV · er · ingz.",
+  "pron": [
+   "K",
+   "AH1",
+   "V",
+   "ER0",
+   "IH0",
+   "NG",
+   "Z"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.462,
+    "join": {
+     "whisper": "coverings.",
+     "parakeet": "Coverings",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": -0.341,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Cover.",
+      "parakeet": "Cover",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.19,
+      "gop": 0.845,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Burrink.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.085,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "brings.",
+      "parakeet": "Rings.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": -0.033,
+    "join": {
+     "whisper": "Kuuver, inks.",
+     "parakeet": "Kuv er Ings.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -1.63,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Cool.",
+      "parakeet": "Cool.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": -0.467,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Urr",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": -0.032,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Inks.",
+      "parakeet": "Ings.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

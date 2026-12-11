@@ -1,0 +1,161 @@
+{
+ "key": "duck__noun",
+ "word": "duck",
+ "exact_form": "duck",
+ "headword": "duck",
+ "part_of_speech": "noun",
+ "definition": "a bird that swims and says quack",
+ "example": "The duck swims in the pond.",
+ "sense_note": "Meaning: a bird that swims and says quack",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full view: right object, counts, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "d",
+    "say": "d",
+    "ph": [
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "uck",
+    "say": "uk",
+    "ph": [
+     "AH",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "D",
+   "AH1",
+   "K"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "D.",
+    "Uk."
+   ],
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.305,
+    "join": {
+     "whisper": "[BLANK_AUDIO]",
+     "parakeet": "Yeah.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.1,
+      "gop": 1.679,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.16,
+      "gop": -0.219,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.159,
+    "join": {
+     "whisper": "D.",
+     "parakeet": "D book.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.45,
+      "gop": -0.961,
+      "gop_alt": [
+       "D",
+       "T"
+      ],
+      "whisper": "D.",
+      "parakeet": "D",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.27,
+      "gop": -0.566,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Look.",
+      "parakeet": "Look.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

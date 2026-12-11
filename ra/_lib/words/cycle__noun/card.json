@@ -114,20 +114,20 @@
     ]
    },
    "tts": {
-    "score": 0.175,
+    "score": 0.35,
     "join": {
      "whisper": "See, cool.",
-     "parakeet": "See. Cool.",
+     "parakeet": "Cool.",
      "heard_word": false,
      "stars": 0
     },
     "parts": [
      {
-      "dur": 0.47,
-      "gop": -1.101,
+      "dur": 0.55,
+      "gop": 3.715,
       "gop_alt": [
-       "AY",
-       "AA"
+       "S",
+       "F"
       ],
       "whisper": "See",
       "parakeet": "C",
@@ -136,11 +136,11 @@
       "dur_ok": true
      },
      {
-      "dur": 0.45,
-      "gop": -0.502,
+      "dur": 0.43,
+      "gop": -1.007,
       "gop_alt": [
-       "AH",
-       "UH"
+       "L",
+       "N"
       ],
       "whisper": "Cool.",
       "parakeet": "Cool.",
@@ -151,17 +151,15 @@
     ]
    }
   },
-  "flags": [
-   "part 1 \"cy\": no listener agrees (Whisper 'See', Parakeet 'C', closest other sound AY->AA)"
-  ],
+  "flags": [],
   "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py",
-  "fallback": {
-   "parts": [
-    0
-   ],
-   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
-   "file": "slow.mp3"
-  }
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }
