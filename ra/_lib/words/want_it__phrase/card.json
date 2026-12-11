@@ -1,0 +1,43 @@
+{
+ "key": "want_it__phrase",
+ "word": "want it",
+ "exact_form": "want it",
+ "headword": "want it",
+ "part_of_speech": "phrase",
+ "definition": "\"want it\" said in a lazy way",
+ "example": "Do you want it? Yes, I want it!",
+ "sense_note": "Meaning: \"want it\" said in a lazy way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3144,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_wannit.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "want",
+   "keys": [
+    "want__verb"
+   ]
+  },
+  {
+   "word": "it",
+   "keys": [
+    "it__pron"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

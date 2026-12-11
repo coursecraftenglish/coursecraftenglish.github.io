@@ -1,0 +1,57 @@
+{
+ "key": "take_a_closer_look__phrase",
+ "word": "take a closer look",
+ "exact_form": "take a closer look",
+ "headword": "take a closer look",
+ "part_of_speech": "phrase",
+ "definition": "to look at something more carefully",
+ "example": "Take a closer look at this bug!",
+ "sense_note": "Meaning: to look at something more carefully",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3117,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_closer_look.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "take",
+   "keys": [
+    "take__verb",
+    "take__photo"
+   ]
+  },
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "closer",
+   "keys": [
+    "closer__adj"
+   ]
+  },
+  {
+   "word": "look",
+   "keys": [
+    "look__verb",
+    "look__seem"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

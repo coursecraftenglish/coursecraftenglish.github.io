@@ -1,0 +1,42 @@
+{
+ "key": "turns_around__phrase",
+ "word": "turns around",
+ "exact_form": "turns around",
+ "headword": "turns around",
+ "part_of_speech": "verb",
+ "definition": "moves to face the other way",
+ "example": "She turns around and waves.",
+ "sense_note": "Meaning: moves to face the other way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3136,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_turn_around.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "turns",
+   "keys": []
+  },
+  {
+   "word": "around",
+   "keys": [
+    "around__prep",
+    "around__about"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

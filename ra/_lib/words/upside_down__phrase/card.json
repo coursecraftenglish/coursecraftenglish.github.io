@@ -1,0 +1,41 @@
+{
+ "key": "upside_down__phrase",
+ "word": "upside down",
+ "exact_form": "upside down",
+ "headword": "upside down",
+ "part_of_speech": "adverb",
+ "definition": "with the top at the bottom",
+ "example": "The bat sleeps upside down.",
+ "sense_note": "Meaning: with the top at the bottom",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3141,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_upside_down.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "upside",
+   "keys": []
+  },
+  {
+   "word": "down",
+   "keys": [
+    "down__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

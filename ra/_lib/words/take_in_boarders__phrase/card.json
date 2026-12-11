@@ -1,0 +1,48 @@
+{
+ "key": "take_in_boarders__phrase",
+ "word": "take in boarders",
+ "exact_form": "take in boarders",
+ "headword": "take in boarders",
+ "part_of_speech": "phrase",
+ "definition": "to let people pay to live in a room of your home",
+ "example": "They took in boarders to get money.",
+ "sense_note": "Meaning: to let people pay to live in a room of your home",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3120,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_boarders.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "take",
+   "keys": [
+    "take__verb",
+    "take__photo"
+   ]
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "boarders",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

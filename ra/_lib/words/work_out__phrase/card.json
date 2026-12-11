@@ -1,0 +1,49 @@
+{
+ "key": "work_out__phrase",
+ "word": "work out",
+ "exact_form": "work out",
+ "headword": "work out",
+ "part_of_speech": "verb",
+ "definition": "to think hard to find an answer",
+ "example": "Let's work out this puzzle.",
+ "sense_note": "Meaning: to think hard to find an answer",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3149,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_work_out.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/work_out.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "work",
+   "keys": [
+    "work__verb",
+    "work__force"
+   ]
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

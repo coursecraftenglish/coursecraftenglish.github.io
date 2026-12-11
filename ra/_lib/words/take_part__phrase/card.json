@@ -1,0 +1,44 @@
+{
+ "key": "take_part__phrase",
+ "word": "take part",
+ "exact_form": "take part",
+ "headword": "take part",
+ "part_of_speech": "phrase",
+ "definition": "to join in an activity",
+ "example": "I take part in the school play.",
+ "sense_note": "Meaning: to join in an activity",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3121,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_take_part.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "take",
+   "keys": [
+    "take__verb",
+    "take__photo"
+   ]
+  },
+  {
+   "word": "part",
+   "keys": [
+    "part__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

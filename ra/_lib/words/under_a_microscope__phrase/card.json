@@ -1,0 +1,49 @@
+{
+ "key": "under_a_microscope__phrase",
+ "word": "under a microscope",
+ "exact_form": "under a microscope",
+ "headword": "under a microscope",
+ "part_of_speech": "phrase",
+ "definition": "when you look at it with a microscope",
+ "example": "Under a microscope, pond water is full of tiny living things.",
+ "sense_note": "Meaning: when you look at it with a microscope",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3137,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_under_microscope.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "under",
+   "keys": [
+    "under__prep"
+   ]
+  },
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "microscope",
+   "keys": [
+    "microscope__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

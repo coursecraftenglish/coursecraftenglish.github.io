@@ -1,0 +1,43 @@
+{
+ "key": "watch_out__phrase",
+ "word": "watch out",
+ "exact_form": "watch out",
+ "headword": "watch out",
+ "part_of_speech": "phrase",
+ "definition": "be careful!",
+ "example": "Watch out! The floor is wet.",
+ "sense_note": "Meaning: be careful!",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3145,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_watchout.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "watch",
+   "keys": [
+    "watch__verb"
+   ]
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

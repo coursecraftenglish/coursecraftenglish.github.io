@@ -1,0 +1,44 @@
+{
+ "key": "take_shape__phrase",
+ "word": "take shape",
+ "exact_form": "take shape",
+ "headword": "take shape",
+ "part_of_speech": "phrase",
+ "definition": "\"took shape\" = started to look like something",
+ "example": "The snowman took shape as we worked.",
+ "sense_note": "Meaning: \"took shape\" = started to look like something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3122,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_shape.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "take",
+   "keys": [
+    "take__verb",
+    "take__photo"
+   ]
+  },
+  {
+   "word": "shape",
+   "keys": [
+    "shape__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

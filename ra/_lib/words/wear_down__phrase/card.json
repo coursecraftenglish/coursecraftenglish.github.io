@@ -1,0 +1,43 @@
+{
+ "key": "wear_down__phrase",
+ "word": "wear down",
+ "exact_form": "wear down",
+ "headword": "wear down",
+ "part_of_speech": "phrase",
+ "definition": "to slowly become old and broken from a lot of use",
+ "example": "My shoes wear down when I run a lot.",
+ "sense_note": "Meaning: to slowly become old and broken from a lot of use",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3146,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_wear.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "wear",
+   "keys": [
+    "wear__verb"
+   ]
+  },
+  {
+   "word": "down",
+   "keys": [
+    "down__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

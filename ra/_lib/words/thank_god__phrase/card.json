@@ -1,0 +1,39 @@
+{
+ "key": "thank_god__phrase",
+ "word": "thank god",
+ "exact_form": "thank god",
+ "headword": "thank god",
+ "part_of_speech": "phrase",
+ "definition": "we say this when we are very glad something bad did not happen",
+ "example": "Thank God you are safe!",
+ "sense_note": "Meaning: we say this when we are very glad something bad did not happen",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3124,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_thank_god.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "thank",
+   "keys": []
+  },
+  {
+   "word": "god",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

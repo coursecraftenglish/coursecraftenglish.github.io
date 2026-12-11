@@ -1,0 +1,44 @@
+{
+ "key": "the_rest__phrase",
+ "word": "the rest",
+ "exact_form": "the rest",
+ "headword": "the rest",
+ "part_of_speech": "noun",
+ "definition": "all the other part that is left",
+ "example": "I ate some cake. Mom ate the rest.",
+ "sense_note": "Meaning: all the other part that is left",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3128,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_rest.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "the",
+   "keys": [
+    "the__art"
+   ]
+  },
+  {
+   "word": "rest",
+   "keys": [
+    "rest__relax",
+    "rest__the_others"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

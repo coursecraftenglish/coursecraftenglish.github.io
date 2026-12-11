@@ -1,0 +1,43 @@
+{
+ "key": "such_as__phrase",
+ "word": "such as",
+ "exact_form": "such as",
+ "headword": "such as",
+ "part_of_speech": "phrase",
+ "definition": "for example; like.",
+ "example": "I like sports, such as soccer and swimming.",
+ "sense_note": "Meaning: for example; like.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3114,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_such.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "such",
+   "keys": [
+    "such__det"
+   ]
+  },
+  {
+   "word": "as",
+   "keys": [
+    "as__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,50 @@
+{
+ "key": "stay_in_school__phrase",
+ "word": "stay in school",
+ "exact_form": "stay in school",
+ "headword": "stay in school",
+ "part_of_speech": "phrase",
+ "definition": "to keep going to school and not stop",
+ "example": "Stay in school and learn a lot!",
+ "sense_note": "Meaning: to keep going to school and not stop",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3110,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_stay.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stay",
+   "keys": [
+    "stay__verb"
+   ]
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "school",
+   "keys": [
+    "school__learning",
+    "school__fish_group"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

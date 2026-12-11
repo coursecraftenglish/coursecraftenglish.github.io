@@ -1,0 +1,39 @@
+{
+ "key": "thomas_jefferson__phrase",
+ "word": "thomas jefferson",
+ "exact_form": "thomas jefferson",
+ "headword": "thomas jefferson",
+ "part_of_speech": "noun (person)",
+ "definition": "the third president of the United States; he helped the country grow bigger",
+ "example": "Thomas Jefferson is the second face on Mount Rushmore.",
+ "sense_note": "Meaning: the third president of the United States; he helped the country grow bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3131,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_jefferson.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "thomas",
+   "keys": []
+  },
+  {
+   "word": "jefferson",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,49 @@
+{
+ "key": "wait_and_see__phrase",
+ "word": "wait and see",
+ "exact_form": "wait and see",
+ "headword": "wait and see",
+ "part_of_speech": "phrase",
+ "definition": "to wait for a while to find out what happens",
+ "example": "Will it rain? Let's wait and see.",
+ "sense_note": "Meaning: to wait for a while to find out what happens",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3143,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_wait_and_see.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "wait",
+   "keys": [
+    "wait__verb"
+   ]
+  },
+  {
+   "word": "and",
+   "keys": [
+    "and__conj"
+   ]
+  },
+  {
+   "word": "see",
+   "keys": [
+    "see__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

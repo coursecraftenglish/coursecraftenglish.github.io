@@ -1,0 +1,43 @@
+{
+ "key": "stay_put__phrase",
+ "word": "stay put",
+ "exact_form": "stay put",
+ "headword": "stay put",
+ "part_of_speech": "phrase",
+ "definition": "to not move from where you are",
+ "example": "Stay put. I will come back soon.",
+ "sense_note": "Meaning: to not move from where you are",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3111,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_stayed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stay",
+   "keys": [
+    "stay__verb"
+   ]
+  },
+  {
+   "word": "put",
+   "keys": [
+    "put__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

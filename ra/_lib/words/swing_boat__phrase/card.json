@@ -1,0 +1,41 @@
+{
+ "key": "swing_boat__phrase",
+ "word": "swing boat",
+ "exact_form": "swing boat",
+ "headword": "swing boat",
+ "part_of_speech": "noun",
+ "definition": "a boat-shaped swing at a fair or playground",
+ "example": "We rode the swing boat at the fair.",
+ "sense_note": "Meaning: a boat-shaped swing at a fair or playground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3116,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/swing_boat.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "swing",
+   "keys": []
+  },
+  {
+   "word": "boat",
+   "keys": [
+    "boat__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

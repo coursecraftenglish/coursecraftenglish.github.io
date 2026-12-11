@@ -1,0 +1,56 @@
+{
+ "key": "too_soon_to_tell__phrase",
+ "word": "too soon to tell",
+ "exact_form": "too soon to tell",
+ "headword": "too soon to tell",
+ "part_of_speech": "phrase",
+ "definition": "we cannot know yet; we have to wait",
+ "example": "Will my seed grow? It is too soon to tell.",
+ "sense_note": "Meaning: we cannot know yet; we have to wait",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3134,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_too_soon.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "too",
+   "keys": [
+    "too__also",
+    "too__too_much"
+   ]
+  },
+  {
+   "word": "soon",
+   "keys": [
+    "soon__adv"
+   ]
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  },
+  {
+   "word": "tell",
+   "keys": [
+    "tell__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

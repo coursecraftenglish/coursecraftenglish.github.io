@@ -1,0 +1,41 @@
+{
+ "key": "venn_diagram__phrase",
+ "word": "venn diagram",
+ "exact_form": "venn diagram",
+ "headword": "venn diagram",
+ "part_of_speech": "noun",
+ "definition": "two circles that cross, to show what is the same and what is different",
+ "example": "We used a Venn diagram to compare cats and dogs.",
+ "sense_note": "Meaning: two circles that cross, to show what is the same and what is different",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3142,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_venn_diagram.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "venn",
+   "keys": []
+  },
+  {
+   "word": "diagram",
+   "keys": [
+    "diagram__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,39 @@
+{
+ "key": "united_states__phrase",
+ "word": "united states",
+ "exact_form": "united states",
+ "headword": "united states",
+ "part_of_speech": "noun (place)",
+ "definition": "a big country in North America; it is also called America",
+ "example": "My cousin lives in the United States.",
+ "sense_note": "Meaning: a big country in North America; it is also called America",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3139,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_usa.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "united",
+   "keys": []
+  },
+  {
+   "word": "states",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

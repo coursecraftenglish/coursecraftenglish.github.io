@@ -1,0 +1,43 @@
+{
+ "key": "stop_cold__phrase",
+ "word": "stop cold",
+ "exact_form": "stop cold",
+ "headword": "stop cold",
+ "part_of_speech": "phrase",
+ "definition": "to stop suddenly and completely",
+ "example": "The dog stopped cold when it saw the cat.",
+ "sense_note": "Meaning: to stop suddenly and completely",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3112,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_cold.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stop",
+   "keys": [
+    "stop__verb"
+   ]
+  },
+  {
+   "word": "cold",
+   "keys": [
+    "cold__adj"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

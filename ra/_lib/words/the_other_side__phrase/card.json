@@ -1,0 +1,50 @@
+{
+ "key": "the_other_side__phrase",
+ "word": "the other side",
+ "exact_form": "the other side",
+ "headword": "the other side",
+ "part_of_speech": "phrase",
+ "definition": "the side that is away from you",
+ "example": "The ball went to the other side of the fence.",
+ "sense_note": "Meaning: the side that is away from you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3125,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_other_side.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "the",
+   "keys": [
+    "the__art"
+   ]
+  },
+  {
+   "word": "other",
+   "keys": [
+    "other__det"
+   ]
+  },
+  {
+   "word": "side",
+   "keys": [
+    "side__team",
+    "side__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

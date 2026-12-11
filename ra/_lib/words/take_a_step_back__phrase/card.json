@@ -1,0 +1,58 @@
+{
+ "key": "take_a_step_back__phrase",
+ "word": "take a step back",
+ "exact_form": "take a step back",
+ "headword": "take a step back",
+ "part_of_speech": "phrase",
+ "definition": "to move your foot back, away from something",
+ "example": "Please take a step back from the edge of the pool.",
+ "sense_note": "Meaning: to move your foot back, away from something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3118,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_step_back.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "take",
+   "keys": [
+    "take__verb",
+    "take__photo"
+   ]
+  },
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "step",
+   "keys": [
+    "step__verb",
+    "step__noun"
+   ]
+  },
+  {
+   "word": "back",
+   "keys": [
+    "back__adv",
+    "back__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

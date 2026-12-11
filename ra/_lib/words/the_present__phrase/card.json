@@ -1,0 +1,41 @@
+{
+ "key": "the_present__phrase",
+ "word": "the present",
+ "exact_form": "the present",
+ "headword": "the present",
+ "part_of_speech": "noun",
+ "definition": "the time now",
+ "example": "In the present, people send messages on phones.",
+ "sense_note": "Meaning: the time now",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3127,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_present.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "the",
+   "keys": [
+    "the__art"
+   ]
+  },
+  {
+   "word": "present",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

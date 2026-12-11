@@ -1,0 +1,43 @@
+{
+ "key": "thousands_of__phrase",
+ "word": "thousands of",
+ "exact_form": "thousands of",
+ "headword": "thousands of",
+ "part_of_speech": "phrase",
+ "definition": "many, many; more than two thousand (1,000 = one thousand)",
+ "example": "There are thousands of stars in the sky.",
+ "sense_note": "Meaning: many, many; more than two thousand (1,000 = one thousand)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3132,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_thousand.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "thousands",
+   "keys": [
+    "thousands__noun"
+   ]
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

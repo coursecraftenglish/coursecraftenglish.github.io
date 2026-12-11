@@ -1,0 +1,45 @@
+{
+ "key": "stub_your_toe__phrase",
+ "word": "stub your toe",
+ "exact_form": "stub your toe",
+ "headword": "stub your toe",
+ "part_of_speech": "verb",
+ "definition": "to hit your toe on something by accident",
+ "example": "Ouch! I stubbed my toe on the bed.",
+ "sense_note": "Meaning: to hit your toe on something by accident",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3113,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_stub.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stub",
+   "keys": []
+  },
+  {
+   "word": "your",
+   "keys": [
+    "your__det"
+   ]
+  },
+  {
+   "word": "toe",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

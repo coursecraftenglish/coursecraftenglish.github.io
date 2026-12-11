@@ -1,0 +1,41 @@
+{
+ "key": "tanked_up__phrase",
+ "word": "tanked up",
+ "exact_form": "tanked up",
+ "headword": "tanked up",
+ "part_of_speech": "phrase",
+ "definition": "filled with water or fuel, ready to go",
+ "example": "The car is tanked up for our trip.",
+ "sense_note": "Meaning: filled with water or fuel, ready to go",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3123,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_tanked.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "tanked",
+   "keys": []
+  },
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

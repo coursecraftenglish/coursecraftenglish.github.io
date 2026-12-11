@@ -1,0 +1,44 @@
+{
+ "key": "up_close__phrase",
+ "word": "up close",
+ "exact_form": "up close",
+ "headword": "up close",
+ "part_of_speech": "phrase",
+ "definition": "from very near, so you can see small things",
+ "example": "At the zoo, we saw a giraffe up close.",
+ "sense_note": "Meaning: from very near, so you can see small things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3140,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_up_close.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  },
+  {
+   "word": "close",
+   "keys": [
+    "close__adv",
+    "close__close_friends"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
