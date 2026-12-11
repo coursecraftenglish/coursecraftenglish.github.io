@@ -1,0 +1,33 @@
+{
+ "key": "cousin__noun",
+ "word": "cousin",
+ "exact_form": "cousin",
+ "headword": "cousin",
+ "part_of_speech": "noun",
+ "definition": "the child of your aunt or uncle",
+ "example": "My cousin and I are the same age.",
+ "sense_note": "Meaning: the child of your aunt or uncle",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1870,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_cousin.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/cousin.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

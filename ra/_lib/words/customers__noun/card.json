@@ -1,0 +1,33 @@
+{
+ "key": "customers__noun",
+ "word": "customers",
+ "exact_form": "customers",
+ "headword": "customers",
+ "part_of_speech": "noun",
+ "definition": "people who buy things at a shop or a market.",
+ "example": "The shop has many customers on Saturday.",
+ "sense_note": "Meaning: people who buy things at a shop or a market.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1894,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_customers.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/customers.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

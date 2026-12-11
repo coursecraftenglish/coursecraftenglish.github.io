@@ -1,0 +1,33 @@
+{
+ "key": "copper__noun",
+ "word": "copper",
+ "exact_form": "copper",
+ "headword": "copper",
+ "part_of_speech": "noun",
+ "definition": "a shiny red-brown metal",
+ "example": "Old pots were made of copper.",
+ "sense_note": "Meaning: a shiny red-brown metal",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1863,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_copper.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/copper.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

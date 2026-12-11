@@ -1,0 +1,33 @@
+{
+ "key": "corn__noun",
+ "word": "corn",
+ "exact_form": "corn",
+ "headword": "corn",
+ "part_of_speech": "noun",
+ "definition": "a tall plant with yellow seeds that we eat",
+ "example": "I like corn with butter.",
+ "sense_note": "Meaning: a tall plant with yellow seeds that we eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1864,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_corn.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/corn.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

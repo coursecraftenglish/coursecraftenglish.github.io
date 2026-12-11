@@ -1,0 +1,33 @@
+{
+ "key": "crayfish__noun",
+ "word": "crayfish",
+ "exact_form": "crayfish",
+ "headword": "crayfish",
+ "part_of_speech": "noun",
+ "definition": "a small water animal like a little lobster, with a hard shell and two claws",
+ "example": "The crayfish hides under a rock in the stream.",
+ "sense_note": "Meaning: a small water animal like a little lobster, with a hard shell and two claws",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1878,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_crayfish.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/crayfish.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

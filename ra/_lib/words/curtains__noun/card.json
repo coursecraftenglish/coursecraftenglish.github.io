@@ -1,0 +1,33 @@
+{
+ "key": "curtains__noun",
+ "word": "curtains",
+ "exact_form": "curtains",
+ "headword": "curtain",
+ "part_of_speech": "noun",
+ "definition": "a piece of cloth that covers a window",
+ "example": "Please close the curtains.",
+ "sense_note": "Meaning: a piece of cloth that covers a window",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1893,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/curtain.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/curtains.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

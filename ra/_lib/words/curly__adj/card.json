@@ -1,0 +1,33 @@
+{
+ "key": "curly__adj",
+ "word": "curly",
+ "exact_form": "curly",
+ "headword": "curly",
+ "part_of_speech": "adjective",
+ "definition": "in round, twisted shapes (for hair)",
+ "example": "My cousin has curly red hair.",
+ "sense_note": "Meaning: in round, twisted shapes (for hair)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1892,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/curly.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/curly.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

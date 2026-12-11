@@ -1,0 +1,33 @@
+{
+ "key": "cry__noun",
+ "word": "cry",
+ "exact_form": "cry",
+ "headword": "cry",
+ "part_of_speech": "noun / verb",
+ "definition": "a loud shout; to cry out means to shout loudly",
+ "example": "We heard a cry for help.",
+ "sense_note": "Meaning: a loud shout; to cry out means to shout loudly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1887,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_cry_shout.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/cry.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

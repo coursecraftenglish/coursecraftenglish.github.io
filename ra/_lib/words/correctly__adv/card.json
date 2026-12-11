@@ -1,0 +1,33 @@
+{
+ "key": "correctly__adv",
+ "word": "correctly",
+ "exact_form": "correctly",
+ "headword": "correctly",
+ "part_of_speech": "adverb",
+ "definition": "in the right way",
+ "example": "She spelled the word correctly.",
+ "sense_note": "Meaning: in the right way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1867,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_correctly.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/correctly.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

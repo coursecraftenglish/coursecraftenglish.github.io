@@ -1,0 +1,28 @@
+{
+ "key": "crayons__noun",
+ "word": "crayons",
+ "exact_form": "crayons",
+ "headword": "crayon",
+ "part_of_speech": "noun",
+ "definition": "a stick of colored wax that you use to draw",
+ "example": "I color the sun with a yellow crayon.",
+ "sense_note": "Meaning: a stick of colored wax that you use to draw",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1879,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_crayon.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

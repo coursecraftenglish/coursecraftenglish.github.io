@@ -1,0 +1,33 @@
+{
+ "key": "cornfield__noun",
+ "word": "cornfield",
+ "exact_form": "cornfield",
+ "headword": "cornfield",
+ "part_of_speech": "noun",
+ "definition": "a field where corn grows",
+ "example": "The cornfield is green and tall.",
+ "sense_note": "Meaning: a field where corn grows",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1865,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_cornfield.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/cornfield.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "crawled__verb",
+ "word": "crawled",
+ "exact_form": "crawled",
+ "headword": "crawl",
+ "part_of_speech": "verb",
+ "definition": "to move on your hands and knees",
+ "example": "The baby crawled to her mom.",
+ "sense_note": "Meaning: to move on your hands and knees",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1877,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_crawled.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/crawled.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "crazy__adj",
+ "word": "crazy",
+ "exact_form": "crazy",
+ "headword": "crazy",
+ "part_of_speech": "adjective",
+ "definition": "very excited and wild",
+ "example": "The kids go crazy at the party.",
+ "sense_note": "Meaning: very excited and wild",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1880,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_crazy.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/crazy.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

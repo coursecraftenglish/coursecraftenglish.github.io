@@ -1,0 +1,33 @@
+{
+ "key": "creepy__adj",
+ "word": "creepy",
+ "exact_form": "creepy",
+ "headword": "creepy",
+ "part_of_speech": "adjective",
+ "definition": "a little scary in a strange way",
+ "example": "The old house looks creepy at night.",
+ "sense_note": "Meaning: a little scary in a strange way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1883,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/creepy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/creepy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

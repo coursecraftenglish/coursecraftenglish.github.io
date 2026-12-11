@@ -1,0 +1,33 @@
+{
+ "key": "daintily__adv",
+ "word": "daintily",
+ "exact_form": "daintily",
+ "headword": "daintily",
+ "part_of_speech": "adverb",
+ "definition": "in a small, careful and pretty way",
+ "example": "The cat walked daintily along the wall.",
+ "sense_note": "Meaning: in a small, careful and pretty way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1895,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/daintily.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/daintily.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
