@@ -1,0 +1,33 @@
+{
+ "key": "strength__noun",
+ "word": "strength",
+ "exact_form": "strength",
+ "headword": "strength",
+ "part_of_speech": "noun",
+ "definition": "the power to lift or move heavy things",
+ "example": "You need strength to lift this box.",
+ "sense_note": "Meaning: the power to lift or move heavy things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2727,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_strength.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/strength.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

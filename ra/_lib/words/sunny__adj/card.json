@@ -1,0 +1,33 @@
+{
+ "key": "sunny__adj",
+ "word": "sunny",
+ "exact_form": "sunny",
+ "headword": "sunny",
+ "part_of_speech": "adjective",
+ "definition": "full of sunshine",
+ "example": "It is a sunny day at the beach.",
+ "sense_note": "Meaning: full of sunshine",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2738,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_sunny.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/sunny.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

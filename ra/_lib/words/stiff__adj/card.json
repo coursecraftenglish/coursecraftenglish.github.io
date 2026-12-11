@@ -1,0 +1,33 @@
+{
+ "key": "stiff__adj",
+ "word": "stiff",
+ "exact_form": "stiff",
+ "headword": "stiff",
+ "part_of_speech": "adjective",
+ "definition": "hard to bend or move",
+ "example": "My legs are stiff after a long sleep.",
+ "sense_note": "Meaning: hard to bend or move",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2712,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_stiff.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/stiff.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "stew__noun",
+ "word": "stew",
+ "exact_form": "stew",
+ "headword": "stew",
+ "part_of_speech": "noun",
+ "definition": "a hot food with meat and vegetables cooked slowly in water",
+ "example": "We eat beef stew.",
+ "sense_note": "Meaning: a hot food with meat and vegetables cooked slowly in water",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2711,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_stew.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/stew.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

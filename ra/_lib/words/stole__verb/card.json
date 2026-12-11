@@ -1,0 +1,33 @@
+{
+ "key": "stole__verb",
+ "word": "stole",
+ "exact_form": "stole",
+ "headword": "steal",
+ "part_of_speech": "verb",
+ "definition": "to take something that is not yours",
+ "example": "The fox stole an egg!",
+ "sense_note": "Meaning: to take something that is not yours",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2715,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_steal.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/stole.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

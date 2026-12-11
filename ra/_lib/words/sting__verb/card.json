@@ -1,0 +1,33 @@
+{
+ "key": "sting__verb",
+ "word": "sting",
+ "exact_form": "sting",
+ "headword": "sting",
+ "part_of_speech": "verb",
+ "definition": "to hurt with a sharp point",
+ "example": "A bee can sting you.",
+ "sense_note": "Meaning: to hurt with a sharp point",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2713,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_sting.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/sting.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

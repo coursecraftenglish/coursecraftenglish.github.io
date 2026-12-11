@@ -1,0 +1,33 @@
+{
+ "key": "straw__noun",
+ "word": "straw",
+ "exact_form": "straw",
+ "headword": "straw",
+ "part_of_speech": "noun",
+ "definition": "dry stems of plants, used for animal beds",
+ "example": "The horse slept on clean straw.",
+ "sense_note": "Meaning: dry stems of plants, used for animal beds",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2722,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/straw.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/straw.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

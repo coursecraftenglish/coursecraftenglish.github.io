@@ -1,0 +1,33 @@
+{
+ "key": "stealthy__adj",
+ "word": "stealthy",
+ "exact_form": "stealthy",
+ "headword": "stealthy",
+ "part_of_speech": "adjective",
+ "definition": "quiet and secret, so no one notices",
+ "example": "The cat moved with stealthy steps.",
+ "sense_note": "Meaning: quiet and secret, so no one notices",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2709,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stealthy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/stealthy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "streets__noun",
+ "word": "streets",
+ "exact_form": "streets",
+ "headword": "street",
+ "part_of_speech": "noun",
+ "definition": "a road in a town with houses or shops on both sides",
+ "example": "I live on a quiet street.",
+ "sense_note": "Meaning: a road in a town with houses or shops on both sides",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2726,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_street.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/streets.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

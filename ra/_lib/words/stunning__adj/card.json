@@ -1,0 +1,33 @@
+{
+ "key": "stunning__adj",
+ "word": "stunning",
+ "exact_form": "stunning",
+ "headword": "stunning",
+ "part_of_speech": "adjective",
+ "definition": "extremely beautiful",
+ "example": "The view from the mountain was stunning.",
+ "sense_note": "Meaning: extremely beautiful",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2735,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stunning.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/stunning.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "stray__adj",
+ "word": "stray",
+ "exact_form": "stray",
+ "headword": "stray",
+ "part_of_speech": "adjective",
+ "definition": "loose; not in its place",
+ "example": "Mum tucked a stray hair behind my ear.",
+ "sense_note": "Meaning: loose; not in its place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2724,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stray.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/stray.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

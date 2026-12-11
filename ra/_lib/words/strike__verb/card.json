@@ -1,0 +1,33 @@
+{
+ "key": "strike__verb",
+ "word": "strike",
+ "exact_form": "strike",
+ "headword": "strike",
+ "part_of_speech": "verb",
+ "definition": "to hit fast and hard; struck = past of strike",
+ "example": "The snake can strike very fast.",
+ "sense_note": "Meaning: to hit fast and hard; struck = past of strike",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2730,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_strike.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/strike.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
