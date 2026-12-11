@@ -45,5 +45,321 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "vo",
+    "say": "voh",
+    "ph": [
+     "V",
+     "OW"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "cab",
+    "say": "KAB",
+    "ph": [
+     "K",
+     "AE",
+     "B"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "u",
+    "say": "yuh",
+    "ph": [
+     "Y",
+     "AH"
+    ],
+    "clip": "part3.mp3"
+   },
+   {
+    "t": "lar",
+    "say": "lair",
+    "ph": [
+     "L",
+     "EH",
+     "R"
+    ],
+    "clip": "part4.mp3"
+   },
+   {
+    "t": "y",
+    "say": "ee",
+    "ph": [
+     "IY"
+    ],
+    "clip": "part5.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "The y at the end says ee.",
+  "pron": [
+   "V",
+   "OW0",
+   "K",
+   "AE1",
+   "B",
+   "Y",
+   "AH0",
+   "L",
+   "EH2",
+   "R",
+   "IY0"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts2",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Voe.",
+    "Cab.",
+    "Yuh.",
+    "Lair.",
+    "Ee."
+   ],
+   "per_part": null,
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.106,
+    "join": {
+     "whisper": "vocabulary.",
+     "parakeet": "Vocabulary",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": -0.366,
+      "gop_alt": [
+       "V",
+       "DH"
+      ],
+      "whisper": ">> Vocality.",
+      "parakeet": "Vote.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.026,
+      "gop_alt": [
+       "B",
+       "D"
+      ],
+      "whisper": "Okay.",
+      "parakeet": "Vocabulary",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.18,
+      "gop": -0.029,
+      "gop_alt": [
+       "Y",
+       "IY"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Real",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.33,
+      "gop": -0.534,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": ">> Thank you.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.27,
+      "gop": -1.573,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "Okay.",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.292,
+    "join": {
+     "whisper": "Vol Cab, ya, lair. E.",
+     "parakeet": "V, cab, y, lair, e.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.289,
+      "gop_alt": [
+       "V",
+       "B"
+      ],
+      "whisper": "VUH",
+      "parakeet": "V",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.196,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Cab.",
+      "parakeet": "Cab",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.114,
+      "gop_alt": [
+       "Y",
+       "IY"
+      ],
+      "whisper": "Yeah.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.383,
+      "gop_alt": [
+       "EH",
+       "EY"
+      ],
+      "whisper": "Layer.",
+      "parakeet": "Lair",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -1.618,
+      "gop_alt": [
+       "IY",
+       "EY"
+      ],
+      "whisper": "E",
+      "parakeet": "E",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts2": {
+    "score": 0.409,
+    "join": {
+     "whisper": "Vo cab ya layer e",
+     "parakeet": "Vo, cab, y, lair, e.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.45,
+      "gop": 0.323,
+      "gop_alt": [
+       "V",
+       "DH"
+      ],
+      "whisper": "Vaux.",
+      "parakeet": "Though",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": 0.071,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "Cab.",
+      "parakeet": "Cab",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": 0.043,
+      "gop_alt": [
+       "Y",
+       "IY"
+      ],
+      "whisper": "Yeah.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.54,
+      "gop": -0.121,
+      "gop_alt": [
+       "EH",
+       "EY"
+      ],
+      "whisper": "Layer.",
+      "parakeet": "Lair",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.922,
+      "gop_alt": [
+       "IY",
+       "EY"
+      ],
+      "whisper": "E",
+      "parakeet": "E",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 \"vo\": Whisper heard \"Vaux\", Parakeet \"Though\" (vowel may sound short); part 3 \"u\" (yuh) heard as \"Yeah\": listen"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
