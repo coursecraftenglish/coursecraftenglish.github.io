@@ -1,0 +1,33 @@
+{
+ "key": "planter__noun",
+ "word": "planter",
+ "exact_form": "planter",
+ "headword": "planter",
+ "part_of_speech": "noun",
+ "definition": "a person who owns a big farm and grows crops",
+ "example": "The planter grew corn on his big farm.",
+ "sense_note": "Meaning: a person who owns a big farm and grows crops",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2443,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_planter.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/planter.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "possibilities__noun",
+ "word": "possibilities",
+ "exact_form": "possibilities",
+ "headword": "possibility",
+ "part_of_speech": "noun",
+ "definition": "something that could happen or could be true",
+ "example": "There are many possibilities for the weekend: the zoo, the park or the beach.",
+ "sense_note": "Meaning: something that could happen or could be true",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2460,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_possibility.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/possibilities.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

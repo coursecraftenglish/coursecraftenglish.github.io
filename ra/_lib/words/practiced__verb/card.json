@@ -1,0 +1,33 @@
+{
+ "key": "practiced__verb",
+ "word": "practiced",
+ "exact_form": "practiced",
+ "headword": "practice",
+ "part_of_speech": "verb",
+ "definition": "to do something again and again to get better",
+ "example": "I practice the piano every day.",
+ "sense_note": "Meaning: to do something again and again to get better",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2463,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_practice.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/practiced.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

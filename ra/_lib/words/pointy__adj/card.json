@@ -1,0 +1,33 @@
+{
+ "key": "pointy__adj",
+ "word": "pointy",
+ "exact_form": "pointy",
+ "headword": "pointy",
+ "part_of_speech": "adjective",
+ "definition": "with a sharp end",
+ "example": "My pencil is pointy.",
+ "sense_note": "Meaning: with a sharp end",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2451,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_pointy.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/pointy.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "precious__adj",
+ "word": "precious",
+ "exact_form": "precious",
+ "headword": "precious",
+ "part_of_speech": "adjective",
+ "definition": "very special and loved",
+ "example": "My puppy is precious to me.",
+ "sense_note": "Meaning: very special and loved",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2465,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_precious.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/precious.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

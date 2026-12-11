@@ -1,0 +1,33 @@
+{
+ "key": "portable__adj",
+ "word": "portable",
+ "exact_form": "portable",
+ "headword": "portable",
+ "part_of_speech": "adjective",
+ "definition": "easy to carry",
+ "example": "A laptop is a portable computer.",
+ "sense_note": "Meaning: easy to carry",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2459,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_portable.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/portable.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

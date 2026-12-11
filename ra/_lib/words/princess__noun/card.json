@@ -1,0 +1,33 @@
+{
+ "key": "princess__noun",
+ "word": "princess",
+ "exact_form": "princess",
+ "headword": "princess",
+ "part_of_speech": "noun",
+ "definition": "the daughter of a king or a chief",
+ "example": "The princess lived in a big house.",
+ "sense_note": "Meaning: the daughter of a king or a chief",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2471,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_princess.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/princess.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

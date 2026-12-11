@@ -1,0 +1,33 @@
+{
+ "key": "plucked__verb",
+ "word": "plucked",
+ "exact_form": "plucked",
+ "headword": "pluck",
+ "part_of_speech": "verb",
+ "definition": "to pull something out quickly",
+ "example": "She plucked a flower from the garden.",
+ "sense_note": "Meaning: to pull something out quickly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2446,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_pluck.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/plucked.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

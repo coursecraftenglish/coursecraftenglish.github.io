@@ -1,0 +1,33 @@
+{
+ "key": "point__verb",
+ "word": "point",
+ "exact_form": "point",
+ "headword": "point",
+ "part_of_speech": "verb",
+ "definition": "to face toward one side or direction",
+ "example": "The leaves point down to the ground.",
+ "sense_note": "Meaning: to face toward one side or direction",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2450,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_point.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/point.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

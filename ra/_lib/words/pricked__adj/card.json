@@ -1,0 +1,33 @@
+{
+ "key": "pricked__adj",
+ "word": "pricked",
+ "exact_form": "pricked",
+ "headword": "pricked",
+ "part_of_speech": "adjective",
+ "definition": "standing up (for ears)",
+ "example": "The dog's ears pricked up when it heard the bell.",
+ "sense_note": "Meaning: standing up (for ears)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2468,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/pricked.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/pricked.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

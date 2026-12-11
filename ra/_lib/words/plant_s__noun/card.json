@@ -1,0 +1,33 @@
+{
+ "key": "plant_s__noun",
+ "word": "plant's",
+ "exact_form": "plant's",
+ "headword": "plant",
+ "part_of_speech": "noun",
+ "definition": "a living thing that grows in soil and has leaves",
+ "example": "My plant needs water every day.",
+ "sense_note": "Meaning: a living thing that grows in soil and has leaves",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2441,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_plant.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/plant_s.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

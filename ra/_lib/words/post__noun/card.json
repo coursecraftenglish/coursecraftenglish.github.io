@@ -1,0 +1,33 @@
+{
+ "key": "post__noun",
+ "word": "post",
+ "exact_form": "post",
+ "headword": "post",
+ "part_of_speech": "noun",
+ "definition": "a strong stick of wood that stands in the ground",
+ "example": "He tied the horse to the post.",
+ "sense_note": "Meaning: a strong stick of wood that stands in the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2461,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_post.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/post.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

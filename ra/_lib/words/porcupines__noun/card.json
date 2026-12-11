@@ -1,0 +1,33 @@
+{
+ "key": "porcupines__noun",
+ "word": "porcupines",
+ "exact_form": "porcupines",
+ "headword": "porcupine",
+ "part_of_speech": "noun",
+ "definition": "an animal with long, sharp points all over its back",
+ "example": "A porcupine is a mammal.",
+ "sense_note": "Meaning: an animal with long, sharp points all over its back",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2458,
+ "source_sites": [
+  "allkindsanimals-8bc3e1"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_porcupine.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/porcupines.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

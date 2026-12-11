@@ -1,0 +1,28 @@
+{
+ "key": "prepared__verb",
+ "word": "prepared",
+ "exact_form": "prepared",
+ "headword": "prepare",
+ "part_of_speech": "verb",
+ "definition": "to get ready for something",
+ "example": "We prepared for the trip by packing bags.",
+ "sense_note": "Meaning: to get ready for something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2466,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_prepare.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

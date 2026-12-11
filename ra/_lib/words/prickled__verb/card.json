@@ -1,0 +1,33 @@
+{
+ "key": "prickled__verb",
+ "word": "prickled",
+ "exact_form": "prickled",
+ "headword": "prickle",
+ "part_of_speech": "verb",
+ "definition": "to give a tingly feeling on your skin",
+ "example": "Goosebumps prickled on my arms.",
+ "sense_note": "Meaning: to give a tingly feeling on your skin",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2469,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/prickle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/prickled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

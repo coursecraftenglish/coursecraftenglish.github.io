@@ -1,0 +1,33 @@
+{
+ "key": "plates__noun",
+ "word": "plates",
+ "exact_form": "plates",
+ "headword": "plate",
+ "part_of_speech": "noun",
+ "definition": "a flat dish for food",
+ "example": "Put the food on the plate.",
+ "sense_note": "Meaning: a flat dish for food",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2444,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_plate.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/plates.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
