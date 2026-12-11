@@ -1,0 +1,28 @@
+{
+ "key": "snoring__verb",
+ "word": "snoring",
+ "exact_form": "snoring",
+ "headword": "snore",
+ "part_of_speech": "verb",
+ "definition": "to make a noisy sound when you sleep",
+ "example": "Dad snores very loudly.",
+ "sense_note": "Meaning: to make a noisy sound when you sleep",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2654,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_snore.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "smoothing__verb",
+ "word": "smoothing",
+ "exact_form": "smoothing",
+ "headword": "smooth",
+ "part_of_speech": "verb",
+ "definition": "to make something flat and neat with your hand",
+ "example": "She smoothed her hair.",
+ "sense_note": "Meaning: to make something flat and neat with your hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2644,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_smooth.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/smoothing.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "space__noun",
+ "word": "space",
+ "exact_form": "space",
+ "headword": "space",
+ "part_of_speech": "noun",
+ "definition": "room to move and live",
+ "example": "Fish need space to swim.",
+ "sense_note": "Meaning: room to move and live",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2673,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_space.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/space.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

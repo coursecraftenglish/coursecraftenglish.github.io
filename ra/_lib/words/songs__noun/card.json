@@ -1,0 +1,33 @@
+{
+ "key": "songs__noun",
+ "word": "songs",
+ "exact_form": "songs",
+ "headword": "song",
+ "part_of_speech": "noun",
+ "definition": "music with words that you sing",
+ "example": "We sang a birthday song.",
+ "sense_note": "Meaning: music with words that you sing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2670,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_song.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/songs.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "snuggled__verb",
+ "word": "snuggled",
+ "exact_form": "snuggled",
+ "headword": "snuggle",
+ "part_of_speech": "verb",
+ "definition": "to lie close and warm",
+ "example": "I snuggled under my blanket.",
+ "sense_note": "Meaning: to lie close and warm",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2658,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/snuggle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/snuggled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

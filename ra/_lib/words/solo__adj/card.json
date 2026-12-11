@@ -1,0 +1,33 @@
+{
+ "key": "solo__adj",
+ "word": "solo",
+ "exact_form": "solo",
+ "headword": "solo",
+ "part_of_speech": "adjective",
+ "definition": "alone, with no one else",
+ "example": "It was my first solo bike ride.",
+ "sense_note": "Meaning: alone, with no one else",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2667,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_solo.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/solo.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

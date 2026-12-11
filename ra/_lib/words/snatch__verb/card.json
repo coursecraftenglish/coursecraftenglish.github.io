@@ -1,0 +1,33 @@
+{
+ "key": "snatch__verb",
+ "word": "snatch",
+ "exact_form": "snatch",
+ "headword": "snatch",
+ "part_of_speech": "verb",
+ "definition": "to take something very fast",
+ "example": "The bird snatched my chip!",
+ "sense_note": "Meaning: to take something very fast",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2649,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_snatch.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/snatch.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

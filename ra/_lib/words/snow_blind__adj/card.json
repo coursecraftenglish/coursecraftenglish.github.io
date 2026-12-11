@@ -1,0 +1,33 @@
+{
+ "key": "snow_blind__adj",
+ "word": "snow-blind",
+ "exact_form": "snow-blind",
+ "headword": "snow-blind",
+ "part_of_speech": "adjective",
+ "definition": "so white and snowy that you can not see",
+ "example": "It was a snow-blind day.",
+ "sense_note": "Meaning: so white and snowy that you can not see",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2657,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_snow_blind.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/snow_blind.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

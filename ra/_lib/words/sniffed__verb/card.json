@@ -1,0 +1,33 @@
+{
+ "key": "sniffed__verb",
+ "word": "sniffed",
+ "exact_form": "sniffed",
+ "headword": "sniff",
+ "part_of_speech": "verb",
+ "definition": "to breathe in through your nose to smell something",
+ "example": "The dog sniffed my bag.",
+ "sense_note": "Meaning: to breathe in through your nose to smell something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2653,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/sniff.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sniffed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

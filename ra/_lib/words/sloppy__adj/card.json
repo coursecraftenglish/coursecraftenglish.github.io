@@ -1,0 +1,33 @@
+{
+ "key": "sloppy__adj",
+ "word": "sloppy",
+ "exact_form": "sloppy",
+ "headword": "sloppy",
+ "part_of_speech": "adjective",
+ "definition": "wet and messy",
+ "example": "My dog ate a sloppy bowl of food.",
+ "sense_note": "Meaning: wet and messy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2640,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_sloppy.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/sloppy.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

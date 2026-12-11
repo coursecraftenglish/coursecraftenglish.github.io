@@ -1,0 +1,33 @@
+{
+ "key": "snaps__noun",
+ "word": "snaps",
+ "exact_form": "snaps",
+ "headword": "snap",
+ "part_of_speech": "noun",
+ "definition": "a metal clip that closes with a click",
+ "example": "The leash has a snap.",
+ "sense_note": "Meaning: a metal clip that closes with a click",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2648,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_snap.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/snaps.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}
