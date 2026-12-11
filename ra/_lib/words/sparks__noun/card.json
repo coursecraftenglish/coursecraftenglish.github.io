@@ -1,0 +1,33 @@
+{
+ "key": "sparks__noun",
+ "word": "sparks",
+ "exact_form": "sparks",
+ "headword": "spark",
+ "part_of_speech": "noun",
+ "definition": "a tiny flash of light or a small feeling",
+ "example": "A spark of hope came back to her.",
+ "sense_note": "Meaning: a tiny flash of light or a small feeling",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1307,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/spark.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/sparks.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

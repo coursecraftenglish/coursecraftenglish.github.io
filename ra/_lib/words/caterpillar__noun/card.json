@@ -1,0 +1,33 @@
+{
+ "key": "caterpillar__noun",
+ "word": "caterpillar",
+ "exact_form": "caterpillar",
+ "headword": "caterpillar",
+ "part_of_speech": "noun",
+ "definition": "a small long animal like a worm that becomes a butterfly",
+ "example": "The caterpillar eats leaves.",
+ "sense_note": "Meaning: a small long animal like a worm that becomes a butterfly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1283,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_caterpillar.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/caterpillar.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

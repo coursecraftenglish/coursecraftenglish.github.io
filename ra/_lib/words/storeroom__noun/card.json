@@ -1,0 +1,33 @@
+{
+ "key": "storeroom__noun",
+ "word": "storeroom",
+ "exact_form": "storeroom",
+ "headword": "storeroom",
+ "part_of_speech": "noun",
+ "definition": "a room where things are kept",
+ "example": "The paint is in the storeroom.",
+ "sense_note": "Meaning: a room where things are kept",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1309,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/storeroom.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/storeroom.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

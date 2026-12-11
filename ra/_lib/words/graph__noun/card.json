@@ -1,0 +1,33 @@
+{
+ "key": "graph__noun",
+ "word": "graph",
+ "exact_form": "graph",
+ "headword": "graph",
+ "part_of_speech": "noun",
+ "definition": "a picture that shows numbers or facts with bars, lines or dots",
+ "example": "The graph shows our favorite fruits.",
+ "sense_note": "Meaning: a picture that shows numbers or facts with bars, lines or dots",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1288,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_graph.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/graph.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

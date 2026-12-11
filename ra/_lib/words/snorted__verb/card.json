@@ -1,0 +1,33 @@
+{
+ "key": "snorted__verb",
+ "word": "snorted",
+ "exact_form": "snorted",
+ "headword": "snort",
+ "part_of_speech": "verb",
+ "definition": "to push air out of your nose with a loud sound",
+ "example": "The pig snorted in the mud.",
+ "sense_note": "Meaning: to push air out of your nose with a loud sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1304,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/snort.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/snorted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "skookum__name",
+ "word": "skookum",
+ "exact_form": "skookum",
+ "headword": "skookum",
+ "part_of_speech": "name",
+ "definition": "the lead dog in this story; his name means smart",
+ "example": "Skookum runs at the front.",
+ "sense_note": "Meaning: the lead dog in this story; his name means smart",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1302,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_skookum.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/skookum.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

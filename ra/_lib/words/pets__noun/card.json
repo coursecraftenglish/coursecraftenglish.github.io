@@ -1,0 +1,33 @@
+{
+ "key": "pets__noun",
+ "word": "pets",
+ "exact_form": "pets",
+ "headword": "pet",
+ "part_of_speech": "noun",
+ "definition": "an animal that lives with you at home",
+ "example": "My pet is a goldfish.",
+ "sense_note": "Meaning: an animal that lives with you at home",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1295,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_pet.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/pets.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

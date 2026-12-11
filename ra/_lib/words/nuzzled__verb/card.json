@@ -1,0 +1,33 @@
+{
+ "key": "nuzzled__verb",
+ "word": "nuzzled",
+ "exact_form": "nuzzled",
+ "headword": "nuzzle",
+ "part_of_speech": "verb",
+ "definition": "to rub or push gently with the nose",
+ "example": "The puppy nuzzled my hand.",
+ "sense_note": "Meaning: to rub or push gently with the nose",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1293,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/nuzzle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/nuzzled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

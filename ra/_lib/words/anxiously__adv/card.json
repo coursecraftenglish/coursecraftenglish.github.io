@@ -1,0 +1,33 @@
+{
+ "key": "anxiously__adv",
+ "word": "anxiously",
+ "exact_form": "anxiously",
+ "headword": "anxiously",
+ "part_of_speech": "adverb",
+ "definition": "in a worried way",
+ "example": "She waited anxiously for her test results.",
+ "sense_note": "Meaning: in a worried way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1312,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/anxiously.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/anxiously.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "realised__verb",
+ "word": "realised",
+ "exact_form": "realised",
+ "headword": "realise",
+ "part_of_speech": "verb",
+ "definition": "to suddenly understand or notice something",
+ "example": "I realised I had forgotten my lunch.",
+ "sense_note": "Meaning: to suddenly understand or notice something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1298,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/realise.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/realised.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

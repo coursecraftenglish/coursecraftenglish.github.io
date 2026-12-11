@@ -1,0 +1,33 @@
+{
+ "key": "hawk__name",
+ "word": "hawk",
+ "exact_form": "hawk",
+ "headword": "hawk",
+ "part_of_speech": "name",
+ "definition": "one of the sled dogs in this story (a hawk is also a big bird)",
+ "example": "Hawk chases Skookum in the snow.",
+ "sense_note": "Meaning: one of the sled dogs in this story (a hawk is also a big bird)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1289,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_hawk.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/hawk.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

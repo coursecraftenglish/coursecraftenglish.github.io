@@ -1,0 +1,33 @@
+{
+ "key": "ribbons__noun",
+ "word": "ribbons",
+ "exact_form": "ribbons",
+ "headword": "ribbon",
+ "part_of_speech": "noun",
+ "definition": "a long, thin piece of pretty cloth",
+ "example": "She tied a red ribbon in her hair.",
+ "sense_note": "Meaning: a long, thin piece of pretty cloth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1299,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/ribbon.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/ribbons.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

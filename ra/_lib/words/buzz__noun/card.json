@@ -1,0 +1,33 @@
+{
+ "key": "buzz__noun",
+ "word": "buzz",
+ "exact_form": "buzz",
+ "headword": "buzz",
+ "part_of_speech": "noun (sound word)",
+ "definition": "the sound a bug makes when it flies",
+ "example": "I hear the buzz of a bee near the flowers.",
+ "sense_note": "Meaning: the sound a bug makes when it flies",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1315,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_buzz.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/buzz.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

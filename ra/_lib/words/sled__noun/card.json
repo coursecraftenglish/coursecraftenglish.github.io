@@ -1,0 +1,33 @@
+{
+ "key": "sled__noun",
+ "word": "sled",
+ "exact_form": "sled",
+ "headword": "sled",
+ "part_of_speech": "noun",
+ "definition": "a flat thing that slides on snow; people or dogs pull it",
+ "example": "We ride the sled down the snowy hill.",
+ "sense_note": "Meaning: a flat thing that slides on snow; people or dogs pull it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1303,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_sled.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/sled.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

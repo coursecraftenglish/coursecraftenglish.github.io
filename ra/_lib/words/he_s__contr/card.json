@@ -1,0 +1,24 @@
+{
+ "key": "he_s__contr",
+ "word": "he's",
+ "exact_form": "he's",
+ "headword": "he's",
+ "part_of_speech": "contraction",
+ "definition": "he is or he has",
+ "example": "He's my brother.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1290,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

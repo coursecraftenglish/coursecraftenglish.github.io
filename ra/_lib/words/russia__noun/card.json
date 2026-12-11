@@ -1,0 +1,33 @@
+{
+ "key": "russia__noun",
+ "word": "russia",
+ "exact_form": "russia",
+ "headword": "russia",
+ "part_of_speech": "proper noun (country)",
+ "definition": "a very big, cold country in Europe and Asia",
+ "example": "It snows a lot in Russia.",
+ "sense_note": "Meaning: a very big, cold country in Europe and Asia",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1300,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_russia.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/russia.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "pull__verb",
+ "word": "pull",
+ "exact_form": "pull",
+ "headword": "pull",
+ "part_of_speech": "verb",
+ "definition": "to move something toward you or behind you",
+ "example": "I pull my wagon.",
+ "sense_note": "Meaning: to move something toward you or behind you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 5
+ },
+ "rank": 1297,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_pull.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/pull.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

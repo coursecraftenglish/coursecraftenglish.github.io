@@ -1,0 +1,33 @@
+{
+ "key": "cat__noun",
+ "word": "cat",
+ "exact_form": "cat",
+ "headword": "cat",
+ "part_of_speech": "noun",
+ "definition": "a small furry pet that says meow",
+ "example": "My cat likes to sleep.",
+ "sense_note": "Meaning: a small furry pet that says meow",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 4
+ },
+ "rank": 1316,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_cat.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/cat.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
