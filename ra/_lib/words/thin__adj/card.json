@@ -25,9 +25,107 @@
  },
  "clip": {
   "file": "clip.mp3",
-  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/thin.mp3",
-  "source_site": "roadrunner-e1251c",
-  "voice": "Omar V2"
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11 (replaced the Omar V2 clip: the Say it engine heard it as a different word)",
+  "voice": "Remy",
+  "previous": {
+   "file": "clip.mp3",
+   "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/thin.mp3",
+   "source_site": "roadrunner-e1251c",
+   "voice": "Omar V2"
+  }
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "th",
+    "say": "th",
+    "ph": [
+     "TH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "in",
+    "say": "in",
+    "ph": [
+     "IH",
+     "N"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "For th, let your tongue peek out between your teeth.",
+  "pron": [
+   "TH",
+   "IH1",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": -0.062,
+    "join": {
+     "whisper": "SIN!",
+     "parakeet": "Sin.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.15,
+      "gop": -0.179,
+      "gop_alt": [
+       "TH",
+       "F"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": -0.068,
+      "gop_alt": [
+       "N",
+       "L"
+      ],
+      "whisper": "Then.",
+      "parakeet": "Then",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "joined parts not heard as the word (Whisper 'SIN!', Parakeet 'Sin.')"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0,
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
 }

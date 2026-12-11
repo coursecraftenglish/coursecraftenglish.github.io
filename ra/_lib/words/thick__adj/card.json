@@ -36,5 +36,101 @@
   "source_site": "plantsplaces-624ed6",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "th",
+    "say": "th",
+    "ph": [
+     "TH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ick",
+    "say": "ik",
+    "ph": [
+     "IH",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "For th, let your tongue peek out between your teeth.",
+  "pron": [
+   "TH",
+   "IH1",
+   "K"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": -0.537,
+    "join": {
+     "whisper": "DICK!",
+     "parakeet": "Today.",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.05,
+      "gop": -1.724,
+      "gop_alt": [
+       "TH",
+       "DH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "T",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.348,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Stick.",
+      "parakeet": "Six.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 1 duration 0.05 s",
+   "part 1 \"th\": no listener agrees (Whisper '[BLANK_AUDIO]', Parakeet 'T', closest other sound TH->DH)",
+   "part 2 \"ick\": no listener agrees (Whisper 'Stick.', Parakeet 'Six.', closest other sound IH->EH)",
+   "joined parts not heard as the word (Whisper 'DICK!', Parakeet 'Today.')"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0,
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
+ }
 }

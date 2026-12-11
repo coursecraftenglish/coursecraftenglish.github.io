@@ -30,5 +30,133 @@
   "source_site": "energydebate-b9c81f",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sun",
+    "say": "SUN",
+    "ph": [
+     "S",
+     "AH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "light",
+    "say": "liet",
+    "ph": [
+     "L",
+     "AY",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "S",
+   "AH1",
+   "N",
+   "L",
+   "AY2",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.84,
+    "join": {
+     "whisper": "Sun might.",
+     "parakeet": "Sun might",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": -0.439,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Sun!",
+      "parakeet": "Sun",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": 0.2,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "Might.",
+      "parakeet": "Might.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.462,
+    "join": {
+     "whisper": "Sun, Leot.",
+     "parakeet": "Son Liat",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.51,
+      "gop": -0.252,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "Sun.",
+      "parakeet": "Sun",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": -1.386,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "Liet.",
+      "parakeet": "Liat.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "joined parts not heard as the word (Whisper 'Sun might.', Parakeet 'Sun might')"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

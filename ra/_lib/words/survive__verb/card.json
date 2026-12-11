@@ -37,5 +37,132 @@
   "source_site": "plantsplaces-624ed6",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sur",
+    "say": "ser",
+    "ph": [
+     "S",
+     "ER"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "vive",
+    "say": "VIEV",
+    "ph": [
+     "V",
+     "AY",
+     "V"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "S",
+   "ER0",
+   "V",
+   "AY1",
+   "V"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Ser.",
+    "Viev."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.201,
+    "join": {
+     "whisper": "Survive.",
+     "parakeet": "Survive",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.109,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Sir",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.406,
+      "gop_alt": [
+       "V",
+       "F"
+      ],
+      "whisper": ">> Survive.",
+      "parakeet": "Revive.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.228,
+    "join": {
+     "whisper": "[Music]",
+     "parakeet": "Ser, Vieve.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.43,
+      "gop": -2.021,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Sarah.",
+      "parakeet": "Sir",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.288,
+      "gop_alt": [
+       "V",
+       "DH"
+      ],
+      "whisper": "We have.",
+      "parakeet": "Viev.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

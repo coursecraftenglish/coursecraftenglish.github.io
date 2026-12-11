@@ -40,5 +40,98 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "tr",
+    "say": "tr",
+    "ph": [
+     "T",
+     "R"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ee",
+    "say": "ee",
+    "ph": [
+     "IY"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "T",
+   "R",
+   "IY1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": -0.164,
+    "join": {
+     "whisper": "Tree.",
+     "parakeet": "Tree",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.32,
+      "gop": -0.258,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "True.",
+      "parakeet": "Tree",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -1.585,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "Free.",
+      "parakeet": "Hi.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 \"ee\": no listener agrees (Whisper 'Free.', Parakeet 'Hi.', closest other sound IY->IH)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0,
+    1
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }
