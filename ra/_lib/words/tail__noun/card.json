@@ -29,5 +29,170 @@
   "source_site": "roadrunner-e1251c",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "t",
+    "say": "t",
+    "ph": [
+     "T"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ail",
+    "say": "ayl",
+    "ph": [
+     "EY",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "T",
+   "EY1",
+   "L"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "tts+cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.106,
+    "join": {
+     "whisper": "Tail.",
+     "parakeet": "Tail.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": 0.399,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": 0.025,
+      "gop_alt": [
+       "EY",
+       "EH"
+      ],
+      "whisper": "Hail.",
+      "parakeet": "Hail.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.039,
+    "join": {
+     "whisper": "to IEL.",
+     "parakeet": "To aisle.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.2,
+      "gop": -2.726,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Tuh.",
+      "parakeet": "T",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.145,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "I'll",
+      "parakeet": "I'll",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.081,
+    "join": {
+     "whisper": "Hail!",
+     "parakeet": "To hail.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.2,
+      "gop": -2.726,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Tuh.",
+      "parakeet": "T",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": 0.025,
+      "gop_alt": [
+       "EY",
+       "EH"
+      ],
+      "whisper": "Hail.",
+      "parakeet": "Hail.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

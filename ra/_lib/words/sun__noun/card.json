@@ -37,5 +37,177 @@
   "source_site": "energydebate-b9c81f",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "un",
+    "say": "un",
+    "ph": [
+     "AH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "S",
+   "AH1",
+   "N"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.36,
+    "join": {
+     "whisper": "Sun!",
+     "parakeet": "Sun",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.3,
+      "gop": -999999950.748,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "S-",
+      "parakeet": "So",
+      "hiss": {
+       "hi_ratio": 0.73,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": 0.038,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Done.",
+      "parakeet": "Then",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.275,
+    "join": {
+     "whisper": "S.",
+     "parakeet": "S un",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": -7.413,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "S.",
+      "parakeet": "S",
+      "hiss": {
+       "hi_ratio": 0.25,
+       "dur": 0.4,
+       "ok": false
+      },
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -0.299,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "In.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.725,
+    "join": {
+     "whisper": "Sun!",
+     "parakeet": "Sun",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.3,
+      "gop": -999999950.748,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "S-",
+      "parakeet": "So",
+      "hiss": {
+       "hi_ratio": 0.73,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -0.299,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "In.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

@@ -29,5 +29,164 @@
   "source_site": "worldupclose-cf9cba",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sug",
+    "say": "SHOOG",
+    "ph": [
+     "SH",
+     "UH",
+     "G"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ar",
+    "say": "er",
+    "ph": [
+     "ER"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "SH",
+   "UH1",
+   "G",
+   "ER0"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.327,
+    "join": {
+     "whisper": "Sugar.",
+     "parakeet": "Sugar",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.49,
+      "gop": -0.091,
+      "gop_alt": [
+       "UH",
+       "AH"
+      ],
+      "whisper": "Sugar.",
+      "parakeet": "Sugar",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.2,
+      "gop": -0.912,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.086,
+    "join": {
+     "whisper": "Shoogh!",
+     "parakeet": "Shoog Er.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.68,
+      "gop": -0.651,
+      "gop_alt": [
+       "UH",
+       "UW"
+      ],
+      "whisper": "Shug!",
+      "parakeet": "Shug.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": 0.045,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Er",
+      "parakeet": "Mm.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.714,
+    "join": {
+     "whisper": "Shoulder.",
+     "parakeet": "Sugar.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.49,
+      "gop": -0.091,
+      "gop_alt": [
+       "UH",
+       "AH"
+      ],
+      "whisper": "Sugar.",
+      "parakeet": "Sugar",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": 0.045,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Er",
+      "parakeet": "Mm.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

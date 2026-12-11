@@ -29,5 +29,94 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sis",
+    "say": "SIS",
+    "ph": [
+     "S",
+     "IH",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ters",
+    "say": "terz",
+    "ph": [
+     "T",
+     "ER",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "S",
+   "IH1",
+   "S",
+   "T",
+   "ER0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.539,
+    "join": {
+     "whisper": "Sisters!",
+     "parakeet": "Sisters",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.59,
+      "gop": -2.793,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Sis!",
+      "parakeet": "Sis",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.79,
+      "gop": -0.145,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "DERS!",
+      "parakeet": "Stirs.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

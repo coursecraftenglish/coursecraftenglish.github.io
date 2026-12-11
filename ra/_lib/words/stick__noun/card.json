@@ -29,5 +29,164 @@
   "source_site": "wolfwolf-3aa3cb",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "st",
+    "say": "st",
+    "ph": [
+     "S",
+     "T"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ick",
+    "say": "ik",
+    "ph": [
+     "IH",
+     "K"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "S",
+   "T",
+   "IH1",
+   "K"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.025,
+    "join": {
+     "whisper": "Stick.",
+     "parakeet": "Stick.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.884,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "St",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -1.425,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "Dick.",
+      "parakeet": "Dick.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.225,
+    "join": {
+     "whisper": "Stick.",
+     "parakeet": "Stick.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.42,
+      "gop": -1.447,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "[SOUND]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.499,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "Ick.",
+      "parakeet": "Ick.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.45,
+    "join": {
+     "whisper": "Stick!",
+     "parakeet": "Stick.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.884,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "St",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.499,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "Ick.",
+      "parakeet": "Ick.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

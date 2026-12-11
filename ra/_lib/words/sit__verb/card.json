@@ -29,5 +29,177 @@
   "source_site": "surprisereunion-97620c",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "it",
+    "say": "it",
+    "ph": [
+     "IH",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "S",
+   "IH1",
+   "T"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.4,
+    "join": {
+     "whisper": "Sit.",
+     "parakeet": "Sit.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 1.877,
+      "gop_alt": [
+       "S",
+       "SH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "See?",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -0.799,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "It's it.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.2,
+    "join": {
+     "whisper": "S-it.",
+     "parakeet": "S it.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -5.866,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "S.",
+      "parakeet": "S",
+      "hiss": {
+       "hi_ratio": 0.31,
+       "dur": 0.45,
+       "ok": false
+      },
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.737,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "It.",
+      "parakeet": "It",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.85,
+    "join": {
+     "whisper": "Sit!",
+     "parakeet": "Sit",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 1.877,
+      "gop_alt": [
+       "S",
+       "SH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "See?",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.737,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "It.",
+      "parakeet": "It",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
