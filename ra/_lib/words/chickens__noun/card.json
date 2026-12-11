@@ -1,0 +1,40 @@
+{
+ "key": "chickens__noun",
+ "word": "chickens",
+ "exact_form": "chickens",
+ "headword": "chickens",
+ "part_of_speech": "noun",
+ "definition": "farm birds. Chickens give us eggs.",
+ "example": "The chickens eat corn on the farm.",
+ "sense_note": "Meaning: farm birds. Chickens give us eggs.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 765,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a farm bird that lays eggs",
+   "example": "The chicken lives on a farm.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_chickens.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/chickens.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "missed__verb",
+ "word": "missed",
+ "exact_form": "missed",
+ "headword": "miss",
+ "part_of_speech": "verb",
+ "definition": "to feel sad because someone is not with you",
+ "example": "I miss my grandma when she goes home.",
+ "sense_note": "Meaning: to feel sad because someone is not with you",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 779,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_miss.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

@@ -1,0 +1,50 @@
+{
+ "key": "shell__noun",
+ "word": "shell",
+ "exact_form": "shell",
+ "headword": "shell",
+ "part_of_speech": "noun",
+ "definition": "the hard cover on a turtle, a snail or an egg",
+ "example": "The snail hides in its shell.",
+ "sense_note": "Meaning: the hard cover on a turtle, a snail or an egg",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 754,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a hard cover on the outside of some animals",
+   "example": "The snail goes into its shell.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a hard cover on the outside of an egg or some animals",
+   "example": "The egg has a hard white shell.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_shell.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/shell.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

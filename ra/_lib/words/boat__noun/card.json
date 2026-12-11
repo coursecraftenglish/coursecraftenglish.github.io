@@ -1,0 +1,40 @@
+{
+ "key": "boat__noun",
+ "word": "boat",
+ "exact_form": "boat",
+ "headword": "boat",
+ "part_of_speech": "noun",
+ "definition": "something that carries people on water",
+ "example": "We went on a boat on the lake.",
+ "sense_note": "Meaning: something that carries people on water",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 762,
+ "source_sites": [
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a thing that carries people or things on water",
+   "example": "We rode a boat on the lake.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_boat.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/boat.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

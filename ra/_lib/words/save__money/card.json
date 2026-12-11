@@ -1,0 +1,33 @@
+{
+ "key": "save__money",
+ "word": "save",
+ "exact_form": "save",
+ "headword": "save",
+ "part_of_speech": "verb",
+ "definition": "to keep money and not use it now.",
+ "example": "I save my coins in a piggy bank.",
+ "sense_note": "Meaning: to keep money and not use it now.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 750,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_save.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/save.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

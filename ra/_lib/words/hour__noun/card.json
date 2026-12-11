@@ -1,0 +1,40 @@
+{
+ "key": "hour__noun",
+ "word": "hour",
+ "exact_form": "hour",
+ "headword": "hour",
+ "part_of_speech": "noun",
+ "definition": "60 minutes",
+ "example": "I play outside for one hour.",
+ "sense_note": "Meaning: 60 minutes",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 775,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "sixty minutes",
+   "example": "The movie is one hour long.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_hour.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/hour.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

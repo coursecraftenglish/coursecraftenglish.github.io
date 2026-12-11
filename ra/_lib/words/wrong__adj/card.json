@@ -1,0 +1,33 @@
+{
+ "key": "wrong__adj",
+ "word": "wrong",
+ "exact_form": "wrong",
+ "headword": "wrong",
+ "part_of_speech": "adjective",
+ "definition": "not right; not OK",
+ "example": "Something is wrong with my bike.",
+ "sense_note": "Meaning: not right; not OK",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 760,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_wrong.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/wrong.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

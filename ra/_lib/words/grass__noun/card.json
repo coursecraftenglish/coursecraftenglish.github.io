@@ -1,0 +1,33 @@
+{
+ "key": "grass__noun",
+ "word": "grass",
+ "exact_form": "grass",
+ "headword": "grass",
+ "part_of_speech": "noun",
+ "definition": "the green plants on the ground in a park",
+ "example": "The grass is wet in the morning.",
+ "sense_note": "Meaning: the green plants on the ground in a park",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 771,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/2.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/grass.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

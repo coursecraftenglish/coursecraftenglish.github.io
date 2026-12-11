@@ -1,0 +1,40 @@
+{
+ "key": "owl__noun",
+ "word": "owl",
+ "exact_form": "owl",
+ "headword": "owl",
+ "part_of_speech": "noun (animal)",
+ "definition": "a bird with big eyes that is awake at night and says \"who, who\"",
+ "example": "The owl sat on a branch at night.",
+ "sense_note": "Meaning: a bird with big eyes that is awake at night and says \"who, who\"",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 780,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a bird with big eyes that is awake at night",
+   "example": "The owl says hoo-hoo.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_owl.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/owl.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

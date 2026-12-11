@@ -1,0 +1,40 @@
+{
+ "key": "michigan__place",
+ "word": "michigan",
+ "exact_form": "michigan",
+ "headword": "michigan",
+ "part_of_speech": "place",
+ "definition": "a state in the United States",
+ "example": "Michigan has big lakes.",
+ "sense_note": "Meaning: a state in the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 778,
+ "source_sites": [
+  "allaboard-190c13",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a big place in the north of the United States. It has many farms and very big lakes.",
+   "example": "Michigan has big lakes and apple farms.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_michigan.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/michigan.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

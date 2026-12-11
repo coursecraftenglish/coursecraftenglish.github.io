@@ -1,0 +1,40 @@
+{
+ "key": "giggled__verb",
+ "word": "giggled",
+ "exact_form": "giggled",
+ "headword": "giggle",
+ "part_of_speech": "verb",
+ "definition": "to laugh in a quiet, silly way",
+ "example": "The girls giggled at the funny picture.",
+ "sense_note": "Meaning: to laugh in a quiet, silly way",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 769,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to laugh in a small, silly way",
+   "example": "The baby giggles.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/giggle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/giggled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

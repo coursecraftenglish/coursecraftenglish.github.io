@@ -1,0 +1,28 @@
+{
+ "key": "knows__verb",
+ "word": "knows",
+ "exact_form": "knows",
+ "headword": "know",
+ "part_of_speech": "verb",
+ "definition": "to have something in your mind; to understand or remember",
+ "example": "She knows the answer.",
+ "sense_note": "Meaning: to have something in your mind; to understand or remember",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 777,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_know.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

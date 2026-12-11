@@ -1,0 +1,44 @@
+{
+ "key": "tree__noun",
+ "word": "tree",
+ "exact_form": "tree",
+ "headword": "tree",
+ "part_of_speech": "noun",
+ "definition": "a very tall plant with a thick trunk and many leaves",
+ "example": "A bird lives in the tree.",
+ "sense_note": "Meaning: a very tall plant with a thick trunk and many leaves",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 758,
+ "source_sites": [
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a tall plant with a trunk, branches and leaves",
+   "example": "Birds sit in the tree.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_tree.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/tree.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

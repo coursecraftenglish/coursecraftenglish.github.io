@@ -1,0 +1,40 @@
+{
+ "key": "scientists__noun",
+ "word": "scientists",
+ "exact_form": "scientists",
+ "headword": "scientist",
+ "part_of_speech": "noun",
+ "definition": "a person who studies how the world works",
+ "example": "The scientist looks at a plant in her lab.",
+ "sense_note": "Meaning: a person who studies how the world works",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 751,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person who asks questions and does tests to learn about the world",
+   "example": "The scientist looks at a leaf.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_scientist.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/scientists.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

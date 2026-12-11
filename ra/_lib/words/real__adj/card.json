@@ -1,0 +1,40 @@
+{
+ "key": "real__adj",
+ "word": "real",
+ "exact_form": "real",
+ "headword": "real",
+ "part_of_speech": "adjective",
+ "definition": "true; not fake",
+ "example": "This is a real diamond.",
+ "sense_note": "Meaning: true; not fake",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 749,
+ "source_sites": [
+  "allaboard-190c13",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not pretend; it is really there",
+   "example": "Is that a real dog or a toy?",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_real.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/real.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

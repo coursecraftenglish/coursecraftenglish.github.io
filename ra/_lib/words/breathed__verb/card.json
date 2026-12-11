@@ -1,0 +1,40 @@
+{
+ "key": "breathed__verb",
+ "word": "breathed",
+ "exact_form": "breathed",
+ "headword": "breath",
+ "part_of_speech": "noun",
+ "definition": "the air that goes in and out of your body",
+ "example": "Take a deep breath before you jump.",
+ "sense_note": "Meaning: the air that goes in and out of your body",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 763,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to take air in and out of your body; \"breathed life\" = made it alive",
+   "example": "Breathe in deeply.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/breath.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/breathed.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

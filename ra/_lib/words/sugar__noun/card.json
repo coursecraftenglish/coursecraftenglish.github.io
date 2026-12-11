@@ -1,0 +1,33 @@
+{
+ "key": "sugar__noun",
+ "word": "sugar",
+ "exact_form": "sugar",
+ "headword": "sugar",
+ "part_of_speech": "noun",
+ "definition": "small white pieces that make food and drinks sweet",
+ "example": "I put a little sugar on my strawberries.",
+ "sense_note": "Meaning: small white pieces that make food and drinks sweet",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 757,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_sugar.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/sugar.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

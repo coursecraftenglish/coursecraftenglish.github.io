@@ -1,0 +1,33 @@
+{
+ "key": "glad__adj",
+ "word": "glad",
+ "exact_form": "glad",
+ "headword": "glad",
+ "part_of_speech": "adjective",
+ "definition": "happy",
+ "example": "I'm glad you came!",
+ "sense_note": "Meaning: happy",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 770,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_glad.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/glad.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

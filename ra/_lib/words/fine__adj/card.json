@@ -1,0 +1,33 @@
+{
+ "key": "fine__adj",
+ "word": "fine",
+ "exact_form": "fine",
+ "headword": "fine",
+ "part_of_speech": "adjective",
+ "definition": "very good; nice and well made",
+ "example": "She wore a fine dress to the party.",
+ "sense_note": "Meaning: very good; nice and well made",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 768,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_fine.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/fine.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

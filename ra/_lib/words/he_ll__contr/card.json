@@ -1,0 +1,30 @@
+{
+ "key": "he_ll__contr",
+ "word": "he'll",
+ "exact_form": "he'll",
+ "headword": "he'll",
+ "part_of_speech": "contraction",
+ "definition": "he will",
+ "example": "He'll be here soon.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 774,
+ "source_sites": [
+  "allaboard-190c13",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/he_ll.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

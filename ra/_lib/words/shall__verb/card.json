@@ -1,0 +1,33 @@
+{
+ "key": "shall__verb",
+ "word": "shall",
+ "exact_form": "shall",
+ "headword": "shall",
+ "part_of_speech": "verb",
+ "definition": "will (an old way to say it)",
+ "example": "You shall go to the party!",
+ "sense_note": "Meaning: will (an old way to say it)",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 753,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_shall_not.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/shall.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

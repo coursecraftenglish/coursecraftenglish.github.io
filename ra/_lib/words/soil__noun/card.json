@@ -1,0 +1,40 @@
+{
+ "key": "soil__noun",
+ "word": "soil",
+ "exact_form": "soil",
+ "headword": "soil",
+ "part_of_speech": "noun",
+ "definition": "the top layer of the ground where plants grow",
+ "example": "The seed grows in the soil.",
+ "sense_note": "Meaning: the top layer of the ground where plants grow",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 755,
+ "source_sites": [
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the top brown part of the ground where plants grow",
+   "example": "Plants grow in soil.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_soil.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/soil.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

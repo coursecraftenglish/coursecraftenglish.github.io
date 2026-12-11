@@ -1,0 +1,40 @@
+{
+ "key": "money__noun",
+ "word": "money",
+ "exact_form": "money",
+ "headword": "money",
+ "part_of_speech": "noun",
+ "definition": "coins and paper money. You use money to buy things.",
+ "example": "Money can buy food and toys.",
+ "sense_note": "Meaning: coins and paper money. You use money to buy things.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 746,
+ "source_sites": [
+  "deltona-c5f010",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "coins and paper you use to buy things",
+   "example": "I save my money in a piggy bank.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_money.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/money.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

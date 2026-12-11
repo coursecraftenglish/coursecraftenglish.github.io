@@ -1,0 +1,25 @@
+{
+ "key": "you_ll__contr",
+ "word": "you'll",
+ "exact_form": "you'll",
+ "headword": "you'll",
+ "part_of_speech": "contraction",
+ "definition": "you will",
+ "example": "You'll like this game.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 761,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

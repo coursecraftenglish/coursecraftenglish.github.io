@@ -1,0 +1,40 @@
+{
+ "key": "workers__noun",
+ "word": "workers",
+ "exact_form": "workers",
+ "headword": "workers",
+ "part_of_speech": "noun",
+ "definition": "people who work at a job.",
+ "example": "The workers build a new house.",
+ "sense_note": "Meaning: people who work at a job.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 759,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person who does a job",
+   "example": "The workers are building a new school.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_workers.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/workers.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

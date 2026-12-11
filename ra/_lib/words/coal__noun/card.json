@@ -1,0 +1,40 @@
+{
+ "key": "coal__noun",
+ "word": "coal",
+ "exact_form": "coal",
+ "headword": "coal",
+ "part_of_speech": "noun",
+ "definition": "black rocks you burn to make heat",
+ "example": "The train burned coal to move.",
+ "sense_note": "Meaning: black rocks you burn to make heat",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 767,
+ "source_sites": [
+  "allaboard-190c13",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a hard black rock from the ground; people burn it for heat",
+   "example": "Coal is black and dusty.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/14.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/coal.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

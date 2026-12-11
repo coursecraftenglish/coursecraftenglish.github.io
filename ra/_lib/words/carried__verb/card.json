@@ -1,0 +1,28 @@
+{
+ "key": "carried__verb",
+ "word": "carried",
+ "exact_form": "carried",
+ "headword": "carry",
+ "part_of_speech": "verb",
+ "definition": "to hold something and take it with you",
+ "example": "He carried the heavy box upstairs.",
+ "sense_note": "Meaning: to hold something and take it with you",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 764,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_carry.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

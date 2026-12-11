@@ -1,0 +1,33 @@
+{
+ "key": "pulled__verb",
+ "word": "pulled",
+ "exact_form": "pulled",
+ "headword": "pull",
+ "part_of_speech": "verb",
+ "definition": "to move something toward you or behind you",
+ "example": "The horse pulls the cart.",
+ "sense_note": "Meaning: to move something toward you or behind you",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 747,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_pull.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/pulled.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

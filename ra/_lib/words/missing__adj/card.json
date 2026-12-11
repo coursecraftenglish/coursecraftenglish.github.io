@@ -1,0 +1,28 @@
+{
+ "key": "missing__adj",
+ "word": "missing",
+ "exact_form": "missing",
+ "headword": "missing",
+ "part_of_speech": "adjective",
+ "definition": "lost; not where it should be",
+ "example": "One of my shoes is missing.",
+ "sense_note": "Meaning: lost; not where it should be",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 6
+ },
+ "rank": 745,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_miss.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}
