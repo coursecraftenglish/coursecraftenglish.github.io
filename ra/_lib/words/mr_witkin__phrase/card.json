@@ -1,0 +1,39 @@
+{
+ "key": "mr_witkin__phrase",
+ "word": "mr. witkin",
+ "exact_form": "mr. witkin",
+ "headword": "mr. witkin",
+ "part_of_speech": "proper noun (name)",
+ "definition": "Grandma's father (Rose's dad)",
+ "example": "Mr. Witkin had six children.",
+ "sense_note": "Meaning: Grandma's father (Rose's dad)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3062,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_witkin.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "mr",
+   "keys": []
+  },
+  {
+   "word": "witkin",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

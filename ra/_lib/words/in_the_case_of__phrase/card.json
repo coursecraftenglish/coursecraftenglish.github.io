@@ -1,0 +1,53 @@
+{
+ "key": "in_the_case_of__phrase",
+ "word": "in the case of",
+ "exact_form": "in the case of",
+ "headword": "in the case of",
+ "part_of_speech": "phrase",
+ "definition": "when we talk about",
+ "example": "In the case of my dog, he loves baths!",
+ "sense_note": "Meaning: when we talk about",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3023,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_case.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "the",
+   "keys": [
+    "the__art"
+   ]
+  },
+  {
+   "word": "case",
+   "keys": []
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

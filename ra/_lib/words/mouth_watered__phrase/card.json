@@ -1,0 +1,41 @@
+{
+ "key": "mouth_watered__phrase",
+ "word": "mouth watered",
+ "exact_form": "mouth watered",
+ "headword": "mouth watered",
+ "part_of_speech": "phrase",
+ "definition": "you want to eat because the food looks yummy",
+ "example": "My mouth watered when I saw the pizza.",
+ "sense_note": "Meaning: you want to eat because the food looks yummy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3059,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_water_mouth.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "mouth",
+   "keys": [
+    "mouth__noun"
+   ]
+  },
+  {
+   "word": "watered",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

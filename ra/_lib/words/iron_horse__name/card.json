@@ -1,0 +1,41 @@
+{
+ "key": "iron_horse__name",
+ "word": "iron horse",
+ "exact_form": "iron horse",
+ "headword": "iron horse",
+ "part_of_speech": "name",
+ "definition": "an old nickname for a steam train: strong like iron, fast like a horse",
+ "example": "People called the train the Iron Horse.",
+ "sense_note": "Meaning: an old nickname for a steam train: strong like iron, fast like a horse",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3027,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_iron.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "iron",
+   "keys": []
+  },
+  {
+   "word": "horse",
+   "keys": [
+    "horse__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

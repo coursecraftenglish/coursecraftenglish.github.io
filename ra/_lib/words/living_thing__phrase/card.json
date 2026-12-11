@@ -1,0 +1,44 @@
+{
+ "key": "living_thing__phrase",
+ "word": "living thing",
+ "exact_form": "living thing",
+ "headword": "living thing",
+ "part_of_speech": "noun",
+ "definition": "something that is alive and grows, like a plant, an animal or a person",
+ "example": "A tree is a living thing. A rock is not.",
+ "sense_note": "Meaning: something that is alive and grows, like a plant, an animal or a person",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3045,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_living_thing.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "living",
+   "keys": [
+    "living__adj",
+    "living__verb"
+   ]
+  },
+  {
+   "word": "thing",
+   "keys": [
+    "thing__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,44 @@
+{
+ "key": "inside_out__phrase",
+ "word": "inside out",
+ "exact_form": "inside out",
+ "headword": "inside out",
+ "part_of_speech": "phrase",
+ "definition": "to know something very, very well",
+ "example": "She knows her math facts inside out.",
+ "sense_note": "Meaning: to know something very, very well",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3025,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_inside.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "inside",
+   "keys": [
+    "inside__prep",
+    "inside__adv"
+   ]
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

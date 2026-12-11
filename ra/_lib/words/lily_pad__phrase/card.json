@@ -1,0 +1,39 @@
+{
+ "key": "lily_pad__phrase",
+ "word": "lily pad",
+ "exact_form": "lily pad",
+ "headword": "lily pad",
+ "part_of_speech": "noun",
+ "definition": "a big, flat, round leaf that floats on a pond",
+ "example": "A frog sat on a lily pad.",
+ "sense_note": "Meaning: a big, flat, round leaf that floats on a pond",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3043,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/lily_pad.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "lily",
+   "keys": []
+  },
+  {
+   "word": "pad",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

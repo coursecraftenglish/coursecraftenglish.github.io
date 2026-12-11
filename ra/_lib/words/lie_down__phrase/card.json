@@ -1,0 +1,41 @@
+{
+ "key": "lie_down__phrase",
+ "word": "lie down",
+ "exact_form": "lie down",
+ "headword": "lie down",
+ "part_of_speech": "verb",
+ "definition": "to put your body flat on something",
+ "example": "I lie down on my bed.",
+ "sense_note": "Meaning: to put your body flat on something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3041,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_lie.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "lie",
+   "keys": []
+  },
+  {
+   "word": "down",
+   "keys": [
+    "down__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

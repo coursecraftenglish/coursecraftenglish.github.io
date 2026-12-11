@@ -1,0 +1,44 @@
+{
+ "key": "mu_shu__phrase",
+ "word": "mu shu",
+ "exact_form": "mu shu",
+ "headword": "mu shu",
+ "part_of_speech": "noun",
+ "definition": "a Chinese dish of meat and vegetables rolled in thin pancakes",
+ "example": "We eat mu shu at a restaurant.",
+ "sense_note": "Meaning: a Chinese dish of meat and vegetables rolled in thin pancakes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3063,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_mu_shu.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/mu_shu.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "mu",
+   "keys": []
+  },
+  {
+   "word": "shu",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

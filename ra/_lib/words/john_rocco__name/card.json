@@ -1,0 +1,44 @@
+{
+ "key": "john_rocco__name",
+ "word": "john rocco",
+ "exact_form": "john rocco",
+ "headword": "john rocco",
+ "part_of_speech": "name",
+ "definition": "the man who wrote this story and drew the pictures",
+ "example": "John Rocco wrote Wolf! Wolf!",
+ "sense_note": "Meaning: the man who wrote this story and drew the pictures",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3030,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_john_rocco.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/john_rocco.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "john",
+   "keys": []
+  },
+  {
+   "word": "rocco",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

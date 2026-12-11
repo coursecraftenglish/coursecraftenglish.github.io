@@ -1,0 +1,39 @@
+{
+ "key": "miss_celia__phrase",
+ "word": "miss celia",
+ "exact_form": "miss celia",
+ "headword": "miss celia",
+ "part_of_speech": "proper noun (person)",
+ "definition": "the oldest woman in Lucius's cabin. She taught the children letters in secret.",
+ "example": "Miss Celia drew letters in the dirt.",
+ "sense_note": "Meaning: the oldest woman in Lucius's cabin. She taught the children letters in secret.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3055,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_miss_celia.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "miss",
+   "keys": []
+  },
+  {
+   "word": "celia",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

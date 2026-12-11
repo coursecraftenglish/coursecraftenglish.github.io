@@ -1,0 +1,39 @@
+{
+ "key": "linda_heller__phrase",
+ "word": "linda heller",
+ "exact_form": "linda heller",
+ "headword": "linda heller",
+ "part_of_speech": "proper noun (person)",
+ "definition": "the writer of this story",
+ "example": "Linda Heller wrote this story.",
+ "sense_note": "Meaning: the writer of this story",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3044,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_author.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "linda",
+   "keys": []
+  },
+  {
+   "word": "heller",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

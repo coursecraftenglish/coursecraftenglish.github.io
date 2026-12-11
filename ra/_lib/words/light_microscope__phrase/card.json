@@ -1,0 +1,44 @@
+{
+ "key": "light_microscope__phrase",
+ "word": "light microscope",
+ "exact_form": "light microscope",
+ "headword": "light microscope",
+ "part_of_speech": "noun",
+ "definition": "a microscope that uses light to show small things; we use this kind in school",
+ "example": "We look at onion skin with a light microscope in class.",
+ "sense_note": "Meaning: a microscope that uses light to show small things; we use this kind in school",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3042,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_light_microscope.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "light",
+   "keys": [
+    "light__verb",
+    "light__noun"
+   ]
+  },
+  {
+   "word": "microscope",
+   "keys": [
+    "microscope__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

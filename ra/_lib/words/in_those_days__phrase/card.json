@@ -1,0 +1,49 @@
+{
+ "key": "in_those_days__phrase",
+ "word": "in those days",
+ "exact_form": "in those days",
+ "headword": "in those days",
+ "part_of_speech": "phrase",
+ "definition": "a long time ago; at that time",
+ "example": "In those days, there were no phones.",
+ "sense_note": "Meaning: a long time ago; at that time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3024,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_those_days.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "those",
+   "keys": [
+    "those__det"
+   ]
+  },
+  {
+   "word": "days",
+   "keys": [
+    "days__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

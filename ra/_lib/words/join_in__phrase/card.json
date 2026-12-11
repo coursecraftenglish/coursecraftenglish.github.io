@@ -1,0 +1,41 @@
+{
+ "key": "join_in__phrase",
+ "word": "join in",
+ "exact_form": "join in",
+ "headword": "join in",
+ "part_of_speech": "phrase",
+ "definition": "to start doing something with other people",
+ "example": "Can I join in the game?",
+ "sense_note": "Meaning: to start doing something with other people",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3033,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_join_in.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "join",
+   "keys": []
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

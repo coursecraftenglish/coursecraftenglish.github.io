@@ -1,0 +1,39 @@
+{
+ "key": "lucius_jackson__phrase",
+ "word": "lucius jackson",
+ "exact_form": "lucius jackson",
+ "headword": "lucius jackson",
+ "part_of_speech": "proper noun (person)",
+ "definition": "the boy who writes the diary in this story. He is 12 years old and lives at Fort Mose.",
+ "example": "Lucius writes in his diary every week.",
+ "sense_note": "Meaning: the boy who writes the diary in this story. He is 12 years old and lives at Fort Mose.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3050,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_lucius.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "lucius",
+   "keys": []
+  },
+  {
+   "word": "jackson",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

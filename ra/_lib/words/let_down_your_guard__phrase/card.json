@@ -1,0 +1,53 @@
+{
+ "key": "let_down_your_guard__phrase",
+ "word": "let down your guard",
+ "exact_form": "let down your guard",
+ "headword": "let down your guard",
+ "part_of_speech": "phrase",
+ "definition": "to stop being careful about danger",
+ "example": "Don't let down your guard near a busy road.",
+ "sense_note": "Meaning: to stop being careful about danger",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3040,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_guard.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "let",
+   "keys": [
+    "let__verb"
+   ]
+  },
+  {
+   "word": "down",
+   "keys": [
+    "down__adv"
+   ]
+  },
+  {
+   "word": "your",
+   "keys": [
+    "your__det"
+   ]
+  },
+  {
+   "word": "guard",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

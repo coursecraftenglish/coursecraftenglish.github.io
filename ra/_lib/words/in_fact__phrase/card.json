@@ -1,0 +1,43 @@
+{
+ "key": "in_fact__phrase",
+ "word": "in fact",
+ "exact_form": "in fact",
+ "headword": "in fact",
+ "part_of_speech": "phrase",
+ "definition": "really; the truth is",
+ "example": "I like cake. In fact, I love it!",
+ "sense_note": "Meaning: really; the truth is",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3018,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_fact.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "fact",
+   "keys": [
+    "fact__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

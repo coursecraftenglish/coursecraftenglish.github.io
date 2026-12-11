@@ -1,0 +1,44 @@
+{
+ "key": "look_for__phrase",
+ "word": "look for",
+ "exact_form": "look for",
+ "headword": "look for",
+ "part_of_speech": "verb",
+ "definition": "to try to find something",
+ "example": "I am looking for my shoes.",
+ "sense_note": "Meaning: to try to find something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3048,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_looking.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "look",
+   "keys": [
+    "look__verb",
+    "look__seem"
+   ]
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

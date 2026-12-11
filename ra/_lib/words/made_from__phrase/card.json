@@ -1,0 +1,43 @@
+{
+ "key": "made_from__phrase",
+ "word": "made from",
+ "exact_form": "made from",
+ "headword": "made from",
+ "part_of_speech": "phrase",
+ "definition": "used to show what a thing comes from",
+ "example": "Paper is made from trees.",
+ "sense_note": "Meaning: used to show what a thing comes from",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3051,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_made_from.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "made",
+   "keys": [
+    "made__verb"
+   ]
+  },
+  {
+   "word": "from",
+   "keys": [
+    "from__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

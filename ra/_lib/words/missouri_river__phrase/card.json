@@ -1,0 +1,41 @@
+{
+ "key": "missouri_river__phrase",
+ "word": "missouri river",
+ "exact_form": "missouri river",
+ "headword": "missouri river",
+ "part_of_speech": "proper noun",
+ "definition": "a very long river in the United States",
+ "example": "The Missouri River is the longest river in the United States.",
+ "sense_note": "Meaning: a very long river in the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3056,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_missouri.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "missouri",
+   "keys": []
+  },
+  {
+   "word": "river",
+   "keys": [
+    "river__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

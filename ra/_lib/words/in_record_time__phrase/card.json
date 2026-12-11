@@ -1,0 +1,51 @@
+{
+ "key": "in_record_time__phrase",
+ "word": "in record time",
+ "exact_form": "in record time",
+ "headword": "in record time",
+ "part_of_speech": "phrase",
+ "definition": "faster than ever before",
+ "example": "She finished her homework in record time!",
+ "sense_note": "Meaning: faster than ever before",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3019,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_record.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "record",
+   "keys": [
+    "record__verb"
+   ]
+  },
+  {
+   "word": "time",
+   "keys": [
+    "time__occasion",
+    "time__noun",
+    "time__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "lots_of__phrase",
+ "word": "lots of",
+ "exact_form": "lots of",
+ "headword": "lots of",
+ "part_of_speech": "phrase",
+ "definition": "a big amount; many or much",
+ "example": "There are lots of apples on the tree.",
+ "sense_note": "Meaning: a big amount; many or much",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3049,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_lots.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "lots",
+   "keys": []
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

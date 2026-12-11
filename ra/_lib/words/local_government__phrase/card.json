@@ -1,0 +1,43 @@
+{
+ "key": "local_government__phrase",
+ "word": "local government",
+ "exact_form": "local government",
+ "headword": "local government",
+ "part_of_speech": "noun",
+ "definition": "the people who lead and help one town or city",
+ "example": "Our local government fixed the road near my school.",
+ "sense_note": "Meaning: the people who lead and help one town or city",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3046,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_local_government.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "local",
+   "keys": [
+    "local__adj"
+   ]
+  },
+  {
+   "word": "government",
+   "keys": [
+    "government__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,43 @@
+{
+ "key": "mapped_out__phrase",
+ "word": "mapped out",
+ "exact_form": "mapped out",
+ "headword": "mapped out",
+ "part_of_speech": "phrase",
+ "definition": "drew a plan or map to show where things are",
+ "example": "We mapped out our garden.",
+ "sense_note": "Meaning: drew a plan or map to show where things are",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3053,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_mapped_out.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "mapped",
+   "keys": [
+    "mapped__noun"
+   ]
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

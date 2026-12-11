@@ -1,0 +1,43 @@
+{
+ "key": "in_return__phrase",
+ "word": "in return",
+ "exact_form": "in return",
+ "headword": "in return",
+ "part_of_speech": "phrase",
+ "definition": "to give something back for what you get",
+ "example": "I helped her, and in return she helped me.",
+ "sense_note": "Meaning: to give something back for what you get",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3020,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_return.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  },
+  {
+   "word": "return",
+   "keys": [
+    "return__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,39 @@
+{
+ "key": "ironing_board__phrase",
+ "word": "ironing board",
+ "exact_form": "ironing board",
+ "headword": "ironing board",
+ "part_of_speech": "noun",
+ "definition": "a long narrow table where you iron clothes",
+ "example": "Mom put the shirt on the ironing board.",
+ "sense_note": "Meaning: a long narrow table where you iron clothes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3028,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_ironing.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "ironing",
+   "keys": []
+  },
+  {
+   "word": "board",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

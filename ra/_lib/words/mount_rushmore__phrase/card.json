@@ -1,0 +1,39 @@
+{
+ "key": "mount_rushmore__phrase",
+ "word": "mount rushmore",
+ "exact_form": "mount rushmore",
+ "headword": "mount rushmore",
+ "part_of_speech": "noun (place)",
+ "definition": "a big mountain in America with the faces of four presidents cut into the rock",
+ "example": "Mount Rushmore is in South Dakota.",
+ "sense_note": "Meaning: a big mountain in America with the faces of four presidents cut into the rock",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3057,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_rushmore.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "mount",
+   "keys": []
+  },
+  {
+   "word": "rushmore",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
