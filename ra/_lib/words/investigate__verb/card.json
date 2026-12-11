@@ -40,5 +40,221 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "in",
+    "say": "in",
+    "ph": [
+     "IH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ves",
+    "say": "VES",
+    "ph": [
+     "V",
+     "EH",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ti",
+    "say": "tuh",
+    "ph": [
+     "T",
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "gate",
+    "say": "gayt",
+    "ph": [
+     "G",
+     "EY",
+     "T"
+    ],
+    "clip": "part4.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: in · VES · tuh · gayt.",
+  "pron": [
+   "IH2",
+   "N",
+   "V",
+   "EH1",
+   "S",
+   "T",
+   "AH0",
+   "G",
+   "EY2",
+   "T"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "In.",
+    "Ves.",
+    "Tuh.",
+    "Gayt."
+   ],
+   "per_part": [
+    "tts",
+    "cut",
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.352,
+    "join": {
+     "whisper": "Investigate.",
+     "parakeet": "Investigate.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -0.087,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "in",
+      "parakeet": "In",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -0.096,
+      "gop_alt": [
+       "V",
+       "DH"
+      ],
+      "whisper": "Best.",
+      "parakeet": "Vest",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.17,
+      "gop": -0.568,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.51,
+      "gop": -0.434,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "date.",
+      "parakeet": "The goat.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.441,
+    "join": {
+     "whisper": "In vest gate.",
+     "parakeet": "In Vest Gate.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.36,
+      "gop": -0.013,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "in.",
+      "parakeet": "In",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": -0.27,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "This.",
+      "parakeet": "Ves.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.18,
+      "gop": -0.355,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.56,
+      "gop": -0.335,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "Gate.",
+      "parakeet": "Gate.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 3 \"ti\": no listener agrees (Whisper '[BLANK_AUDIO]', Parakeet 'Yeah.', closest other sound T->P)"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    2
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }

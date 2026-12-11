@@ -34,5 +34,127 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "in",
+    "say": "in",
+    "ph": [
+     "IH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "fer",
+    "say": "FER",
+    "ph": [
+     "F",
+     "ER"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "IH2",
+   "N",
+   "F",
+   "ER1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.565,
+    "join": {
+     "whisper": "infer.",
+     "parakeet": "Infer",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.23,
+      "gop": 0.086,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "in",
+      "parakeet": "Influenced",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.6,
+      "gop": 0.174,
+      "gop_alt": [
+       "F",
+       "V"
+      ],
+      "whisper": "First.",
+      "parakeet": "Fur.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.339,
+    "join": {
+     "whisper": "in fair.",
+     "parakeet": "In fair.",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.34,
+      "gop": -0.123,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "in.",
+      "parakeet": "In",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.322,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Fair.",
+      "parakeet": "Fair.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

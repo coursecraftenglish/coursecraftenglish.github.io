@@ -38,5 +38,175 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "im",
+    "say": "im",
+    "ph": [
+     "IH",
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "port",
+    "say": "PORT",
+    "ph": [
+     "P",
+     "AO",
+     "R",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ant",
+    "say": "unt",
+    "ph": [
+     "AH",
+     "N",
+     "T"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: im · PORT · unt.",
+  "pron": [
+   "IH2",
+   "M",
+   "P",
+   "AO1",
+   "R",
+   "T",
+   "AH0",
+   "N",
+   "T"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Im.",
+    "Port.",
+    "Unt."
+   ],
+   "per_part": [
+    "tts",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.117,
+    "join": {
+     "whisper": "important.",
+     "parakeet": "Important",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.19,
+      "gop": -0.262,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Impact.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": -0.444,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Horton.",
+      "parakeet": "Important.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.295,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "*T*",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.64,
+    "join": {
+     "whisper": "Import.",
+     "parakeet": "Import unt",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.38,
+      "gop": -0.444,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "in.",
+      "parakeet": "In",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.5,
+      "gop": -0.129,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Port.",
+      "parakeet": "Port",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.09,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "But...",
+      "parakeet": "Unt",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
