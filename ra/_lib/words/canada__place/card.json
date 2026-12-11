@@ -1,0 +1,33 @@
+{
+ "key": "canada__place",
+ "word": "canada",
+ "exact_form": "canada",
+ "headword": "canada",
+ "part_of_speech": "place",
+ "definition": "a big country north of the United States",
+ "example": "It snows a lot in Canada.",
+ "sense_note": "Meaning: a big country north of the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1787,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_canada.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/canada.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

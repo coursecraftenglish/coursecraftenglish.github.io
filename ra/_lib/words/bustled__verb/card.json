@@ -1,0 +1,33 @@
+{
+ "key": "bustled__verb",
+ "word": "bustled",
+ "exact_form": "bustled",
+ "headword": "bustle",
+ "part_of_speech": "verb",
+ "definition": "to move around in a busy, quick way",
+ "example": "Mum bustled around the kitchen.",
+ "sense_note": "Meaning: to move around in a busy, quick way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1781,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/bustle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/bustled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

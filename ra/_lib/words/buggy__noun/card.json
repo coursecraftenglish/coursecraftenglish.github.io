@@ -1,0 +1,33 @@
+{
+ "key": "buggy__noun",
+ "word": "buggy",
+ "exact_form": "buggy",
+ "headword": "buggy",
+ "part_of_speech": "noun",
+ "definition": "a small cart that a horse pulls",
+ "example": "They rode to town in a horse and buggy.",
+ "sense_note": "Meaning: a small cart that a horse pulls",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1770,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/21.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/buggy.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

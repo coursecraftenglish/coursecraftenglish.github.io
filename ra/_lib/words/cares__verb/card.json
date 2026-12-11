@@ -1,0 +1,33 @@
+{
+ "key": "cares__verb",
+ "word": "cares",
+ "exact_form": "cares",
+ "headword": "care",
+ "part_of_speech": "verb",
+ "definition": "to look after someone and keep them safe; to take care of means to look after",
+ "example": "I take care of my little brother.",
+ "sense_note": "Meaning: to look after someone and keep them safe; to take care of means to look after",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1790,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_care.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/cares.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

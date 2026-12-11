@@ -1,0 +1,33 @@
+{
+ "key": "buffalo__noun",
+ "word": "buffalo",
+ "exact_form": "buffalo",
+ "headword": "buffalo",
+ "part_of_speech": "noun",
+ "definition": "a big, strong animal with horns and thick fur",
+ "example": "A buffalo eats grass on the plains.",
+ "sense_note": "Meaning: a big, strong animal with horns and thick fur",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1769,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_buffalo.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/buffalo.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

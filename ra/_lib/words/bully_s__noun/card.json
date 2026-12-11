@@ -1,0 +1,33 @@
+{
+ "key": "bully_s__noun",
+ "word": "bully's",
+ "exact_form": "bully's",
+ "headword": "bully",
+ "part_of_speech": "noun",
+ "definition": "someone who is mean and scares or hurts others again and again",
+ "example": "The bully took his ball, so he told the teacher.",
+ "sense_note": "Meaning: someone who is mean and scares or hurts others again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1773,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_bully.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/bully_s.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

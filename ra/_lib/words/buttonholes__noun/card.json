@@ -1,0 +1,33 @@
+{
+ "key": "buttonholes__noun",
+ "word": "buttonholes",
+ "exact_form": "buttonholes",
+ "headword": "buttonhole",
+ "part_of_speech": "noun",
+ "definition": "the small hole in clothes that a button goes through",
+ "example": "Push the button through the buttonhole.",
+ "sense_note": "Meaning: the small hole in clothes that a button goes through",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1782,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_buttonhole.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/buttonholes.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

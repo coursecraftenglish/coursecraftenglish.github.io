@@ -1,0 +1,33 @@
+{
+ "key": "carving__verb",
+ "word": "carving",
+ "exact_form": "carving",
+ "headword": "carve",
+ "part_of_speech": "verb",
+ "definition": "to cut wood or stone to make a shape",
+ "example": "The workers carve the stone with tools.",
+ "sense_note": "Meaning: to cut wood or stone to make a shape",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1792,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_carve.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/carving.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

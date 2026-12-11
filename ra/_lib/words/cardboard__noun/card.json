@@ -1,0 +1,33 @@
+{
+ "key": "cardboard__noun",
+ "word": "cardboard",
+ "exact_form": "cardboard",
+ "headword": "cardboard",
+ "part_of_speech": "noun",
+ "definition": "thick, stiff paper",
+ "example": "The box is made of cardboard.",
+ "sense_note": "Meaning: thick, stiff paper",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1789,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_cardboard.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/cardboard.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

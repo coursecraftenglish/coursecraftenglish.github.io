@@ -1,0 +1,33 @@
+{
+ "key": "burnt__adj",
+ "word": "burnt",
+ "exact_form": "burnt",
+ "headword": "burnt",
+ "part_of_speech": "adjective",
+ "definition": "cooked too much, so it is black",
+ "example": "The toast smells burnt.",
+ "sense_note": "Meaning: cooked too much, so it is black",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1777,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/burnt.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/burnt.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

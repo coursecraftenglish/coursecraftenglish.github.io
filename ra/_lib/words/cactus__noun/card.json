@@ -1,0 +1,33 @@
+{
+ "key": "cactus__noun",
+ "word": "cactus",
+ "exact_form": "cactus",
+ "headword": "cactus",
+ "part_of_speech": "noun",
+ "definition": "a desert plant with sharp spines and thick stems",
+ "example": "Don't touch the cactus. It's sharp!",
+ "sense_note": "Meaning: a desert plant with sharp spines and thick stems",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1785,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_cactus.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/cactus.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

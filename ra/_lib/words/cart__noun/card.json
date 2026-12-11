@@ -1,0 +1,33 @@
+{
+ "key": "cart__noun",
+ "word": "cart",
+ "exact_form": "cart",
+ "headword": "cart",
+ "part_of_speech": "noun",
+ "definition": "a frame with wheels for pulling things",
+ "example": "The dogs pull a cart.",
+ "sense_note": "Meaning: a frame with wheels for pulling things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 1791,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_cart.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/cart.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}
