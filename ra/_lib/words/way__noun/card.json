@@ -1,0 +1,64 @@
+{
+ "key": "way__noun",
+ "word": "way",
+ "exact_form": "way",
+ "headword": "way",
+ "part_of_speech": "noun",
+ "definition": "how you do something; a path",
+ "example": "This is a good way to learn.",
+ "sense_note": "Meaning: how you do something; a path",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 33
+ },
+ "rank": 120,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "how you do something",
+   "example": "This is the best way to fold a paper plane.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "how something is done; also, a road or direction",
+   "example": "That's the way I remember it.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "how you do something; also the road you take to go somewhere",
+   "example": "My dad showed me the way to the park.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "the road or path to a place",
+   "example": "Do you know the way home?",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_way.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/way.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

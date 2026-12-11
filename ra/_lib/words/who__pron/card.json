@@ -1,0 +1,36 @@
+{
+ "key": "who__pron",
+ "word": "who",
+ "exact_form": "who",
+ "headword": "who",
+ "part_of_speech": "pronoun",
+ "definition": "which person",
+ "example": "Who is your teacher?",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 40
+ },
+ "rank": 138,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/who.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

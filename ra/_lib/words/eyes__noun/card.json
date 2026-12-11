@@ -1,0 +1,70 @@
+{
+ "key": "eyes__noun",
+ "word": "eyes",
+ "exact_form": "eyes",
+ "headword": "eye",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one eye; the parts of the face you see with",
+ "example": "I have two brown eyes.",
+ "sense_note": "Meaning: more than one eye; the parts of the face you see with",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 51
+ },
+ "rank": 116,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part of the face that you see with",
+   "example": "I have two brown eyes.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "the part of your face you see with",
+   "example": "She has brown eyes.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "the part of your face that you see with",
+   "example": "She has big brown eyes.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "the parts of your face you see with",
+   "example": "My cat has green eyes.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "the parts of your face that you see with",
+   "example": "Close your eyes and count to ten.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_eye.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/eyes.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

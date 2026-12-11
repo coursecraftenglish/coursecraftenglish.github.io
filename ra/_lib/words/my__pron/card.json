@@ -1,0 +1,36 @@
+{
+ "key": "my__pron",
+ "word": "my",
+ "exact_form": "my",
+ "headword": "my",
+ "part_of_speech": "pronoun",
+ "definition": "a word that shows something is yours",
+ "example": "This is my book.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 50
+ },
+ "rank": 136,
+ "source_sites": [
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/my.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

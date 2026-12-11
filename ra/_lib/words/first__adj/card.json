@@ -1,0 +1,56 @@
+{
+ "key": "first__adj",
+ "word": "first",
+ "exact_form": "first",
+ "headword": "first",
+ "part_of_speech": "adjective",
+ "definition": "before all the others",
+ "example": "I was first in line for lunch.",
+ "sense_note": "Meaning: before all the others",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 35
+ },
+ "rank": 118,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "number one; before all the others",
+   "example": "I was first in line!",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "before all the others; number 1",
+   "example": "This is my first lost tooth!",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "before all the others; number one",
+   "example": "I was first in the line.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_first.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/first.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,54 @@
+{
+ "key": "wonder__verb",
+ "word": "wonder",
+ "exact_form": "wonder",
+ "headword": "wonder",
+ "part_of_speech": "verb",
+ "definition": "to want to know about something and ask yourself questions",
+ "example": "I wonder why the sky is blue.",
+ "sense_note": "Meaning: to want to know about something and ask yourself questions",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 13
+ },
+ "rank": 131,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to ask yourself about something you want to know",
+   "example": "I wonder why the sky is blue.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to ask yourself a question in your head",
+   "example": "I wonder why the sky is blue.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_wonder.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/wonder.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

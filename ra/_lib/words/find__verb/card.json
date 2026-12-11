@@ -1,0 +1,60 @@
+{
+ "key": "find__verb",
+ "word": "find",
+ "exact_form": "find",
+ "headword": "find",
+ "part_of_speech": "verb",
+ "definition": "to see something that you were looking for",
+ "example": "I find my key.",
+ "sense_note": "Meaning: to see something that you were looking for",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 26
+ },
+ "rank": 110,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "mountain-454289",
+  "placestolive-e96309",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to see something you were looking for",
+   "example": "I found my lost shoe under the bed!",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to see or get something you were looking for",
+   "example": "I found my lost sock!",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to look and see something; to get an answer",
+   "example": "I can't find my shoe!",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_find.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/find.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

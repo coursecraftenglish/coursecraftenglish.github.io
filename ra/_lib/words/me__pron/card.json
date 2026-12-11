@@ -1,0 +1,36 @@
+{
+ "key": "me__pron",
+ "word": "me",
+ "exact_form": "me",
+ "headword": "me",
+ "part_of_speech": "pronoun",
+ "definition": "the word you use for yourself after a verb",
+ "example": "Mom gave me a hug.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 57
+ },
+ "rank": 133,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/me.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

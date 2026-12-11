@@ -1,0 +1,59 @@
+{
+ "key": "place__noun",
+ "word": "place",
+ "exact_form": "place",
+ "headword": "place",
+ "part_of_speech": "noun",
+ "definition": "a spot or an area",
+ "example": "This is a good place for a picnic.",
+ "sense_note": "Meaning: a spot or an area | Same spelling, other meaning(s) in the library: place__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 22
+ },
+ "rank": 123,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "deltona-c5f010",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a part of the world, like a town, a park or a room",
+   "example": "The park is my favorite place.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "a space or area where something is or happens",
+   "example": "The park is my favorite place to play.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "a space or area where something is",
+   "example": "This is my favorite place to read.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_place.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/place.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "key": "safe__adj",
+ "word": "safe",
+ "exact_form": "safe",
+ "headword": "safe",
+ "part_of_speech": "adjective",
+ "definition": "not in danger",
+ "example": "I feel safe at home.",
+ "sense_note": "Meaning: not in danger",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 22
+ },
+ "rank": 111,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "stayingalive-672099",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "nothing can hurt you",
+   "example": "The baby bird is safe in its nest.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "not dangerous; nothing bad will happen",
+   "example": "Wear a helmet to stay safe.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_safe.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/safe.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "key": "good__adj",
+ "word": "good",
+ "exact_form": "good",
+ "headword": "good",
+ "part_of_speech": "adjective",
+ "definition": "nice, right, the way it should be",
+ "example": "Good job!",
+ "sense_note": "Meaning: nice, right, the way it should be",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 15
+ },
+ "rank": 129,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "able to do something well",
+   "example": "She is good at drawing.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "nice; kind; of the right kind",
+   "example": "He is my good friend.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "nice; fine; not bad",
+   "example": "This is a good book.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "nice; right; well done",
+   "example": "You did a good job!",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "nice; the way it should be",
+   "example": "This is a good book.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "nice, right or helpful",
+   "example": "Sharing your snack is a good idea.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_good.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/good.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

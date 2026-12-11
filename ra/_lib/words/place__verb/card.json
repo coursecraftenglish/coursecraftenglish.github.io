@@ -1,0 +1,37 @@
+{
+ "key": "place__verb",
+ "word": "place",
+ "exact_form": "place",
+ "headword": "place",
+ "part_of_speech": "verb",
+ "definition": "to put something somewhere carefully",
+ "example": "I place the cup on the table.",
+ "sense_note": "Meaning: to put something somewhere carefully | Same spelling, other meaning(s) in the library: place__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 22
+ },
+ "rank": 124,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_place.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/place.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

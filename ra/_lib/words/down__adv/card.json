@@ -1,0 +1,37 @@
+{
+ "key": "down__adv",
+ "word": "down",
+ "exact_form": "down",
+ "headword": "down",
+ "part_of_speech": "adverb / preposition",
+ "definition": "to a lower place",
+ "example": "Sit down, please.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 9,
+  "tokens": 36
+ },
+ "rank": 117,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "placestolive-e96309",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/down.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,36 @@
+{
+ "key": "him__pron",
+ "word": "him",
+ "exact_form": "him",
+ "headword": "him",
+ "part_of_speech": "pronoun",
+ "definition": "a word for a boy or man after a verb",
+ "example": "I see him at school.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 48
+ },
+ "rank": 137,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/him.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

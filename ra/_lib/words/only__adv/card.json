@@ -1,0 +1,47 @@
+{
+ "key": "only__adv",
+ "word": "only",
+ "exact_form": "only",
+ "headword": "only",
+ "part_of_speech": "adverb",
+ "definition": "just; no more than",
+ "example": "I have only one cookie.",
+ "sense_note": "Meaning: just; no more than",
+ "tier": "little",
+ "frequency": {
+  "sites": 9,
+  "tokens": 23
+ },
+ "rank": 122,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not more than",
+   "example": "I am only six years old.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "just one; no other",
+   "example": "He is the only boy with a red hat.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_only.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/only.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "back__noun",
+ "word": "back",
+ "exact_form": "back",
+ "headword": "back",
+ "part_of_speech": "noun",
+ "definition": "the part of your body behind you, from your neck to your bottom",
+ "example": "The baby rode on my back.",
+ "sense_note": "Meaning: the part of your body behind you, from your neck to your bottom | Same spelling, other meaning(s) in the library: back__adv. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 52
+ },
+ "rank": 135,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_back_n.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/back.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,36 @@
+{
+ "key": "her__pron",
+ "word": "her",
+ "exact_form": "her",
+ "headword": "her",
+ "part_of_speech": "pronoun",
+ "definition": "a word for a girl or woman; it shows she has something, or it is the person we talk about",
+ "example": "I like her red bag.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 8,
+  "tokens": 244
+ },
+ "rank": 132,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "familiesworking-531dc5",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/her.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

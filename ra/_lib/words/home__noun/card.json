@@ -1,0 +1,51 @@
+{
+ "key": "home__noun",
+ "word": "home",
+ "exact_form": "home",
+ "headword": "home",
+ "part_of_speech": "noun",
+ "definition": "the place where you live",
+ "example": "I am happy at home.",
+ "sense_note": "Meaning: the place where you live",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 29
+ },
+ "rank": 121,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the place where you live.",
+   "example": "My home has a red door.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_home.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/home.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

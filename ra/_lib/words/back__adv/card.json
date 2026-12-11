@@ -1,0 +1,48 @@
+{
+ "key": "back__adv",
+ "word": "back",
+ "exact_form": "back",
+ "headword": "back",
+ "part_of_speech": "adverb",
+ "definition": "to the place you were before",
+ "example": "Come back home soon!",
+ "sense_note": "Meaning: to the place you were before | Same spelling, other meaning(s) in the library: back__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 52
+ },
+ "rank": 134,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to the place you came from",
+   "example": "Go back home.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to the place where you were before",
+   "example": "She walked back home.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_back.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/back.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

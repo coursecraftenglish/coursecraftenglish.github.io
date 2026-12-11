@@ -1,0 +1,53 @@
+{
+ "key": "looked__verb",
+ "word": "looked",
+ "exact_form": "looked",
+ "headword": "look",
+ "part_of_speech": "verb",
+ "definition": "to use your eyes to see",
+ "example": "Look at the rainbow!",
+ "sense_note": "Meaning: to use your eyes to see | Same spelling, other meaning(s) in the library: looked__seem. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 8,
+  "tokens": 36
+ },
+ "rank": 140,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to turn your eyes to see something; looked = past of look",
+   "example": "She looked out the window.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to turn your eyes toward something to see it",
+   "example": "Look at the rainbow!",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "to use your eyes to see something",
+   "example": "Look at the bird in the tree!",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_look.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/looked.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

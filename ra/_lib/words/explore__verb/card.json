@@ -1,0 +1,56 @@
+{
+ "key": "explore__verb",
+ "word": "explore",
+ "exact_form": "explore",
+ "headword": "explore",
+ "part_of_speech": "verb",
+ "definition": "to look around a new place or thing to learn about it",
+ "example": "We explore the park.",
+ "sense_note": "Meaning: to look around a new place or thing to learn about it",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 17
+ },
+ "rank": 128,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "sophiarainbow-2e4f17",
+  "stayingalive-672099",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look around a new place to learn about it",
+   "example": "We explore the park and find bugs.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to travel to a new place to learn about it",
+   "example": "We explored the forest.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_explore.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/explore.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

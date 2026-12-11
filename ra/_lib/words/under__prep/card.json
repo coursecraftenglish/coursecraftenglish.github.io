@@ -1,0 +1,42 @@
+{
+ "key": "under__prep",
+ "word": "under",
+ "exact_form": "under",
+ "headword": "under",
+ "part_of_speech": "preposition",
+ "definition": "below something",
+ "example": "The cat is under the table.",
+ "sense_note": "Meaning: below something",
+ "tier": "little",
+ "frequency": {
+  "sites": 9,
+  "tokens": 15
+ },
+ "rank": 130,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "below",
+   "example": "The cat is under the table.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_under.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/under.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

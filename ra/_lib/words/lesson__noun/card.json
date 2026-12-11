@@ -1,0 +1,50 @@
+{
+ "key": "lesson__noun",
+ "word": "lesson",
+ "exact_form": "lesson",
+ "headword": "lesson",
+ "part_of_speech": "noun",
+ "definition": "a time when a teacher helps you learn something",
+ "example": "Our science lesson is on Monday.",
+ "sense_note": "Meaning: a time when a teacher helps you learn something",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 18
+ },
+ "rank": 127,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "something you learn; \"teach someone a lesson\" = make them learn not to do something bad",
+   "example": "He learned a lesson: always wear a coat.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_lesson.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/lesson.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

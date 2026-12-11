@@ -1,0 +1,60 @@
+{
+ "key": "write__verb",
+ "word": "write",
+ "exact_form": "write",
+ "headword": "write",
+ "part_of_speech": "verb",
+ "definition": "to put words on paper with a pen or pencil",
+ "example": "I write my name.",
+ "sense_note": "Meaning: to put words on paper with a pen or pencil",
+ "tier": "content",
+ "frequency": {
+  "sites": 9,
+  "tokens": 19
+ },
+ "rank": 126,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "fortmose-ac42aa",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put words on paper with a pencil",
+   "example": "I write my name on my paper.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to put words on paper with a pencil or pen",
+   "example": "I write in my journal every day.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "to put words on paper",
+   "example": "I write my name on my homework.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_write.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/write.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}
