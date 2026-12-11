@@ -1,0 +1,33 @@
+{
+ "key": "busy__adj",
+ "word": "busy",
+ "exact_form": "busy",
+ "headword": "busy",
+ "part_of_speech": "adjective",
+ "definition": "having a lot to do",
+ "example": "Mom is busy at work today.",
+ "sense_note": "Meaning: having a lot to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 796,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_busy.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/busy.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

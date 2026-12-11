@@ -1,0 +1,33 @@
+{
+ "key": "sweet__adj",
+ "word": "sweet",
+ "exact_form": "sweet",
+ "headword": "sweet",
+ "part_of_speech": "adjective",
+ "definition": "kind and lovely; also tasting like sugar",
+ "example": "My grandma has a sweet smile.",
+ "sense_note": "Meaning: kind and lovely; also tasting like sugar",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 784,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_sweet.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/sweet.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

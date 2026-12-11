@@ -1,0 +1,40 @@
+{
+ "key": "afraid__adj",
+ "word": "afraid",
+ "exact_form": "afraid",
+ "headword": "afraid",
+ "part_of_speech": "adjective",
+ "definition": "feeling scared",
+ "example": "My sister is afraid of the dark.",
+ "sense_note": "Meaning: feeling scared",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 788,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "scared",
+   "example": "I'm afraid of the dark.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_afraid.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/afraid.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

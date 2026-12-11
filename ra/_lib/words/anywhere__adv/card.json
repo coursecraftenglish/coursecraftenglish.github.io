@@ -1,0 +1,33 @@
+{
+ "key": "anywhere__adv",
+ "word": "anywhere",
+ "exact_form": "anywhere",
+ "headword": "anywhere",
+ "part_of_speech": "adverb",
+ "definition": "in any place",
+ "example": "My cat can sleep anywhere.",
+ "sense_note": "Meaning: in any place",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 790,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_anywhere.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/anywhere.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

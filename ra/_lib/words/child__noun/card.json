@@ -1,0 +1,40 @@
+{
+ "key": "child__noun",
+ "word": "child",
+ "exact_form": "child",
+ "headword": "child",
+ "part_of_speech": "noun",
+ "definition": "a young boy or girl",
+ "example": "The child is playing with blocks.",
+ "sense_note": "Meaning: a young boy or girl",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 797,
+ "source_sites": [
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a young boy or girl; children means more than one",
+   "example": "The children played in the park.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_child.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/child.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

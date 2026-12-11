@@ -1,0 +1,40 @@
+{
+ "key": "hissing__verb",
+ "word": "hissing",
+ "exact_form": "hissing",
+ "headword": "hissing",
+ "part_of_speech": "noun",
+ "definition": "a long \"sss\" sound",
+ "example": "We heard hissing from the snake.",
+ "sense_note": "Meaning: a long \"sss\" sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 806,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make a long \"sss\" sound, like a snake",
+   "example": "The cat hissed at the dog.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/hissing.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/hissing.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "ball__noun",
+ "word": "ball",
+ "exact_form": "ball",
+ "headword": "ball",
+ "part_of_speech": "noun",
+ "definition": "a round thing you throw, kick or roll in games",
+ "example": "Throw the ball to me!",
+ "sense_note": "Meaning: a round thing you throw, kick or roll in games",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 791,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_ball.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/ball.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

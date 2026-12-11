@@ -1,0 +1,33 @@
+{
+ "key": "distance__noun",
+ "word": "distance",
+ "exact_form": "distance",
+ "headword": "distance",
+ "part_of_speech": "noun",
+ "definition": "a place that is far away",
+ "example": "We saw a mountain in the distance.",
+ "sense_note": "Meaning: a place that is far away",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 801,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_distance.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/distance.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "hours__noun",
+ "word": "hours",
+ "exact_form": "hours",
+ "headword": "hours",
+ "part_of_speech": "noun",
+ "definition": "many hours; a long time (1 hour = 60 minutes)",
+ "example": "We waited for hours.",
+ "sense_note": "Meaning: many hours; a long time (1 hour = 60 minutes)",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 808,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hours.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/hours.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

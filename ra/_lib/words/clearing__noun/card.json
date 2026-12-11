@@ -1,0 +1,33 @@
+{
+ "key": "clearing__noun",
+ "word": "clearing",
+ "exact_form": "clearing",
+ "headword": "clearing",
+ "part_of_speech": "noun",
+ "definition": "an open place with no trees in a forest",
+ "example": "We had a picnic in a clearing.",
+ "sense_note": "Meaning: an open place with no trees in a forest",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 799,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_clearing.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/clearing.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

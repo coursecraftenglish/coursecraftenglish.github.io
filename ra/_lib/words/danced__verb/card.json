@@ -1,0 +1,33 @@
+{
+ "key": "danced__verb",
+ "word": "danced",
+ "exact_form": "danced",
+ "headword": "dance",
+ "part_of_speech": "verb / noun",
+ "definition": "to move your body to music; a dance is the moves you make",
+ "example": "We dance at my sister's birthday party.",
+ "sense_note": "Meaning: to move your body to music; a dance is the moves you make",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 800,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_dance.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/danced.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

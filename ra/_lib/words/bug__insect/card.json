@@ -1,0 +1,33 @@
+{
+ "key": "bug__insect",
+ "word": "bug",
+ "exact_form": "bug",
+ "headword": "bug",
+ "part_of_speech": "noun",
+ "definition": "a very small animal, like an ant, a fly or a mosquito",
+ "example": "There is a bug on my sandwich!",
+ "sense_note": "Meaning: a very small animal, like an ant, a fly or a mosquito | Same spelling, other meaning(s) in the library: bug__illness. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 795,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_bug.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/bug.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

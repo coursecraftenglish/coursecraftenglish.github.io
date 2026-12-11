@@ -1,0 +1,33 @@
+{
+ "key": "jump__verb",
+ "word": "jump",
+ "exact_form": "jump",
+ "headword": "jump",
+ "part_of_speech": "verb",
+ "definition": "to push your body up into the air with your legs",
+ "example": "The kids jump in the puddles.",
+ "sense_note": "Meaning: to push your body up into the air with your legs",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 813,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_jump.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/jump.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

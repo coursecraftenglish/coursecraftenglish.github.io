@@ -1,0 +1,33 @@
+{
+ "key": "hung__verb",
+ "word": "hung",
+ "exact_form": "hung",
+ "headword": "hang",
+ "part_of_speech": "verb",
+ "definition": "to be held at the top and swing down; hung = past of hang",
+ "example": "The coat hung on the hook.",
+ "sense_note": "Meaning: to be held at the top and swing down; hung = past of hang",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 811,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hang.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/hung.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

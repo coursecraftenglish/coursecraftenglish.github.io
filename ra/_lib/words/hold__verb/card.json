@@ -1,0 +1,33 @@
+{
+ "key": "hold__verb",
+ "word": "hold",
+ "exact_form": "hold",
+ "headword": "hold",
+ "part_of_speech": "verb",
+ "definition": "to keep something inside or in your hands",
+ "example": "A bottle can hold water.",
+ "sense_note": "Meaning: to keep something inside or in your hands",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 807,
+ "source_sites": [
+  "placestolive-e96309"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_hold.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/hold.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

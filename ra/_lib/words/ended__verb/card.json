@@ -1,0 +1,33 @@
+{
+ "key": "ended__verb",
+ "word": "ended",
+ "exact_form": "ended",
+ "headword": "end",
+ "part_of_speech": "verb",
+ "definition": "to make something stop",
+ "example": "The bell ended the class.",
+ "sense_note": "Meaning: to make something stop",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 803,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_ended.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/ended.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

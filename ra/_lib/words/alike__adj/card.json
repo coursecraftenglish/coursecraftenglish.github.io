@@ -1,0 +1,34 @@
+{
+ "key": "alike__adj",
+ "word": "alike",
+ "exact_form": "alike",
+ "headword": "alike",
+ "part_of_speech": "adjective",
+ "definition": "the same or almost the same",
+ "example": "The twins look alike.",
+ "sense_note": "Meaning: the same or almost the same",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 4
+ },
+ "rank": 789,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_alike.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/alike.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

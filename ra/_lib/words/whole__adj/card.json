@@ -1,0 +1,33 @@
+{
+ "key": "whole__adj",
+ "word": "whole",
+ "exact_form": "whole",
+ "headword": "whole",
+ "part_of_speech": "adjective",
+ "definition": "all of something",
+ "example": "He ate the whole pizza!",
+ "sense_note": "Meaning: all of something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 5
+ },
+ "rank": 786,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_whole.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/whole.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}
