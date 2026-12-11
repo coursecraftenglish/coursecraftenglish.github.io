@@ -1,0 +1,33 @@
+{
+ "key": "mustardy__adj",
+ "word": "mustardy",
+ "exact_form": "mustardy",
+ "headword": "mustardy",
+ "part_of_speech": "adjective",
+ "definition": "a dull yellow colour, like mustard",
+ "example": "The water turned a mustardy yellow.",
+ "sense_note": "Meaning: a dull yellow colour, like mustard",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2360,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/mustardy.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/mustardy.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

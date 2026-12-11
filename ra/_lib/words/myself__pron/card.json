@@ -1,0 +1,24 @@
+{
+ "key": "myself__pron",
+ "word": "myself",
+ "exact_form": "myself",
+ "headword": "myself",
+ "part_of_speech": "pronoun",
+ "definition": "me and no one else",
+ "example": "I did it myself.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2363,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

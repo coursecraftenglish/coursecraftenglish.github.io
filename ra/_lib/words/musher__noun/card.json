@@ -1,0 +1,33 @@
+{
+ "key": "musher__noun",
+ "word": "musher",
+ "exact_form": "musher",
+ "headword": "musher",
+ "part_of_speech": "noun",
+ "definition": "a person who drives a dog sled",
+ "example": "The musher stands on the sled.",
+ "sense_note": "Meaning: a person who drives a dog sled",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2359,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_musher.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/musher.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}
