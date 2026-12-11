@@ -1,0 +1,46 @@
+{
+ "key": "snake__noun",
+ "word": "snake",
+ "exact_form": "snake",
+ "headword": "snake",
+ "part_of_speech": "noun (animal)",
+ "definition": "a long animal with no legs that moves on the ground",
+ "example": "We saw a green snake in the grass.",
+ "sense_note": "Meaning: a long animal with no legs that moves on the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 490,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "placestolive-e96309",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a long animal with no legs and dry scaly skin",
+   "example": "The snake is long and thin.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "a long animal with no legs that moves on its belly",
+   "example": "The snake moves in the grass.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_snake.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/snake.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

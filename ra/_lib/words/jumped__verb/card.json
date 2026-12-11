@@ -1,0 +1,40 @@
+{
+ "key": "jumped__verb",
+ "word": "jumped",
+ "exact_form": "jumped",
+ "headword": "jump",
+ "part_of_speech": "verb",
+ "definition": "to go up in the air with your feet",
+ "example": "The cat jumped onto the table.",
+ "sense_note": "Meaning: to go up in the air with your feet",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 504,
+ "source_sites": [
+  "allaboard-190c13",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to push yourself up into the air with your legs",
+   "example": "The kids jump on the trampoline.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_jumped.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/jumped.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "discover__verb",
+ "word": "discover",
+ "exact_form": "discover",
+ "headword": "discover",
+ "part_of_speech": "verb",
+ "definition": "to find something for the first time",
+ "example": "We discovered a nest in the tree.",
+ "sense_note": "Meaning: to find something for the first time",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 499,
+ "source_sites": [
+  "mountain-454289",
+  "sophiarainbow-2e4f17",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to find or learn something new",
+   "example": "We discovered a shell on the beach.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "to find or learn something for the first time",
+   "example": "We discovered a bird’s nest in the tree.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/discover.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/discover.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

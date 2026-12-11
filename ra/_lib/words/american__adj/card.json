@@ -1,0 +1,40 @@
+{
+ "key": "american__adj",
+ "word": "american",
+ "exact_form": "american",
+ "headword": "american",
+ "part_of_speech": "adjective",
+ "definition": "from the United States",
+ "example": "We ate American hot dogs.",
+ "sense_note": "Meaning: from the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 497,
+ "source_sites": [
+  "mountain-454289",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "from America",
+   "example": "I like American pancakes.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_american.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/american.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

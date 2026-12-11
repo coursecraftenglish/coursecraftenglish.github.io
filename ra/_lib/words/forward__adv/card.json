@@ -1,0 +1,34 @@
+{
+ "key": "forward__adv",
+ "word": "forward",
+ "exact_form": "forward",
+ "headword": "forward",
+ "part_of_speech": "adverb",
+ "definition": "to the front",
+ "example": "Take one step forward.",
+ "sense_note": "Meaning: to the front",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 501,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_forward.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/forward.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

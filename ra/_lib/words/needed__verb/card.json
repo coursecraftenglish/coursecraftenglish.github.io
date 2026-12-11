@@ -1,0 +1,34 @@
+{
+ "key": "needed__verb",
+ "word": "needed",
+ "exact_form": "needed",
+ "headword": "need",
+ "part_of_speech": "verb",
+ "definition": "to must have something",
+ "example": "Plants need water to grow.",
+ "sense_note": "Meaning: to must have something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 505,
+ "source_sites": [
+  "allaboard-190c13",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_needed.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/needed.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

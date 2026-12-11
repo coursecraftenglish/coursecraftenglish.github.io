@@ -1,0 +1,34 @@
+{
+ "key": "filled__verb",
+ "word": "filled",
+ "exact_form": "filled",
+ "headword": "fill",
+ "part_of_speech": "verb",
+ "definition": "to make something full",
+ "example": "He filled the glass with water.",
+ "sense_note": "Meaning: to make something full",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 513,
+ "source_sites": [
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_fill.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/filled.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

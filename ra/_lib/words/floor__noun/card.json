@@ -1,0 +1,41 @@
+{
+ "key": "floor__noun",
+ "word": "floor",
+ "exact_form": "floor",
+ "headword": "floor",
+ "part_of_speech": "noun",
+ "definition": "the part of a room you walk on",
+ "example": "Please pick up your toys from the floor.",
+ "sense_note": "Meaning: the part of a room you walk on",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 515,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one level of a building",
+   "example": "This apartment building has six floors.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_floor.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/floor.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

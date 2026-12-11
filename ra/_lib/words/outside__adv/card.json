@@ -1,0 +1,40 @@
+{
+ "key": "outside__adv",
+ "word": "outside",
+ "exact_form": "outside",
+ "headword": "outside",
+ "part_of_speech": "adverb",
+ "definition": "not inside a building, room or shape",
+ "example": "The ball rolled outside the box.",
+ "sense_note": "Meaning: not inside a building, room or shape",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 519,
+ "source_sites": [
+  "surprisereunion-97620c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not in a building; out in the open air",
+   "example": "We play outside after school.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_outside.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/outside.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

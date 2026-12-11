@@ -1,0 +1,40 @@
+{
+ "key": "stage__noun",
+ "word": "stage",
+ "exact_form": "stage",
+ "headword": "stage",
+ "part_of_speech": "noun",
+ "definition": "one part of how something grows or changes",
+ "example": "A tadpole is one stage of a frog's life.",
+ "sense_note": "Meaning: one part of how something grows or changes",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 508,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one step in how something grows or changes",
+   "example": "A tadpole is one stage in the life of a frog.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_stage.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/stage.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

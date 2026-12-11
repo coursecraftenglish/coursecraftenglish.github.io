@@ -1,0 +1,34 @@
+{
+ "key": "shouted__verb",
+ "word": "shouted",
+ "exact_form": "shouted",
+ "headword": "shout",
+ "part_of_speech": "verb",
+ "definition": "to say something very loudly",
+ "example": "He shouted, \"Goal!\"",
+ "sense_note": "Meaning: to say something very loudly",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 489,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_shout.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/shouted.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

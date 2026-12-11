@@ -1,0 +1,33 @@
+{
+ "key": "say__verb",
+ "word": "say",
+ "exact_form": "say",
+ "headword": "say",
+ "part_of_speech": "verb",
+ "definition": "to tell something with words",
+ "example": "Mom says, 'Time for bed.'",
+ "sense_note": "Meaning: to tell something with words",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 488,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_say.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/say.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

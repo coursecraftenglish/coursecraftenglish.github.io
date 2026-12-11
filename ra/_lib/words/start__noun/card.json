@@ -1,0 +1,33 @@
+{
+ "key": "start__noun",
+ "word": "start",
+ "exact_form": "start",
+ "headword": "start",
+ "part_of_speech": "noun",
+ "definition": "the beginning",
+ "example": "The start of the race is here.",
+ "sense_note": "Meaning: the beginning | Same spelling, other meaning(s) in the library: start__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 492,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_start.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/start.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "gift__noun",
+ "word": "gift",
+ "exact_form": "gift",
+ "headword": "gift",
+ "part_of_speech": "noun",
+ "definition": "a present; also a special talent",
+ "example": "I gave my friend a birthday gift.",
+ "sense_note": "Meaning: a present; also a special talent",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 503,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a present; something good that you are given",
+   "example": "I got a gift for my birthday.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "something you give to someone; a present",
+   "example": "I gave my friend a gift.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_gift.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/gift.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

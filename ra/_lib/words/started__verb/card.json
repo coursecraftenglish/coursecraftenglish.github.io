@@ -1,0 +1,34 @@
+{
+ "key": "started__verb",
+ "word": "started",
+ "exact_form": "started",
+ "headword": "start",
+ "part_of_speech": "verb",
+ "definition": "to begin",
+ "example": "The race starts now!",
+ "sense_note": "Meaning: to begin",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 494,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_start.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/started.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

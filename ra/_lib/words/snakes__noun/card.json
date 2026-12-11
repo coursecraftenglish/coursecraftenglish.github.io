@@ -1,0 +1,46 @@
+{
+ "key": "snakes__noun",
+ "word": "snakes",
+ "exact_form": "snakes",
+ "headword": "snake",
+ "part_of_speech": "noun",
+ "definition": "a long animal with no legs",
+ "example": "A snake slid under the rock.",
+ "sense_note": "Meaning: a long animal with no legs",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 8
+ },
+ "rank": 491,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a long animal with no legs and dry scaly skin",
+   "example": "The snake is long and thin.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "a long reptile with no legs",
+   "example": "The snake moves on the ground.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/snake.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/snakes.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

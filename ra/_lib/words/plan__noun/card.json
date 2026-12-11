@@ -1,0 +1,40 @@
+{
+ "key": "plan__noun",
+ "word": "plan",
+ "exact_form": "plan",
+ "headword": "plan",
+ "part_of_speech": "noun",
+ "definition": "the steps you choose to do something",
+ "example": "Our plan is to clean the room and then play.",
+ "sense_note": "Meaning: the steps you choose to do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 506,
+ "source_sites": [
+  "deltona-c5f010",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an idea of what you will do",
+   "example": "Our plan is to build a fort.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_plan.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/plan.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

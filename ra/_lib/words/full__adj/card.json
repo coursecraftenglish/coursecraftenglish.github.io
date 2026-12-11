@@ -1,0 +1,40 @@
+{
+ "key": "full__adj",
+ "word": "full",
+ "exact_form": "full",
+ "headword": "full",
+ "part_of_speech": "adjective",
+ "definition": "with a lot inside, as much as it can hold; a full moon is big and round",
+ "example": "My cup is full of milk.",
+ "sense_note": "Meaning: with a lot inside, as much as it can hold; a full moon is big and round",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 502,
+ "source_sites": [
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "with no more room inside",
+   "example": "The basket is full of apples.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_full.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/full.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "quiet__adj",
+ "word": "quiet",
+ "exact_form": "quiet",
+ "headword": "quiet",
+ "part_of_speech": "noun / adjective",
+ "definition": "no noise; very little sound",
+ "example": "The library is quiet.",
+ "sense_note": "Meaning: no noise; very little sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 507,
+ "source_sites": [
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not making a sound",
+   "example": "The library is quiet.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_quiet.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/quiet.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

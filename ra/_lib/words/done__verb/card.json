@@ -1,0 +1,26 @@
+{
+ "key": "done__verb",
+ "word": "done",
+ "exact_form": "done",
+ "headword": "done",
+ "part_of_speech": "verb",
+ "definition": "past of do; also: finished",
+ "example": "I am done with my lunch.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 500,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

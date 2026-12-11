@@ -1,0 +1,40 @@
+{
+ "key": "hill__noun",
+ "word": "hill",
+ "exact_form": "hill",
+ "headword": "hill",
+ "part_of_speech": "noun",
+ "definition": "high land, smaller than a mountain",
+ "example": "We roll down the hill.",
+ "sense_note": "Meaning: high land, smaller than a mountain",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 517,
+ "source_sites": [
+  "allaboard-190c13",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "high ground, like a small mountain",
+   "example": "We ran up the hill.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_hill.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/hill.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

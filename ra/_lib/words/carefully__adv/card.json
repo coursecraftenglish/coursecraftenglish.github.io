@@ -1,0 +1,40 @@
+{
+ "key": "carefully__adv",
+ "word": "carefully",
+ "exact_form": "carefully",
+ "headword": "carefully",
+ "part_of_speech": "adverb",
+ "definition": "slowly and with care so nothing goes wrong",
+ "example": "I carry the eggs carefully.",
+ "sense_note": "Meaning: slowly and with care so nothing goes wrong",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 6
+ },
+ "rank": 509,
+ "source_sites": [
+  "mountain-454289",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "slowly and with care, so nothing goes wrong",
+   "example": "Carry the eggs carefully.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_carefully.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/carefully.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "dangerous__adj",
+ "word": "dangerous",
+ "exact_form": "dangerous",
+ "headword": "dangerous",
+ "part_of_speech": "adjective",
+ "definition": "can hurt you",
+ "example": "It is dangerous to play near the road.",
+ "sense_note": "Meaning: can hurt you",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 7
+ },
+ "rank": 498,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not safe; it can hurt you",
+   "example": "Playing with fire is dangerous.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_dangerous.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/dangerous.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
