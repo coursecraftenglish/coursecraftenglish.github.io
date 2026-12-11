@@ -46,5 +46,124 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "h",
+    "say": "h",
+    "ph": [
+     "HH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ard",
+    "say": "ard",
+    "ph": [
+     "AA",
+     "R",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "HH",
+   "AA1",
+   "R",
+   "D"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "H.",
+    "Ard."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.4,
+    "join": {
+     "whisper": "Hard.",
+     "parakeet": "Hard.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": 90909089.392,
+      "gop_alt": null,
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -1.311,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Hard.",
+      "parakeet": "Hard.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.944,
+    "join": {
+     "whisper": "H. R.",
+     "parakeet": "H. Ard.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.5,
+      "gop": 166666664.26,
+      "gop_alt": null,
+      "whisper": "H.",
+      "parakeet": "H",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.226,
+      "gop_alt": [
+       "AA",
+       "AH"
+      ],
+      "whisper": "\"Ard\"",
+      "parakeet": "Ard.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

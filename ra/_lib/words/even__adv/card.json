@@ -40,5 +40,90 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "e",
+    "say": "EE",
+    "ph": [
+     "IY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ven",
+    "say": "vin",
+    "ph": [
+     "V",
+     "IH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "IY1",
+   "V",
+   "IH0",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.29,
+    "join": {
+     "whisper": "Even.",
+     "parakeet": "Even",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -1.039,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "E",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.239,
+      "gop_alt": [
+       "V",
+       "F"
+      ],
+      "whisper": "event.",
+      "parakeet": "Even",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

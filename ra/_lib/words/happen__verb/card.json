@@ -30,5 +30,93 @@
   "source_site": "animalsgrow-0be8f3",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hap",
+    "say": "HAP",
+    "ph": [
+     "HH",
+     "AE",
+     "P"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "pen",
+    "say": "pun",
+    "ph": [
+     "P",
+     "AH",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "HH",
+   "AE1",
+   "P",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.23,
+    "join": {
+     "whisper": "Happy.",
+     "parakeet": "Happen.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": -0.529,
+      "gop_alt": [
+       "P",
+       "T"
+      ],
+      "whisper": "Happy.",
+      "parakeet": "Happen",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.552,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Ben.",
+      "parakeet": "Yeah.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

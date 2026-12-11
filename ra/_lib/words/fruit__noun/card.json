@@ -67,7 +67,7 @@
      "UW",
      "T"
     ],
-    "clip": "slow.mp3"
+    "clip": "part2.mp3"
    }
   ],
   "stress": null,
@@ -79,65 +79,105 @@
    "T"
   ],
   "audio": {
-   "method": "cut",
-   "take": "cut",
-   "voice": "Omar V2",
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
    "base_clip": null,
-   "tts_text": null,
+   "tts_text": [
+    "Fr.",
+    "Oot."
+   ],
    "per_part": [
     "slow",
-    "slow"
+    "tts"
    ],
-   "rate": 0.85
+   "rate": 1.0
   },
   "check": {
    "cut": {
-    "score": -0.05,
+    "score": -0.123,
     "join": {
-     "whisper": "Fruit!",
+     "whisper": "Fruit.",
      "parakeet": "Fruit",
      "heard_word": true,
      "stars": 2
     },
     "parts": [
      {
-      "dur": 0.27,
-      "gop": 43478258.595,
-      "gop_alt": null,
-      "whisper": "[Music]",
-      "parakeet": "Fruit",
+      "dur": 0.14,
+      "gop": -0.32,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "True.",
       "whisper_ok": false,
       "parakeet_ok": false,
       "dur_ok": true
      },
      {
       "dur": 0.41,
-      "gop": -0.606,
+      "gop": -0.373,
       "gop_alt": [
        "T",
-       "K"
+       "D"
       ],
-      "whisper": "earned.",
-      "parakeet": "Hmm.",
+      "whisper": "Root.",
+      "parakeet": "Fruit",
       "whisper_ok": false,
       "parakeet_ok": false,
       "dur_ok": true
      }
     ]
+   },
+   "tts": {
+    "score": 0.269,
+    "join": {
+     "whisper": "Oot.",
+     "parakeet": "Fur oot.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -0.219,
+      "gop_alt": [
+       "F",
+       "V"
+      ],
+      "whisper": "Fur.",
+      "parakeet": "Sure.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": -0.507,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "Oot.",
+      "parakeet": "Oot.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
    }
   },
-  "flags": [
-   "part 2 \"uit\": no listener agrees (Whisper 'earned.', Parakeet 'Hmm.', closest other sound T->K)"
-  ],
+  "flags": [],
   "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py",
-  "fallback": {
-   "parts": [
-    0,
-    1
-   ],
-   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
-   "file": "slow.mp3"
-  }
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

@@ -38,5 +38,86 @@
   "source_site": "castle-f8893a",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "g",
+    "say": "g",
+    "ph": [
+     "G"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "o",
+    "say": "oh",
+    "ph": [
+     "OW"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "G",
+   "OW1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.318,
+    "join": {
+     "whisper": "Go!",
+     "parakeet": "Go.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -0.526,
+      "gop_alt": [
+       "G",
+       "K"
+      ],
+      "whisper": "Go!",
+      "parakeet": "G",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -0.202,
+      "gop_alt": [
+       "OW",
+       "AO"
+      ],
+      "whisper": "Oh.",
+      "parakeet": "",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

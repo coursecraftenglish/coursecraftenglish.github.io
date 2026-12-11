@@ -29,5 +29,132 @@
   "source_site": "roadrunner-e1251c",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "gath",
+    "say": "GATH",
+    "ph": [
+     "G",
+     "AE",
+     "DH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ered",
+    "say": "erd",
+    "ph": [
+     "ER",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "G",
+   "AE1",
+   "DH",
+   "ER0",
+   "D"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": [
+    "Gath.",
+    "Erd."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.544,
+    "join": {
+     "whisper": "Gathered.",
+     "parakeet": "Gathered.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.45,
+      "gop": 0.031,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Gather.",
+      "parakeet": "Gather",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.32,
+      "gop": 0.145,
+      "gop_alt": [
+       "D",
+       "G"
+      ],
+      "whisper": "Third.",
+      "parakeet": "Third.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.673,
+    "join": {
+     "whisper": "Yeah, erd.",
+     "parakeet": "Yeah.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.34,
+      "gop": -0.209,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Gaff.",
+      "parakeet": "Gaff.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": 0.321,
+      "gop_alt": [
+       "D",
+       "G"
+      ],
+      "whisper": "\"Bird.\"",
+      "parakeet": "Erd",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

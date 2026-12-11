@@ -29,5 +29,164 @@
   "source_site": "wolfwolf-3aa3cb",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "f",
+    "say": "f",
+    "ph": [
+     "F"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ence",
+    "say": "ens",
+    "ph": [
+     "EH",
+     "N",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "F",
+   "EH1",
+   "N",
+   "S"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.284,
+    "join": {
+     "whisper": "Friends.",
+     "parakeet": "For events.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.13,
+      "gop": 0.341,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.62,
+      "gop": 0.035,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "Bents.",
+      "parakeet": "Bence.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.233,
+    "join": {
+     "whisper": "[X]",
+     "parakeet": "F ends.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": -1.05,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "F.",
+      "parakeet": "F",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.54,
+      "gop": -0.27,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "ends.",
+      "parakeet": "Ends",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.584,
+    "join": {
+     "whisper": "Fence.",
+     "parakeet": "Fence.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": -1.05,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "F.",
+      "parakeet": "F",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.62,
+      "gop": 0.035,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "Bents.",
+      "parakeet": "Bence.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
