@@ -40,5 +40,335 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ad",
+    "say": "ad",
+    "ph": [
+     "AE",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ap",
+    "say": "up",
+    "ph": [
+     "AH",
+     "P"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ta",
+    "say": "TAY",
+    "ph": [
+     "T",
+     "EY"
+    ],
+    "clip": "part3.mp3"
+   },
+   {
+    "t": "tion",
+    "say": "shun",
+    "ph": [
+     "SH",
+     "AH",
+     "N"
+    ],
+    "clip": "part4.mp3"
+   }
+  ],
+  "stress": 2,
+  "tip": "Here the t sounds like sh.",
+  "pron": [
+   "AE2",
+   "D",
+   "AH0",
+   "P",
+   "T",
+   "EY1",
+   "SH",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "tts2+tts+cut+cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "tts",
+    "cut",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.111,
+    "join": {
+     "whisper": "Add an application.",
+     "parakeet": "Adaptation",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.2,
+      "gop": -0.265,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Add a...",
+      "parakeet": "Adam",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.14,
+      "gop": -0.71,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "That",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.26,
+      "gop": -0.351,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "T.",
+      "parakeet": "Take care.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.075,
+      "gop_alt": [
+       "SH",
+       "CH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "He sang.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": -0.126,
+    "join": {
+     "whisper": "I'll do, I'll pay, soon.",
+     "parakeet": "Adden opa, shoom.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.783,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Add it.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.11,
+      "gop": -0.096,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Up.",
+      "parakeet": "Up.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.31,
+      "gop": -2.006,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "Hey!",
+      "parakeet": "Okay",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.312,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "Soon.",
+      "parakeet": "Shung",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts2": {
+    "score": -0.142,
+    "join": {
+     "whisper": "Add, I'll pay, soon.",
+     "parakeet": "Add a pay shoon.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -1.033,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Add.",
+      "parakeet": "Add.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.11,
+      "gop": -0.15,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Oh",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.29,
+      "gop": -2.177,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "Hey!",
+      "parakeet": "Pay.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.383,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "Soon.",
+      "parakeet": "Shung.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.21,
+    "join": {
+     "whisper": "Add, I'll take a shin.",
+     "parakeet": "Adaptation",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -1.033,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Add.",
+      "parakeet": "Add.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.11,
+      "gop": -0.096,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Up.",
+      "parakeet": "Up.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.26,
+      "gop": -0.351,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "T.",
+      "parakeet": "Take care.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.075,
+      "gop_alt": [
+       "SH",
+       "CH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "He sang.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [
+   "part 2 duration 0.11 s",
+   "part 3 \"ta\": no listener agrees (Whisper 'T.', Parakeet 'Take care.', closest other sound T->CH)",
+   "part 4 \"tion\" (cut): Whisper heard nothing, Parakeet \"He sang\"; the Remy takes said \"soon/shung\": listen to the whole word"
+  ],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
