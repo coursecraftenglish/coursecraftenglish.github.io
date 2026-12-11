@@ -1,0 +1,33 @@
+{
+ "key": "gardeners__noun",
+ "word": "gardeners",
+ "exact_form": "gardeners",
+ "headword": "gardener",
+ "part_of_speech": "noun",
+ "definition": "a person who takes care of gardens",
+ "example": "The gardener planted new flowers.",
+ "sense_note": "Meaning: a person who takes care of gardens",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1514,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gardener.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/gardeners.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

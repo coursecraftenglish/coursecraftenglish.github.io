@@ -1,0 +1,33 @@
+{
+ "key": "drips__verb",
+ "word": "drips",
+ "exact_form": "drips",
+ "headword": "drip",
+ "part_of_speech": "verb",
+ "definition": "to fall in small drops",
+ "example": "Water drips from the tap.",
+ "sense_note": "Meaning: to fall in small drops",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1497,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_drip.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/drips.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

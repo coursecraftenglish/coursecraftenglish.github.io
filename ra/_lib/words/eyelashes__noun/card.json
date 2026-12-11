@@ -1,0 +1,33 @@
+{
+ "key": "eyelashes__noun",
+ "word": "eyelashes",
+ "exact_form": "eyelashes",
+ "headword": "eyelash",
+ "part_of_speech": "noun",
+ "definition": "one of the small hairs on the edge of your eye",
+ "example": "The doll has long eyelashes.",
+ "sense_note": "Meaning: one of the small hairs on the edge of your eye",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1506,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/eyelash.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/eyelashes.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

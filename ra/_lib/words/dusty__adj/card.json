@@ -1,0 +1,33 @@
+{
+ "key": "dusty__adj",
+ "word": "dusty",
+ "exact_form": "dusty",
+ "headword": "dusty",
+ "part_of_speech": "adjective",
+ "definition": "covered with dust",
+ "example": "The old books on the shelf were dusty.",
+ "sense_note": "Meaning: covered with dust",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1500,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dusty.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/dusty.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

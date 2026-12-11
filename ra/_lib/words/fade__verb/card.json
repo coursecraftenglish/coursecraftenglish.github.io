@@ -1,0 +1,33 @@
+{
+ "key": "fade__verb",
+ "word": "fade",
+ "exact_form": "fade",
+ "headword": "fade",
+ "part_of_speech": "verb",
+ "definition": "to slowly become weaker or less bright",
+ "example": "The colours of my old T-shirt faded.",
+ "sense_note": "Meaning: to slowly become weaker or less bright",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1508,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fade.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/fade.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

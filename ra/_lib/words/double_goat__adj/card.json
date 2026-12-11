@@ -1,0 +1,33 @@
+{
+ "key": "double_goat__adj",
+ "word": "double-goat",
+ "exact_form": "double-goat",
+ "headword": "double",
+ "part_of_speech": "adjective",
+ "definition": "two times as much",
+ "example": "I want a double scoop of ice cream!",
+ "sense_note": "Meaning: two times as much",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1493,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_double_goat.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/double_goat.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

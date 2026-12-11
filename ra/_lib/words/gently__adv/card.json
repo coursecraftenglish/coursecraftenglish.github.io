@@ -1,0 +1,33 @@
+{
+ "key": "gently__adv",
+ "word": "gently",
+ "exact_form": "gently",
+ "headword": "gently",
+ "part_of_speech": "adverb",
+ "definition": "in a soft and kind way",
+ "example": "Hold the baby bird gently.",
+ "sense_note": "Meaning: in a soft and kind way",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1516,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/gently.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/gently.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

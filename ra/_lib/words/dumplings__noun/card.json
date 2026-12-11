@@ -1,0 +1,28 @@
+{
+ "key": "dumplings__noun",
+ "word": "dumplings",
+ "exact_form": "dumplings",
+ "headword": "dumpling",
+ "part_of_speech": "noun",
+ "definition": "a small piece of dough with food inside, cooked",
+ "example": "We make dumplings for New Year.",
+ "sense_note": "Meaning: a small piece of dough with food inside, cooked",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1499,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_dumpling.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

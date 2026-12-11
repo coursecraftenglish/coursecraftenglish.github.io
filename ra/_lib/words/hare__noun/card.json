@@ -1,0 +1,33 @@
+{
+ "key": "hare__noun",
+ "word": "hare",
+ "exact_form": "hare",
+ "headword": "hare",
+ "part_of_speech": "noun",
+ "definition": "an animal like a big rabbit with long ears and long legs",
+ "example": "The hare runs very fast.",
+ "sense_note": "Meaning: an animal like a big rabbit with long ears and long legs",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1522,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_hare.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/hare.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "gasoline__noun",
+ "word": "gasoline",
+ "exact_form": "gasoline",
+ "headword": "gasoline",
+ "part_of_speech": "noun",
+ "definition": "a liquid made from oil that cars use to move",
+ "example": "Dad put gasoline in the car.",
+ "sense_note": "Meaning: a liquid made from oil that cars use to move",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1515,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_gasoline.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/gasoline.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

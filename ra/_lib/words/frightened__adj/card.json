@@ -1,0 +1,33 @@
+{
+ "key": "frightened__adj",
+ "word": "frightened",
+ "exact_form": "frightened",
+ "headword": "frightened",
+ "part_of_speech": "adjective",
+ "definition": "scared",
+ "example": "The frightened kitten hid under the bed.",
+ "sense_note": "Meaning: scared | Same spelling, other meaning(s) in the library: frightened__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1511,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_frightened.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/frightened.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

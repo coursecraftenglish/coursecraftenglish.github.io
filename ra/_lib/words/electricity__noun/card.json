@@ -1,0 +1,33 @@
+{
+ "key": "electricity__noun",
+ "word": "electricity",
+ "exact_form": "electricity",
+ "headword": "electricity",
+ "part_of_speech": "noun",
+ "definition": "a kind of energy that goes through wires and makes lights and machines work",
+ "example": "The lamp uses electricity.",
+ "sense_note": "Meaning: a kind of energy that goes through wires and makes lights and machines work",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1501,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_electricity.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/electricity.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "eyebrows__noun",
+ "word": "eyebrows",
+ "exact_form": "eyebrows",
+ "headword": "eyebrow",
+ "part_of_speech": "noun",
+ "definition": "the line of hair above your eye",
+ "example": "My dad raised his eyebrows in surprise.",
+ "sense_note": "Meaning: the line of hair above your eye",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1505,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/eyebrow.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/eyebrows.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

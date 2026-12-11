@@ -1,0 +1,33 @@
+{
+ "key": "dream__noun",
+ "word": "dream",
+ "exact_form": "dream",
+ "headword": "dream",
+ "part_of_speech": "noun",
+ "definition": "something you really want to do one day",
+ "example": "My dream is to be a doctor.",
+ "sense_note": "Meaning: something you really want to do one day",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1494,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_dream.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/dream.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "glimmering__verb",
+ "word": "glimmering",
+ "exact_form": "glimmering",
+ "headword": "glimmer",
+ "part_of_speech": "verb",
+ "definition": "to shine with a soft light",
+ "example": "The candles glimmered in the dark.",
+ "sense_note": "Meaning: to shine with a soft light",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1518,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/glimmer.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/glimmering.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
