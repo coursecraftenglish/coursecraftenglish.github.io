@@ -66,47 +66,47 @@
   "audio": {
    "method": "cut",
    "take": "cut",
-   "voice": "Omar V2",
+   "voice": "Remy",
    "base_clip": null,
    "tts_text": null,
    "per_part": [
     "slow",
     "slow"
    ],
-   "rate": 0.85
+   "rate": 1.0
   },
   "check": {
    "cut": {
-    "score": -0.062,
+    "score": -0.515,
     "join": {
-     "whisper": "SIN!",
-     "parakeet": "Sin.",
-     "heard_word": false,
+     "whisper": "[BLANK_AUDIO]",
+     "parakeet": "Thin",
+     "heard_word": true,
      "stars": 0
     },
     "parts": [
      {
-      "dur": 0.15,
-      "gop": -0.179,
+      "dur": 0.06,
+      "gop": -2.56,
       "gop_alt": [
        "TH",
-       "F"
+       "DH"
       ],
       "whisper": "[BLANK_AUDIO]",
-      "parakeet": "",
+      "parakeet": "The",
       "whisper_ok": false,
       "parakeet_ok": false,
-      "dur_ok": true
+      "dur_ok": false
      },
      {
-      "dur": 0.47,
-      "gop": -0.068,
+      "dur": 0.45,
+      "gop": -0.459,
       "gop_alt": [
        "N",
        "L"
       ],
-      "whisper": "Then.",
-      "parakeet": "Then",
+      "whisper": "Then...",
+      "parakeet": "Thin",
       "whisper_ok": false,
       "parakeet_ok": false,
       "dur_ok": true
@@ -114,18 +114,16 @@
     ]
    }
   },
-  "flags": [
-   "joined parts not heard as the word (Whisper 'SIN!', Parakeet 'Sin.')"
-  ],
+  "flags": [],
   "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py",
-  "fallback": {
-   "parts": [
-    0,
-    1
-   ],
-   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
-   "file": "slow.mp3"
-  }
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

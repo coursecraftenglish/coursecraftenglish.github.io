@@ -29,5 +29,170 @@
   "source_site": "wolfwolf-3aa3cb",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "trick",
+    "say": "TRIK",
+    "ph": [
+     "T",
+     "R",
+     "IH",
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ster",
+    "say": "ster",
+    "ph": [
+     "S",
+     "T",
+     "ER"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "T",
+   "R",
+   "IH1",
+   "K",
+   "S",
+   "T",
+   "ER0"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.487,
+    "join": {
+     "whisper": "Trickster.",
+     "parakeet": "Trickster",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": -0.004,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Tricks.",
+      "parakeet": "Tricks",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": -0.049,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.432,
+    "join": {
+     "whisper": "Trick, stare.",
+     "parakeet": "Trick stare.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.43,
+      "gop": -0.371,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Trick!",
+      "parakeet": "Trick.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.77,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Step.",
+      "parakeet": "Stir.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.524,
+    "join": {
+     "whisper": "That's a trick.",
+     "parakeet": "Trick stare.",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": -0.004,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Tricks.",
+      "parakeet": "Tricks",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.77,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Step.",
+      "parakeet": "Stir.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
