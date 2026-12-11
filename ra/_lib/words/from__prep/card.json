@@ -1,0 +1,37 @@
+{
+ "key": "from__prep",
+ "word": "from",
+ "exact_form": "from",
+ "headword": "from",
+ "part_of_speech": "preposition",
+ "definition": "a word that tells where something starts",
+ "example": "I walk home from school.",
+ "sense_note": "Meaning: a word that tells where something starts",
+ "tier": "little",
+ "frequency": {
+  "sites": 19,
+  "tokens": 109
+ },
+ "rank": 17,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_from.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/from.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

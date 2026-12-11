@@ -1,0 +1,37 @@
+{
+ "key": "them__pron",
+ "word": "them",
+ "exact_form": "them",
+ "headword": "them",
+ "part_of_speech": "pronoun",
+ "definition": "the people, animals or things we talk about",
+ "example": "I love my cats. I play with them.",
+ "sense_note": "Meaning: the people, animals or things we talk about",
+ "tier": "little",
+ "frequency": {
+  "sites": 21,
+  "tokens": 82
+ },
+ "rank": 9,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_them.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/them.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "for__prep",
+ "word": "for",
+ "exact_form": "for",
+ "headword": "for",
+ "part_of_speech": "preposition",
+ "definition": "a word that tells who gets something or why",
+ "example": "This gift is for you.",
+ "sense_note": "Meaning: a word that tells who gets something or why",
+ "tier": "little",
+ "frequency": {
+  "sites": 20,
+  "tokens": 125
+ },
+ "rank": 13,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_for.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/for.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}
