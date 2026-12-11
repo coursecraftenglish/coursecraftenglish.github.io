@@ -1,0 +1,34 @@
+{
+ "key": "clean__adj",
+ "word": "clean",
+ "exact_form": "clean",
+ "headword": "clean",
+ "part_of_speech": "adjective",
+ "definition": "not dirty",
+ "example": "My hands are clean.",
+ "sense_note": "Meaning: not dirty",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 624,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_clean.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/clean.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

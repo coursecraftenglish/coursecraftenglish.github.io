@@ -1,0 +1,34 @@
+{
+ "key": "wondered__verb",
+ "word": "wondered",
+ "exact_form": "wondered",
+ "headword": "wonder",
+ "part_of_speech": "verb",
+ "definition": "to ask yourself a question in your mind",
+ "example": "I wondered what was in the box.",
+ "sense_note": "Meaning: to ask yourself a question in your mind",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 616,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_wondered.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/wondered.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

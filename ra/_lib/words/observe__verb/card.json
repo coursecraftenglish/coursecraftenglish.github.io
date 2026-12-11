@@ -1,0 +1,41 @@
+{
+ "key": "observe__verb",
+ "word": "observe",
+ "exact_form": "observe",
+ "headword": "observe",
+ "part_of_speech": "verb",
+ "definition": "to watch something carefully",
+ "example": "We observe the fish in the tank.",
+ "sense_note": "Meaning: to watch something carefully",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 643,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look at something carefully to learn about it",
+   "example": "We observe the fish in the tank.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_observe.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/observe.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

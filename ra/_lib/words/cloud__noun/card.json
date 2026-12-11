@@ -1,0 +1,40 @@
+{
+ "key": "cloud__noun",
+ "word": "cloud",
+ "exact_form": "cloud",
+ "headword": "cloud",
+ "part_of_speech": "noun",
+ "definition": "a white or gray thing in the sky made of tiny drops of water",
+ "example": "A big white cloud is in the sky.",
+ "sense_note": "Meaning: a white or gray thing in the sky made of tiny drops of water",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 626,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a white or grey thing in the sky made of tiny drops of water",
+   "example": "There is a big cloud in the sky.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_cloud.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/cloud.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

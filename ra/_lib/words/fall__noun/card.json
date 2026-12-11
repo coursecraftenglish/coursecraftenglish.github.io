@@ -1,0 +1,44 @@
+{
+ "key": "fall__noun",
+ "word": "fall",
+ "exact_form": "fall",
+ "headword": "fall",
+ "part_of_speech": "noun",
+ "definition": "the season between summer and winter when leaves change color",
+ "example": "Leaves turn red in fall.",
+ "sense_note": "Meaning: the season between summer and winter when leaves change color",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 634,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "autumn, the time of year when leaves fall from trees",
+   "example": "Leaves turn red in fall.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_fall_n.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/fall.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

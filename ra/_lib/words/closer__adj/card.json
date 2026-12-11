@@ -1,0 +1,33 @@
+{
+ "key": "closer__adj",
+ "word": "closer",
+ "exact_form": "closer",
+ "headword": "close",
+ "part_of_speech": "adjective",
+ "definition": "near; not far away. Closer = more near",
+ "example": "Sit closer to me so you can see the book.",
+ "sense_note": "Meaning: near; not far away. Closer = more near",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 625,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_close.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/closer.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

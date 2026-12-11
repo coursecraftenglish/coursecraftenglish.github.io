@@ -1,0 +1,46 @@
+{
+ "key": "near__prep",
+ "word": "near",
+ "exact_form": "near",
+ "headword": "near",
+ "part_of_speech": "preposition",
+ "definition": "not far",
+ "example": "My school is near my house.",
+ "sense_note": "Meaning: not far",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 642,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not far from something",
+   "example": "My house is near the school.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "not far from",
+   "example": "I live near my school.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_near.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/near.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "cost__verb",
+ "word": "cost",
+ "exact_form": "cost",
+ "headword": "cost",
+ "part_of_speech": "verb",
+ "definition": "to need money to buy",
+ "example": "The toy costs five dollars.",
+ "sense_note": "Meaning: to need money to buy",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 627,
+ "source_sites": [
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to need this much money to buy it. \"costs five dollars\" = you must pay five dollars to get it.",
+   "example": "This toy car costs five dollars.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to have a price; to need money to buy",
+   "example": "The ice cream cost five yuan.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_cost.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/cost.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,34 @@
+{
+ "key": "build__verb",
+ "word": "build",
+ "exact_form": "build",
+ "headword": "build",
+ "part_of_speech": "verb",
+ "definition": "to make something by putting parts together",
+ "example": "We build a tower with blocks.",
+ "sense_note": "Meaning: to make something by putting parts together",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 622,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_build.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/build.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

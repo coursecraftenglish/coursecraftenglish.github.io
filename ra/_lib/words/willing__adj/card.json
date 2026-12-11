@@ -1,0 +1,46 @@
+{
+ "key": "willing__adj",
+ "word": "willing",
+ "exact_form": "willing",
+ "headword": "willing",
+ "part_of_speech": "adjective",
+ "definition": "happy to do something; ready to say yes",
+ "example": "My brother is willing to share his toys.",
+ "sense_note": "Meaning: happy to do something; ready to say yes",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 615,
+ "source_sites": [
+  "deltona-c5f010",
+  "fortmose-ac42aa",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "happy and ready to do something",
+   "example": "Tom is willing to share his toys.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "happy to do something",
+   "example": "My sister is willing to share her toys.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_willing.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/willing.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

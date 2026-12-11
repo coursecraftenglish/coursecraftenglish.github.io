@@ -1,0 +1,45 @@
+{
+ "key": "dig__verb",
+ "word": "dig",
+ "exact_form": "dig",
+ "headword": "dig",
+ "part_of_speech": "verb",
+ "definition": "to make a hole in the ground",
+ "example": "The dog digs a hole.",
+ "sense_note": "Meaning: to make a hole in the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 630,
+ "source_sites": [
+  "placestolive-e96309",
+  "stayingalive-672099",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make a hole in the ground; a place where people dig for old things",
+   "example": "The dog is digging in the garden.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_dig.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/dig.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

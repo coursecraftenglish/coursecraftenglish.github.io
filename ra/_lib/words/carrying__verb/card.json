@@ -1,0 +1,46 @@
+{
+ "key": "carrying__verb",
+ "word": "carrying",
+ "exact_form": "carrying",
+ "headword": "carrying",
+ "part_of_speech": "verb",
+ "definition": "holding something and taking it with you",
+ "example": "She is carrying a big box.",
+ "sense_note": "Meaning: holding something and taking it with you",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 623,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to hold something and take it with you",
+   "example": "I carry my bag to school.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to hold something and take it somewhere",
+   "example": "I carry my books in my backpack.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_carrying.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/carrying.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

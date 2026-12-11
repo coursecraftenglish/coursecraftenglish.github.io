@@ -1,0 +1,40 @@
+{
+ "key": "crying__verb",
+ "word": "crying",
+ "exact_form": "crying",
+ "headword": "crying",
+ "part_of_speech": "verb",
+ "definition": "making loud sounds; also, tears coming from your eyes",
+ "example": "The baby is crying.",
+ "sense_note": "Meaning: making loud sounds; also, tears coming from your eyes",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 628,
+ "source_sites": [
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have tears come out of your eyes because you are sad or hurt",
+   "example": "The baby is crying.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_cry.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/crying.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

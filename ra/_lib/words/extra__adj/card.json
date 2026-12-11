@@ -1,0 +1,41 @@
+{
+ "key": "extra__adj",
+ "word": "extra",
+ "exact_form": "extra",
+ "headword": "extra",
+ "part_of_speech": "adjective",
+ "definition": "more than you need",
+ "example": "I have an extra pencil for you.",
+ "sense_note": "Meaning: more than you need",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 633,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "more than you need.",
+   "example": "I have an extra pencil. You can use it.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_extra.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/extra.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

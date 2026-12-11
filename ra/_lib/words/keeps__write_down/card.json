@@ -1,0 +1,37 @@
+{
+ "key": "keeps__write_down",
+ "word": "keeps",
+ "exact_form": "keeps",
+ "headword": "keep",
+ "part_of_speech": "verb",
+ "definition": "to write in something again and again (keep a diary, keep records); also, to have and not give away",
+ "example": "Dad keeps a list of everything we buy.",
+ "sense_note": "Meaning: to write in something again and again (keep a diary, keep records); also, to have and not give away | Same spelling, other meaning(s) in the library: keeps__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 639,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_keep.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/keeps.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "key": "hundreds__noun",
+ "word": "hundreds",
+ "exact_form": "hundreds",
+ "headword": "hundreds",
+ "part_of_speech": "noun",
+ "definition": "many hundreds; a very big number of things",
+ "example": "Hundreds of people came to the show.",
+ "sense_note": "Meaning: many hundreds; a very big number of things",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 637,
+ "source_sites": [
+  "castle-f8893a",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the number 100",
+   "example": "There are a hundred apples in the box.",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hundreds.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/hundreds.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

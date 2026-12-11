@@ -1,0 +1,46 @@
+{
+ "key": "million__num",
+ "word": "million",
+ "exact_form": "million",
+ "headword": "million",
+ "part_of_speech": "number",
+ "definition": "a very, very big number (1,000,000)",
+ "example": "There are millions of stars in the sky.",
+ "sense_note": "Meaning: a very, very big number (1,000,000)",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 641,
+ "source_sites": [
+  "mountain-454289",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one thousand thousands; 1,000,000",
+   "example": "There are millions of stars in the sky.",
+   "site": "wherebegan-e64cc0"
+  },
+  {
+   "definition": "the number 1,000,000; a very, very big number",
+   "example": "Millions of people live in my city.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_millions.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/million.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

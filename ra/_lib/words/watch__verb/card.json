@@ -1,0 +1,46 @@
+{
+ "key": "watch__verb",
+ "word": "watch",
+ "exact_form": "watch",
+ "headword": "watch",
+ "part_of_speech": "verb",
+ "definition": "to look at something for some time; to keep someone safe",
+ "example": "The brothers watched their sister.",
+ "sense_note": "Meaning: to look at something for some time; to keep someone safe",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 614,
+ "source_sites": [
+  "castle-f8893a",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to look at something for some time",
+   "example": "I watch the birds in the garden.",
+   "site": "plantsplaces-624ed6"
+  },
+  {
+   "definition": "to look at something for some time; \"watch out\" = be careful",
+   "example": "We watch the birds in the garden.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_watch.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/watch.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

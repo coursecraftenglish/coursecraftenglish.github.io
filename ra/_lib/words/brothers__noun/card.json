@@ -1,0 +1,41 @@
+{
+ "key": "brothers__noun",
+ "word": "brothers",
+ "exact_form": "brothers",
+ "headword": "brothers",
+ "part_of_speech": "noun",
+ "definition": "boys or men who have the same mom and dad as you.",
+ "example": "I have two brothers.",
+ "sense_note": "Meaning: boys or men who have the same mom and dad as you.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 621,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a boy who has the same parents as you",
+   "example": "My brother likes trains.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_brothers.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/brothers.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

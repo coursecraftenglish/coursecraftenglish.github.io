@@ -1,0 +1,40 @@
+{
+ "key": "entered__verb",
+ "word": "entered",
+ "exact_form": "entered",
+ "headword": "enter",
+ "part_of_speech": "verb",
+ "definition": "to go in",
+ "example": "We entered the museum.",
+ "sense_note": "Meaning: to go in",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 631,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to go into a place",
+   "example": "We entered the museum.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_enter.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/entered.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
