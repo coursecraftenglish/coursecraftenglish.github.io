@@ -40,5 +40,92 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "shell",
+    "say": "shell",
+    "ph": [
+     "SH",
+     "EH",
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "SH",
+   "EH1",
+   "L",
+   "Z"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Remy",
+   "base_clip": "shell__noun",
+   "tts_text": null,
+   "per_part": null,
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.753,
+    "join": {
+     "whisper": "Shells.",
+     "parakeet": "Shells",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.55,
+      "gop": -0.188,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "Shell.",
+      "parakeet": "Shell",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.3,
+      "gop": -999999960.988,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.98,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
