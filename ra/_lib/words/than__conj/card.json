@@ -1,0 +1,39 @@
+{
+ "key": "than__conj",
+ "word": "than",
+ "exact_form": "than",
+ "headword": "than",
+ "part_of_speech": "conjunction",
+ "definition": "a word we use to compare two things",
+ "example": "A cat is bigger than a mouse.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 11,
+  "tokens": 13
+ },
+ "rank": 92,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "sophiarainbow-2e4f17",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/than.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

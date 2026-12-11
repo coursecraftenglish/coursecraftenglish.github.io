@@ -1,0 +1,48 @@
+{
+ "key": "many__adj",
+ "word": "many",
+ "exact_form": "many",
+ "headword": "many",
+ "part_of_speech": "determiner",
+ "definition": "a lot of",
+ "example": "I have many crayons.",
+ "sense_note": "Meaning: a lot of",
+ "tier": "little",
+ "frequency": {
+  "sites": 11,
+  "tokens": 22
+ },
+ "rank": 88,
+ "source_sites": [
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "placestolive-e96309",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a lot of.",
+   "example": "There are many stars in the sky.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_many.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/many.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

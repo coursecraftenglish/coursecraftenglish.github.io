@@ -1,0 +1,66 @@
+{
+ "key": "see__verb",
+ "word": "see",
+ "exact_form": "see",
+ "headword": "see",
+ "part_of_speech": "verb",
+ "definition": "to use your eyes to notice something",
+ "example": "I see a rainbow.",
+ "sense_note": "Meaning: to use your eyes to notice something",
+ "tier": "content",
+ "frequency": {
+  "sites": 11,
+  "tokens": 31
+ },
+ "rank": 84,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to use your eyes",
+   "example": "I can see a rainbow!",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to look at something with your eyes.",
+   "example": "I can see a bird in the tree.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to use your eyes to know something is there",
+   "example": "I can see a bird.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "to use your eyes to know what is there",
+   "example": "I can see the moon tonight.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_see.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/see.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "were__verb",
+ "word": "were",
+ "exact_form": "were",
+ "headword": "were",
+ "part_of_speech": "verb (be)",
+ "definition": "a form of \"be\" for the past: we were, they were",
+ "example": "They were happy at the party.",
+ "sense_note": "Meaning: a form of \"be\" for the past: we were, they were",
+ "tier": "little",
+ "frequency": {
+  "sites": 10,
+  "tokens": 82
+ },
+ "rank": 94,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_were.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/were.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

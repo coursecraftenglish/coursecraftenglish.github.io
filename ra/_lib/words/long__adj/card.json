@@ -1,0 +1,80 @@
+{
+ "key": "long__adj",
+ "word": "long",
+ "exact_form": "long",
+ "headword": "long",
+ "part_of_speech": "adjective",
+ "definition": "having a big length from one end to the other",
+ "example": "A snake is long.",
+ "sense_note": "Meaning: having a big length from one end to the other | Same spelling, other meaning(s) in the library: long__time. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 11,
+  "tokens": 38
+ },
+ "rank": 81,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "big from one end to the other end",
+   "example": "The snake is very long.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "a lot of time; a big length",
+   "example": "It took a long time to finish my puzzle.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "far from one end to the other",
+   "example": "The snake is long.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "big from one end to the other; also lasting a lot of time",
+   "example": "The giraffe has a long neck.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "big from one end to the other",
+   "example": "The snake is long.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "big from one end to the other; or lasting a lot of time",
+   "example": "She has long hair.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "for a lot of time",
+   "example": "How long can you hold your breath?",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_long.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/long.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

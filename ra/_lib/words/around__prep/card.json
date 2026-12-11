@@ -1,0 +1,52 @@
+{
+ "key": "around__prep",
+ "word": "around",
+ "exact_form": "around",
+ "headword": "around",
+ "part_of_speech": "preposition",
+ "definition": "all around: in many places",
+ "example": "We traveled around the city.",
+ "sense_note": "Meaning: all around: in many places | Same spelling, other meaning(s) in the library: around__about. Check which one fits the text.",
+ "tier": "little",
+ "frequency": {
+  "sites": 10,
+  "tokens": 28
+ },
+ "rank": 108,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "on every side of something",
+   "example": "We sat around the table.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "look around = look at all the things near you, on every side.",
+   "example": "Look around the room. What do you see?",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "in every direction",
+   "example": "She looked around for her cat.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_around.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/around.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

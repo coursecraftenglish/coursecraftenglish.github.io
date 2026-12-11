@@ -1,0 +1,70 @@
+{
+ "key": "life__noun",
+ "word": "life",
+ "exact_form": "life",
+ "headword": "life",
+ "part_of_speech": "noun",
+ "definition": "the way you live every day",
+ "example": "Life on a farm is busy.",
+ "sense_note": "Meaning: the way you live every day",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 34
+ },
+ "rank": 100,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the time when someone is alive, from being born to dying",
+   "example": "My grandma had a long, happy life.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "the way you live; the time you are alive",
+   "example": "Life on a farm is busy.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "the way people live",
+   "example": "Life in a village is quiet.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "being alive; how someone lives (lives = more than one life)",
+   "example": "Plants need water for life.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "being alive; here, puppies are full of fun and energy",
+   "example": "The garden is full of life.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "being alive",
+   "example": "A seatbelt can save your life.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_life.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/life.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

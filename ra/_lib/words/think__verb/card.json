@@ -1,0 +1,56 @@
+{
+ "key": "think__verb",
+ "word": "think",
+ "exact_form": "think",
+ "headword": "think",
+ "part_of_speech": "verb",
+ "definition": "to use your mind",
+ "example": "I think about my homework.",
+ "sense_note": "Meaning: to use your mind",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 32
+ },
+ "rank": 101,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "mountain-454289",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to use your mind to have an idea",
+   "example": "I think it will rain today.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to use your mind to have ideas",
+   "example": "I think about my answer.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_think.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/think.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

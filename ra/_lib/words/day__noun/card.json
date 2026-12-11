@@ -1,0 +1,75 @@
+{
+ "key": "day__noun",
+ "word": "day",
+ "exact_form": "day",
+ "headword": "day",
+ "part_of_speech": "noun",
+ "definition": "the time from morning to night",
+ "example": "Today is a sunny day.",
+ "sense_note": "Meaning: the time from morning to night",
+ "tier": "content",
+ "frequency": {
+  "sites": 11,
+  "tokens": 23
+ },
+ "rank": 87,
+ "source_sites": [
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "plantsplaces-624ed6",
+  "stayingalive-672099",
+  "surprisereunion-97620c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one time from morning to night",
+   "example": "Today is a sunny day.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "the time from morning to night; there are seven in a week",
+   "example": "It was a sunny day.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "the time when it is light outside.",
+   "example": "It is a sunny day.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "a time of 24 hours; also, a time in your life ('my days at school')",
+   "example": "We played all day.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "a time of 24 hours; also the time when it is light",
+   "example": "We went to the zoo on a sunny day.",
+   "site": "surprisereunion-97620c"
+  },
+  {
+   "definition": "a time of 24 hours; also, the time when it is light",
+   "example": "It is a sunny day.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_day.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/day.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

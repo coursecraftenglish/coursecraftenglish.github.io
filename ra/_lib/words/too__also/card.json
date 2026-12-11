@@ -1,0 +1,33 @@
+{
+ "key": "too__also",
+ "word": "too",
+ "exact_form": "too",
+ "headword": "too",
+ "part_of_speech": "adverb",
+ "definition": "also",
+ "example": "I like cats, too.",
+ "sense_note": "Meaning: also | Same spelling, other meaning(s) in the library: too__too_much. Check which one fits the text.",
+ "tier": "little",
+ "frequency": {
+  "sites": 10,
+  "tokens": 29
+ },
+ "rank": 105,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_too.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/too.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

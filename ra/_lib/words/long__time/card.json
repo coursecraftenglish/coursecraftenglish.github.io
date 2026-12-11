@@ -1,0 +1,37 @@
+{
+ "key": "long__time",
+ "word": "long",
+ "exact_form": "long",
+ "headword": "long",
+ "part_of_speech": "adjective",
+ "definition": "taking a lot of time.",
+ "example": "It was a long day at the zoo.",
+ "sense_note": "Meaning: taking a lot of time. | Same spelling, other meaning(s) in the library: long__adj. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 11,
+  "tokens": 38
+ },
+ "rank": 82,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_long.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/long.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

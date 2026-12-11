@@ -1,0 +1,40 @@
+{
+ "key": "around__about",
+ "word": "around",
+ "exact_form": "around",
+ "headword": "around",
+ "part_of_speech": "adverb",
+ "definition": "about; not exactly",
+ "example": "I wake up around seven.",
+ "sense_note": "Meaning: about; not exactly | Same spelling, other meaning(s) in the library: around__prep. Check which one fits the text.",
+ "tier": "little",
+ "frequency": {
+  "sites": 10,
+  "tokens": 28
+ },
+ "rank": 107,
+ "source_sites": [
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "about; a little more or a little less than",
+   "example": "There are around twenty children in my class.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_around.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/around.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,61 @@
+{
+ "key": "know__verb",
+ "word": "know",
+ "exact_form": "know",
+ "headword": "know",
+ "part_of_speech": "verb",
+ "definition": "to have something in your mind",
+ "example": "I know the answer.",
+ "sense_note": "Meaning: to have something in your mind",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 30
+ },
+ "rank": 104,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalneeds-3ef9c9",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to have something in your mind; to be sure",
+   "example": "I know the answer.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "to have something in your head; to be sure",
+   "example": "I know how to tie my shoes.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to have something in your head; to be sure about it",
+   "example": "I know the answer!",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "to have something in your mind; knew = past of know",
+   "example": "I know the answer!",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_know.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/know.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

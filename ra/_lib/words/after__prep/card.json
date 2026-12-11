@@ -1,0 +1,33 @@
+{
+ "key": "after__prep",
+ "word": "after",
+ "exact_form": "after",
+ "headword": "after",
+ "part_of_speech": "preposition",
+ "definition": "later than something",
+ "example": "We eat cake after dinner.",
+ "sense_note": "Meaning: later than something",
+ "tier": "little",
+ "frequency": {
+  "sites": 11,
+  "tokens": 28
+ },
+ "rank": 85,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_after.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/after.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

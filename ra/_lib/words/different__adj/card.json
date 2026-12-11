@@ -1,0 +1,45 @@
+{
+ "key": "different__adj",
+ "word": "different",
+ "exact_form": "different",
+ "headword": "different",
+ "part_of_speech": "adjective",
+ "definition": "not the same",
+ "example": "A cat and a fish are different.",
+ "sense_note": "Meaning: not the same",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 43
+ },
+ "rank": 97,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_different.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/different.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

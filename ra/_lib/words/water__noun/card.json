@@ -1,0 +1,67 @@
+{
+ "key": "water__noun",
+ "word": "water",
+ "exact_form": "water",
+ "headword": "water",
+ "part_of_speech": "noun",
+ "definition": "the clear liquid in rivers and rain that we drink",
+ "example": "I drink water when I am thirsty.",
+ "sense_note": "Meaning: the clear liquid in rivers and rain that we drink",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 65
+ },
+ "rank": 95,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the clear drink from the tap",
+   "example": "I drink water every day.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "the clear liquid that we drink and that fills lakes and seas",
+   "example": "I drink water every day.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "what is in rivers, seas and rain; we drink it",
+   "example": "I drink water after I play.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "the clear liquid in rivers, rain and the sea that we drink",
+   "example": "I drink water when I am thirsty.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "the clear liquid we drink",
+   "example": "I drink water after sports.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_water.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/water.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

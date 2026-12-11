@@ -1,0 +1,33 @@
+{
+ "key": "work__force",
+ "word": "work",
+ "exact_form": "work",
+ "headword": "work",
+ "part_of_speech": "noun / verb",
+ "definition": "using energy or effort to make something move or happen",
+ "example": "Lifting the box is hard work.",
+ "sense_note": "Meaning: using energy or effort to make something move or happen | Same spelling, other meaning(s) in the library: work__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 31
+ },
+ "rank": 102,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_work.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/work.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

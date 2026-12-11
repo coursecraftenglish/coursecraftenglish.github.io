@@ -1,0 +1,66 @@
+{
+ "key": "work__verb",
+ "word": "work",
+ "exact_form": "work",
+ "headword": "work",
+ "part_of_speech": "verb",
+ "definition": "to do a job",
+ "example": "My mom works at a hospital.",
+ "sense_note": "Meaning: to do a job | Same spelling, other meaning(s) in the library: work__force. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 31
+ },
+ "rank": 103,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "familiesworking-531dc5",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do a job; also, to go well (a plan that works is a plan that is good)",
+   "example": "We worked together to build a sandcastle.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to do a job; work = the things you do at a job. It also means to go well. \"How does a family farm work?\" = how the people on a farm do all the farm jobs.",
+   "example": "Mom works in a big office. My new toy car works well.",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "to do a job or try hard to make something happen",
+   "example": "We work together to clean the classroom.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "a job, the things you do to earn money",
+   "example": "My dad goes to work at eight.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a job; things you have to do",
+   "example": "I did my work in the garden.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_work.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/work.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

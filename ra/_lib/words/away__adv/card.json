@@ -1,0 +1,63 @@
+{
+ "key": "away__adv",
+ "word": "away",
+ "exact_form": "away",
+ "headword": "away",
+ "part_of_speech": "adverb",
+ "definition": "to another place, far from here",
+ "example": "The bird flies away.",
+ "sense_note": "Meaning: to another place, far from here",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 39
+ },
+ "rank": 98,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to another place, not here",
+   "example": "The bird flew away.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to another place, far from something",
+   "example": "The mouse runs away from the cat.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "from this place to another place",
+   "example": "The bird flew away.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "to another place, not near",
+   "example": "The bird flew away.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_away.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/away.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "key": "part__noun",
+ "word": "part",
+ "exact_form": "part",
+ "headword": "part",
+ "part_of_speech": "noun",
+ "definition": "one piece of something bigger",
+ "example": "A wheel is a part of a bike.",
+ "sense_note": "Meaning: one piece of something bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 11,
+  "tokens": 13
+ },
+ "rank": 91,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalgroups-c5e465",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "fortmose-ac42aa",
+  "sleddogs-42bde8",
+  "stayingalive-672099",
+  "surprisereunion-97620c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one piece of a whole thing",
+   "example": "A wheel is a part of a bike.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "a piece of something",
+   "example": "This part of the story is true.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "a piece of something; some of it",
+   "example": "I ate part of the cake.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "one piece of a bigger thing or group",
+   "example": "I am part of the soccer team.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "a piece of something bigger",
+   "example": "This is one part of the puzzle.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_part.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/part.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

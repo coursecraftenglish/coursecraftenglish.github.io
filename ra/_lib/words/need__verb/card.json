@@ -1,0 +1,71 @@
+{
+ "key": "need__verb",
+ "word": "need",
+ "exact_form": "need",
+ "headword": "need",
+ "part_of_speech": "verb",
+ "definition": "to have to have something",
+ "example": "Plants need water.",
+ "sense_note": "Meaning: to have to have something",
+ "tier": "content",
+ "frequency": {
+  "sites": 10,
+  "tokens": 44
+ },
+ "rank": 96,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "deltona-c5f010",
+  "energydebate-b9c81f",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "If you need something, you must have it.",
+   "example": "Plants need water to grow.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "If you need something, you cannot do well without it.",
+   "example": "Plants need water.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "if you need something, you must have it",
+   "example": "Plants need sun and water.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "to want something because you must have it",
+   "example": "Plants need water.",
+   "site": "placestolive-e96309"
+  },
+  {
+   "definition": "to have to have something; you cannot do without it",
+   "example": "Plants need water.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_need.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/need.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

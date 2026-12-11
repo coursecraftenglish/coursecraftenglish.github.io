@@ -1,0 +1,38 @@
+{
+ "key": "his__pron",
+ "word": "his",
+ "exact_form": "his",
+ "headword": "his",
+ "part_of_speech": "pronoun",
+ "definition": "a word that shows a boy or man has something",
+ "example": "This is his ball.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 10,
+  "tokens": 145
+ },
+ "rank": 93,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/his.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
