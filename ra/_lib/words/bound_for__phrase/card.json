@@ -1,0 +1,41 @@
+{
+ "key": "bound_for__phrase",
+ "word": "bound for",
+ "exact_form": "bound for",
+ "headword": "bound for",
+ "part_of_speech": "phrase",
+ "definition": "going to a place",
+ "example": "This train is bound for Beijing.",
+ "sense_note": "Meaning: going to a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2939,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_bound_for.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bound",
+   "keys": []
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

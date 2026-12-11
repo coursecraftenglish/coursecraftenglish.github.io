@@ -1,0 +1,43 @@
+{
+ "key": "bat_house__phrase",
+ "word": "bat house",
+ "exact_form": "bat house",
+ "headword": "bat house",
+ "part_of_speech": "noun",
+ "definition": "a small wooden box on a pole or a tree where bats can sleep",
+ "example": "We put a bat house on a tall pole.",
+ "sense_note": "Meaning: a small wooden box on a pole or a tree where bats can sleep",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2930,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_bat_house.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bat",
+   "keys": [
+    "bat__noun"
+   ]
+  },
+  {
+   "word": "house",
+   "keys": [
+    "house__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

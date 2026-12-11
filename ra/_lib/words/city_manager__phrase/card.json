@@ -1,0 +1,41 @@
+{
+ "key": "city_manager__phrase",
+ "word": "city manager",
+ "exact_form": "city manager",
+ "headword": "city manager",
+ "part_of_speech": "noun",
+ "definition": "a person the city pays to help run the town every day",
+ "example": "The city manager talks with the police and fire departments.",
+ "sense_note": "Meaning: a person the city pays to help run the town every day",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2953,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_city_manager.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "city",
+   "keys": [
+    "city__noun"
+   ]
+  },
+  {
+   "word": "manager",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,43 @@
+{
+ "key": "desert_woman__phrase",
+ "word": "desert woman",
+ "exact_form": "desert woman",
+ "headword": "desert woman",
+ "part_of_speech": "noun (character)",
+ "definition": "in this story, a wise, kind woman with special powers who made the desert animals",
+ "example": "Desert Woman helped the animals.",
+ "sense_note": "Meaning: in this story, a wise, kind woman with special powers who made the desert animals",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2962,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_desertwoman.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "desert",
+   "keys": [
+    "desert__noun"
+   ]
+  },
+  {
+   "word": "woman",
+   "keys": [
+    "woman__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

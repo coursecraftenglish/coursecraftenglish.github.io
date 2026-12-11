@@ -1,0 +1,47 @@
+{
+ "key": "bail_it_in__phrase",
+ "word": "bail it in",
+ "exact_form": "bail it in",
+ "headword": "bail it in",
+ "part_of_speech": "phrase",
+ "definition": "the boss's slang for \"throw the coal in fast\"",
+ "example": "Bail it in! Throw the coal in quickly.",
+ "sense_note": "Meaning: the boss's slang for \"throw the coal in fast\"",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2927,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_bail.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bail",
+   "keys": []
+  },
+  {
+   "word": "it",
+   "keys": [
+    "it__pron"
+   ]
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

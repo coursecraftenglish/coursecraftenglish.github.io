@@ -1,0 +1,44 @@
+{
+ "key": "bok_choy__phrase",
+ "word": "bok choy",
+ "exact_form": "bok choy",
+ "headword": "bok choy",
+ "part_of_speech": "noun",
+ "definition": "a green Chinese vegetable with white stems",
+ "example": "Mom cooks bok choy for dinner.",
+ "sense_note": "Meaning: a green Chinese vegetable with white stems",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2937,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_bok_choy.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/bok_choy.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bok",
+   "keys": []
+  },
+  {
+   "word": "choy",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

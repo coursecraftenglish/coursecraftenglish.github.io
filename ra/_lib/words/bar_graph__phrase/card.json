@@ -1,0 +1,41 @@
+{
+ "key": "bar_graph__phrase",
+ "word": "bar graph",
+ "exact_form": "bar graph",
+ "headword": "bar graph",
+ "part_of_speech": "noun",
+ "definition": "a graph that uses long boxes, called bars, to show how many",
+ "example": "Our bar graph shows how many kids have pets.",
+ "sense_note": "Meaning: a graph that uses long boxes, called bars, to show how many",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2928,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_bar_graph.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bar",
+   "keys": []
+  },
+  {
+   "word": "graph",
+   "keys": [
+    "graph__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

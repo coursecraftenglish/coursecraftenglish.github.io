@@ -1,0 +1,68 @@
+{
+ "key": "care_for_take_care_of__phrase",
+ "word": "care for / take care of",
+ "exact_form": "care for / take care of",
+ "headword": "care for / take care of",
+ "part_of_speech": "verb",
+ "definition": "to look after someone or something and keep it safe and well.",
+ "example": "I take care of my puppy. I feed it every day.",
+ "sense_note": "Meaning: to look after someone or something and keep it safe and well.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2945,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_care.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "care",
+   "keys": [
+    "care__verb",
+    "care__noun"
+   ]
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  },
+  {
+   "word": "/",
+   "keys": []
+  },
+  {
+   "word": "take",
+   "keys": [
+    "take__verb",
+    "take__photo"
+   ]
+  },
+  {
+   "word": "care",
+   "keys": [
+    "care__verb",
+    "care__noun"
+   ]
+  },
+  {
+   "word": "of",
+   "keys": [
+    "of__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

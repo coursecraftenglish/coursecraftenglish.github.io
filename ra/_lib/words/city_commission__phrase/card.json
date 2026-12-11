@@ -1,0 +1,41 @@
+{
+ "key": "city_commission__phrase",
+ "word": "city commission",
+ "exact_form": "city commission",
+ "headword": "city commission",
+ "part_of_speech": "noun",
+ "definition": "a group of people chosen by voters to lead and make choices for a city",
+ "example": "The city commission meets every month.",
+ "sense_note": "Meaning: a group of people chosen by voters to lead and make choices for a city",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2951,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_city_commission.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "city",
+   "keys": [
+    "city__noun"
+   ]
+  },
+  {
+   "word": "commission",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

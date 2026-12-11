@@ -1,0 +1,44 @@
+{
+ "key": "can_t_stand__phrase",
+ "word": "can't stand",
+ "exact_form": "can't stand",
+ "headword": "can't stand",
+ "part_of_speech": "phrase",
+ "definition": "to not like something at all",
+ "example": "I can't stand the smell of old eggs.",
+ "sense_note": "Meaning: to not like something at all",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2944,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_cannot_stand.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "can't",
+   "keys": [
+    "can_t__verb"
+   ]
+  },
+  {
+   "word": "stand",
+   "keys": [
+    "stand__noun",
+    "stand__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

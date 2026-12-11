@@ -1,0 +1,44 @@
+{
+ "key": "draw_close__phrase",
+ "word": "draw close",
+ "exact_form": "draw close",
+ "headword": "draw close",
+ "part_of_speech": "verb",
+ "definition": "to come near; drew = past of draw",
+ "example": "The kids drew close to see the puppy.",
+ "sense_note": "Meaning: to come near; drew = past of draw",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2966,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_drew.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "draw",
+   "keys": [
+    "draw__verb"
+   ]
+  },
+  {
+   "word": "close",
+   "keys": [
+    "close__adv",
+    "close__close_friends"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,39 @@
+{
+ "key": "boris_kulikov__phrase",
+ "word": "boris kulikov",
+ "exact_form": "boris kulikov",
+ "headword": "boris kulikov",
+ "part_of_speech": "proper noun (person)",
+ "definition": "the artist who drew the pictures in this story",
+ "example": "Boris Kulikov drew the goat and the castle.",
+ "sense_note": "Meaning: the artist who drew the pictures in this story",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2938,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_illustrator.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "boris",
+   "keys": []
+  },
+  {
+   "word": "kulikov",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

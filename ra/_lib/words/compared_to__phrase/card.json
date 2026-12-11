@@ -1,0 +1,46 @@
+{
+ "key": "compared_to__phrase",
+ "word": "compared to",
+ "exact_form": "compared to",
+ "headword": "compared to",
+ "part_of_speech": "phrase",
+ "definition": "when you look at how two things are different",
+ "example": "Compared to a mouse, an elephant is huge.",
+ "sense_note": "Meaning: when you look at how two things are different",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2957,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_compared_to.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/compared_to.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "compared",
+   "keys": []
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

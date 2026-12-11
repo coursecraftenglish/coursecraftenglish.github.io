@@ -1,0 +1,41 @@
+{
+ "key": "blue_jay__phrase",
+ "word": "blue jay",
+ "exact_form": "blue jay",
+ "headword": "blue jay",
+ "part_of_speech": "noun (animal)",
+ "definition": "a blue bird with a little crest on its head",
+ "example": "A blue jay sang in the tree.",
+ "sense_note": "Meaning: a blue bird with a little crest on its head",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2936,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_bluejay.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "blue",
+   "keys": [
+    "blue__adj"
+   ]
+  },
+  {
+   "word": "jay",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

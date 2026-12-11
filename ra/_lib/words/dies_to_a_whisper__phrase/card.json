@@ -1,0 +1,55 @@
+{
+ "key": "dies_to_a_whisper__phrase",
+ "word": "dies to a whisper",
+ "exact_form": "dies to a whisper",
+ "headword": "dies to a whisper",
+ "part_of_speech": "phrase",
+ "definition": "gets very, very quiet",
+ "example": "The music dies to a whisper.",
+ "sense_note": "Meaning: gets very, very quiet",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2964,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_die.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "dies",
+   "keys": [
+    "dies__verb"
+   ]
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  },
+  {
+   "word": "a",
+   "keys": [
+    "a__art"
+   ]
+  },
+  {
+   "word": "whisper",
+   "keys": [
+    "whisper__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

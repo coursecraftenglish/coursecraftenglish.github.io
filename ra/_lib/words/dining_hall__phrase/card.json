@@ -1,0 +1,39 @@
+{
+ "key": "dining_hall__phrase",
+ "word": "dining hall",
+ "exact_form": "dining hall",
+ "headword": "dining hall",
+ "part_of_speech": "noun",
+ "definition": "a big room where many people eat",
+ "example": "We eat lunch in the dining hall.",
+ "sense_note": "Meaning: a big room where many people eat",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2965,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/dining_hall.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "dining",
+   "keys": []
+  },
+  {
+   "word": "hall",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

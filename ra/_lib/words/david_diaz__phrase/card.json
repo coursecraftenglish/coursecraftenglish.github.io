@@ -1,0 +1,39 @@
+{
+ "key": "david_diaz__phrase",
+ "word": "david diaz",
+ "exact_form": "david diaz",
+ "headword": "david diaz",
+ "part_of_speech": "noun (person)",
+ "definition": "the artist who made the pictures for this story",
+ "example": "David Diaz painted the bright pictures in this book.",
+ "sense_note": "Meaning: the artist who made the pictures for this story",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2961,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_diaz.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "david",
+   "keys": []
+  },
+  {
+   "word": "diaz",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

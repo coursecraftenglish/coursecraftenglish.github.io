@@ -1,0 +1,41 @@
+{
+ "key": "came_ashore__phrase",
+ "word": "came ashore",
+ "exact_form": "came ashore",
+ "headword": "came ashore",
+ "part_of_speech": "phrase",
+ "definition": "got off a boat onto the land",
+ "example": "The sailors came ashore and walked on the sand.",
+ "sense_note": "Meaning: got off a boat onto the land",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2942,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_came_ashore.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "came",
+   "keys": [
+    "came__verb"
+   ]
+  },
+  {
+   "word": "ashore",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

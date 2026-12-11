@@ -1,0 +1,43 @@
+{
+ "key": "check_on__phrase",
+ "word": "check on",
+ "exact_form": "check on",
+ "headword": "check on",
+ "part_of_speech": "phrase",
+ "definition": "to go and look to see if everything is OK",
+ "example": "Mom checks on me at night.",
+ "sense_note": "Meaning: to go and look to see if everything is OK",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2948,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_check.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "check",
+   "keys": [
+    "check__verb"
+   ]
+  },
+  {
+   "word": "on",
+   "keys": [
+    "on__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

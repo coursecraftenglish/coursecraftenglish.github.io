@@ -1,0 +1,41 @@
+{
+ "key": "cave_in__phrase",
+ "word": "cave in",
+ "exact_form": "cave in",
+ "headword": "cave in",
+ "part_of_speech": "verb",
+ "definition": "to break and fall in",
+ "example": "The snow roof caved in.",
+ "sense_note": "Meaning: to break and fall in",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2946,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_cave.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "cave",
+   "keys": []
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

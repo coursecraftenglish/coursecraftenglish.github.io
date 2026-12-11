@@ -1,0 +1,49 @@
+{
+ "key": "change_your_mind__phrase",
+ "word": "change your mind",
+ "exact_form": "change your mind",
+ "headword": "change your mind",
+ "part_of_speech": "phrase",
+ "definition": "to decide something different",
+ "example": "I wanted red, but I changed my mind. I want blue.",
+ "sense_note": "Meaning: to decide something different",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2947,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_change_mind.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "change",
+   "keys": [
+    "change__verb"
+   ]
+  },
+  {
+   "word": "your",
+   "keys": [
+    "your__det"
+   ]
+  },
+  {
+   "word": "mind",
+   "keys": [
+    "mind__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

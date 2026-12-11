@@ -1,0 +1,42 @@
+{
+ "key": "date_back__phrase",
+ "word": "date back",
+ "exact_form": "date back",
+ "headword": "date back",
+ "part_of_speech": "phrase",
+ "definition": "to start or be made at a time long ago",
+ "example": "This old teapot dates back to when Grandma was a little girl.",
+ "sense_note": "Meaning: to start or be made at a time long ago",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2960,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_date_back.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "date",
+   "keys": []
+  },
+  {
+   "word": "back",
+   "keys": [
+    "back__adv",
+    "back__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

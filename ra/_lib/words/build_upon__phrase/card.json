@@ -1,0 +1,43 @@
+{
+ "key": "build_upon__phrase",
+ "word": "build upon",
+ "exact_form": "build upon",
+ "headword": "build upon",
+ "part_of_speech": "phrase",
+ "definition": "to use something as a start to make it bigger or better",
+ "example": "We build upon what we learned last year.",
+ "sense_note": "Meaning: to use something as a start to make it bigger or better",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2940,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_build_upon.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "build",
+   "keys": [
+    "build__verb"
+   ]
+  },
+  {
+   "word": "upon",
+   "keys": [
+    "upon__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

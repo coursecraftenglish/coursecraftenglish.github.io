@@ -1,0 +1,49 @@
+{
+ "key": "before_long__phrase",
+ "word": "before long",
+ "exact_form": "before long",
+ "headword": "before long",
+ "part_of_speech": "phrase",
+ "definition": "soon; after a short time",
+ "example": "Before long, the snow melted.",
+ "sense_note": "Meaning: soon; after a short time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2932,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_before_long.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/before_long.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "before",
+   "keys": [
+    "before__conj"
+   ]
+  },
+  {
+   "word": "long",
+   "keys": [
+    "long__adj",
+    "long__time"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

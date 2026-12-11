@@ -1,0 +1,49 @@
+{
+ "key": "came_up_with__phrase",
+ "word": "came up with",
+ "exact_form": "came up with",
+ "headword": "came up with",
+ "part_of_speech": "phrase",
+ "definition": "thought of a new idea",
+ "example": "Sam came up with a fun new game.",
+ "sense_note": "Meaning: thought of a new idea",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2943,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_come_up_with.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "came",
+   "keys": [
+    "came__verb"
+   ]
+  },
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  },
+  {
+   "word": "with",
+   "keys": [
+    "with__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

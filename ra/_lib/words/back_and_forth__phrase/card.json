@@ -1,0 +1,48 @@
+{
+ "key": "back_and_forth__phrase",
+ "word": "back and forth",
+ "exact_form": "back and forth",
+ "headword": "back and forth",
+ "part_of_speech": "phrase",
+ "definition": "first one way, then the other way, many times",
+ "example": "The swing goes back and forth.",
+ "sense_note": "Meaning: first one way, then the other way, many times",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2926,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_forth.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "back",
+   "keys": [
+    "back__adv",
+    "back__noun"
+   ]
+  },
+  {
+   "word": "and",
+   "keys": [
+    "and__conj"
+   ]
+  },
+  {
+   "word": "forth",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

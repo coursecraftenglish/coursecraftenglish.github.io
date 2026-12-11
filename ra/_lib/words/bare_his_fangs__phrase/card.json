@@ -1,0 +1,47 @@
+{
+ "key": "bare_his_fangs__phrase",
+ "word": "bare his fangs",
+ "exact_form": "bare his fangs",
+ "headword": "bare his fangs",
+ "part_of_speech": "verb",
+ "definition": "to show your teeth to look scary",
+ "example": "The angry dog bared its teeth.",
+ "sense_note": "Meaning: to show your teeth to look scary",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2929,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_bare.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bare",
+   "keys": []
+  },
+  {
+   "word": "his",
+   "keys": [
+    "his__pron"
+   ]
+  },
+  {
+   "word": "fangs",
+   "keys": [
+    "fangs__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

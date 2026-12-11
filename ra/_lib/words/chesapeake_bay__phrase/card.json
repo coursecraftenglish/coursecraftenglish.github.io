@@ -1,0 +1,39 @@
+{
+ "key": "chesapeake_bay__phrase",
+ "word": "chesapeake bay",
+ "exact_form": "chesapeake bay",
+ "headword": "chesapeake bay",
+ "part_of_speech": "noun (place)",
+ "definition": "a big area of sea water next to Virginia",
+ "example": "Many fish and crabs live in Chesapeake Bay.",
+ "sense_note": "Meaning: a big area of sea water next to Virginia",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2949,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_chesapeake_bay.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "chesapeake",
+   "keys": []
+  },
+  {
+   "word": "bay",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

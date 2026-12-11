@@ -1,0 +1,41 @@
+{
+ "key": "dressed_in__phrase",
+ "word": "dressed in",
+ "exact_form": "dressed in",
+ "headword": "dressed in",
+ "part_of_speech": "verb",
+ "definition": "wearing clothes; \"dressed in a gown\" = wearing a gown",
+ "example": "She was dressed in a pink dress for the party.",
+ "sense_note": "Meaning: wearing clothes; \"dressed in a gown\" = wearing a gown",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2967,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_dress.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "dressed",
+   "keys": []
+  },
+  {
+   "word": "in",
+   "keys": [
+    "in__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

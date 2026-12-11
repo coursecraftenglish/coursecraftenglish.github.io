@@ -1,0 +1,42 @@
+{
+ "key": "black_hills__phrase",
+ "word": "black hills",
+ "exact_form": "black hills",
+ "headword": "black hills",
+ "part_of_speech": "noun (place)",
+ "definition": "a group of dark mountains with many trees in South Dakota",
+ "example": "Mount Rushmore is in the Black Hills.",
+ "sense_note": "Meaning: a group of dark mountains with many trees in South Dakota",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2935,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_black_hills.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "black",
+   "keys": [
+    "black__people",
+    "black__adj"
+   ]
+  },
+  {
+   "word": "hills",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

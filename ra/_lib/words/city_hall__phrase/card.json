@@ -1,0 +1,41 @@
+{
+ "key": "city_hall__phrase",
+ "word": "city hall",
+ "exact_form": "city hall",
+ "headword": "city hall",
+ "part_of_speech": "noun",
+ "definition": "the building where the mayor and city leaders work",
+ "example": "We visited City Hall on a class trip.",
+ "sense_note": "Meaning: the building where the mayor and city leaders work",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2952,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_city_hall.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "city",
+   "keys": [
+    "city__noun"
+   ]
+  },
+  {
+   "word": "hall",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

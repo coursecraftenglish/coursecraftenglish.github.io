@@ -1,0 +1,41 @@
+{
+ "key": "electron_microscope__phrase",
+ "word": "electron microscope",
+ "exact_form": "electron microscope",
+ "headword": "electron microscope",
+ "part_of_speech": "noun",
+ "definition": "a very big and strong microscope; it can make things look thousands or even millions of times bigger, and it shows the picture on a computer",
+ "example": "The scientist uses an electron microscope to see a fly’s eye.",
+ "sense_note": "Meaning: a very big and strong microscope; it can make things look thousands or even millions of times bigger, and it shows the picture on a computer",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2969,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_electron_microscope.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "electron",
+   "keys": []
+  },
+  {
+   "word": "microscope",
+   "keys": [
+    "microscope__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

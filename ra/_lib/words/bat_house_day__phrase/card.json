@@ -1,0 +1,49 @@
+{
+ "key": "bat_house_day__phrase",
+ "word": "bat house day",
+ "exact_form": "bat house day",
+ "headword": "bat house day",
+ "part_of_speech": "noun",
+ "definition": "the happy day when Deltona put up its first bat house",
+ "example": "On Bat House Day, people clapped and cheered.",
+ "sense_note": "Meaning: the happy day when Deltona put up its first bat house",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2931,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_bat_house_day.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "bat",
+   "keys": [
+    "bat__noun"
+   ]
+  },
+  {
+   "word": "house",
+   "keys": [
+    "house__noun"
+   ]
+  },
+  {
+   "word": "day",
+   "keys": [
+    "day__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

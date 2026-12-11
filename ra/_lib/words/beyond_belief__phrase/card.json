@@ -1,0 +1,41 @@
+{
+ "key": "beyond_belief__phrase",
+ "word": "beyond belief",
+ "exact_form": "beyond belief",
+ "headword": "beyond belief",
+ "part_of_speech": "phrase",
+ "definition": "so much that it is hard to believe",
+ "example": "The cake was big beyond belief!",
+ "sense_note": "Meaning: so much that it is hard to believe",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2933,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_belief.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "beyond",
+   "keys": [
+    "beyond__prep"
+   ]
+  },
+  {
+   "word": "belief",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

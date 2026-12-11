@@ -1,0 +1,39 @@
+{
+ "key": "cigar_maker__phrase",
+ "word": "cigar maker",
+ "exact_form": "cigar maker",
+ "headword": "cigar maker",
+ "part_of_speech": "noun",
+ "definition": "a person whose job is making cigars (rolls of dried tobacco leaves for smoking)",
+ "example": "The cigar maker rolled the leaves.",
+ "sense_note": "Meaning: a person whose job is making cigars (rolls of dried tobacco leaves for smoking)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2950,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_cigar_maker.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "cigar",
+   "keys": []
+  },
+  {
+   "word": "maker",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

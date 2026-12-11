@@ -1,0 +1,43 @@
+{
+ "key": "could_use__phrase",
+ "word": "could use",
+ "exact_form": "could use",
+ "headword": "could use",
+ "part_of_speech": "phrase",
+ "definition": "would like to have",
+ "example": "I could use a nap!",
+ "sense_note": "Meaning: would like to have",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 2958,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_use.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "could",
+   "keys": [
+    "could__verb"
+   ]
+  },
+  {
+   "word": "use",
+   "keys": [
+    "use__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
