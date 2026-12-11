@@ -1,0 +1,415 @@
+{
+ "id": "2026-10-31-living-things",
+ "title": "Chapter 1 Lesson 1 · Learning About Living Things",
+ "book": "A Closer Look G1 (pgs. 20-27)",
+ "date": "2026-10-31",
+ "recording": "",
+ "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "nonliving__adj",
+  "things__noun",
+  "living__adj",
+  "observe__verb",
+  "plant__noun"
+ ],
+ "why": {
+  "nonliving__adj": "nonliving -> \"living\" x10; comes back in every lesson; NOT IN LIBRARY (make it)",
+  "things__noun": "things -> \"cheat\" x4",
+  "living__adj": "living -> \"learnving\" x2; comes back in every lesson",
+  "observe__verb": "observe -> \"or\"; comes back in every lesson",
+  "plant__noun": "plant -> \"gds\" x2"
+ },
+ "queue": [
+  "different__adj",
+  "plants__noun",
+  "survive__verb",
+  "sort__verb",
+  "classroom__noun"
+ ],
+ "sound": null,
+ "sentence": {
+  "text": "Draw a picture with living and nonliving things in it.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "Draw",
+    "a",
+    "picture",
+    "with",
+    "living",
+    "and",
+    "nonliving",
+    "things",
+    "in",
+    "it."
+   ],
+   "ids": [
+    15315,
+    257,
+    4286,
+    351,
+    2877,
+    290,
+    1729,
+    19950,
+    1243,
+    287,
+    340,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      1663,
+      257,
+      4286,
+      351,
+      2877,
+      290,
+      1729,
+      19950,
+      1243,
+      287,
+      340,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      15315,
+      530,
+      4286,
+      351,
+      2877,
+      290,
+      1729,
+      19950,
+      1243,
+      287,
+      340,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      15315,
+      373,
+      4286,
+      351,
+      2877,
+      290,
+      1729,
+      19950,
+      1243,
+      287,
+      340,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      15315,
+      290,
+      4286,
+      351,
+      2877,
+      290,
+      1729,
+      19950,
+      1243,
+      287,
+      340,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      15315,
+      257,
+      4286,
+      351,
+      2193,
+      1075,
+      290,
+      1729,
+      19950,
+      1243,
+      287,
+      340,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      15315,
+      257,
+      4286,
+      351,
+      340,
+      290,
+      1729,
+      19950,
+      1243,
+      287,
+      340,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 71.4,
+  "wcpm": 39
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "id": "2026-11-22-plants-grow-change",
+ "title": "Chapter 2 Lesson 2 · How Plants Grow and Change",
+ "book": "A Closer Look G1 (pgs. 58-65)",
+ "date": "2026-11-22",
+ "recording": "",
+ "lesson": "How Plants Grow and Change, Chapter 2 Lesson 2",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "seeds__noun",
+  "classify__verb",
+  "happens__verb",
+  "investigate__verb"
+ ],
+ "why": {
+  "seeds__noun": "dropped the -s (seeds -> need)",
+  "classify__verb": "classify -> \"classifying\"; comes back in every lesson",
+  "happens__verb": "dropped the -s (happens -> happened)",
+  "investigate__verb": "investigate -> \"elasticate\"; comes back in every lesson"
+ },
+ "queue": [
+  "roots__noun",
+  "water__noun",
+  "plants__noun",
+  "climb__verb",
+  "begin__verb",
+  "sometimes__adv",
+  "becomes__verb",
+  "fruits__noun",
+  "leaf__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "roots__noun",
+   "homes__noun",
+   "things__noun",
+   "plants__noun",
+   "grows__verb"
+  ]
+ },
+ "sentence": {
+  "text": "The new plant will make more seeds and the life cycle goes on.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set4.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "The",
+    "new",
+    "plant",
+    "will",
+    "make",
+    "more",
+    "seeds",
+    "and",
+    "the",
+    "life",
+    "cycle",
+    "goes",
+    "on."
+   ],
+   "ids": [
+    383,
+    649,
+    4618,
+    481,
+    787,
+    517,
+    11904,
+    290,
+    262,
+    1204,
+    6772,
+    2925,
+    319,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      383,
+      466,
+      4618,
+      481,
+      787,
+      517,
+      11904,
+      290,
+      262,
+      1204,
+      6772,
+      2925,
+      319,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      383,
+      26684,
+      4618,
+      481,
+      787,
+      517,
+      11904,
+      290,
+      262,
+      1204,
+      6772,
+      2925,
+      319,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      383,
+      649,
+      6134,
+      481,
+      787,
+      517,
+      11904,
+      290,
+      262,
+      1204,
+      6772,
+      2925,
+      319,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      383,
+      649,
+      407,
+      481,
+      787,
+      517,
+      11904,
+      290,
+      262,
+      1204,
+      6772,
+      2925,
+      319,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      383,
+      649,
+      460,
+      481,
+      787,
+      517,
+      11904,
+      290,
+      262,
+      1204,
+      6772,
+      2925,
+      319,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      383,
+      649,
+      379,
+      481,
+      787,
+      517,
+      11904,
+      290,
+      262,
+      1204,
+      6772,
+      2925,
+      319,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 72.8,
+  "wcpm": 26
+ }
+}

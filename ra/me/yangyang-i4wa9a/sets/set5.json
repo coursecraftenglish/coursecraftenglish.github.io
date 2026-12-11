@@ -1,0 +1,337 @@
+{
+ "id": "2026-11-29-plants-many-places",
+ "title": "Chapter 2 Lesson 3 · Plants Live in Many Places",
+ "book": "A Closer Look G1 (pgs. 66-73)",
+ "date": "2026-11-29",
+ "recording": "",
+ "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "plants__noun",
+  "rain__noun",
+  "forest__noun",
+  "live__verb",
+  "leaves__plant"
+ ],
+ "why": {
+  "plants__noun": "dropped the -s (plants -> mo)",
+  "rain__noun": "rain -> \"ra\" x5",
+  "forest__noun": "forest -> \"rainforest\" x5",
+  "live__verb": "live -> \"the\" x4",
+  "leaves__plant": "dropped the -s (leaves -> leave)"
+ },
+ "queue": [
+  "observe__verb",
+  "happens__verb",
+  "studies__verb",
+  "flowers__noun",
+  "falls__verb",
+  "melts__verb",
+  "survive__verb",
+  "water__noun",
+  "plant__noun",
+  "day__noun",
+  "use__verb",
+  "tell__verb",
+  "wet__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "falls__verb",
+   "melts__verb",
+   "flowers__noun",
+   "happens__verb"
+  ]
+ },
+ "sentence": {
+  "text": "Other plants live in the rain forest.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set5.mp3",
+  "source": "narration plantsplaces-624ed6",
+  "check": {
+   "words": [
+    "Other",
+    "plants",
+    "live",
+    "in",
+    "the",
+    "rain",
+    "forest."
+   ],
+   "ids": [
+    3819,
+    6134,
+    2107,
+    287,
+    262,
+    6290,
+    8222,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      3819,
+      6941,
+      2107,
+      287,
+      262,
+      6290,
+      8222,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      3819,
+      4618,
+      2107,
+      287,
+      262,
+      6290,
+      8222,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      3819,
+      45288,
+      2107,
+      287,
+      262,
+      6290,
+      8222,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      3819,
+      4590,
+      2107,
+      287,
+      262,
+      6290,
+      8222,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      3819,
+      1410,
+      2022,
+      276,
+      2107,
+      287,
+      262,
+      6290,
+      8222,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      3819,
+      326,
+      2107,
+      287,
+      262,
+      6290,
+      8222,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 65.9,
+  "wcpm": 29
+ }
+}

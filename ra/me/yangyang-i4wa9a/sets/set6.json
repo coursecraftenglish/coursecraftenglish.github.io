@@ -1,0 +1,439 @@
+{
+ "id": "2026-12-06-all-kinds-of-animals",
+ "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
+ "book": "A Closer Look G1 (pgs. 86-93)",
+ "date": "2026-12-06",
+ "recording": "",
+ "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "amphibians__noun",
+  "animals__noun",
+  "birds__noun",
+  "compare__verb",
+  "fins__noun"
+ ],
+ "why": {
+  "amphibians__noun": "dropped the -s (amphibians -> and)",
+  "animals__noun": "dropped the -s (animals -> antmugs)",
+  "birds__noun": "dropped the -s (birds -> but)",
+  "compare__verb": "compare -> \"compile\" x2; comes back in every lesson",
+  "fins__noun": "dropped the -s (fins -> things)"
+ },
+ "queue": [
+  "gills__noun",
+  "things__noun",
+  "essential__adj",
+  "wings__noun",
+  "nests__noun",
+  "feathers__noun",
+  "groups__noun",
+  "snakes__noun",
+  "different__adj",
+  "giraffes__noun",
+  "shells__noun",
+  "reptiles__noun",
+  "describe__verb",
+  "animal__noun",
+  "types__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "groups__noun",
+   "porcupines__noun",
+   "giraffes__noun",
+   "wings__noun",
+   "things__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Amphibians are animals that live on land and in water.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set6.mp3",
+  "source": "narration allkindsanimals-8bc3e1",
+  "check": {
+   "words": [
+    "Amphibians",
+    "are",
+    "animals",
+    "that",
+    "live",
+    "on",
+    "land",
+    "and",
+    "in",
+    "water."
+   ],
+   "ids": [
+    40185,
+    571,
+    1547,
+    389,
+    4695,
+    326,
+    2107,
+    319,
+    1956,
+    290,
+    287,
+    1660,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11,
+     12
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      290,
+      389,
+      4695,
+      326,
+      2107,
+      319,
+      1956,
+      290,
+      287,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      4915,
+      43256,
+      389,
+      4695,
+      326,
+      2107,
+      319,
+      1956,
+      290,
+      287,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      4915,
+      2473,
+      594,
+      389,
+      4695,
+      326,
+      2107,
+      319,
+      1956,
+      290,
+      287,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      4915,
+      46844,
+      389,
+      4695,
+      326,
+      2107,
+      319,
+      1956,
+      290,
+      287,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      38255,
+      699,
+      389,
+      4695,
+      326,
+      2107,
+      319,
+      1956,
+      290,
+      287,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      38255,
+      699,
+      389,
+      4695,
+      326,
+      2107,
+      319,
+      1956,
+      290,
+      287,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 60.4,
+  "wcpm": 29
+ }
+}
