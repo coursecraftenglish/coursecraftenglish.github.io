@@ -33,5 +33,263 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "cam",
+    "say": "KAM",
+    "ph": [
+     "K",
+     "AE",
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ou",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "flage",
+    "say": "flahzh",
+    "ph": [
+     "F",
+     "L",
+     "AA",
+     "ZH"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "The ge at the end sounds like the s in treasure: zh.",
+  "pron": [
+   "K",
+   "AE1",
+   "M",
+   "AH0",
+   "F",
+   "L",
+   "AA2",
+   "ZH"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "tts2+tts2+cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.129,
+    "join": {
+     "whisper": "Ham of the Flash.",
+     "parakeet": "Camouflage",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.033,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "Ham",
+      "parakeet": "Camel",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.1,
+      "gop": 0.102,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.73,
+      "gop": -0.197,
+      "gop_alt": [
+       "AA",
+       "AH"
+      ],
+      "whisper": "A flash.",
+      "parakeet": "A flage",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.092,
+    "join": {
+     "whisper": "Cam, a flash.",
+     "parakeet": "Cam. Ugh. Flash.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.79,
+      "gop": -0.051,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Cam.",
+      "parakeet": "Cam",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.666,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Ugh.",
+      "parakeet": "This",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.8,
+      "gop": -2.413,
+      "gop_alt": [
+       "ZH",
+       "SH"
+      ],
+      "whisper": "Flash.",
+      "parakeet": "Flash.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts2": {
+    "score": 0.392,
+    "join": {
+     "whisper": "Kim. Flash.",
+     "parakeet": "Kim. Ugh. Flash.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.6,
+      "gop": 0.052,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "Cam.",
+      "parakeet": "Cam",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": 199999991.276,
+      "gop_alt": null,
+      "whisper": "[sigh]",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.83,
+      "gop": -2.211,
+      "gop_alt": [
+       "AA",
+       "AH"
+      ],
+      "whisper": "Flash.",
+      "parakeet": "Flash",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.659,
+    "join": {
+     "whisper": "Cam. A flash.",
+     "parakeet": "Camouflage.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.6,
+      "gop": 0.052,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "Cam.",
+      "parakeet": "Cam",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": 199999991.276,
+      "gop_alt": null,
+      "whisper": "[sigh]",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.73,
+      "gop": -0.197,
+      "gop_alt": [
+       "AA",
+       "AH"
+      ],
+      "whisper": "A flash.",
+      "parakeet": "A flage",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
