@@ -1,0 +1,33 @@
+{
+ "key": "very__adv",
+ "word": "very",
+ "exact_form": "very",
+ "headword": "very",
+ "part_of_speech": "adverb",
+ "definition": "a lot; really",
+ "example": "The cake is very sweet.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 5,
+  "tokens": 22
+ },
+ "rank": 259,
+ "source_sites": [
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "placestolive-e96309",
+  "sophiarainbow-2e4f17",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/very.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "left__adj",
+ "word": "left",
+ "exact_form": "left",
+ "headword": "left",
+ "part_of_speech": "adjective",
+ "definition": "still there after the rest is used",
+ "example": "There is one cookie left.",
+ "sense_note": "Meaning: still there after the rest is used | Same spelling, other meaning(s) in the library: left__verb, left__adv, left__left_behind, left__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 7
+ },
+ "rank": 247,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_left.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/left.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

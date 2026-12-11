@@ -1,0 +1,40 @@
+{
+ "key": "going__verb",
+ "word": "going",
+ "exact_form": "going",
+ "headword": "go",
+ "part_of_speech": "verb",
+ "definition": "to move from one place to another",
+ "example": "Let's go to the park.",
+ "sense_note": "Meaning: to move from one place to another",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 31
+ },
+ "rank": 257,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move from one place to another; went = past of go",
+   "example": "We go to the park on Saturday.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_go.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/going.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

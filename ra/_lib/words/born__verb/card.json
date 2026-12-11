@@ -1,0 +1,58 @@
+{
+ "key": "born__verb",
+ "word": "born",
+ "exact_form": "born",
+ "headword": "born",
+ "part_of_speech": "verb",
+ "definition": "came out of the mother at the start of life",
+ "example": "My sister was born today.",
+ "sense_note": "Meaning: came out of the mother at the start of life",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 7
+ },
+ "rank": 244,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "sleddogs-42bde8",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "when a baby comes into the world",
+   "example": "I was born in Beijing.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "be born: to come into the world as a baby",
+   "example": "My baby brother was born today.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "came out of the mother as a new baby",
+   "example": "The kittens were born last week.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "came into the world as a baby",
+   "example": "My baby sister was born in May.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_born.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/born.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

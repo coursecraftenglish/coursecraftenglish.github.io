@@ -1,0 +1,33 @@
+{
+ "key": "run__noun",
+ "word": "run",
+ "exact_form": "run",
+ "headword": "run",
+ "part_of_speech": "noun",
+ "definition": "a trip that a train makes",
+ "example": "The train makes three runs a day.",
+ "sense_note": "Meaning: a trip that a train makes | Same spelling, other meaning(s) in the library: run__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 21
+ },
+ "rank": 260,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_run.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/run.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

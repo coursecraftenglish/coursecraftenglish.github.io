@@ -1,0 +1,40 @@
+{
+ "key": "run__verb",
+ "word": "run",
+ "exact_form": "run",
+ "headword": "run",
+ "part_of_speech": "verb",
+ "definition": "to move your legs very fast",
+ "example": "I run to the bus stop.",
+ "sense_note": "Meaning: to move your legs very fast | Same spelling, other meaning(s) in the library: run__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 5,
+  "tokens": 21
+ },
+ "rank": 261,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move very fast on your feet; ran = past of run",
+   "example": "I run in the race.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_run.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/run.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

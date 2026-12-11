@@ -1,0 +1,47 @@
+{
+ "key": "change__verb",
+ "word": "change",
+ "exact_form": "change",
+ "headword": "change",
+ "part_of_speech": "verb",
+ "definition": "to become different",
+ "example": "Leaves change color in fall.",
+ "sense_note": "Meaning: to become different",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 8
+ },
+ "rank": 239,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "energydebate-b9c81f",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make or become different",
+   "example": "The leaves change color in autumn.",
+   "site": "energydebate-b9c81f"
+  },
+  {
+   "definition": "to become different; a change = when something becomes different",
+   "example": "The leaves change color in the fall.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_change.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/change.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

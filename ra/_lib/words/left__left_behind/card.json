@@ -1,0 +1,33 @@
+{
+ "key": "left__left_behind",
+ "word": "left",
+ "exact_form": "left",
+ "headword": "left",
+ "part_of_speech": "verb",
+ "definition": "gave something that stayed after (past of leave)",
+ "example": "The rain left puddles on the road.",
+ "sense_note": "Meaning: gave something that stayed after (past of leave) | Same spelling, other meaning(s) in the library: left__verb, left__adj, left__adv, left__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 7
+ },
+ "rank": 249,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_left.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/left.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

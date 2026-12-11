@@ -1,0 +1,42 @@
+{
+ "key": "same__adj",
+ "word": "same",
+ "exact_form": "same",
+ "headword": "same",
+ "part_of_speech": "adjective",
+ "definition": "not different",
+ "example": "We have the same hat.",
+ "sense_note": "Meaning: not different",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 9
+ },
+ "rank": 238,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "exactly like another one; not different",
+   "example": "We have the same shoes!",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_same.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/same.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

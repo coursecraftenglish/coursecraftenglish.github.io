@@ -1,0 +1,52 @@
+{
+ "key": "thing__noun",
+ "word": "thing",
+ "exact_form": "thing",
+ "headword": "thing",
+ "part_of_speech": "noun",
+ "definition": "an object; something",
+ "example": "What is that thing on the table?",
+ "sense_note": "Meaning: an object; something",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 8
+ },
+ "rank": 240,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an object, an action or an idea",
+   "example": "Helping is a good thing to do.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "an object, or an action or idea; \"the right thing\" = the right action",
+   "example": "Helping Grandma is the right thing to do.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "an object; something you can see or touch",
+   "example": "Put your things in your bag.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_thing.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/thing.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

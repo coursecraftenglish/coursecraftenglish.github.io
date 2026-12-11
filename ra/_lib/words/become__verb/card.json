@@ -1,0 +1,43 @@
+{
+ "key": "become__verb",
+ "word": "become",
+ "exact_form": "become",
+ "headword": "become",
+ "part_of_speech": "verb",
+ "definition": "to start to be something",
+ "example": "A little girl can become a teacher.",
+ "sense_note": "Meaning: to start to be something",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 6
+ },
+ "rank": 254,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "sleddogs-42bde8",
+  "surprisereunion-97620c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to start to be",
+   "example": "I want to become a teacher.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_become.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/become.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

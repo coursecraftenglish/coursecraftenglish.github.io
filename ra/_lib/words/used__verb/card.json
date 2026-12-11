@@ -1,0 +1,47 @@
+{
+ "key": "used__verb",
+ "word": "used",
+ "exact_form": "used",
+ "headword": "used",
+ "part_of_speech": "verb (use → used)",
+ "definition": "did something with a thing to help you",
+ "example": "I used scissors to cut the paper.",
+ "sense_note": "Meaning: did something with a thing to help you",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 10
+ },
+ "rank": 232,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "mountain-454289",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do something with a thing",
+   "example": "I use a pencil to write.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "to do something with a thing to get a job done",
+   "example": "We used scissors to cut paper.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_used.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/used.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "left__noun",
+ "word": "left",
+ "exact_form": "left",
+ "headword": "left",
+ "part_of_speech": "noun",
+ "definition": "the side that is opposite to right",
+ "example": "The cup is on the left, and the book is on the right.",
+ "sense_note": "Meaning: the side that is opposite to right | Same spelling, other meaning(s) in the library: left__verb, left__adj, left__adv, left__left_behind. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 7
+ },
+ "rank": 250,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_left.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/left.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

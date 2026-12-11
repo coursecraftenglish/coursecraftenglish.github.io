@@ -1,0 +1,47 @@
+{
+ "key": "takes__need_time",
+ "word": "takes",
+ "exact_form": "takes",
+ "headword": "take",
+ "part_of_speech": "verb",
+ "definition": "to need an amount of time",
+ "example": "It takes ten minutes to walk to school.",
+ "sense_note": "Meaning: to need an amount of time",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 7
+ },
+ "rank": 253,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "deltona-c5f010",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to need",
+   "example": "It takes ten minutes to walk to school.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to need (time, or people)",
+   "example": "It takes ten minutes to walk to school.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_take.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/takes.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,50 @@
+{
+ "key": "turn__noun",
+ "word": "turn",
+ "exact_form": "turn",
+ "headword": "turn",
+ "part_of_speech": "noun",
+ "definition": "the time when you can or must do something",
+ "example": "It's my turn to play!",
+ "sense_note": "Meaning: the time when you can or must do something | Same spelling, other meaning(s) in the library: turn__change. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 8
+ },
+ "rank": 242,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the time when it is your chance to do something",
+   "example": "It's your turn to roll the dice.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "to move your body to face another way; also a chance to play",
+   "example": "Wait for your turn.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_turn.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/turn.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

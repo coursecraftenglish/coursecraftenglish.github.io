@@ -1,0 +1,48 @@
+{
+ "key": "smiled__verb",
+ "word": "smiled",
+ "exact_form": "smiled",
+ "headword": "smile",
+ "part_of_speech": "verb",
+ "definition": "to make a happy face",
+ "example": "She smiled at me.",
+ "sense_note": "Meaning: to make a happy face",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 11
+ },
+ "rank": 229,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make a happy face with your mouth",
+   "example": "The baby smiled at me.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "a happy look with your mouth",
+   "example": "Grandma has a big smile.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_smile.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/smiled.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

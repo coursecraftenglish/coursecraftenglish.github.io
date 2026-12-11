@@ -1,0 +1,53 @@
+{
+ "key": "friend__noun",
+ "word": "friend",
+ "exact_form": "friend",
+ "headword": "friend",
+ "part_of_speech": "noun",
+ "definition": "a person you like and play with",
+ "example": "She is my best friend.",
+ "sense_note": "Meaning: a person you like and play with",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 9
+ },
+ "rank": 234,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a person you like and have fun with",
+   "example": "My friend and I play together.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "someone you like and play with",
+   "example": "My friend and I ride bikes.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "a person you like and who likes you",
+   "example": "My friend and I play every day.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_friend.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/friend.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

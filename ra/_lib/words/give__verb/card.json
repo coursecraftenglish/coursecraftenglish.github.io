@@ -1,0 +1,45 @@
+{
+ "key": "give__verb",
+ "word": "give",
+ "exact_form": "give",
+ "headword": "give",
+ "part_of_speech": "verb",
+ "definition": "to hand something to someone",
+ "example": "I give my friend a gift.",
+ "sense_note": "Meaning: to hand something to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 9
+ },
+ "rank": 235,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to hand something to someone; gave = past of give",
+   "example": "I gave my friend a present.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_give.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/give.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

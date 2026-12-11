@@ -1,0 +1,53 @@
+{
+ "key": "worked__verb",
+ "word": "worked",
+ "exact_form": "worked",
+ "headword": "work",
+ "part_of_speech": "verb",
+ "definition": "to do a job",
+ "example": "My mom works at a hospital.",
+ "sense_note": "Meaning: to do a job",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 8
+ },
+ "rank": 243,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "deltona-c5f010",
+  "mountain-454289",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do a job; also: to do what it should do",
+   "example": "My plan worked!",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "to do a job; also, to go well (a plan that works is a plan that is good)",
+   "example": "We worked together to build a sandcastle.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "doing a job",
+   "example": "The farmer is working in the field.",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_work.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/worked.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

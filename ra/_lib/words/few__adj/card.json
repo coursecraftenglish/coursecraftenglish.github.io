@@ -1,0 +1,52 @@
+{
+ "key": "few__adj",
+ "word": "few",
+ "exact_form": "few",
+ "headword": "few",
+ "part_of_speech": "adjective",
+ "definition": "not many",
+ "example": "There are a few cookies left.",
+ "sense_note": "Meaning: not many",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 9
+ },
+ "rank": 233,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not many; a small number",
+   "example": "I have a few candies.",
+   "site": "roadrunner-e1251c"
+  },
+  {
+   "definition": "a small number",
+   "example": "There are a few cookies left.",
+   "site": "wolfwolf-3aa3cb"
+  },
+  {
+   "definition": "a small number of; not many",
+   "example": "There are only a few cookies left.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_few.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/few.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

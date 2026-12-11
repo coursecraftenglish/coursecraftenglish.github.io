@@ -1,0 +1,42 @@
+{
+ "key": "move__verb",
+ "word": "move",
+ "exact_form": "move",
+ "headword": "move",
+ "part_of_speech": "verb",
+ "definition": "to go from one place to another",
+ "example": "Fish move through the water.",
+ "sense_note": "Meaning: to go from one place to another",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 7
+ },
+ "rank": 252,
+ "source_sites": [
+  "allaboard-190c13",
+  "allkindsanimals-8bc3e1",
+  "animalneeds-3ef9c9",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to go from one place or position to another",
+   "example": "The bus is so full we can't move.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_move.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/move.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

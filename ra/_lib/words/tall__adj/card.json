@@ -1,0 +1,48 @@
+{
+ "key": "tall__adj",
+ "word": "tall",
+ "exact_form": "tall",
+ "headword": "tall",
+ "part_of_speech": "adjective",
+ "definition": "high from bottom to top",
+ "example": "The giraffe is very tall.",
+ "sense_note": "Meaning: high from bottom to top",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 11
+ },
+ "rank": 230,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a",
+  "mountain-454289",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "big from the bottom to the top",
+   "example": "My brother is very tall.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "very high from the bottom to the top",
+   "example": "The giraffe is very tall.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_tall.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/tall.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,43 @@
+{
+ "key": "plant__noun",
+ "word": "plant",
+ "exact_form": "plant",
+ "headword": "plant",
+ "part_of_speech": "noun",
+ "definition": "a living thing that grows in soil and has leaves",
+ "example": "My plant needs water every day.",
+ "sense_note": "Meaning: a living thing that grows in soil and has leaves | Same spelling, other meaning(s) in the library: plant__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 6,
+  "tokens": 9
+ },
+ "rank": 236,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "energydebate-b9c81f",
+  "placestolive-e96309",
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a living thing that grows in soil and has leaves, like a tree or a flower",
+   "example": "I give my plant water every day.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_plant.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/plant.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

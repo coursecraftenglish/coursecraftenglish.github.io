@@ -1,0 +1,34 @@
+{
+ "key": "those__det",
+ "word": "those",
+ "exact_form": "those",
+ "headword": "those",
+ "part_of_speech": "determiner",
+ "definition": "the ones over there (more than one)",
+ "example": "Look at those birds!",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 6,
+  "tokens": 11
+ },
+ "rank": 231,
+ "source_sites": [
+  "castle-f8893a",
+  "deltona-c5f010",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/those.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}
