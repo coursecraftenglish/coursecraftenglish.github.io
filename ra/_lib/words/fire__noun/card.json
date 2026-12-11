@@ -1,0 +1,40 @@
+{
+ "key": "fire__noun",
+ "word": "fire",
+ "exact_form": "fire",
+ "headword": "fire",
+ "part_of_speech": "noun",
+ "definition": "the hot, bright flames when something burns",
+ "example": "We sat by the fire.",
+ "sense_note": "Meaning: the hot, bright flames when something burns",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 580,
+ "source_sites": [
+  "allaboard-190c13",
+  "deltona-c5f010"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the hot, bright flames when something burns. The fire department is the team of firefighters.",
+   "example": "The firefighters put out the fire.",
+   "site": "deltona-c5f010"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_fire.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/fire.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

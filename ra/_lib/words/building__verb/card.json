@@ -1,0 +1,33 @@
+{
+ "key": "building__verb",
+ "word": "building",
+ "exact_form": "building",
+ "headword": "building",
+ "part_of_speech": "verb",
+ "definition": "making something by putting parts together",
+ "example": "We are building a sandcastle.",
+ "sense_note": "Meaning: making something by putting parts together | Same spelling, other meaning(s) in the library: building__noun. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 568,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_building.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/building.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

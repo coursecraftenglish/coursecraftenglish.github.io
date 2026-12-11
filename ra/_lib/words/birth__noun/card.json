@@ -1,0 +1,40 @@
+{
+ "key": "birth__noun",
+ "word": "birth",
+ "exact_form": "birth",
+ "headword": "birth",
+ "part_of_speech": "noun",
+ "definition": "the time when a baby animal or person comes out of its mother; to give birth means to have a baby",
+ "example": "A cat gives birth to kittens.",
+ "sense_note": "Meaning: the time when a baby animal or person comes out of its mother; to give birth means to have a baby",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 562,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the time when someone is born or something begins",
+   "example": "The birth of my baby sister made us so happy.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_birth.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/birth.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

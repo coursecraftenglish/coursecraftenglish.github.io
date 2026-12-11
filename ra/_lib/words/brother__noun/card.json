@@ -1,0 +1,40 @@
+{
+ "key": "brother__noun",
+ "word": "brother",
+ "exact_form": "brother",
+ "headword": "brother",
+ "part_of_speech": "noun",
+ "definition": "a boy who has the same parents as you",
+ "example": "My brother is older than me.",
+ "sense_note": "Meaning: a boy who has the same parents as you",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 566,
+ "source_sites": [
+  "castle-f8893a",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a boy or man who has the same parents as you",
+   "example": "My brother is ten years old.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_brother.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/brother.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

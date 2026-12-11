@@ -1,0 +1,40 @@
+{
+ "key": "form__verb",
+ "word": "form",
+ "exact_form": "form",
+ "headword": "form",
+ "part_of_speech": "verb",
+ "definition": "to slowly make or become something",
+ "example": "Ice forms when water gets very cold.",
+ "sense_note": "Meaning: to slowly make or become something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 581,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make a shape",
+   "example": "We formed a circle on the floor.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_form.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/form.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

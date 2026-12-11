@@ -1,0 +1,40 @@
+{
+ "key": "explained__verb",
+ "word": "explained",
+ "exact_form": "explained",
+ "headword": "explain",
+ "part_of_speech": "verb",
+ "definition": "to tell someone about something so they understand it",
+ "example": "Dad explained how to fix my bike.",
+ "sense_note": "Meaning: to tell someone about something so they understand it",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 578,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to tell someone about something so they understand",
+   "example": "The teacher explained the game.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_explain.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/explained.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,41 @@
+{
+ "key": "call__verb",
+ "word": "call",
+ "exact_form": "call",
+ "headword": "call",
+ "part_of_speech": "verb",
+ "definition": "to say something loudly to someone",
+ "example": "I call my dog by her name.",
+ "sense_note": "Meaning: to say something loudly to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 569,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to shout to someone so they come; also to give a name",
+   "example": "Mom called me for dinner.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_call.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/call.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

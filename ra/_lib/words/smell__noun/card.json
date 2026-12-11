@@ -1,0 +1,50 @@
+{
+ "key": "smell__noun",
+ "word": "smell",
+ "exact_form": "smell",
+ "headword": "smell",
+ "part_of_speech": "noun",
+ "definition": "what you notice with your nose",
+ "example": "The flower has a nice smell.",
+ "sense_note": "Meaning: what you notice with your nose",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 554,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "what your nose finds; to use your nose",
+   "example": "I smell cookies in the kitchen.",
+   "site": "sleddogs-42bde8"
+  },
+  {
+   "definition": "to know something with your nose",
+   "example": "I smell the pretty flower.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_smell.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/smell.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "key": "building__noun",
+ "word": "building",
+ "exact_form": "building",
+ "headword": "building",
+ "part_of_speech": "noun",
+ "definition": "a house, school, or other place with walls and a roof",
+ "example": "Our school is a big building.",
+ "sense_note": "Meaning: a house, school, or other place with walls and a roof | Same spelling, other meaning(s) in the library: building__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 567,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_building.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/building.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

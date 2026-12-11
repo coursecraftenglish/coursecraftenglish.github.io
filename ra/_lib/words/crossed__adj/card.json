@@ -1,0 +1,33 @@
+{
+ "key": "crossed__adj",
+ "word": "crossed",
+ "exact_form": "crossed",
+ "headword": "crossed",
+ "part_of_speech": "adjective",
+ "definition": "\"eyes grew crossed\" = both eyes looked toward the nose",
+ "example": "The clown made his eyes crossed.",
+ "sense_note": "Meaning: \"eyes grew crossed\" = both eyes looked toward the nose | Same spelling, other meaning(s) in the library: crossed__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 572,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_crossed.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/crossed.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "communicate__verb",
+ "word": "communicate",
+ "exact_form": "communicate",
+ "headword": "communicate",
+ "part_of_speech": "verb",
+ "definition": "to share ideas or facts with others by talking, writing or drawing",
+ "example": "We communicate with pictures and words.",
+ "sense_note": "Meaning: to share ideas or facts with others by talking, writing or drawing",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 571,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3",
+  "placestolive-e96309"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to share your ideas with other people by talking, writing or drawing",
+   "example": "We communicate with our friends.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "to share ideas with others by talking, writing or moving",
+   "example": "We communicate with our hands and faces too.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_communicate.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/communicate.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

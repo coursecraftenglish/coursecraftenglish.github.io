@@ -1,0 +1,40 @@
+{
+ "key": "bodies__noun",
+ "word": "bodies",
+ "exact_form": "bodies",
+ "headword": "body",
+ "part_of_speech": "noun",
+ "definition": "all the parts of a person or an animal",
+ "example": "Your body has two arms and two legs.",
+ "sense_note": "Meaning: all the parts of a person or an animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 563,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "all of a person or an animal, from head to feet",
+   "example": "Exercise is good for your body.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_body.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/bodies.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

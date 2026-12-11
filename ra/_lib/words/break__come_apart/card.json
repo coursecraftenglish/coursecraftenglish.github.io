@@ -1,0 +1,33 @@
+{
+ "key": "break__come_apart",
+ "word": "break",
+ "exact_form": "break",
+ "headword": "break",
+ "part_of_speech": "verb",
+ "definition": "to make something come apart into pieces",
+ "example": "The chick breaks the shell.",
+ "sense_note": "Meaning: to make something come apart into pieces | Same spelling, other meaning(s) in the library: break__stop_working. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 564,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_break.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/break.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

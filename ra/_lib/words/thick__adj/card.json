@@ -1,0 +1,40 @@
+{
+ "key": "thick__adj",
+ "word": "thick",
+ "exact_form": "thick",
+ "headword": "thick",
+ "part_of_speech": "adjective",
+ "definition": "wide from one side to the other side",
+ "example": "This tree has a thick trunk.",
+ "sense_note": "Meaning: wide from one side to the other side",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 555,
+ "source_sites": [
+  "plantsplaces-624ed6",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "wide from one side to the other; not thin",
+   "example": "This book is very thick.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_thick.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/thick.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

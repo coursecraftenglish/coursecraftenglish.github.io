@@ -1,0 +1,40 @@
+{
+ "key": "ears__noun",
+ "word": "ears",
+ "exact_form": "ears",
+ "headword": "ear",
+ "part_of_speech": "noun",
+ "definition": "the part of the head that you hear with",
+ "example": "A rabbit has long ears.",
+ "sense_note": "Meaning: the part of the head that you hear with",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 575,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part of your head you hear with",
+   "example": "My dog has big ears.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_ear.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/ears.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

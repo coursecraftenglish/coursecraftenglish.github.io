@@ -1,0 +1,41 @@
+{
+ "key": "village__noun",
+ "word": "village",
+ "exact_form": "village",
+ "headword": "village",
+ "part_of_speech": "noun",
+ "definition": "a very small town",
+ "example": "My grandpa lives in a village by a river.",
+ "sense_note": "Meaning: a very small town",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 556,
+ "source_sites": [
+  "castle-f8893a",
+  "mountain-454289",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a very small town in the country",
+   "example": "My grandma lives in a village.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_village.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/village.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

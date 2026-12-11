@@ -1,0 +1,50 @@
+{
+ "key": "answer__noun",
+ "word": "answer",
+ "exact_form": "answer",
+ "headword": "answer",
+ "part_of_speech": "noun",
+ "definition": "what you say when someone asks a question",
+ "example": "I know the answer.",
+ "sense_note": "Meaning: what you say when someone asks a question",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 561,
+ "source_sites": [
+  "deltona-c5f010",
+  "mountain-454289",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "what you say or find to fix a question or a problem",
+   "example": "I know the answer!",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "what you say back to a question",
+   "example": "I know the answer!",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_answer.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/answer.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

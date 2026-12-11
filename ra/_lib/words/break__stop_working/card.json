@@ -1,0 +1,33 @@
+{
+ "key": "break__stop_working",
+ "word": "break",
+ "exact_form": "break",
+ "headword": "break",
+ "part_of_speech": "verb",
+ "definition": "to stop working",
+ "example": "My toy car will break if I drop it.",
+ "sense_note": "Meaning: to stop working | Same spelling, other meaning(s) in the library: break__come_apart. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 565,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_break.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/break.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

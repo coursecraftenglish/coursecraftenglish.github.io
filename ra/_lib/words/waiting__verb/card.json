@@ -1,0 +1,34 @@
+{
+ "key": "waiting__verb",
+ "word": "waiting",
+ "exact_form": "waiting",
+ "headword": "wait",
+ "part_of_speech": "verb",
+ "definition": "to stay until something happens",
+ "example": "We are waiting for the bus.",
+ "sense_note": "Meaning: to stay until something happens",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 557,
+ "source_sites": [
+  "allaboard-190c13",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_waiting.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/waiting.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

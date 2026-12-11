@@ -1,0 +1,44 @@
+{
+ "key": "reach__noun",
+ "word": "reach",
+ "exact_form": "reach",
+ "headword": "reach",
+ "part_of_speech": "verb",
+ "definition": "to stretch out to get something",
+ "example": "I reach for the cookie jar.",
+ "sense_note": "Meaning: to stretch out to get something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 5
+ },
+ "rank": 552,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "how far you can stretch to touch something; \"out of reach\" = too far to touch",
+   "example": "The cookies are out of reach.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_reach.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/reach.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

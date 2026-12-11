@@ -1,0 +1,40 @@
+{
+ "key": "drive__verb",
+ "word": "drive",
+ "exact_form": "drive",
+ "headword": "drive",
+ "part_of_speech": "verb",
+ "definition": "to make a car or truck go and move it on the road.",
+ "example": "My dad drives me to school.",
+ "sense_note": "Meaning: to make a car or truck go and move it on the road.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 574,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make something go and guide it, like a car or a dog sled",
+   "example": "Dad drives the car.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_drive.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/drive.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,45 @@
+{
+ "key": "easy__adj",
+ "word": "easy",
+ "exact_form": "easy",
+ "headword": "easy",
+ "part_of_speech": "adjective",
+ "definition": "not hard to do",
+ "example": "This puzzle is easy.",
+ "sense_note": "Meaning: not hard to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 576,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "fortmose-ac42aa",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not hard",
+   "example": "This puzzle is easy!",
+   "site": "energydebate-b9c81f"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_easy.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/easy.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

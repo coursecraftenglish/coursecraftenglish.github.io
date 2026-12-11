@@ -1,0 +1,40 @@
+{
+ "key": "fear__noun",
+ "word": "fear",
+ "exact_form": "fear",
+ "headword": "fear",
+ "part_of_speech": "noun",
+ "definition": "the feeling of being scared",
+ "example": "She has a fear of spiders.",
+ "sense_note": "Meaning: the feeling of being scared",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 4
+ },
+ "rank": 579,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the feeling when you are scared",
+   "example": "He shook with fear in the dark.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_fear.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/fear.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
