@@ -1,0 +1,33 @@
+{
+ "key": "jolt__noun",
+ "word": "jolt",
+ "exact_form": "jolt",
+ "headword": "jolt",
+ "part_of_speech": "noun",
+ "definition": "a sudden, hard shake",
+ "example": "The bus stopped with a jolt.",
+ "sense_note": "Meaning: a sudden, hard shake",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2246,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/jolt.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/jolt.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

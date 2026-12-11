@@ -1,0 +1,33 @@
+{
+ "key": "jewellery__noun",
+ "word": "jewellery",
+ "exact_form": "jewellery",
+ "headword": "jewellery",
+ "part_of_speech": "noun",
+ "definition": "pretty things you wear, like rings and necklaces",
+ "example": "She keeps her jewellery in a small box.",
+ "sense_note": "Meaning: pretty things you wear, like rings and necklaces",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2243,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/jewellery.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/jewellery.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

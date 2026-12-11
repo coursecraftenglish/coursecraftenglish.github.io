@@ -1,0 +1,33 @@
+{
+ "key": "irresponsible__adj",
+ "word": "irresponsible",
+ "exact_form": "irresponsible",
+ "headword": "irresponsible",
+ "part_of_speech": "adjective",
+ "definition": "not careful; not thinking about what could go wrong",
+ "example": "It was irresponsible to leave the door open.",
+ "sense_note": "Meaning: not careful; not thinking about what could go wrong",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2237,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/irresponsible.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/irresponsible.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

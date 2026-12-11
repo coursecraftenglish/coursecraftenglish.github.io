@@ -1,0 +1,33 @@
+{
+ "key": "leaped__verb",
+ "word": "leaped",
+ "exact_form": "leaped",
+ "headword": "leap",
+ "part_of_speech": "verb",
+ "definition": "to jump high or far; leaped = past of leap",
+ "example": "The frog leaped into the pond.",
+ "sense_note": "Meaning: to jump high or far; leaped = past of leap",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2267,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_leap.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/leaped.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

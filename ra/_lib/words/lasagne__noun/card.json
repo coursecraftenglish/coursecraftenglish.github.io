@@ -1,0 +1,33 @@
+{
+ "key": "lasagne__noun",
+ "word": "lasagne",
+ "exact_form": "lasagne",
+ "headword": "lasagne",
+ "part_of_speech": "noun",
+ "definition": "an Italian dish with flat pasta, meat and cheese",
+ "example": "We had lasagne for dinner.",
+ "sense_note": "Meaning: an Italian dish with flat pasta, meat and cheese",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2260,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/lasagne.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/lasagne.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

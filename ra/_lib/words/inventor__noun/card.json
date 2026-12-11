@@ -1,0 +1,33 @@
+{
+ "key": "inventor__noun",
+ "word": "inventor",
+ "exact_form": "inventor",
+ "headword": "inventor",
+ "part_of_speech": "noun",
+ "definition": "a person who makes new things",
+ "example": "An inventor made the first airplane.",
+ "sense_note": "Meaning: a person who makes new things",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2235,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_inventors.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/inventor.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "joints__noun",
+ "word": "joints",
+ "exact_form": "joints",
+ "headword": "joint",
+ "part_of_speech": "noun",
+ "definition": "a place in your body where two bones meet, like your knee",
+ "example": "My knee is a joint.",
+ "sense_note": "Meaning: a place in your body where two bones meet, like your knee",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2245,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_joint.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

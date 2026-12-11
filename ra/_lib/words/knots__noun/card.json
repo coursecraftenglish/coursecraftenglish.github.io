@@ -1,0 +1,33 @@
+{
+ "key": "knots__noun",
+ "word": "knots",
+ "exact_form": "knots",
+ "headword": "knot",
+ "part_of_speech": "noun",
+ "definition": "a tight feeling, often in your stomach when you are worried",
+ "example": "My stomach was in knots before the test.",
+ "sense_note": "Meaning: a tight feeling, often in your stomach when you are worried",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2254,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/knot.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/knots.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

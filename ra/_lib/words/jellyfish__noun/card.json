@@ -1,0 +1,33 @@
+{
+ "key": "jellyfish__noun",
+ "word": "jellyfish",
+ "exact_form": "jellyfish",
+ "headword": "jellyfish",
+ "part_of_speech": "noun",
+ "definition": "a soft sea animal with long arms that can sting",
+ "example": "Don’t touch a jellyfish at the beach!",
+ "sense_note": "Meaning: a soft sea animal with long arms that can sting",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2242,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_jellyfish.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/jellyfish.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

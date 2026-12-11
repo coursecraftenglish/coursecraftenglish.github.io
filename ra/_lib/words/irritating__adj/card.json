@@ -1,0 +1,33 @@
+{
+ "key": "irritating__adj",
+ "word": "irritating",
+ "exact_form": "irritating",
+ "headword": "irritating",
+ "part_of_speech": "adjective",
+ "definition": "making you feel a little angry again and again",
+ "example": "The buzzing fly was irritating.",
+ "sense_note": "Meaning: making you feel a little angry again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2238,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_irritating.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/irritating.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

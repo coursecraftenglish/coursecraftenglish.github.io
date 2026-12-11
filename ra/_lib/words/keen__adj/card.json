@@ -1,0 +1,33 @@
+{
+ "key": "keen__adj",
+ "word": "keen",
+ "exact_form": "keen",
+ "headword": "keen",
+ "part_of_speech": "adjective",
+ "definition": "very good and strong",
+ "example": "Dogs have keen noses.",
+ "sense_note": "Meaning: very good and strong",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2248,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_keen.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/keen.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

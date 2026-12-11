@@ -1,0 +1,33 @@
+{
+ "key": "knockoffs__noun",
+ "word": "knockoffs",
+ "exact_form": "knockoffs",
+ "headword": "knockoff",
+ "part_of_speech": "noun",
+ "definition": "a cheap copy of something that is not as good",
+ "example": "This bag is a knockoff, not the real one.",
+ "sense_note": "Meaning: a cheap copy of something that is not as good",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2253,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_knockoffs.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/knockoffs.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "lazily__adv",
+ "word": "lazily",
+ "exact_form": "lazily",
+ "headword": "lazily",
+ "part_of_speech": "adverb",
+ "definition": "slowly, without much energy",
+ "example": "The cat stretched lazily in the sun.",
+ "sense_note": "Meaning: slowly, without much energy",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2262,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/lazily.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/lazily.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

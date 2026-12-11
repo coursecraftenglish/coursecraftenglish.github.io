@@ -1,0 +1,33 @@
+{
+ "key": "landowner__noun",
+ "word": "landowner",
+ "exact_form": "landowner",
+ "headword": "landowner",
+ "part_of_speech": "noun",
+ "definition": "a person who owns land",
+ "example": "The landowner has a big farm.",
+ "sense_note": "Meaning: a person who owns land",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2257,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_landowner.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/landowner.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "knelt__verb",
+ "word": "knelt",
+ "exact_form": "knelt",
+ "headword": "kneel",
+ "part_of_speech": "verb",
+ "definition": "to go down on your knees",
+ "example": "She knelt down to pet the cat.",
+ "sense_note": "Meaning: to go down on your knees",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2251,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/kneel.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/knelt.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

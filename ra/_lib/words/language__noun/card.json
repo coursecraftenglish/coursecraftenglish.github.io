@@ -1,0 +1,33 @@
+{
+ "key": "language__noun",
+ "word": "language",
+ "exact_form": "language",
+ "headword": "language",
+ "part_of_speech": "noun",
+ "definition": "the words people use to talk and write, like English or Chinese",
+ "example": "I can speak two languages.",
+ "sense_note": "Meaning: the words people use to talk and write, like English or Chinese",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2258,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_language.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/language.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

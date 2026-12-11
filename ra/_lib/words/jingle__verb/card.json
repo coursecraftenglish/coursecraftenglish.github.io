@@ -1,0 +1,33 @@
+{
+ "key": "jingle__verb",
+ "word": "jingle",
+ "exact_form": "jingle",
+ "headword": "jingle",
+ "part_of_speech": "verb",
+ "definition": "to make a ringing sound like small bells",
+ "example": "The keys jingle in my pocket.",
+ "sense_note": "Meaning: to make a ringing sound like small bells",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2244,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_jingle.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/jingle.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

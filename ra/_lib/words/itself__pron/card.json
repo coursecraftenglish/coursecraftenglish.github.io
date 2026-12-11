@@ -1,0 +1,24 @@
+{
+ "key": "itself__pron",
+ "word": "itself",
+ "exact_form": "itself",
+ "headword": "itself",
+ "part_of_speech": "pronoun",
+ "definition": "the same thing or animal (it did it to its own self)",
+ "example": "The cat cleans itself.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2240,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

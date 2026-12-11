@@ -1,0 +1,37 @@
+{
+ "key": "jaws__noun",
+ "word": "jaws",
+ "exact_form": "jaws",
+ "headword": "jaw",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one jaw; the bones around the mouth that open and close to bite",
+ "example": "A shark has strong jaws.",
+ "sense_note": "Meaning: more than one jaw; the bones around the mouth that open and close to bite",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2241,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_jaw.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/jaws.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

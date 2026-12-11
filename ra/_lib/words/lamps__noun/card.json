@@ -1,0 +1,33 @@
+{
+ "key": "lamps__noun",
+ "word": "lamps",
+ "exact_form": "lamps",
+ "headword": "lamp",
+ "part_of_speech": "noun",
+ "definition": "a thing that gives light",
+ "example": "Turn on the lamp so you can read.",
+ "sense_note": "Meaning: a thing that gives light",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2256,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/lamp.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/lamps.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
