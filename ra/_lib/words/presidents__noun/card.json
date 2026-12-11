@@ -1,0 +1,33 @@
+{
+ "key": "presidents__noun",
+ "word": "presidents",
+ "exact_form": "presidents",
+ "headword": "president",
+ "part_of_speech": "noun",
+ "definition": "the leader of a country",
+ "example": "The president gives a speech to the people.",
+ "sense_note": "Meaning: the leader of a country",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1265,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_presidents.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/presidents.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

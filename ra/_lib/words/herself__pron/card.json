@@ -1,0 +1,24 @@
+{
+ "key": "herself__pron",
+ "word": "herself",
+ "exact_form": "herself",
+ "headword": "herself",
+ "part_of_speech": "pronoun",
+ "definition": "the same girl or woman (she did it to her own self)",
+ "example": "She looked at herself in the mirror.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1260,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

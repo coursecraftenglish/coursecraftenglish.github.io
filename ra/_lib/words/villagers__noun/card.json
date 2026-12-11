@@ -1,0 +1,28 @@
+{
+ "key": "villagers__noun",
+ "word": "villagers",
+ "exact_form": "villagers",
+ "headword": "villager",
+ "part_of_speech": "noun",
+ "definition": "a person who lives in a small village",
+ "example": "The villagers have a party.",
+ "sense_note": "Meaning: a person who lives in a small village",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 8
+ },
+ "rank": 1255,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_villager.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

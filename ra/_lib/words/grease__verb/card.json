@@ -1,0 +1,33 @@
+{
+ "key": "grease__verb",
+ "word": "grease",
+ "exact_form": "grease",
+ "headword": "grease",
+ "part_of_speech": "verb",
+ "definition": "to put oil on machine parts so they move well",
+ "example": "Dad will grease the bike chain.",
+ "sense_note": "Meaning: to put oil on machine parts so they move well",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 6
+ },
+ "rank": 1268,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/12.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/grease.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

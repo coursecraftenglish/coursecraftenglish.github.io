@@ -1,0 +1,33 @@
+{
+ "key": "engine__noun",
+ "word": "engine",
+ "exact_form": "engine",
+ "headword": "engine",
+ "part_of_speech": "noun",
+ "definition": "the machine that makes a car or train move",
+ "example": "The car engine is very hot.",
+ "sense_note": "Meaning: the machine that makes a car or train move",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1257,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/9.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/engine.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

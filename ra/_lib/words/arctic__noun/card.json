@@ -1,0 +1,33 @@
+{
+ "key": "arctic__noun",
+ "word": "arctic",
+ "exact_form": "arctic",
+ "headword": "arctic",
+ "part_of_speech": "noun",
+ "definition": "the very cold place around the North Pole",
+ "example": "Polar bears live in the Arctic.",
+ "sense_note": "Meaning: the very cold place around the North Pole",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 8
+ },
+ "rank": 1250,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_arctic.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/arctic.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

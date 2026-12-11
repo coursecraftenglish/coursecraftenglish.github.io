@@ -1,0 +1,33 @@
+{
+ "key": "hoof__noun",
+ "word": "hoof",
+ "exact_form": "hoof",
+ "headword": "hoof",
+ "part_of_speech": "noun",
+ "definition": "the hard foot of a horse",
+ "example": "The horse stamped its hoof.",
+ "sense_note": "Meaning: the hard foot of a horse",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1261,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/hoof.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/hoof.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

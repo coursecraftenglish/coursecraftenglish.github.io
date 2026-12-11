@@ -1,0 +1,33 @@
+{
+ "key": "rattle__noun",
+ "word": "rattle",
+ "exact_form": "rattle",
+ "headword": "rattle",
+ "part_of_speech": "noun / verb",
+ "definition": "a thing that makes a shaking noise; to rattle = to make that noise",
+ "example": "The baby shook her rattle.",
+ "sense_note": "Meaning: a thing that makes a shaking noise; to rattle = to make that noise",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1266,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_rattle.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/rattle.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

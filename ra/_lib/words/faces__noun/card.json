@@ -1,0 +1,33 @@
+{
+ "key": "faces__noun",
+ "word": "faces",
+ "exact_form": "faces",
+ "headword": "face",
+ "part_of_speech": "noun",
+ "definition": "the front of the head, with eyes, nose and mouth",
+ "example": "She has paint on her face.",
+ "sense_note": "Meaning: the front of the head, with eyes, nose and mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 6
+ },
+ "rank": 1267,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_faces.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/faces.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

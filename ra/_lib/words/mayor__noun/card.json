@@ -1,0 +1,33 @@
+{
+ "key": "mayor__noun",
+ "word": "mayor",
+ "exact_form": "mayor",
+ "headword": "mayor",
+ "part_of_speech": "noun",
+ "definition": "the leader of a town or city",
+ "example": "The mayor opened the new park.",
+ "sense_note": "Meaning: the leader of a town or city",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1264,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_mayor.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/mayor.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

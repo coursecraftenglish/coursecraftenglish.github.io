@@ -1,0 +1,33 @@
+{
+ "key": "grandpa__noun",
+ "word": "grandpa",
+ "exact_form": "grandpa",
+ "headword": "grandpa",
+ "part_of_speech": "noun",
+ "definition": "a name for your grandfather",
+ "example": "Grandpa reads to me.",
+ "sense_note": "Meaning: a name for your grandfather",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 8
+ },
+ "rank": 1254,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_grandpa.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/grandpa.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

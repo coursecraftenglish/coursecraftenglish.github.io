@@ -1,0 +1,24 @@
+{
+ "key": "shouldn_t__verb",
+ "word": "shouldn't",
+ "exact_form": "shouldn't",
+ "headword": "shouldn't",
+ "part_of_speech": "modal verb (should not)",
+ "definition": "it is not a good idea to",
+ "example": "You shouldn't run in class.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 6
+ },
+ "rank": 1279,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

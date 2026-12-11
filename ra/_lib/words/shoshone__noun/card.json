@@ -1,0 +1,33 @@
+{
+ "key": "shoshone__noun",
+ "word": "shoshone",
+ "exact_form": "shoshone",
+ "headword": "shoshone",
+ "part_of_speech": "proper noun",
+ "definition": "a Native American people who have lived in the western United States for a very long time",
+ "example": "The Shoshone lived near mountains and rivers.",
+ "sense_note": "Meaning: a Native American people who have lived in the western United States for a very long time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 6
+ },
+ "rank": 1278,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_shoshone.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/shoshone.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

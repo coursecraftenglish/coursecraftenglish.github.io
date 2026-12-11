@@ -1,0 +1,33 @@
+{
+ "key": "hooves__noun",
+ "word": "hooves",
+ "exact_form": "hooves",
+ "headword": "hooves",
+ "part_of_speech": "noun",
+ "definition": "the hard feet of a horse (one hoof, two hooves)",
+ "example": "We heard the horse's hooves on the road.",
+ "sense_note": "Meaning: the hard feet of a horse (one hoof, two hooves)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1262,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/hooves.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/hooves.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

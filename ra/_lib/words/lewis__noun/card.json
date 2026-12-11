@@ -1,0 +1,33 @@
+{
+ "key": "lewis__noun",
+ "word": "lewis",
+ "exact_form": "lewis",
+ "headword": "lewis",
+ "part_of_speech": "proper noun",
+ "definition": "Meriwether Lewis, an American explorer who traveled west with Clark from 1804 to 1806",
+ "example": "Lewis wrote about the plants he saw.",
+ "sense_note": "Meaning: Meriwether Lewis, an American explorer who traveled west with Clark from 1804 to 1806",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1263,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_lewis.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/lewis.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

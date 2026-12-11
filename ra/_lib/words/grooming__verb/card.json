@@ -1,0 +1,33 @@
+{
+ "key": "grooming__verb",
+ "word": "grooming",
+ "exact_form": "grooming",
+ "headword": "groom",
+ "part_of_speech": "verb",
+ "definition": "to clean and brush an animal",
+ "example": "I groomed my horse after the ride.",
+ "sense_note": "Meaning: to clean and brush an animal",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 6
+ },
+ "rank": 1269,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/groom.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/grooming.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

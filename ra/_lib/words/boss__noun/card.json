@@ -1,0 +1,33 @@
+{
+ "key": "boss__noun",
+ "word": "boss",
+ "exact_form": "boss",
+ "headword": "boss",
+ "part_of_speech": "noun",
+ "definition": "the person who tells workers what to do",
+ "example": "The boss said we can go home early.",
+ "sense_note": "Meaning: the person who tells workers what to do",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 7
+ },
+ "rank": 1256,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/11.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/boss.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

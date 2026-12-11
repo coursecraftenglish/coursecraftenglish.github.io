@@ -1,0 +1,33 @@
+{
+ "key": "pit__noun",
+ "word": "pit",
+ "exact_form": "pit",
+ "headword": "pit",
+ "part_of_speech": "noun",
+ "definition": "a deep hole in the ground",
+ "example": "The children dug a pit in the sand.",
+ "sense_note": "Meaning: a deep hole in the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 6
+ },
+ "rank": 1273,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/pit.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/pit.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}
