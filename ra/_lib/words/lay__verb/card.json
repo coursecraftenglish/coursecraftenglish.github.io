@@ -1,0 +1,46 @@
+{
+ "key": "lay__verb",
+ "word": "lay",
+ "exact_form": "lay",
+ "headword": "lay",
+ "part_of_speech": "verb",
+ "definition": "when an animal lays an egg, the egg comes out of its body",
+ "example": "A hen lays an egg.",
+ "sense_note": "Meaning: when an animal lays an egg, the egg comes out of its body",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 9
+ },
+ "rank": 377,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make an egg come out of your body",
+   "example": "Hens lay eggs.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "to make an egg come out of the body",
+   "example": "Hens lay eggs.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_lay.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/lay.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

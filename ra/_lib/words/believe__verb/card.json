@@ -1,0 +1,41 @@
+{
+ "key": "believe__verb",
+ "word": "believe",
+ "exact_form": "believe",
+ "headword": "believe",
+ "part_of_speech": "verb",
+ "definition": "to think that something is true",
+ "example": "I believe you.",
+ "sense_note": "Meaning: to think that something is true",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 10
+ },
+ "rank": 369,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "surprisereunion-97620c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to think something is true",
+   "example": "I believe I can win!",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_believe.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/believe.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,41 @@
+{
+ "key": "heard__verb",
+ "word": "heard",
+ "exact_form": "heard",
+ "headword": "hear",
+ "part_of_speech": "verb",
+ "definition": "to get sounds with your ears; heard = past of hear",
+ "example": "I heard a bird singing.",
+ "sense_note": "Meaning: to get sounds with your ears; heard = past of hear",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 364,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to get sounds with your ears",
+   "example": "I hear birds singing.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_hear.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/heard.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

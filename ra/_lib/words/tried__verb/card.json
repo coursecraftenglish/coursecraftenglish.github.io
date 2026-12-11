@@ -1,0 +1,41 @@
+{
+ "key": "tried__verb",
+ "word": "tried",
+ "exact_form": "tried",
+ "headword": "try",
+ "part_of_speech": "verb",
+ "definition": "to do your best to do something",
+ "example": "I tried to ride my bike.",
+ "sense_note": "Meaning: to do your best to do something",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 389,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do your best to do something; tried = past of try",
+   "example": "I tried to jump over the rope.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_try.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/tried.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,32 @@
+{
+ "key": "both__det",
+ "word": "both",
+ "exact_form": "both",
+ "headword": "both",
+ "part_of_speech": "determiner",
+ "definition": "the two of them",
+ "example": "Both my hands are cold.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 10
+ },
+ "rank": 370,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "energydebate-b9c81f",
+  "sophiarainbow-2e4f17",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/both.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

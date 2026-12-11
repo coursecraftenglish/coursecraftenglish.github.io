@@ -1,0 +1,47 @@
+{
+ "key": "classify__verb",
+ "word": "classify",
+ "exact_form": "classify",
+ "headword": "classify",
+ "part_of_speech": "verb",
+ "definition": "to put things into groups that are alike",
+ "example": "Classify the buttons by color.",
+ "sense_note": "Meaning: to put things into groups that are alike",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 12
+ },
+ "rank": 359,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to put things into groups that are the same",
+   "example": "We classify toys by color.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "to put things into groups by how they are the same",
+   "example": "We classify the buttons by color.",
+   "site": "animalgroups-c5e465"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_classify.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/classify.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

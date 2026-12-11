@@ -1,0 +1,40 @@
+{
+ "key": "mind__noun",
+ "word": "mind",
+ "exact_form": "mind",
+ "headword": "mind",
+ "part_of_speech": "noun",
+ "definition": "the part of you that thinks",
+ "example": "I have a picture in my mind.",
+ "sense_note": "Meaning: the part of you that thinks",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 387,
+ "source_sites": [
+  "allaboard-190c13",
+  "castle-f8893a"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the part of you that thinks and imagines",
+   "example": "I can see the beach in my mind.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_mind.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/mind.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,52 @@
+{
+ "key": "dry__adj",
+ "word": "dry",
+ "exact_form": "dry",
+ "headword": "dry",
+ "part_of_speech": "adjective",
+ "definition": "with no water; not wet",
+ "example": "The desert is very dry.",
+ "sense_note": "Meaning: with no water; not wet",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 10
+ },
+ "rank": 371,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "fortmose-ac42aa",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [
+  {
+   "definition": "not wet",
+   "example": "My towel is dry.",
+   "site": "allkindsanimals-8bc3e1"
+  },
+  {
+   "definition": "not wet; to take the water out",
+   "example": "Hang the towels to dry.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "with no water",
+   "example": "The ground is dry and cracked.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_dry.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/dry.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

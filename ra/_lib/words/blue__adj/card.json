@@ -1,0 +1,40 @@
+{
+ "key": "blue__adj",
+ "word": "blue",
+ "exact_form": "blue",
+ "headword": "blue",
+ "part_of_speech": "adjective",
+ "definition": "the color of the sky",
+ "example": "I fly my blue kite in the sky.",
+ "sense_note": "Meaning: the color of the sky",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 362,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "the color of the sky on a sunny day",
+   "example": "The sky is blue.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_blue.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/blue.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

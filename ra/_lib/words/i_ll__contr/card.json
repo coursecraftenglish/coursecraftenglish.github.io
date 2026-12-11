@@ -1,0 +1,32 @@
+{
+ "key": "i_ll__contr",
+ "word": "i'll",
+ "exact_form": "i'll",
+ "headword": "i'll",
+ "part_of_speech": "contraction",
+ "definition": "I will",
+ "example": "I'll help you.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 365,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/i_ll.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

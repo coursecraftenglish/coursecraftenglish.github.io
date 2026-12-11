@@ -1,0 +1,34 @@
+{
+ "key": "enough__adv",
+ "word": "enough",
+ "exact_form": "enough",
+ "headword": "enough",
+ "part_of_speech": "adverb",
+ "definition": "as much as you need",
+ "example": "Is the water hot enough?",
+ "sense_note": "Meaning: as much as you need",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 363,
+ "source_sites": [
+  "allaboard-190c13",
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_enough.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/enough.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

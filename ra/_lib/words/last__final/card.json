@@ -1,0 +1,40 @@
+{
+ "key": "last__final",
+ "word": "last",
+ "exact_form": "last",
+ "headword": "last",
+ "part_of_speech": "adverb",
+ "definition": "at the end, after all the others",
+ "example": "Last, I brush my teeth.",
+ "sense_note": "Meaning: at the end, after all the others | Same spelling, other meaning(s) in the library: last__before_now. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 367,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "at the end; with no more after",
+   "example": "I ate the last cookie.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_last.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/last.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

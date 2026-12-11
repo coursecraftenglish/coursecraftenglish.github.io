@@ -1,0 +1,52 @@
+{
+ "key": "children__noun",
+ "word": "children",
+ "exact_form": "children",
+ "headword": "children",
+ "part_of_speech": "noun",
+ "definition": "more than one child; kids",
+ "example": "The children play in the park.",
+ "sense_note": "Meaning: more than one child; kids",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 384,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "boys and girls; more than one child",
+   "example": "The children play in the park.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "young boys and girls (one child, two children)",
+   "example": "The children are playing in the park.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "a young boy or girl; children means more than one",
+   "example": "The children played in the park.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_children.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/children.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

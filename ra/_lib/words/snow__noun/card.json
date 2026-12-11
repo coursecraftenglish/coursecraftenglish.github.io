@@ -1,0 +1,51 @@
+{
+ "key": "snow__noun",
+ "word": "snow",
+ "exact_form": "snow",
+ "headword": "snow",
+ "part_of_speech": "noun",
+ "definition": "soft white pieces of frozen water that fall from the sky in winter",
+ "example": "We play in the snow.",
+ "sense_note": "Meaning: soft white pieces of frozen water that fall from the sky in winter",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 368,
+ "source_sites": [
+  "castle-f8893a",
+  "plantsplaces-624ed6",
+  "sleddogs-42bde8",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "soft white ice that falls from the sky when it is very cold",
+   "example": "The kids play in the snow.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "soft white ice that falls from the sky when it is cold",
+   "example": "We made a snowman with the snow.",
+   "site": "plantsplaces-624ed6"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_snow.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/snow.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

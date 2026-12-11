@@ -1,0 +1,35 @@
+{
+ "key": "hot__adj",
+ "word": "hot",
+ "exact_form": "hot",
+ "headword": "hot",
+ "part_of_speech": "adjective",
+ "definition": "very warm",
+ "example": "The soup is hot!",
+ "sense_note": "Meaning: very warm",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 9
+ },
+ "rank": 376,
+ "source_sites": [
+  "allaboard-190c13",
+  "placestolive-e96309",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_hot.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/hot.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

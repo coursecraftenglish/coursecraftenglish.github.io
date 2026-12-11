@@ -1,0 +1,46 @@
+{
+ "key": "parents__noun",
+ "word": "parents",
+ "exact_form": "parents",
+ "headword": "parents",
+ "part_of_speech": "noun",
+ "definition": "your mom and dad",
+ "example": "My parents read to me at night.",
+ "sense_note": "Meaning: your mom and dad",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 388,
+ "source_sites": [
+  "allaboard-190c13",
+  "animalsgrow-0be8f3",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a mother or a father",
+   "example": "My parents take me to school.",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "a mother and a father",
+   "example": "My parents take me to school.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_parents.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/parents.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

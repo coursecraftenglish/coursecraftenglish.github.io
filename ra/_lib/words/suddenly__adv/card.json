@@ -1,0 +1,41 @@
+{
+ "key": "suddenly__adv",
+ "word": "suddenly",
+ "exact_form": "suddenly",
+ "headword": "suddenly",
+ "part_of_speech": "adverb",
+ "definition": "very quickly, when you don't expect it",
+ "example": "Suddenly, it started to rain.",
+ "sense_note": "Meaning: very quickly, when you don't expect it",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 10
+ },
+ "rank": 373,
+ "source_sites": [
+  "allaboard-190c13",
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "very quickly, when you do not expect it",
+   "example": "Suddenly, it started to rain.",
+   "site": "allaboard-190c13"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_suddenly.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/suddenly.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

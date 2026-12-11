@@ -1,0 +1,46 @@
+{
+ "key": "year__noun",
+ "word": "year",
+ "exact_form": "year",
+ "headword": "year",
+ "part_of_speech": "noun",
+ "definition": "a time of 12 months",
+ "example": "I go to school every year.",
+ "sense_note": "Meaning: a time of 12 months",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 10
+ },
+ "rank": 374,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "twelve months; 365 days",
+   "example": "I am eight years old.",
+   "site": "castle-f8893a"
+  },
+  {
+   "definition": "twelve months; the time from one birthday to the next",
+   "example": "I am seven years old.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_year.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/year.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

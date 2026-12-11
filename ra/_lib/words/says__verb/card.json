@@ -1,0 +1,46 @@
+{
+ "key": "says__verb",
+ "word": "says",
+ "exact_form": "says",
+ "headword": "says",
+ "part_of_speech": "verb",
+ "definition": "speaks words",
+ "example": "Mom says, 'Time for bed.'",
+ "sense_note": "Meaning: speaks words",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 13
+ },
+ "rank": 358,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "sleddogs-42bde8",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "speaks words. says = he says / she says.",
+   "example": "Mom says, \"Time for bed!\"",
+   "site": "familiesworking-531dc5"
+  },
+  {
+   "definition": "tells with words",
+   "example": "The sign says \"Stop.\"",
+   "site": "wherebegan-e64cc0"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_say.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/says.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

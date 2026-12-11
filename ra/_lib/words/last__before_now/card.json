@@ -1,0 +1,33 @@
+{
+ "key": "last__before_now",
+ "word": "last",
+ "exact_form": "last",
+ "headword": "last",
+ "part_of_speech": "adjective",
+ "definition": "just before now ('last night', 'last week')",
+ "example": "Last night, I watched the moon.",
+ "sense_note": "Meaning: just before now ('last night', 'last week') | Same spelling, other meaning(s) in the library: last__final. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 11
+ },
+ "rank": 366,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_last.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/last.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

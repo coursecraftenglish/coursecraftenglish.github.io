@@ -1,0 +1,46 @@
+{
+ "key": "found__verb",
+ "word": "found",
+ "exact_form": "found",
+ "headword": "found",
+ "part_of_speech": "verb",
+ "definition": "saw or got something you looked for (past of find)",
+ "example": "I found my lost shoe under the bed.",
+ "sense_note": "Meaning: saw or got something you looked for (past of find)",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 12
+ },
+ "rank": 360,
+ "source_sites": [
+  "animalsgrow-0be8f3",
+  "castle-f8893a",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to see something you were looking for",
+   "example": "I found my lost shoe under the bed!",
+   "site": "animalsgrow-0be8f3"
+  },
+  {
+   "definition": "to see or get something you were looking for",
+   "example": "I found my lost sock!",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_found.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/found.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

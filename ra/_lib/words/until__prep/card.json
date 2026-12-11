@@ -1,0 +1,32 @@
+{
+ "key": "until__prep",
+ "word": "until",
+ "exact_form": "until",
+ "headword": "until",
+ "part_of_speech": "preposition",
+ "definition": "up to a time",
+ "example": "We played until dinner.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 9
+ },
+ "rank": 381,
+ "source_sites": [
+  "castle-f8893a",
+  "energydebate-b9c81f",
+  "roadrunner-e1251c",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/until.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

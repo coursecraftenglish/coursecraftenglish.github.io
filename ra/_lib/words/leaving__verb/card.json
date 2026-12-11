@@ -1,0 +1,46 @@
+{
+ "key": "leaving__verb",
+ "word": "leaving",
+ "exact_form": "leaving",
+ "headword": "leaving",
+ "part_of_speech": "verb",
+ "definition": "going away from",
+ "example": "The train is leaving the station.",
+ "sense_note": "Meaning: going away from",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 10
+ },
+ "rank": 372,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "castle-f8893a",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to let something stay in a place after you go",
+   "example": "My dog leaves muddy paw prints on the floor.",
+   "site": "animalneeds-3ef9c9"
+  },
+  {
+   "definition": "to go away from a place",
+   "example": "We leave home at eight.",
+   "site": "castle-f8893a"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_leave.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/leaving.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

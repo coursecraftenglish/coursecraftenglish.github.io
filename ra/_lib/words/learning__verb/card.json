@@ -1,0 +1,41 @@
+{
+ "key": "learning__verb",
+ "word": "learning",
+ "exact_form": "learning",
+ "headword": "learning",
+ "part_of_speech": "verb",
+ "definition": "getting new facts or skills",
+ "example": "I am learning to ride a bike.",
+ "sense_note": "Meaning: getting new facts or skills",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 385,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to get to know something new",
+   "example": "I am learning to swim.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_learning.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/learning.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "rest__the_others",
+ "word": "rest",
+ "exact_form": "rest",
+ "headword": "rest",
+ "part_of_speech": "noun",
+ "definition": "the other people or things that are left",
+ "example": "I ate one cookie and saved the rest.",
+ "sense_note": "Meaning: the other people or things that are left | Same spelling, other meaning(s) in the library: rest__relax. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 9
+ },
+ "rank": 380,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_rest.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/rest.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

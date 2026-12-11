@@ -1,0 +1,40 @@
+{
+ "key": "try__verb",
+ "word": "try",
+ "exact_form": "try",
+ "headword": "try",
+ "part_of_speech": "verb",
+ "definition": "to do something to see if it works",
+ "example": "Try this new fruit!",
+ "sense_note": "Meaning: to do something to see if it works",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 390,
+ "source_sites": [
+  "deltona-c5f010",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to do your best to do something.",
+   "example": "I try to tie my shoes.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_try.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/try.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

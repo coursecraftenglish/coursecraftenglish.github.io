@@ -1,0 +1,37 @@
+{
+ "key": "while__conj",
+ "word": "while",
+ "exact_form": "while",
+ "headword": "while",
+ "part_of_speech": "conjunction",
+ "definition": "at the same time as",
+ "example": "I sing while I walk.",
+ "sense_note": "Meaning: at the same time as",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 391,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_while.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/while.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

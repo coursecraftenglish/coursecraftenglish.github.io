@@ -1,0 +1,32 @@
+{
+ "key": "there_s__contr",
+ "word": "there's",
+ "exact_form": "there's",
+ "headword": "there's",
+ "part_of_speech": "contraction",
+ "definition": "there is",
+ "example": "There's a bird in the tree.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 4,
+  "tokens": 12
+ },
+ "rank": 361,
+ "source_sites": [
+  "allaboard-190c13",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/there_s.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,46 @@
+{
+ "key": "looks__seem",
+ "word": "looks",
+ "exact_form": "looks",
+ "headword": "look",
+ "part_of_speech": "verb",
+ "definition": "to seem; to show a feeling on your face",
+ "example": "You look sad.",
+ "sense_note": "Meaning: to seem; to show a feeling on your face",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 8
+ },
+ "rank": 386,
+ "source_sites": [
+  "castle-f8893a",
+  "wolfwolf-3aa3cb",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to seem; to use your eyes",
+   "example": "That cake looks yummy!",
+   "site": "wolfwolf-3aa3cb"
+  },
+  {
+   "definition": "to seem; to be like this when you see it",
+   "example": "The cake looks yummy!",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_look.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/looks.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

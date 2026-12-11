@@ -1,0 +1,33 @@
+{
+ "key": "hand__noun",
+ "word": "hand",
+ "exact_form": "hand",
+ "headword": "hand",
+ "part_of_speech": "noun",
+ "definition": "the part at the end of your arm with five fingers",
+ "example": "Raise your hand.",
+ "sense_note": "Meaning: the part at the end of your arm with five fingers",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 9
+ },
+ "rank": 375,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_hand.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/hand.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

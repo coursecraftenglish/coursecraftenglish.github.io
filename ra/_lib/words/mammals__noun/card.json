@@ -1,0 +1,47 @@
+{
+ "key": "mammals__noun",
+ "word": "mammals",
+ "exact_form": "mammals",
+ "headword": "mammal",
+ "part_of_speech": "noun",
+ "definition": "an animal that has hair or fur and feeds its babies milk",
+ "example": "A cow is a mammal.",
+ "sense_note": "Meaning: an animal that has hair or fur and feeds its babies milk",
+ "tier": "content",
+ "frequency": {
+  "sites": 4,
+  "tokens": 9
+ },
+ "rank": 378,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalgroups-c5e465",
+  "animalneeds-3ef9c9",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "an animal with hair or fur; the mother makes milk for her babies",
+   "example": "A dog is a mammal.",
+   "site": "animalgroups-c5e465"
+  },
+  {
+   "definition": "an animal with hair or fur that drinks milk from its mother when it is young",
+   "example": "A dog is a mammal.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_mammal.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/mammals.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}
