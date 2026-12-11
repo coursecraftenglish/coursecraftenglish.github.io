@@ -1,0 +1,40 @@
+{
+ "key": "desert__noun",
+ "word": "desert",
+ "exact_form": "desert",
+ "headword": "desert",
+ "part_of_speech": "noun",
+ "definition": "a dry place with very little rain",
+ "example": "Camels live in the desert.",
+ "sense_note": "Meaning: a dry place with very little rain",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 32
+ },
+ "rank": 670,
+ "source_sites": [
+  "plantsplaces-624ed6",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a very dry, hot place with lots of sand and little rain",
+   "example": "Cactus plants grow in the desert.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_desert.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/desert.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

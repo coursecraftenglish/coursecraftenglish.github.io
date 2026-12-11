@@ -1,0 +1,40 @@
+{
+ "key": "stretched__verb",
+ "word": "stretched",
+ "exact_form": "stretched",
+ "headword": "stretch",
+ "part_of_speech": "verb",
+ "definition": "to make your body long by reaching out",
+ "example": "The cat stretched after its nap.",
+ "sense_note": "Meaning: to make your body long by reaching out | Same spelling, other meaning(s) in the library: stretched__reach_far. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 656,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make your arms or legs long and straight",
+   "example": "I stretch when I wake up.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/stretch.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/stretched.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

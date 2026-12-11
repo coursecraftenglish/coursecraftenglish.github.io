@@ -1,0 +1,34 @@
+{
+ "key": "worse__adj",
+ "word": "worse",
+ "exact_form": "worse",
+ "headword": "worse",
+ "part_of_speech": "adjective",
+ "definition": "more bad",
+ "example": "My cold is worse today than yesterday.",
+ "sense_note": "Meaning: more bad",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 664,
+ "source_sites": [
+  "allaboard-190c13",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_worse.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/worse.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

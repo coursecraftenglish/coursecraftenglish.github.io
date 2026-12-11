@@ -1,0 +1,41 @@
+{
+ "key": "snowy__adj",
+ "word": "snowy",
+ "exact_form": "snowy",
+ "headword": "snowy",
+ "part_of_speech": "adjective",
+ "definition": "covered with snow",
+ "example": "We build a snowman on a snowy day.",
+ "sense_note": "Meaning: covered with snow",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 654,
+ "source_sites": [
+  "placestolive-e96309",
+  "sleddogs-42bde8",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "white like snow; with a lot of snow; a snowy owl is a white owl",
+   "example": "It is a snowy day.",
+   "site": "sleddogs-42bde8"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_snowy.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/snowy.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

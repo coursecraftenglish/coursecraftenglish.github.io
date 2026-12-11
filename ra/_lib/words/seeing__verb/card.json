@@ -1,0 +1,40 @@
+{
+ "key": "seeing__verb",
+ "word": "seeing",
+ "exact_form": "seeing",
+ "headword": "see",
+ "part_of_speech": "verb",
+ "definition": "to look at something with your eyes.",
+ "example": "I can see a bird in the tree.",
+ "sense_note": "Meaning: to look at something with your eyes.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 650,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to use your eyes to know what is there",
+   "example": "I can see the moon tonight.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_see.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/seeing.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

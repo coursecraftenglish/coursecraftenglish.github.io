@@ -1,0 +1,56 @@
+{
+ "key": "find_out__phrase",
+ "word": "find out",
+ "exact_form": "find out",
+ "headword": "find out",
+ "part_of_speech": "verb",
+ "definition": "to learn something new by looking or asking",
+ "example": "I want to find out how birds fly.",
+ "sense_note": "Meaning: to learn something new by looking or asking",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 0
+ },
+ "rank": 665,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "deltona-c5f010",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to learn something you did not know",
+   "example": "Let's find out what is in the box.",
+   "site": "deltona-c5f010"
+  },
+  {
+   "definition": "to learn something new",
+   "example": "Let's find out what is in the box!",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_find_out.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "find",
+   "keys": [
+    "find__verb"
+   ]
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

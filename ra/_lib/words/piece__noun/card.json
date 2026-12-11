@@ -1,0 +1,44 @@
+{
+ "key": "piece__noun",
+ "word": "piece",
+ "exact_form": "piece",
+ "headword": "piece",
+ "part_of_speech": "noun",
+ "definition": "a part that is cut or broken from something bigger",
+ "example": "I eat a piece of pizza.",
+ "sense_note": "Meaning: a part that is cut or broken from something bigger",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 646,
+ "source_sites": [
+  "stayingalive-672099",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "one part of something",
+   "example": "Can I have a piece of cake?",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_piece.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/piece.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

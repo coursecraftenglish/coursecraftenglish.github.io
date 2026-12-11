@@ -1,0 +1,40 @@
+{
+ "key": "opened__verb",
+ "word": "opened",
+ "exact_form": "opened",
+ "headword": "open",
+ "part_of_speech": "verb",
+ "definition": "to move a lid or door so you can see inside",
+ "example": "She opened the box.",
+ "sense_note": "Meaning: to move a lid or door so you can see inside",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 645,
+ "source_sites": [
+  "castle-f8893a",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move something so it is not closed",
+   "example": "She opened the window.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_open.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/opened.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "walk__verb",
+ "word": "walk",
+ "exact_form": "walk",
+ "headword": "walk",
+ "part_of_speech": "verb",
+ "definition": "to move by putting one foot in front of the other",
+ "example": "I walk to school.",
+ "sense_note": "Meaning: to move by putting one foot in front of the other",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 662,
+ "source_sites": [
+  "allkindsanimals-8bc3e1",
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move on your feet",
+   "example": "I walk to school.",
+   "site": "animalsgrow-0be8f3"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/pics/n_walk.jpg",
+  "source_site": "allkindsanimals-8bc3e1",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allkindsanimals-8bc3e1/w/walk.mp3",
+  "source_site": "allkindsanimals-8bc3e1",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,40 @@
+{
+ "key": "waving__verb",
+ "word": "waving",
+ "exact_form": "waving",
+ "headword": "wave",
+ "part_of_speech": "verb",
+ "definition": "to move your hand to say hello or goodbye",
+ "example": "The children waved goodbye.",
+ "sense_note": "Meaning: to move your hand to say hello or goodbye",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 663,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to move something up and down or side to side",
+   "example": "She waves a flag.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_wave.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/waving.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "rainbow__noun",
+ "word": "rainbow",
+ "exact_form": "rainbow",
+ "headword": "rainbow",
+ "part_of_speech": "noun",
+ "definition": "an arc of many colors in the sky after rain",
+ "example": "We saw a rainbow after the rain.",
+ "sense_note": "Meaning: an arc of many colors in the sky after rain",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 134
+ },
+ "rank": 667,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_rainbow.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/rainbow.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

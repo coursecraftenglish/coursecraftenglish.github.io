@@ -1,0 +1,33 @@
+{
+ "key": "text__noun",
+ "word": "text",
+ "exact_form": "text",
+ "headword": "text",
+ "part_of_speech": "noun",
+ "definition": "written words, like in a book",
+ "example": "Read the text and answer the questions.",
+ "sense_note": "Meaning: written words, like in a book",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 658,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_text.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/text.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

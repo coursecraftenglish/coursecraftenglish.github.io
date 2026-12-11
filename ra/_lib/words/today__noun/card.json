@@ -1,0 +1,40 @@
+{
+ "key": "today__noun",
+ "word": "today",
+ "exact_form": "today",
+ "headword": "today",
+ "part_of_speech": "noun",
+ "definition": "this day",
+ "example": "Today is sunny.",
+ "sense_note": "Meaning: this day",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 660,
+ "source_sites": [
+  "fortmose-ac42aa",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "on this day",
+   "example": "Today is my birthday!",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_today.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/w/today.mp3",
+  "source_site": "fortmose-ac42aa",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

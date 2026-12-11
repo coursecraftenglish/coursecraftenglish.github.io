@@ -1,0 +1,46 @@
+{
+ "key": "older__adj",
+ "word": "older",
+ "exact_form": "older",
+ "headword": "older",
+ "part_of_speech": "adjective",
+ "definition": "more years old",
+ "example": "My brother is older than me.",
+ "sense_note": "Meaning: more years old",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 644,
+ "source_sites": [
+  "allaboard-190c13",
+  "fortmose-ac42aa",
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [
+  {
+   "definition": "having lived many years; older = more old",
+   "example": "My grandpa is older than my dad.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "made long ago; not new; also, has lived many years",
+   "example": "My old shoes have holes.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_older.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/older.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

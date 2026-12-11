@@ -1,0 +1,33 @@
+{
+ "key": "tail__noun",
+ "word": "tail",
+ "exact_form": "tail",
+ "headword": "tail",
+ "part_of_speech": "noun",
+ "definition": "the long part at the back of an animal's body",
+ "example": "My dog wags his tail.",
+ "sense_note": "Meaning: the long part at the back of an animal's body",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 21
+ },
+ "rank": 673,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_tail.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/tail.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

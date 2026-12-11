@@ -1,0 +1,44 @@
+{
+ "key": "smells__noun",
+ "word": "smells",
+ "exact_form": "smells",
+ "headword": "smell",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one smell; things you notice with your nose",
+ "example": "The kitchen has nice smells.",
+ "sense_note": "Meaning: more than one smell; things you notice with your nose",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 653,
+ "source_sites": [
+  "animalneeds-3ef9c9",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "what you notice with your nose",
+   "example": "The cookies have a nice smell.",
+   "site": "animalneeds-3ef9c9"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_smell.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/smells.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

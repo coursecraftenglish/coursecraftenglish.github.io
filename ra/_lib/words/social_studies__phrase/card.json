@@ -1,0 +1,43 @@
+{
+ "key": "social_studies__phrase",
+ "word": "social studies",
+ "exact_form": "social studies",
+ "headword": "social studies",
+ "part_of_speech": "noun",
+ "definition": "a school subject about people, places and how we live together",
+ "example": "In social studies we learn about other countries.",
+ "sense_note": "Meaning: a school subject about people, places and how we live together",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 0
+ },
+ "rank": 666,
+ "source_sites": [
+  "animalgroups-c5e465",
+  "animalsgrow-0be8f3",
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_social_studies.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "social",
+   "keys": []
+  },
+  {
+   "word": "studies",
+   "keys": [
+    "studies__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

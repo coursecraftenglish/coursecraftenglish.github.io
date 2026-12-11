@@ -1,0 +1,46 @@
+{
+ "key": "tools__noun",
+ "word": "tools",
+ "exact_form": "tools",
+ "headword": "tools",
+ "part_of_speech": "noun",
+ "definition": "things you hold in your hand to help you do work, like a hammer or a saw.",
+ "example": "Dad keeps his tools in a red box.",
+ "sense_note": "Meaning: things you hold in your hand to help you do work, like a hammer or a saw.",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 661,
+ "source_sites": [
+  "allaboard-190c13",
+  "familiesworking-531dc5",
+  "mountain-454289"
+ ],
+ "other_definitions": [
+  {
+   "definition": "things you hold to fix or make things",
+   "example": "A hammer and a wrench are tools.",
+   "site": "allaboard-190c13"
+  },
+  {
+   "definition": "a thing you hold to help you do work, like a hammer",
+   "example": "Dad keeps his tools in a box.",
+   "site": "mountain-454289"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_tools.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/tools.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

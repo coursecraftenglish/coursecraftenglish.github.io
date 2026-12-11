@@ -1,0 +1,25 @@
+{
+ "key": "you_re__contr",
+ "word": "you're",
+ "exact_form": "you're",
+ "headword": "you're",
+ "part_of_speech": "contraction",
+ "definition": "you are",
+ "example": "You're my friend.",
+ "sense_note": "Little word: definition written for the library (no site had a card for it).",
+ "tier": "little",
+ "frequency": {
+  "sites": 2,
+  "tokens": 19
+ },
+ "rank": 674,
+ "source_sites": [
+  "sophiarainbow-2e4f17",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
+ "picture": null,
+ "clip": null,
+ "say": null
+}

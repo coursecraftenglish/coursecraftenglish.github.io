@@ -1,0 +1,46 @@
+{
+ "key": "quietly__adv",
+ "word": "quietly",
+ "exact_form": "quietly",
+ "headword": "quietly",
+ "part_of_speech": "adverb",
+ "definition": "without much sound",
+ "example": "We walked quietly in the library.",
+ "sense_note": "Meaning: without much sound",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 649,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "with very little sound",
+   "example": "The cat walked quietly.",
+   "site": "fortmose-ac42aa"
+  },
+  {
+   "definition": "with very little noise",
+   "example": "She closed the door quietly.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_quietly.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/quietly.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

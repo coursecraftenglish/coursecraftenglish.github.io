@@ -1,0 +1,35 @@
+{
+ "key": "showed__verb",
+ "word": "showed",
+ "exact_form": "showed",
+ "headword": "show",
+ "part_of_speech": "verb",
+ "definition": "to let someone see something",
+ "example": "Show me your drawing!",
+ "sense_note": "Meaning: to let someone see something",
+ "tier": "content",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 652,
+ "source_sites": [
+  "castle-f8893a",
+  "fortmose-ac42aa",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_show.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/showed.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

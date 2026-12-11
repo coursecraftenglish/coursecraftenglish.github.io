@@ -1,0 +1,33 @@
+{
+ "key": "energy__noun",
+ "word": "energy",
+ "exact_form": "energy",
+ "headword": "energy",
+ "part_of_speech": "noun",
+ "definition": "the power that makes things move, work, get hot or light up",
+ "example": "A car needs energy to move.",
+ "sense_note": "Meaning: the power that makes things move, work, get hot or light up",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 24
+ },
+ "rank": 671,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_energy.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/energy.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

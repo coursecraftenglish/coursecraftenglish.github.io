@@ -1,0 +1,37 @@
+{
+ "key": "themselves__pron",
+ "word": "themselves",
+ "exact_form": "themselves",
+ "headword": "themselves",
+ "part_of_speech": "pronoun",
+ "definition": "the same people or animals; \"protect themselves\" means keep their own bodies safe",
+ "example": "The kids made the cake themselves.",
+ "sense_note": "Meaning: the same people or animals; \"protect themselves\" means keep their own bodies safe",
+ "tier": "little",
+ "frequency": {
+  "sites": 3,
+  "tokens": 3
+ },
+ "rank": 659,
+ "source_sites": [
+  "stayingalive-672099"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/pics/n_themselves.jpg",
+  "source_site": "stayingalive-672099-v2",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/themselves.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

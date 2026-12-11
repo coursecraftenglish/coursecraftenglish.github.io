@@ -1,0 +1,33 @@
+{
+ "key": "oil__fuel",
+ "word": "oil",
+ "exact_form": "oil",
+ "headword": "oil",
+ "part_of_speech": "noun",
+ "definition": "a thick black liquid from under the ground; we make fuel from it",
+ "example": "Oil comes from deep under the ground.",
+ "sense_note": "Meaning: a thick black liquid from under the ground; we make fuel from it | Same spelling, other meaning(s) in the library: oil__machine. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 18
+ },
+ "rank": 675,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_oil.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/oil.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,34 @@
+{
+ "key": "wolf__noun",
+ "word": "wolf",
+ "exact_form": "wolf",
+ "headword": "wolf",
+ "part_of_speech": "noun",
+ "definition": "a wild animal like a big dog; wolves live in groups",
+ "example": "The wolf lives in the forest.",
+ "sense_note": "Meaning: a wild animal like a big dog; wolves live in groups",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 45
+ },
+ "rank": 669,
+ "source_sites": [
+  "sleddogs-42bde8",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_wolf.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/wolf.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

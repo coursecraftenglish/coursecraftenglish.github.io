@@ -1,0 +1,33 @@
+{
+ "key": "woods__noun",
+ "word": "woods",
+ "exact_form": "woods",
+ "headword": "woods",
+ "part_of_speech": "noun",
+ "definition": "a place with a lot of trees",
+ "example": "We walk in the woods.",
+ "sense_note": "Meaning: a place with a lot of trees",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 22
+ },
+ "rank": 672,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_woods.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/woods.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}
