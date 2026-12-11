@@ -29,5 +29,95 @@
   "source_site": "fortmose-ac42aa",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "boot",
+    "say": "boot",
+    "ph": [
+     "B",
+     "UW",
+     "T"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end: sss!",
+  "pron": [
+   "B",
+   "UW1",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.775,
+    "join": {
+     "whisper": "Boose.",
+     "parakeet": "Boots.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.56,
+      "gop": -1.463,
+      "gop_alt": [
+       "UW",
+       "OW"
+      ],
+      "whisper": "Booz.",
+      "parakeet": "Boom.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.32,
+      "gop": -0.102,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "[SNAP]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 1.0,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

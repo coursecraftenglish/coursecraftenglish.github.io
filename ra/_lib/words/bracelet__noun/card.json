@@ -1,0 +1,162 @@
+{
+ "key": "bracelet__noun",
+ "word": "bracelet",
+ "exact_form": "bracelet",
+ "headword": "bracelet",
+ "part_of_speech": "noun",
+ "definition": "a pretty band or chain you wear around your wrist",
+ "example": "She wears a green bracelet.",
+ "sense_note": "Meaning: a pretty band or chain you wear around your wrist",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full view: right object, counts, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "brace",
+    "say": "BRAYS",
+    "ph": [
+     "B",
+     "R",
+     "EY",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "let",
+    "say": "lut",
+    "ph": [
+     "L",
+     "AH",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "B",
+   "R",
+   "EY1",
+   "S",
+   "L",
+   "AH0",
+   "T"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Brays.",
+    "Lut."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.267,
+    "join": {
+     "whisper": "bracelet.",
+     "parakeet": "Bracelet",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -0.332,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Brace.",
+      "parakeet": "Brace",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": -0.973,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "\"Flit.\"",
+      "parakeet": "Flip.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.274,
+    "join": {
+     "whisper": "Brace. Lut.",
+     "parakeet": "Braze Lut",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.72,
+      "gop": -0.106,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "Brace.",
+      "parakeet": "Braze",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.769,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "LUT.",
+      "parakeet": "Lutheran.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

@@ -29,5 +29,136 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "back",
+    "say": "BAK",
+    "ph": [
+     "B",
+     "AE",
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "bones",
+    "say": "bohnz",
+    "ph": [
+     "B",
+     "OW",
+     "N",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "B",
+   "AE1",
+   "K",
+   "B",
+   "OW2",
+   "N",
+   "Z"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Bak.",
+    "Bohnz."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.418,
+    "join": {
+     "whisper": "Backbones.",
+     "parakeet": "Backbones",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.27,
+      "gop": -0.256,
+      "gop_alt": [
+       "B",
+       "P"
+      ],
+      "whisper": "Back.",
+      "parakeet": "Zach",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.58,
+      "gop": -0.072,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Bons.",
+      "parakeet": "Bonds",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.716,
+    "join": {
+     "whisper": "Buck bones.",
+     "parakeet": "Buck bones",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -0.655,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Buck.",
+      "parakeet": "Buck.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.137,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "Bones.",
+      "parakeet": "Bones",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

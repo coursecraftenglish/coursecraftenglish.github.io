@@ -36,5 +36,215 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "am",
+    "say": "am",
+    "ph": [
+     "AE",
+     "M"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "phib",
+    "say": "FIB",
+    "ph": [
+     "F",
+     "IH",
+     "B"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "i",
+    "say": "ee",
+    "ph": [
+     "IY"
+    ],
+    "clip": "part3.mp3"
+   },
+   {
+    "t": "an",
+    "say": "un",
+    "ph": [
+     "AH",
+     "N"
+    ],
+    "clip": "part4.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: am · FIB · ee · un.",
+  "pron": [
+   "AE0",
+   "M",
+   "F",
+   "IH1",
+   "B",
+   "IY0",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Am.",
+    "Fib.",
+    "Ee.",
+    "Un."
+   ],
+   "per_part": [
+    "slow",
+    "tts",
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.186,
+    "join": {
+     "whisper": "Amphibian.",
+     "parakeet": "Amphibian",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.23,
+      "gop": 0.009,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "M",
+      "parakeet": "M",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -0.039,
+      "gop_alt": [
+       "B",
+       "D"
+      ],
+      "whisper": "Phoebe",
+      "parakeet": "Amphibia",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.21,
+      "gop": -1.34,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "Be it.",
+      "parakeet": "Be it.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.27,
+      "gop": -0.078,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "in.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.278,
+    "join": {
+     "whisper": "M-thib-e-un.",
+     "parakeet": "Am, fib, e, un.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": 0.033,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "M.",
+      "parakeet": "M",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -0.21,
+      "gop_alt": [
+       "B",
+       "D"
+      ],
+      "whisper": "Thib!",
+      "parakeet": "Fib.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": -1.653,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "E",
+      "parakeet": "E",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.617,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "One.",
+      "parakeet": "Un.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }
