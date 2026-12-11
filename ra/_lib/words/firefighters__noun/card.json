@@ -1,0 +1,33 @@
+{
+ "key": "firefighters__noun",
+ "word": "firefighters",
+ "exact_form": "firefighters",
+ "headword": "firefighters",
+ "part_of_speech": "noun",
+ "definition": "people whose job is to stop fires and help people.",
+ "example": "The firefighters put out the fire.",
+ "sense_note": "Meaning: people whose job is to stop fires and help people.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2060,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_firefighters.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/firefighters.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

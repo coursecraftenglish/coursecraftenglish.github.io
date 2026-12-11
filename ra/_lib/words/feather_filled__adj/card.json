@@ -1,0 +1,33 @@
+{
+ "key": "feather_filled__adj",
+ "word": "feather-filled",
+ "exact_form": "feather-filled",
+ "headword": "feather-filled",
+ "part_of_speech": "adjective",
+ "definition": "full of soft feathers inside",
+ "example": "I sleep on a feather-filled pillow.",
+ "sense_note": "Meaning: full of soft feathers inside",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2047,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/feather-filled.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/feather_filled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

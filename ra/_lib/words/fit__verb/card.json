@@ -1,0 +1,33 @@
+{
+ "key": "fit__verb",
+ "word": "fit",
+ "exact_form": "fit",
+ "headword": "fit",
+ "part_of_speech": "verb",
+ "definition": "to be the right size to go in a place",
+ "example": "The ball fits in the box.",
+ "sense_note": "Meaning: to be the right size to go in a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2062,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_fit.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/fit.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

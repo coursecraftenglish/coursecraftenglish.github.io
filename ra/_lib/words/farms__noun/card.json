@@ -1,0 +1,33 @@
+{
+ "key": "farms__noun",
+ "word": "farms",
+ "exact_form": "farms",
+ "headword": "farm",
+ "part_of_speech": "noun",
+ "definition": "land where people grow food and keep animals",
+ "example": "There are cows and chickens on the farm.",
+ "sense_note": "Meaning: land where people grow food and keep animals",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2043,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_farms.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/farms.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fizzled__verb",
+ "word": "fizzled",
+ "exact_form": "fizzled",
+ "headword": "fizzle",
+ "part_of_speech": "verb",
+ "definition": "to make a small hissing sound and then stop",
+ "example": "The firework fizzled and went out.",
+ "sense_note": "Meaning: to make a small hissing sound and then stop",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2063,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fizzle.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/fizzled.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

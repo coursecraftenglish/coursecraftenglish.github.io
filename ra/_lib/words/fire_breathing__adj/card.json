@@ -1,0 +1,33 @@
+{
+ "key": "fire_breathing__adj",
+ "word": "fire-breathing",
+ "exact_form": "fire-breathing",
+ "headword": "fire-breathing",
+ "part_of_speech": "adjective",
+ "definition": "breathing out fire, like a dragon",
+ "example": "The dragon in my book is fire-breathing.",
+ "sense_note": "Meaning: breathing out fire, like a dragon",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2059,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_firebreathing.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/fire_breathing.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fallen__adj",
+ "word": "fallen",
+ "exact_form": "fallen",
+ "headword": "fallen",
+ "part_of_speech": "adjective",
+ "definition": "lying on the ground after falling",
+ "example": "We jumped over a fallen tree.",
+ "sense_note": "Meaning: lying on the ground after falling",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2037,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/fallen.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/fallen.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

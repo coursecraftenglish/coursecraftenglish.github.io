@@ -1,0 +1,33 @@
+{
+ "key": "fat__adj",
+ "word": "fat",
+ "exact_form": "fat",
+ "headword": "fat",
+ "part_of_speech": "adjective",
+ "definition": "round and big, not thin",
+ "example": "The puppy has a fat little tummy.",
+ "sense_note": "Meaning: round and big, not thin",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2044,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_fat.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/fat.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

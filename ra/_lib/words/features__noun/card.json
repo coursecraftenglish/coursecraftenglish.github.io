@@ -1,0 +1,33 @@
+{
+ "key": "features__noun",
+ "word": "features",
+ "exact_form": "features",
+ "headword": "features",
+ "part_of_speech": "noun",
+ "definition": "the parts of your face, like your eyes, nose and mouth",
+ "example": "The baby has her mother's features.",
+ "sense_note": "Meaning: the parts of your face, like your eyes, nose and mouth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2048,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_features.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/features.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "farm_s__noun",
+ "word": "farm's",
+ "exact_form": "farm's",
+ "headword": "farm",
+ "part_of_speech": "noun",
+ "definition": "a place in the country where people grow food and keep animals.",
+ "example": "We saw cows and pigs at the farm.",
+ "sense_note": "Meaning: a place in the country where people grow food and keep animals.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2040,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_farm.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/farm_s.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

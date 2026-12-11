@@ -1,0 +1,33 @@
+{
+ "key": "exploded__verb",
+ "word": "exploded",
+ "exact_form": "exploded",
+ "headword": "explode",
+ "part_of_speech": "verb",
+ "definition": "to burst with a very loud noise",
+ "example": "The balloon exploded with a bang.",
+ "sense_note": "Meaning: to burst with a very loud noise",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2031,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/explode.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/exploded.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fence__noun",
+ "word": "fence",
+ "exact_form": "fence",
+ "headword": "fence",
+ "part_of_speech": "noun",
+ "definition": "a wall made of wood or wire around a place",
+ "example": "A cat sits on the fence.",
+ "sense_note": "Meaning: a wall made of wood or wire around a place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2052,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_fence.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/fence.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null
+}

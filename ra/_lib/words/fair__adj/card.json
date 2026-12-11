@@ -1,0 +1,33 @@
+{
+ "key": "fair__adj",
+ "word": "fair",
+ "exact_form": "fair",
+ "headword": "fair",
+ "part_of_speech": "adjective",
+ "definition": "nice and pretty (an old way to say it)",
+ "example": "It was a fair, sunny morning.",
+ "sense_note": "Meaning: nice and pretty (an old way to say it)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2036,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_fair.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/fair.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

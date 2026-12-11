@@ -1,0 +1,33 @@
+{
+ "key": "feeds__verb",
+ "word": "feeds",
+ "exact_form": "feeds",
+ "headword": "feed",
+ "part_of_speech": "verb",
+ "definition": "to give food to",
+ "example": "I feed my fish every morning.",
+ "sense_note": "Meaning: to give food to",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2051,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_feed.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/feeds.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

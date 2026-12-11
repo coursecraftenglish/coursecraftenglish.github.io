@@ -1,0 +1,33 @@
+{
+ "key": "favor__noun",
+ "word": "favor",
+ "exact_form": "favor",
+ "headword": "favor",
+ "part_of_speech": "noun",
+ "definition": "something kind you do to help someone",
+ "example": "Can you do me a favor and hold my bag?",
+ "sense_note": "Meaning: something kind you do to help someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2045,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_favor.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/w/favor.mp3",
+  "source_site": "surprisereunion-97620c",
+  "voice": "Mark"
+ },
+ "say": null
+}
