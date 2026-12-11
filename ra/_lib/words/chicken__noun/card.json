@@ -1,0 +1,33 @@
+{
+ "key": "chicken__noun",
+ "word": "chicken",
+ "exact_form": "chicken",
+ "headword": "chicken",
+ "part_of_speech": "noun",
+ "definition": "a farm bird that lays eggs",
+ "example": "The chicken lives on a farm.",
+ "sense_note": "Meaning: a farm bird that lays eggs",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1465,
+ "source_sites": [
+  "animalsgrow-0be8f3"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/pics/n_chicken.jpg",
+  "source_site": "animalsgrow-0be8f3",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalsgrow-0be8f3/w/chicken.mp3",
+  "source_site": "animalsgrow-0be8f3",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,28 @@
+{
+ "key": "calling__verb",
+ "word": "calling",
+ "exact_form": "calling",
+ "headword": "call",
+ "part_of_speech": "verb",
+ "definition": "to say something loudly to someone",
+ "example": "I call my dog by her name.",
+ "sense_note": "Meaning: to say something loudly to someone",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1457,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_call.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

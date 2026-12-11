@@ -1,0 +1,33 @@
+{
+ "key": "caw__interj",
+ "word": "caw",
+ "exact_form": "caw",
+ "headword": "caw",
+ "part_of_speech": "interjection",
+ "definition": "the loud sound a crow or raven makes",
+ "example": "\"Caw, caw!\" called the crow.",
+ "sense_note": "Meaning: the loud sound a crow or raven makes",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1462,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_caw.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/caw.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

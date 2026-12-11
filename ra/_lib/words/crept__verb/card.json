@@ -1,0 +1,28 @@
+{
+ "key": "crept__verb",
+ "word": "crept",
+ "exact_form": "crept",
+ "headword": "creep",
+ "part_of_speech": "verb",
+ "definition": "to move slowly and quietly",
+ "example": "The cat creeps toward the mouse.",
+ "sense_note": "Meaning: to move slowly and quietly",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1481,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_creep.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

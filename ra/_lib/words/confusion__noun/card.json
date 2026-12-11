@@ -1,0 +1,33 @@
+{
+ "key": "confusion__noun",
+ "word": "confusion",
+ "exact_form": "confusion",
+ "headword": "confusion",
+ "part_of_speech": "noun",
+ "definition": "the feeling when you do not understand",
+ "example": "There was confusion about which bus to take.",
+ "sense_note": "Meaning: the feeling when you do not understand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1474,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/confusion.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/confusion.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

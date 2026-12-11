@@ -1,0 +1,33 @@
+{
+ "key": "clacked__verb",
+ "word": "clacked",
+ "exact_form": "clacked",
+ "headword": "clack",
+ "part_of_speech": "verb",
+ "definition": "to make a short, hard sound again and again",
+ "example": "The train wheels clacked on the tracks.",
+ "sense_note": "Meaning: to make a short, hard sound again and again",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1467,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_clacked.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/clacked.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

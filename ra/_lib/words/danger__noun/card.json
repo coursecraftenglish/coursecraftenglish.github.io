@@ -1,0 +1,33 @@
+{
+ "key": "danger__noun",
+ "word": "danger",
+ "exact_form": "danger",
+ "headword": "danger",
+ "part_of_speech": "noun",
+ "definition": "something that can hurt you",
+ "example": "A hungry fox is a danger to a rabbit.",
+ "sense_note": "Meaning: something that can hurt you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1485,
+ "source_sites": [
+  "animalneeds-3ef9c9"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/pics/n_danger.jpg",
+  "source_site": "animalneeds-3ef9c9",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalneeds-3ef9c9/w/danger.mp3",
+  "source_site": "animalneeds-3ef9c9",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

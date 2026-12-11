@@ -1,0 +1,28 @@
+{
+ "key": "carrots__noun",
+ "word": "carrots",
+ "exact_form": "carrots",
+ "headword": "carrot",
+ "part_of_speech": "noun",
+ "definition": "a long orange vegetable that grows in the ground",
+ "example": "Rabbits love carrots.",
+ "sense_note": "Meaning: a long orange vegetable that grows in the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1460,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_carrot.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

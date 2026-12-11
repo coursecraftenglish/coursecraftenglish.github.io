@@ -1,0 +1,33 @@
+{
+ "key": "crowded__adj",
+ "word": "crowded",
+ "exact_form": "crowded",
+ "headword": "crowded",
+ "part_of_speech": "adjective",
+ "definition": "with too many people in one place",
+ "example": "The bus is very crowded.",
+ "sense_note": "Meaning: with too many people in one place",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1482,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_crowded.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/crowded.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "departments__noun",
+ "word": "departments",
+ "exact_form": "departments",
+ "headword": "department",
+ "part_of_speech": "noun",
+ "definition": "one part of a big group. It does one kind of job.",
+ "example": "The fire department puts out fires.",
+ "sense_note": "Meaning: one part of a big group. It does one kind of job.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1487,
+ "source_sites": [
+  "deltona-c5f010"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/pics/n_departments.jpg",
+  "source_site": "deltona-c5f010",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/deltona-c5f010/w/departments.mp3",
+  "source_site": "deltona-c5f010",
+  "voice": "unknown"
+ },
+ "say": null
+}

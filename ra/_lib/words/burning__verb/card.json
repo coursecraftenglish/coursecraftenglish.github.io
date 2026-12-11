@@ -1,0 +1,33 @@
+{
+ "key": "burning__verb",
+ "word": "burning",
+ "exact_form": "burning",
+ "headword": "burn",
+ "part_of_speech": "verb",
+ "definition": "to be on fire; to make fire with something",
+ "example": "The candle burns slowly.",
+ "sense_note": "Meaning: to be on fire; to make fire with something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1456,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_burn.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/burning.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}
