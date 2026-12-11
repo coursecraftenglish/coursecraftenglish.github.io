@@ -60,5 +60,138 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pic",
+    "say": "PIK",
+    "ph": [
+     "P",
+     "IH",
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "tures",
+    "say": "cherz",
+    "ph": [
+     "CH",
+     "ER",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Here the t sounds like ch.",
+  "pron": [
+   "P",
+   "IH1",
+   "K",
+   "CH",
+   "ER0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.427,
+    "join": {
+     "whisper": "Pictures.",
+     "parakeet": "Pictures",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.13,
+      "gop": -0.296,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Pick.",
+      "parakeet": "Pick",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": 0.005,
+      "gop_alt": [
+       "CH",
+       "JH"
+      ],
+      "whisper": "Cheers.",
+      "parakeet": "Cheers.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.146,
+    "join": {
+     "whisper": "Pictures.",
+     "parakeet": "Pitchers",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.17,
+      "gop": -0.539,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Pick.",
+      "parakeet": "Pey.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.66,
+      "gop": 0.023,
+      "gop_alt": [
+       "CH",
+       "SH"
+      ],
+      "whisper": "Cheers!",
+      "parakeet": "Churs",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

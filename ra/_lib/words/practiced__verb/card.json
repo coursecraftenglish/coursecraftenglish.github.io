@@ -29,5 +29,145 @@
   "source_site": "roadrunner-e1251c",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "prac",
+    "say": "PRAK",
+    "ph": [
+     "P",
+     "R",
+     "AE",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ticed",
+    "say": "tist",
+    "ph": [
+     "T",
+     "IH",
+     "S",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "P",
+   "R",
+   "AE1",
+   "K",
+   "T",
+   "IH0",
+   "S",
+   "T"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": [
+    "Prak.",
+    "Tist."
+   ],
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.239,
+    "join": {
+     "whisper": "Practice.",
+     "parakeet": "Practiced.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.27,
+      "gop": -0.078,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Right.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.067,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "Just...",
+      "parakeet": "",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.294,
+    "join": {
+     "whisper": "practiced.",
+     "parakeet": "Practiced.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": -0.225,
+      "gop_alt": [
+       "AE",
+       "AA"
+      ],
+      "whisper": "Pracked.",
+      "parakeet": "Pract.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.56,
+      "gop": -0.772,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Test.",
+      "parakeet": "Tist",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

@@ -23,6 +23,142 @@
   "source_site": "surprisereunion-97620c",
   "checked": "checked when its site was built"
  },
- "clip": null,
- "say": null
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pl",
+    "say": "pl",
+    "ph": [
+     "P",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ayed",
+    "say": "ayd",
+    "ph": [
+     "EY",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "P",
+   "L",
+   "EY1",
+   "D"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Pl.",
+    "Ayd."
+   ],
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.3,
+    "join": {
+     "whisper": "play.",
+     "parakeet": "Play",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -1.245,
+      "gop_alt": [
+       "L",
+       "W"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Flip",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.32,
+      "gop": -0.63,
+      "gop_alt": [
+       "EY",
+       "EH"
+      ],
+      "whisper": "Thank you.",
+      "parakeet": "Late.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.219,
+    "join": {
+     "whisper": "AID",
+     "parakeet": "Pla aid.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": -0.679,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Pla.",
+      "parakeet": "Pluh",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.324,
+      "gop_alt": [
+       "D",
+       "T"
+      ],
+      "whisper": "Aid.",
+      "parakeet": "Aid",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

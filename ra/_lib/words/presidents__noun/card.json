@@ -29,5 +29,185 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pres",
+    "say": "PREZ",
+    "ph": [
+     "P",
+     "R",
+     "EH",
+     "Z"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "i",
+    "say": "ih",
+    "ph": [
+     "IH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "dents",
+    "say": "dunts",
+    "ph": [
+     "D",
+     "AH",
+     "N",
+     "T",
+     "S"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: PREZ · ih · dunts.",
+  "pron": [
+   "P",
+   "R",
+   "EH1",
+   "Z",
+   "IH0",
+   "D",
+   "AH0",
+   "N",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Prez.",
+    "Ih.",
+    "Dunts."
+   ],
+   "per_part": [
+    "tts",
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.124,
+    "join": {
+     "whisper": "Presidents.",
+     "parakeet": "Presidents",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.38,
+      "gop": -0.039,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "President.",
+      "parakeet": "Present.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.11,
+      "gop": 1.975,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "But",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.006,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "evidence.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.182,
+    "join": {
+     "whisper": "Prez, it done.",
+     "parakeet": "Pres I dunce.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.58,
+      "gop": -0.48,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Prez!",
+      "parakeet": "Prez.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.25,
+      "gop": -0.182,
+      "gop_alt": [
+       "IH",
+       "IY"
+      ],
+      "whisper": "Yeah.",
+      "parakeet": "Ugh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.54,
+      "gop": -0.049,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "Dance.",
+      "parakeet": "Dunce",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1,
+   2
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

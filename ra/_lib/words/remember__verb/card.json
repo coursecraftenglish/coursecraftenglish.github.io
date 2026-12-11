@@ -50,5 +50,178 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "re",
+    "say": "rih",
+    "ph": [
+     "R",
+     "IH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "mem",
+    "say": "MEM",
+    "ph": [
+     "M",
+     "EH",
+     "M"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ber",
+    "say": "ber",
+    "ph": [
+     "B",
+     "ER"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: rih · MEM · ber.",
+  "pron": [
+   "R",
+   "IH0",
+   "M",
+   "EH1",
+   "M",
+   "B",
+   "ER0"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Rih.",
+    "Mem.",
+    "Ber."
+   ],
+   "per_part": [
+    "slow",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.082,
+    "join": {
+     "whisper": "Remember.",
+     "parakeet": "Remember.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": -0.096,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": ">> [INAUDIBLE]",
+      "parakeet": "Rent",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -0.097,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "[MUSIC PLAYING]",
+      "parakeet": "And then",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -0.72,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "But",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.05,
+    "join": {
+     "whisper": "R-M-M-BUR.",
+     "parakeet": "Rh, mem, burr.",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -0.979,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Rick.",
+      "parakeet": "R",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.51,
+      "gop": -0.299,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Meme.",
+      "parakeet": "None",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.5,
+      "gop": -0.74,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Burr.",
+      "parakeet": "Buh.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

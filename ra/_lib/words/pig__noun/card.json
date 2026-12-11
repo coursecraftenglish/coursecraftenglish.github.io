@@ -29,5 +29,88 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "p",
+    "say": "p",
+    "ph": [
+     "P"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ig",
+    "say": "ig",
+    "ph": [
+     "IH",
+     "G"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "P",
+   "IH1",
+   "G"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.237,
+    "join": {
+     "whisper": "HIGG!",
+     "parakeet": "Pig",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.14,
+      "gop": -0.775,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "P",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.453,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Egg!",
+      "parakeet": "Peg.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

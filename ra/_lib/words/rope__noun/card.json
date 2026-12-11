@@ -1,0 +1,161 @@
+{
+ "key": "rope__noun",
+ "word": "rope",
+ "exact_form": "rope",
+ "headword": "rope",
+ "part_of_speech": "noun",
+ "definition": "a long, thick string made of many strings twisted together",
+ "example": "We jump over the rope.",
+ "sense_note": "Meaning: a long, thick string made of many strings twisted together",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-11 for the Reading Practice Pages",
+  "checked": "checked 2026-12-11 (full view: right object, counts, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-11",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "r",
+    "say": "r",
+    "ph": [
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ope",
+    "say": "ohp",
+    "ph": [
+     "OW",
+     "P"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "R",
+   "OW1",
+   "P"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "R.",
+    "Ohp."
+   ],
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.05,
+    "join": {
+     "whisper": "Bro!",
+     "parakeet": "Rope.",
+     "heard_word": true,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 1.152,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Bro...",
+      "parakeet": "Bruh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.23,
+      "gop": -0.758,
+      "gop_alt": [
+       "P",
+       "T"
+      ],
+      "whisper": ">> Go.",
+      "parakeet": "Bro.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.465,
+    "join": {
+     "whisper": "Oh.",
+     "parakeet": "R. Oh.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.3,
+      "gop": 0.676,
+      "gop_alt": [
+       "R",
+       "W"
+      ],
+      "whisper": "R.",
+      "parakeet": "R",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.16,
+      "gop": -0.141,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Oh.",
+      "parakeet": "Oh,",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

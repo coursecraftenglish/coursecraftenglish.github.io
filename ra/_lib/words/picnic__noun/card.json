@@ -29,5 +29,94 @@
   "source_site": "sophiarainbow-2e4f17",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pic",
+    "say": "PIK",
+    "ph": [
+     "P",
+     "IH",
+     "K"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "nic",
+    "say": "nik",
+    "ph": [
+     "N",
+     "IH",
+     "K"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "P",
+   "IH1",
+   "K",
+   "N",
+   "IH2",
+   "K"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.477,
+    "join": {
+     "whisper": "picnic.",
+     "parakeet": "Picnic",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.2,
+      "gop": -0.393,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Pick.",
+      "parakeet": "Pick",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.965,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Nick.",
+      "parakeet": "Next.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }
