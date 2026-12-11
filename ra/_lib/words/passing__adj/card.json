@@ -1,0 +1,33 @@
+{
+ "key": "passing__adj",
+ "word": "passing",
+ "exact_form": "passing",
+ "headword": "passing",
+ "part_of_speech": "adjective",
+ "definition": "going by",
+ "example": "We waved at the passing cars.",
+ "sense_note": "Meaning: going by",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2415,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_passing.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/passing.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

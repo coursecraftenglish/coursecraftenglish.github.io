@@ -1,0 +1,33 @@
+{
+ "key": "pecked__verb",
+ "word": "pecked",
+ "exact_form": "pecked",
+ "headword": "peck",
+ "part_of_speech": "verb",
+ "definition": "to hit or bite with a beak",
+ "example": "The chicken pecked at the corn.",
+ "sense_note": "Meaning: to hit or bite with a beak",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2419,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_peck.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/pecked.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "panting__verb",
+ "word": "panting",
+ "exact_form": "panting",
+ "headword": "panting",
+ "part_of_speech": "verb",
+ "definition": "breathing fast with your mouth open",
+ "example": "The dog is panting after the run.",
+ "sense_note": "Meaning: breathing fast with your mouth open",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2412,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_pant.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/panting.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

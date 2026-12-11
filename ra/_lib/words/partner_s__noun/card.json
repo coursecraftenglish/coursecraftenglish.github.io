@@ -1,0 +1,33 @@
+{
+ "key": "partner_s__noun",
+ "word": "partner's",
+ "exact_form": "partner's",
+ "headword": "partner",
+ "part_of_speech": "noun",
+ "definition": "a person who works or plays with you",
+ "example": "My partner and I did the puzzle together.",
+ "sense_note": "Meaning: a person who works or plays with you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2414,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_partner.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/partner_s.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}

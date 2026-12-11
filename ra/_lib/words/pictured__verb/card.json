@@ -1,0 +1,28 @@
+{
+ "key": "pictured__verb",
+ "word": "pictured",
+ "exact_form": "pictured",
+ "headword": "picture",
+ "part_of_speech": "verb",
+ "definition": "to see something in your mind",
+ "example": "I pictured the beach and smiled.",
+ "sense_note": "Meaning: to see something in your mind",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2433,
+ "source_sites": [
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/surprisereunion-97620c/pics/n_picture.jpg",
+  "source_site": "surprisereunion-97620c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

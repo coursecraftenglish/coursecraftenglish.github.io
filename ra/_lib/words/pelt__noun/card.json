@@ -1,0 +1,33 @@
+{
+ "key": "pelt__noun",
+ "word": "pelt",
+ "exact_form": "pelt",
+ "headword": "pelt",
+ "part_of_speech": "noun",
+ "definition": "full pelt means as fast as possible",
+ "example": "We ran full pelt to catch the bus.",
+ "sense_note": "Meaning: full pelt means as fast as possible",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2422,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/pelt.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/pelt.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

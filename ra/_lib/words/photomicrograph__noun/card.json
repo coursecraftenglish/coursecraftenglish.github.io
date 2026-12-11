@@ -1,0 +1,33 @@
+{
+ "key": "photomicrograph__noun",
+ "word": "photomicrograph",
+ "exact_form": "photomicrograph",
+ "headword": "photomicrograph",
+ "part_of_speech": "noun",
+ "definition": "a photo of something taken through a microscope",
+ "example": "This photomicrograph shows the tiny parts of an onion skin.",
+ "sense_note": "Meaning: a photo of something taken through a microscope",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2430,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_photomicrograph.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/photomicrograph.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

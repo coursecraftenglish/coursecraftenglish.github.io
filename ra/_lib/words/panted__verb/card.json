@@ -1,0 +1,33 @@
+{
+ "key": "panted__verb",
+ "word": "panted",
+ "exact_form": "panted",
+ "headword": "pant",
+ "part_of_speech": "verb",
+ "definition": "to breathe fast with your mouth open",
+ "example": "The dog panted after running.",
+ "sense_note": "Meaning: to breathe fast with your mouth open",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2411,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/pant.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/panted.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

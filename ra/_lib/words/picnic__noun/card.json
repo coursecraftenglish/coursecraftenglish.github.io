@@ -1,0 +1,33 @@
+{
+ "key": "picnic__noun",
+ "word": "picnic",
+ "exact_form": "picnic",
+ "headword": "picnic",
+ "part_of_speech": "noun",
+ "definition": "a meal you eat outside",
+ "example": "We had a picnic in the park.",
+ "sense_note": "Meaning: a meal you eat outside",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2432,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/picnic.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/picnic.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

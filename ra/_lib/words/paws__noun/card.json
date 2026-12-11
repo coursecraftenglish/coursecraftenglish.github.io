@@ -1,0 +1,28 @@
+{
+ "key": "paws__noun",
+ "word": "paws",
+ "exact_form": "paws",
+ "headword": "paw",
+ "part_of_speech": "noun",
+ "definition": "an animal's foot",
+ "example": "My dog gives me his paw.",
+ "sense_note": "Meaning: an animal's foot",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2418,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_paw.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null
+}

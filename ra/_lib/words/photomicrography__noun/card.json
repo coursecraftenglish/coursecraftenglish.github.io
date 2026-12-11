@@ -1,0 +1,33 @@
+{
+ "key": "photomicrography__noun",
+ "word": "photomicrography",
+ "exact_form": "photomicrography",
+ "headword": "photomicrography",
+ "part_of_speech": "noun",
+ "definition": "taking photos through a microscope",
+ "example": "In photomicrography, a camera is put on top of a microscope.",
+ "sense_note": "Meaning: taking photos through a microscope",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2431,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_photomicrography.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/photomicrography.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

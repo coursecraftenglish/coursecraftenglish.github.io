@@ -1,0 +1,33 @@
+{
+ "key": "photographed__noun",
+ "word": "photographed",
+ "exact_form": "photographed",
+ "headword": "photograph",
+ "part_of_speech": "noun, verb",
+ "definition": "a photo; to photograph = to take a photo",
+ "example": "We photographed the ducks at the lake.",
+ "sense_note": "Meaning: a photo; to photograph = to take a photo",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2429,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_photograph.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/photographed.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

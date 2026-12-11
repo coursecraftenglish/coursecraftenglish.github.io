@@ -1,0 +1,33 @@
+{
+ "key": "pharmacist__noun",
+ "word": "pharmacist",
+ "exact_form": "pharmacist",
+ "headword": "pharmacist",
+ "part_of_speech": "noun",
+ "definition": "a person who gets medicine ready and sells it in a drugstore",
+ "example": "The pharmacist gives my mom the medicine.",
+ "sense_note": "Meaning: a person who gets medicine ready and sells it in a drugstore",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2428,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_pharmacist.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/w/pharmacist.mp3",
+  "source_site": "worldupclose-cf9cba",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

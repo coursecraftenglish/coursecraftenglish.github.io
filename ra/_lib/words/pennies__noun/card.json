@@ -1,0 +1,33 @@
+{
+ "key": "pennies__noun",
+ "word": "pennies",
+ "exact_form": "pennies",
+ "headword": "penny",
+ "part_of_speech": "noun",
+ "definition": "a small coin, one cent",
+ "example": "I found a penny on the floor.",
+ "sense_note": "Meaning: a small coin, one cent",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2423,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/6.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/pennies.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "peoples__noun",
+ "word": "peoples",
+ "exact_form": "peoples",
+ "headword": "peoples",
+ "part_of_speech": "noun",
+ "definition": "different groups of people",
+ "example": "Many peoples live in Asia.",
+ "sense_note": "Meaning: different groups of people",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2425,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_peoples.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/peoples.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

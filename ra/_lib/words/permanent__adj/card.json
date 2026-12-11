@@ -1,0 +1,33 @@
+{
+ "key": "permanent__adj",
+ "word": "permanent",
+ "exact_form": "permanent",
+ "headword": "permanent",
+ "part_of_speech": "adjective",
+ "definition": "staying for a very long time; it does not go away",
+ "example": "This marker is permanent, so it will not wash off.",
+ "sense_note": "Meaning: staying for a very long time; it does not go away",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2426,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_permanent.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/permanent.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

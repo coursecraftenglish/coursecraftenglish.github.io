@@ -1,0 +1,33 @@
+{
+ "key": "patent__noun",
+ "word": "patent",
+ "exact_form": "patent",
+ "headword": "patent",
+ "part_of_speech": "noun",
+ "definition": "a paper from the government that says an invention belongs to you",
+ "example": "He got a patent for his new machine.",
+ "sense_note": "Meaning: a paper from the government that says an invention belongs to you",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "rank": 2416,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_patent.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/patent.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}
