@@ -1,0 +1,530 @@
+{
+ "id": "2026-11-22-plants-grow-change",
+ "title": "Chapter 2 Lesson 2 · How Plants Grow and Change",
+ "book": "A Closer Look G1 (pgs. 58-65)",
+ "date": "2026-11-22",
+ "recording": "",
+ "lesson": "How Plants Grow and Change, Chapter 2 Lesson 2",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "essential__adj",
+  "cycle__noun",
+  "seeds__noun",
+  "eyes__noun",
+  "summarize__verb"
+ ],
+ "why": {
+  "essential__adj": "essential -> \"the\" x2; comes back in every lesson",
+  "cycle__noun": "cycle -> \"kuri\" x6; NOT IN LIBRARY (make it)",
+  "seeds__noun": "dropped the -s (seeds -> scenes)",
+  "eyes__noun": "dropped the -s (eyes -> ice)",
+  "summarize__verb": "summarize -> \"summary\" x2; comes back in every lesson"
+ },
+ "queue": [
+  "classify__verb",
+  "plant__noun",
+  "happens__verb",
+  "studies__verb",
+  "investigate__verb",
+  "grows__verb",
+  "plants__noun",
+  "becomes__verb",
+  "show__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "happens__verb",
+   "grows__verb",
+   "becomes__verb",
+   "studies__verb",
+   "homes__noun"
+  ]
+ },
+ "sentence": {
+  "text": "The seed sprouts and becomes a young plant that is called a seedling.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set4.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "The",
+    "seed",
+    "sprouts",
+    "and",
+    "becomes",
+    "a",
+    "young",
+    "plant",
+    "that",
+    "is",
+    "called",
+    "a",
+    "seedling."
+   ],
+   "ids": [
+    383,
+    9403,
+    7500,
+    5269,
+    290,
+    4329,
+    257,
+    1862,
+    4618,
+    326,
+    318,
+    1444,
+    257,
+    9403,
+    1359,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12
+    ],
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      26684,
+      9403,
+      7500,
+      5269,
+      290,
+      4329,
+      257,
+      1862,
+      4618,
+      326,
+      318,
+      1444,
+      257,
+      9403,
+      1359,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      383,
+      11904,
+      7500,
+      5269,
+      290,
+      4329,
+      257,
+      1862,
+      4618,
+      326,
+      318,
+      1444,
+      257,
+      9403,
+      1359,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      383,
+      11904,
+      7500,
+      5269,
+      290,
+      4329,
+      257,
+      1862,
+      4618,
+      326,
+      318,
+      1444,
+      257,
+      9403,
+      1359,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      383,
+      11904,
+      7500,
+      5269,
+      290,
+      4329,
+      257,
+      1862,
+      4618,
+      326,
+      318,
+      1444,
+      257,
+      9403,
+      1359,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      383,
+      428,
+      7500,
+      5269,
+      290,
+      4329,
+      257,
+      1862,
+      4618,
+      326,
+      318,
+      1444,
+      257,
+      9403,
+      1359,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      383,
+      9403,
+      503,
+      290,
+      4329,
+      257,
+      1862,
+      4618,
+      326,
+      318,
+      1444,
+      257,
+      9403,
+      1359,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 72.3,
+  "wcpm": 30
+ }
+}

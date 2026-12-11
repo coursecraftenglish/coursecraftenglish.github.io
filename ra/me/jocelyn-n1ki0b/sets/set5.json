@@ -1,0 +1,451 @@
+{
+ "id": "2026-11-28-plants-many-places",
+ "title": "Chapter 2 Lesson 3 · Plants Live in Many Places",
+ "book": "A Closer Look G1 (pgs. 66-73)",
+ "date": "2026-11-28",
+ "recording": "",
+ "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "plants__noun",
+  "rain__noun",
+  "essential__adj",
+  "vocabulary__noun",
+  "live__verb"
+ ],
+ "why": {
+  "plants__noun": "dropped the -s (plants -> plans)",
+  "rain__noun": "rain -> \"firsts\" x5",
+  "essential__adj": "essential -> \"central\" x2; comes back in every lesson",
+  "vocabulary__noun": "vocabulary -> \"where\"; comes back in every lesson",
+  "live__verb": "live -> \"then\" x3"
+ },
+ "queue": [
+  "helps__verb",
+  "coins__noun",
+  "classify__verb",
+  "observe__verb",
+  "happens__verb",
+  "studies__verb",
+  "predict__verb",
+  "flowers__noun",
+  "arctic__noun",
+  "melts__verb",
+  "kinds__noun",
+  "places__noun",
+  "water__noun",
+  "cold__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "happens__verb",
+   "melts__verb",
+   "flowers__noun",
+   "studies__verb",
+   "coins__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Plants have parts that help them store water in the desert.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set5.mp3",
+  "source": "narration plantsplaces-624ed6",
+  "check": {
+   "words": [
+    "Plants",
+    "have",
+    "parts",
+    "that",
+    "help",
+    "them",
+    "store",
+    "water",
+    "in",
+    "the",
+    "desert."
+   ],
+   "ids": [
+    39269,
+    423,
+    3354,
+    326,
+    1037,
+    606,
+    3650,
+    1660,
+    287,
+    262,
+    10326,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      3352,
+      423,
+      3354,
+      326,
+      1037,
+      606,
+      3650,
+      1660,
+      287,
+      262,
+      10326,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      1775,
+      423,
+      3354,
+      326,
+      1037,
+      606,
+      3650,
+      1660,
+      287,
+      262,
+      10326,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      2832,
+      423,
+      3354,
+      326,
+      1037,
+      606,
+      3650,
+      1660,
+      287,
+      262,
+      10326,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      2832,
+      423,
+      3354,
+      326,
+      1037,
+      606,
+      3650,
+      1660,
+      287,
+      262,
+      10326,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      345,
+      423,
+      3354,
+      326,
+      1037,
+      606,
+      3650,
+      1660,
+      287,
+      262,
+      10326,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      460,
+      423,
+      3354,
+      326,
+      1037,
+      606,
+      3650,
+      1660,
+      287,
+      262,
+      10326,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 62.9,
+  "wcpm": 40
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "id": "2026-11-07-parts-of-plants",
+ "title": "Chapter 1 Lessons 2-3 · Parts of Plants",
+ "book": "A Closer Look G1 (pgs. 28-39)",
+ "date": "2026-11-07",
+ "recording": "",
+ "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "parts__noun",
+  "essential__adj",
+  "kinds__noun",
+  "plants__noun"
+ ],
+ "why": {
+  "parts__noun": "dropped the -s (parts -> part)",
+  "essential__adj": "essential -> \"isn't\" x3; comes back in every lesson",
+  "kinds__noun": "dropped the -s (kinds -> kind)",
+  "plants__noun": "dropped the -s (plants -> plant)"
+ },
+ "queue": [
+  "leaves__plant",
+  "describe__verb",
+  "compare__verb",
+  "roots__noun",
+  "summarize__verb",
+  "seeds__noun",
+  "stems__noun",
+  "thick__adj",
+  "writing__verb",
+  "meet__need"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "leaves__plant",
+   "roots__noun",
+   "seeds__noun",
+   "stems__noun"
+  ]
+ },
+ "sentence": {
+  "text": "How do plant parts help plants?",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set2.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "How",
+    "do",
+    "plant",
+    "parts",
+    "help",
+    "plants?"
+   ],
+   "ids": [
+    1374,
+    466,
+    4618,
+    3354,
+    1037,
+    6134,
+    30
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      1374,
+      345,
+      4618,
+      3354,
+      1037,
+      6134,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1374,
+      466,
+      6134,
+      3354,
+      1037,
+      6134,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1374,
+      466,
+      6134,
+      3354,
+      1037,
+      6134,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1374,
+      466,
+      6134,
+      3354,
+      1037,
+      6134,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1374,
+      466,
+      1243,
+      3354,
+      1037,
+      6134,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1374,
+      466,
+      6134,
+      3354,
+      1037,
+      6134,
+      30
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 75.2,
+  "wcpm": 35
+ }
+}
