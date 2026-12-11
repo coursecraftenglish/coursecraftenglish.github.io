@@ -29,5 +29,136 @@
   "source_site": "plantsplaces-624ed6",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "gar",
+    "say": "GAR",
+    "ph": [
+     "G",
+     "AA",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "dens",
+    "say": "dunz",
+    "ph": [
+     "D",
+     "AH",
+     "N",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "G",
+   "AA1",
+   "R",
+   "D",
+   "AH0",
+   "N",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Gar.",
+    "Dunz."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.392,
+    "join": {
+     "whisper": "Gardens.",
+     "parakeet": "Gardens",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": 0.169,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Guard.",
+      "parakeet": "Guard",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.61,
+      "gop": -0.726,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Pardons",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.832,
+    "join": {
+     "whisper": "- Gar. - Dons.",
+     "parakeet": "Gar. Duns.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.55,
+      "gop": -0.174,
+      "gop_alt": [
+       "AA",
+       "AH"
+      ],
+      "whisper": "Gar.",
+      "parakeet": "Gar.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.67,
+      "gop": -0.097,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Dons.",
+      "parakeet": "Duns.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

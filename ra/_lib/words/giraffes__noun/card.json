@@ -40,5 +40,139 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "gir",
+    "say": "jer",
+    "ph": [
+     "JH",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "affes",
+    "say": "AFS",
+    "ph": [
+     "AE",
+     "F",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "JH",
+   "ER0",
+   "AE1",
+   "F",
+   "S"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Jer.",
+    "Afs."
+   ],
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.154,
+    "join": {
+     "whisper": "Giraffes.",
+     "parakeet": "Giraffes",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.217,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Giraffe",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.65,
+      "gop": -0.855,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Raff.",
+      "parakeet": "Rafts",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.091,
+    "join": {
+     "whisper": "Jair offs.",
+     "parakeet": "Jer offs.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.58,
+      "gop": -0.149,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Jair",
+      "parakeet": "Jare",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.385,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Office.",
+      "parakeet": "Offs.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py",
+  "fallback": {
+   "parts": [
+    0
+   ],
+   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+   "file": "slow.mp3"
+  }
  }
 }
