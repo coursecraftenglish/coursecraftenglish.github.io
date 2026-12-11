@@ -1,0 +1,54 @@
+{
+ "key": "ready_to_pick__phrase",
+ "word": "ready to pick",
+ "exact_form": "ready to pick",
+ "headword": "ready to pick",
+ "part_of_speech": "phrase",
+ "definition": "ripe and ready to take from the plant",
+ "example": "The apples are ready to pick.",
+ "sense_note": "Meaning: ripe and ready to take from the plant",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3084,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_ready_to_pick.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/w/ready_to_pick.mp3",
+  "source_site": "wolfwolf-3aa3cb",
+  "voice": "Mark"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "ready",
+   "keys": [
+    "ready__adj"
+   ]
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  },
+  {
+   "word": "pick",
+   "keys": [
+    "pick__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

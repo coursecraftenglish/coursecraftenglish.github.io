@@ -1,0 +1,51 @@
+{
+ "key": "some_time_ago__phrase",
+ "word": "some time ago",
+ "exact_form": "some time ago",
+ "headword": "some time ago",
+ "part_of_speech": "phrase",
+ "definition": "before now; in the past.",
+ "example": "Some time ago, I was a baby.",
+ "sense_note": "Meaning: before now; in the past.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3102,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_ago.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "some",
+   "keys": [
+    "some__det"
+   ]
+  },
+  {
+   "word": "time",
+   "keys": [
+    "time__occasion",
+    "time__noun",
+    "time__verb"
+   ]
+  },
+  {
+   "word": "ago",
+   "keys": [
+    "ago__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

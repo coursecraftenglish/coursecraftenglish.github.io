@@ -1,0 +1,39 @@
+{
+ "key": "picky_eater__phrase",
+ "word": "picky eater",
+ "exact_form": "picky eater",
+ "headword": "picky eater",
+ "part_of_speech": "noun",
+ "definition": "a person who only likes some foods",
+ "example": "My sister is a picky eater. She only eats noodles.",
+ "sense_note": "Meaning: a person who only likes some foods",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3078,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_picky.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "picky",
+   "keys": []
+  },
+  {
+   "word": "eater",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,43 @@
+{
+ "key": "rain_forest__phrase",
+ "word": "rain forest",
+ "exact_form": "rain forest",
+ "headword": "rain forest",
+ "part_of_speech": "noun",
+ "definition": "a hot, wet forest with lots of rain and very tall trees",
+ "example": "Monkeys and parrots live in the rain forest.",
+ "sense_note": "Meaning: a hot, wet forest with lots of rain and very tall trees",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3082,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_rain_forest.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "rain",
+   "keys": [
+    "rain__noun"
+   ]
+  },
+  {
+   "word": "forest",
+   "keys": [
+    "forest__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

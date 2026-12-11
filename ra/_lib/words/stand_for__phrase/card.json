@@ -1,0 +1,44 @@
+{
+ "key": "stand_for__phrase",
+ "word": "stand for",
+ "exact_form": "stand for",
+ "headword": "stand for",
+ "part_of_speech": "phrase",
+ "definition": "to mean; to show an idea",
+ "example": "A red light stands for stop.",
+ "sense_note": "Meaning: to mean; to show an idea",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3107,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_stand_for.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stand",
+   "keys": [
+    "stand__noun",
+    "stand__verb"
+   ]
+  },
+  {
+   "word": "for",
+   "keys": [
+    "for__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

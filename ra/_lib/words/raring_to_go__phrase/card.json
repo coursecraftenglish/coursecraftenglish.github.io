@@ -1,0 +1,47 @@
+{
+ "key": "raring_to_go__phrase",
+ "word": "raring to go",
+ "exact_form": "raring to go",
+ "headword": "raring to go",
+ "part_of_speech": "phrase",
+ "definition": "very excited and ready to start",
+ "example": "The team is raring to go.",
+ "sense_note": "Meaning: very excited and ready to start",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3083,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_raring.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "raring",
+   "keys": []
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  },
+  {
+   "word": "go",
+   "keys": [
+    "go__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

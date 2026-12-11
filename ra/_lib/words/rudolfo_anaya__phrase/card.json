@@ -1,0 +1,39 @@
+{
+ "key": "rudolfo_anaya__phrase",
+ "word": "rudolfo anaya",
+ "exact_form": "rudolfo anaya",
+ "headword": "rudolfo anaya",
+ "part_of_speech": "noun (person)",
+ "definition": "the writer of this story; he wrote many stories about New Mexico",
+ "example": "Rudolfo Anaya wrote \"Roadrunner's Dance.\"",
+ "sense_note": "Meaning: the writer of this story; he wrote many stories about New Mexico",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3088,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_anaya.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "rudolfo",
+   "keys": []
+  },
+  {
+   "word": "anaya",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,42 @@
+{
+ "key": "oil_cup__phrase",
+ "word": "oil cup",
+ "exact_form": "oil cup",
+ "headword": "oil cup",
+ "part_of_speech": "noun",
+ "definition": "Elijah's small cup that dripped oil on the engine while the train was moving",
+ "example": "The oil cup kept the train running.",
+ "sense_note": "Meaning: Elijah's small cup that dripped oil on the engine while the train was moving",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3070,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_cup.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "oil",
+   "keys": [
+    "oil__machine",
+    "oil__fuel"
+   ]
+  },
+  {
+   "word": "cup",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

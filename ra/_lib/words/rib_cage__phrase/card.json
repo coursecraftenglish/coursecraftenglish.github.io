@@ -1,0 +1,44 @@
+{
+ "key": "rib_cage__phrase",
+ "word": "rib cage",
+ "exact_form": "rib cage",
+ "headword": "rib cage",
+ "part_of_speech": "noun",
+ "definition": "the bones in your chest that keep your heart safe",
+ "example": "Your rib cage keeps your lungs safe.",
+ "sense_note": "Meaning: the bones in your chest that keep your heart safe",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3086,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_rib_cage.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/rib_cage.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "rib",
+   "keys": []
+  },
+  {
+   "word": "cage",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "president_wilson__phrase",
+ "word": "president wilson",
+ "exact_form": "president wilson",
+ "headword": "president wilson",
+ "part_of_speech": "proper noun (person)",
+ "definition": "Woodrow Wilson, a President of the United States from 1913 to 1921",
+ "example": "Grandpa says he sang for President Wilson!",
+ "sense_note": "Meaning: Woodrow Wilson, a President of the United States from 1913 to 1921",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3081,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_wilson.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "president",
+   "keys": [
+    "president__noun"
+   ]
+  },
+  {
+   "word": "wilson",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

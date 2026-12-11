@@ -1,0 +1,41 @@
+{
+ "key": "solar_panel__phrase",
+ "word": "solar panel",
+ "exact_form": "solar panel",
+ "headword": "solar panel",
+ "part_of_speech": "noun",
+ "definition": "a flat board that takes sunlight and makes electricity",
+ "example": "We have solar panels on our roof.",
+ "sense_note": "Meaning: a flat board that takes sunlight and makes electricity",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3101,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_solar_panel.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "solar",
+   "keys": [
+    "solar__adj"
+   ]
+  },
+  {
+   "word": "panel",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

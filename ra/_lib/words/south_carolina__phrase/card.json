@@ -1,0 +1,41 @@
+{
+ "key": "south_carolina__phrase",
+ "word": "south carolina",
+ "exact_form": "south carolina",
+ "headword": "south carolina",
+ "part_of_speech": "proper noun (place)",
+ "definition": "a state in the south-east of the United States, north of Florida",
+ "example": "Charleston is a city in South Carolina.",
+ "sense_note": "Meaning: a state in the south-east of the United States, north of Florida",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3103,
+ "source_sites": [
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/fortmose-ac42aa/pics/n_south_carolina.jpg",
+  "source_site": "fortmose-ac42aa",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "south",
+   "keys": [
+    "south__noun"
+   ]
+  },
+  {
+   "word": "carolina",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

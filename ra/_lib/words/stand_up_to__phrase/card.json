@@ -1,0 +1,50 @@
+{
+ "key": "stand_up_to__phrase",
+ "word": "stand up to",
+ "exact_form": "stand up to",
+ "headword": "stand up to",
+ "part_of_speech": "phrase",
+ "definition": "to be brave and say no to someone who is mean",
+ "example": "She stood up to the bully and said, \"Stop!\"",
+ "sense_note": "Meaning: to be brave and say no to someone who is mean",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3108,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_standupto.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stand",
+   "keys": [
+    "stand__noun",
+    "stand__verb"
+   ]
+  },
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  },
+  {
+   "word": "to",
+   "keys": [
+    "to__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

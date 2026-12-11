@@ -1,0 +1,41 @@
+{
+ "key": "police_officer__phrase",
+ "word": "police officer",
+ "exact_form": "police officer",
+ "headword": "police officer",
+ "part_of_speech": "noun",
+ "definition": "a person whose job is to keep people safe.",
+ "example": "The police officer helps us cross the street.",
+ "sense_note": "Meaning: a person whose job is to keep people safe.",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3080,
+ "source_sites": [
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_police.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "police",
+   "keys": [
+    "police__noun"
+   ]
+  },
+  {
+   "word": "officer",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

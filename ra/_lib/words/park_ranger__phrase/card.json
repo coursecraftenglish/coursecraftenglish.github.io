@@ -1,0 +1,39 @@
+{
+ "key": "park_ranger__phrase",
+ "word": "park ranger",
+ "exact_form": "park ranger",
+ "headword": "park ranger",
+ "part_of_speech": "noun",
+ "definition": "a person who takes care of a park and teaches visitors about it",
+ "example": "The park ranger showed us a bird's nest.",
+ "sense_note": "Meaning: a person who takes care of a park and teaches visitors about it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3075,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_park_rangers.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "park",
+   "keys": []
+  },
+  {
+   "word": "ranger",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

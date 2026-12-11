@@ -1,0 +1,41 @@
+{
+ "key": "north_pole__phrase",
+ "word": "north pole",
+ "exact_form": "north pole",
+ "headword": "north pole",
+ "part_of_speech": "noun",
+ "definition": "the place at the very top of the Earth",
+ "example": "The North Pole is covered with ice.",
+ "sense_note": "Meaning: the place at the very top of the Earth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3068,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_north_pole.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "north",
+   "keys": [
+    "north__noun"
+   ]
+  },
+  {
+   "word": "pole",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "one_hit_wonder__phrase",
+ "word": "one-hit wonder",
+ "exact_form": "one-hit wonder",
+ "headword": "one-hit wonder",
+ "part_of_speech": "phrase",
+ "definition": "a person who does only one great thing",
+ "example": "He was not a one-hit wonder. He made many great things.",
+ "sense_note": "Meaning: a person who does only one great thing",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3072,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_wonder.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "one-hit",
+   "keys": []
+  },
+  {
+   "word": "wonder",
+   "keys": [
+    "wonder__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

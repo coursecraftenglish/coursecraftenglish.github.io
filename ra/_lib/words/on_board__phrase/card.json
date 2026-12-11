@@ -1,0 +1,41 @@
+{
+ "key": "on_board__phrase",
+ "word": "on board",
+ "exact_form": "on board",
+ "headword": "on board",
+ "part_of_speech": "phrase",
+ "definition": "on a train, ship or plane",
+ "example": "All the people are on board the plane.",
+ "sense_note": "Meaning: on a train, ship or plane",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3071,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/k_board.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "on",
+   "keys": [
+    "on__prep"
+   ]
+  },
+  {
+   "word": "board",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

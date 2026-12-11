@@ -1,0 +1,44 @@
+{
+ "key": "oil_can__phrase",
+ "word": "oil can",
+ "exact_form": "oil can",
+ "headword": "oil can",
+ "part_of_speech": "noun",
+ "definition": "a small metal can with a long thin spout for putting oil on machines",
+ "example": "He used an oil can to oil the wheels.",
+ "sense_note": "Meaning: a small metal can with a long thin spout for putting oil on machines",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3069,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_can.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "oil",
+   "keys": [
+    "oil__machine",
+    "oil__fuel"
+   ]
+  },
+  {
+   "word": "can",
+   "keys": [
+    "can__verb"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

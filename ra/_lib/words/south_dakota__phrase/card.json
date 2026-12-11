@@ -1,0 +1,41 @@
+{
+ "key": "south_dakota__phrase",
+ "word": "south dakota",
+ "exact_form": "south dakota",
+ "headword": "south dakota",
+ "part_of_speech": "noun (place)",
+ "definition": "a state (a part) of the United States",
+ "example": "Mount Rushmore is in South Dakota.",
+ "sense_note": "Meaning: a state (a part) of the United States",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3104,
+ "source_sites": [
+  "mountain-454289"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_dakota.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "south",
+   "keys": [
+    "south__noun"
+   ]
+  },
+  {
+   "word": "dakota",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,46 @@
+{
+ "key": "snow_hook__phrase",
+ "word": "snow hook",
+ "exact_form": "snow hook",
+ "headword": "snow hook",
+ "part_of_speech": "noun",
+ "definition": "a big metal hook that holds a dog sled still in the snow",
+ "example": "Pull the snow hook to go.",
+ "sense_note": "Meaning: a big metal hook that holds a dog sled still in the snow",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3099,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_snow_hook.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/snow_hook.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "snow",
+   "keys": [
+    "snow__noun"
+   ]
+  },
+  {
+   "word": "hook",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

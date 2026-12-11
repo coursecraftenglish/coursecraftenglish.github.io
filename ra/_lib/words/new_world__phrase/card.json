@@ -1,0 +1,43 @@
+{
+ "key": "new_world__phrase",
+ "word": "new world",
+ "exact_form": "new world",
+ "headword": "new world",
+ "part_of_speech": "noun (place)",
+ "definition": "an old name for North and South America",
+ "example": "Long ago, explorers called America the New World.",
+ "sense_note": "Meaning: an old name for North and South America",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3065,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_new_world.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "new",
+   "keys": [
+    "new__adj"
+   ]
+  },
+  {
+   "word": "world",
+   "keys": [
+    "world__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "sacred_mountain__phrase",
+ "word": "sacred mountain",
+ "exact_form": "sacred mountain",
+ "headword": "sacred mountain",
+ "part_of_speech": "noun (place)",
+ "definition": "in this story, the special holy mountain where Desert Woman lives",
+ "example": "Desert Woman lives on Sacred Mountain.",
+ "sense_note": "Meaning: in this story, the special holy mountain where Desert Woman lives",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3091,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_sacredmountain.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "sacred",
+   "keys": []
+  },
+  {
+   "word": "mountain",
+   "keys": [
+    "mountain__noun"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

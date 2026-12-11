@@ -1,0 +1,41 @@
+{
+ "key": "shaped_like__phrase",
+ "word": "shaped like",
+ "exact_form": "shaped like",
+ "headword": "shaped like",
+ "part_of_speech": "phrase",
+ "definition": "having the same form as",
+ "example": "This cookie is shaped like a star.",
+ "sense_note": "Meaning: having the same form as",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3094,
+ "source_sites": [
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/worldupclose-cf9cba/pics/n_shaped.jpg",
+  "source_site": "worldupclose-cf9cba",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "shaped",
+   "keys": []
+  },
+  {
+   "word": "like",
+   "keys": [
+    "like__prep"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

@@ -1,0 +1,41 @@
+{
+ "key": "snow_angel__phrase",
+ "word": "snow angel",
+ "exact_form": "snow angel",
+ "headword": "snow angel",
+ "part_of_speech": "noun",
+ "definition": "a shape you make by lying in snow and moving your arms and legs",
+ "example": "I made a snow angel.",
+ "sense_note": "Meaning: a shape you make by lying in snow and moving your arms and legs",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3098,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_angel.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "snow",
+   "keys": [
+    "snow__noun"
+   ]
+  },
+  {
+   "word": "angel",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

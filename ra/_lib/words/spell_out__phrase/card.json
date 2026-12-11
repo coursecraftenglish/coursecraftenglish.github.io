@@ -1,0 +1,41 @@
+{
+ "key": "spell_out__phrase",
+ "word": "spell out",
+ "exact_form": "spell out",
+ "headword": "spell out",
+ "part_of_speech": "phrase",
+ "definition": "to make words with letters (here, made with the lights of fireflies)",
+ "example": "The kids spelled out their names with stones.",
+ "sense_note": "Meaning: to make words with letters (here, made with the lights of fireflies)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3105,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_spell_out.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "spell",
+   "keys": []
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

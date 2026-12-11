@@ -1,0 +1,44 @@
+{
+ "key": "run_out__phrase",
+ "word": "run out",
+ "exact_form": "run out",
+ "headword": "run out",
+ "part_of_speech": "phrase",
+ "definition": "to be all used, so there is none left",
+ "example": "Oh no! We ran out of toothpaste.",
+ "sense_note": "Meaning: to be all used, so there is none left",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3089,
+ "source_sites": [
+  "energydebate-b9c81f"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_run_out.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "run",
+   "keys": [
+    "run__noun",
+    "run__verb"
+   ]
+  },
+  {
+   "word": "out",
+   "keys": [
+    "out__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

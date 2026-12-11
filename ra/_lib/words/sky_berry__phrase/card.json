@@ -1,0 +1,39 @@
+{
+ "key": "sky_berry__phrase",
+ "word": "sky berry",
+ "exact_form": "sky berry",
+ "headword": "sky berry",
+ "part_of_speech": "noun",
+ "definition": "a magical fruit that unicorns love to eat (in the story)",
+ "example": "The unicorn ate a pile of sky berries.",
+ "sense_note": "Meaning: a magical fruit that unicorns love to eat (in the story)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3097,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/sky_berry.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "sky",
+   "keys": []
+  },
+  {
+   "word": "berry",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

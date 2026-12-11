@@ -1,0 +1,41 @@
+{
+ "key": "stands_up__phrase",
+ "word": "stands up",
+ "exact_form": "stands up",
+ "headword": "stands up",
+ "part_of_speech": "verb",
+ "definition": "goes up straight",
+ "example": "My hair stands up when I'm scared.",
+ "sense_note": "Meaning: goes up straight",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3109,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_stand.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "stands",
+   "keys": []
+  },
+  {
+   "word": "up",
+   "keys": [
+    "up__adv"
+   ]
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}

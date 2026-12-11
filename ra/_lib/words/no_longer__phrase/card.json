@@ -1,0 +1,41 @@
+{
+ "key": "no_longer__phrase",
+ "word": "no longer",
+ "exact_form": "no longer",
+ "headword": "no longer",
+ "part_of_speech": "phrase",
+ "definition": "not anymore",
+ "example": "I am no longer a baby.",
+ "sense_note": "Meaning: not anymore",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": 3067,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_nolonger.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": null,
+ "say": null,
+ "phrase_words": [
+  {
+   "word": "no",
+   "keys": [
+    "no__det"
+   ]
+  },
+  {
+   "word": "longer",
+   "keys": []
+  }
+ ],
+ "phrase_note": "No clip for the whole phrase on the sites; play the clips of its words (phrase_words) or record one."
+}
