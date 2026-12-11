@@ -1,0 +1,40 @@
+{
+ "key": "returned__verb",
+ "word": "returned",
+ "exact_form": "returned",
+ "headword": "returned",
+ "part_of_speech": "verb",
+ "definition": "came back",
+ "example": "Dad returned home from work.",
+ "sense_note": "Meaning: came back",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1124,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to go back; returned = past of return",
+   "example": "We returned home after the trip.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_returned.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/returned.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

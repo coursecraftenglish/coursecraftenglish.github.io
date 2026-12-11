@@ -1,0 +1,40 @@
+{
+ "key": "photographs__noun",
+ "word": "photographs",
+ "exact_form": "photographs",
+ "headword": "photograph",
+ "part_of_speech": "noun",
+ "definition": "a picture made with a camera; a photo",
+ "example": "This is a photograph of my family.",
+ "sense_note": "Meaning: a picture made with a camera; a photo",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1112,
+ "source_sites": [
+  "castle-f8893a",
+  "worldupclose-cf9cba"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a photo; to photograph = to take a photo",
+   "example": "We photographed the ducks at the lake.",
+   "site": "worldupclose-cf9cba"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_photograph.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/photographs.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

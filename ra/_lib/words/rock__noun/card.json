@@ -1,0 +1,50 @@
+{
+ "key": "rock__noun",
+ "word": "rock",
+ "exact_form": "rock",
+ "headword": "rock",
+ "part_of_speech": "noun",
+ "definition": "a hard piece of stone",
+ "example": "A rock is hard.",
+ "sense_note": "Meaning: a hard piece of stone",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1125,
+ "source_sites": [
+  "mountain-454289",
+  "stayingalive-672099",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "hard stone from the ground",
+   "example": "I sat on a big rock.",
+   "site": "mountain-454289"
+  },
+  {
+   "definition": "a big hard piece of stone",
+   "example": "I sit on a big rock.",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_rock.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099-v2/w/rock.mp3",
+  "source_site": "stayingalive-672099-v2",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

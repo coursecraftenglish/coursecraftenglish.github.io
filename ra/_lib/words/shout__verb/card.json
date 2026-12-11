@@ -1,0 +1,33 @@
+{
+ "key": "shout__verb",
+ "word": "shout",
+ "exact_form": "shout",
+ "headword": "shout",
+ "part_of_speech": "verb",
+ "definition": "to say something very loudly",
+ "example": "Don't shout in class.",
+ "sense_note": "Meaning: to say something very loudly",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1138,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_shout.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/shout.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "shade__shadow",
+ "word": "shade",
+ "exact_form": "shade",
+ "headword": "shade",
+ "part_of_speech": "noun",
+ "definition": "a cool, dark place where the sun does not shine",
+ "example": "We sat in the shade of a big tree.",
+ "sense_note": "Meaning: a cool, dark place where the sun does not shine | Same spelling, other meaning(s) in the library: shade__color. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1137,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_shade.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/shade.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

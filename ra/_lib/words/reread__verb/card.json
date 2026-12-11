@@ -1,0 +1,40 @@
+{
+ "key": "reread__verb",
+ "word": "reread",
+ "exact_form": "reread",
+ "headword": "reread",
+ "part_of_speech": "verb",
+ "definition": "to read something again",
+ "example": "Reread the page if it is hard.",
+ "sense_note": "Meaning: to read something again",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1123,
+ "source_sites": [
+  "mountain-454289",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to read again",
+   "example": "I reread my favourite book.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/pics/n_reread.jpg",
+  "source_site": "mountain-454289",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/mountain-454289/w/reread.mp3",
+  "source_site": "mountain-454289",
+  "voice": "Mark"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "silence__noun",
+ "word": "silence",
+ "exact_form": "silence",
+ "headword": "silence",
+ "part_of_speech": "noun",
+ "definition": "no sound at all",
+ "example": "There was silence in the room.",
+ "sense_note": "Meaning: no sound at all | Same spelling, other meaning(s) in the library: silence__verb. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1140,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_silence.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/silence.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

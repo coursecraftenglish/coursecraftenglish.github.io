@@ -1,0 +1,40 @@
+{
+ "key": "rocky__adj",
+ "word": "rocky",
+ "exact_form": "rocky",
+ "headword": "rocky",
+ "part_of_speech": "adjective",
+ "definition": "with a lot of rocks",
+ "example": "The goat climbs a rocky hill.",
+ "sense_note": "Meaning: with a lot of rocks",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1127,
+ "source_sites": [
+  "placestolive-e96309",
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "with many rocks",
+   "example": "We climbed a rocky hill.",
+   "site": "roadrunner-e1251c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_rocky.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/rocky.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

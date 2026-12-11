@@ -1,0 +1,40 @@
+{
+ "key": "repair__verb",
+ "word": "repair",
+ "exact_form": "repair",
+ "headword": "repair",
+ "part_of_speech": "verb",
+ "definition": "to fix something that is broken.",
+ "example": "Dad repairs my bike.",
+ "sense_note": "Meaning: to fix something that is broken.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1122,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "fortmose-ac42aa"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to fix",
+   "example": "Dad repaired my bike.",
+   "site": "fortmose-ac42aa"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/pics/n_repair.jpg",
+  "source_site": "familiesworking-531dc5",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/familiesworking-531dc5/w/repair.mp3",
+  "source_site": "familiesworking-531dc5",
+  "voice": "Mark"
+ },
+ "say": null
+}

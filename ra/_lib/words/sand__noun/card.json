@@ -1,0 +1,33 @@
+{
+ "key": "sand__noun",
+ "word": "sand",
+ "exact_form": "sand",
+ "headword": "sand",
+ "part_of_speech": "noun",
+ "definition": "tiny bits of rock on beaches and in deserts",
+ "example": "We played in the sand.",
+ "sense_note": "Meaning: tiny bits of rock on beaches and in deserts",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1130,
+ "source_sites": [
+  "roadrunner-e1251c"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_sand.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/sand.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

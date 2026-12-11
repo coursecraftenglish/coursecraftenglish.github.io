@@ -1,0 +1,44 @@
+{
+ "key": "picks__verb",
+ "word": "picks",
+ "exact_form": "picks",
+ "headword": "pick",
+ "part_of_speech": "verb (pick + s)",
+ "definition": "takes something; picks up means takes it up in the hand",
+ "example": "Tom picks up his toys.",
+ "sense_note": "Meaning: takes something; picks up means takes it up in the hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1113,
+ "source_sites": [
+  "familiesworking-531dc5",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "takes a fruit or a flower off the plant with the hand.",
+   "example": "She picks an apple from the tree.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_pick.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/picks.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

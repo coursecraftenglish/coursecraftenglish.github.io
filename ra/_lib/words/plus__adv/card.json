@@ -1,0 +1,40 @@
+{
+ "key": "plus__adv",
+ "word": "plus",
+ "exact_form": "plus",
+ "headword": "plus",
+ "part_of_speech": "adverb",
+ "definition": "and also (adds one more idea)",
+ "example": "The park is big, plus it has a lake.",
+ "sense_note": "Meaning: and also (adds one more idea)",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1115,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [
+  {
+   "definition": "and also",
+   "example": "Plus, it is fun!",
+   "site": "wolfwolf-3aa3cb"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_plus.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/plus.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

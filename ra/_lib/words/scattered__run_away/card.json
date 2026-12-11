@@ -1,0 +1,33 @@
+{
+ "key": "scattered__run_away",
+ "word": "scattered",
+ "exact_form": "scattered",
+ "headword": "scatter",
+ "part_of_speech": "verb",
+ "definition": "to move away in many different directions",
+ "example": "The birds scattered when the dog barked.",
+ "sense_note": "Meaning: to move away in many different directions | Same spelling, other meaning(s) in the library: scattered__throw. Check which one fits the text.",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1133,
+ "source_sites": [
+  "wolfwolf-3aa3cb"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wolfwolf-3aa3cb/pics/n_scatter.jpg",
+  "source_site": "wolfwolf-3aa3cb",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/scattered.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "roots__noun",
+ "word": "roots",
+ "exact_form": "roots",
+ "headword": "root",
+ "part_of_speech": "noun",
+ "definition": "the part of a plant that grows under the ground",
+ "example": "Roots drink water from the soil.",
+ "sense_note": "Meaning: the part of a plant that grows under the ground",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1129,
+ "source_sites": [
+  "plantsplaces-624ed6"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/pics/n_root.jpg",
+  "source_site": "plantsplaces-624ed6",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/plantsplaces-624ed6/w/roots.mp3",
+  "source_site": "plantsplaces-624ed6",
+  "voice": "Remy"
+ },
+ "say": null
+}

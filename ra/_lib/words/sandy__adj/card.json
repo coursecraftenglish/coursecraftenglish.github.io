@@ -1,0 +1,40 @@
+{
+ "key": "sandy__adj",
+ "word": "sandy",
+ "exact_form": "sandy",
+ "headword": "sandy",
+ "part_of_speech": "adjective",
+ "definition": "covered with sand or full of sand",
+ "example": "We play on the sandy beach.",
+ "sense_note": "Meaning: covered with sand or full of sand",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1131,
+ "source_sites": [
+  "placestolive-e96309",
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [
+  {
+   "definition": "covered with sand",
+   "example": "We built a castle on the sandy beach.",
+   "site": "sophiarainbow-2e4f17"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/pics/n_sandy.jpg",
+  "source_site": "placestolive-e96309",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/placestolive-e96309/w/sandy.mp3",
+  "source_site": "placestolive-e96309",
+  "voice": "Mark"
+ },
+ "say": null
+}

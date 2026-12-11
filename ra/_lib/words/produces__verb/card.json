@@ -1,0 +1,40 @@
+{
+ "key": "produces__verb",
+ "word": "produces",
+ "exact_form": "produces",
+ "headword": "produce",
+ "part_of_speech": "verb",
+ "definition": "to make something",
+ "example": "Cows produce milk.",
+ "sense_note": "Meaning: to make something",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1118,
+ "source_sites": [
+  "energydebate-b9c81f",
+  "familiesworking-531dc5"
+ ],
+ "other_definitions": [
+  {
+   "definition": "to make or grow things, often to sell them. produced = the past of produce.",
+   "example": "This farm produces milk.",
+   "site": "familiesworking-531dc5"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/pics/n_produce.jpg",
+  "source_site": "energydebate-b9c81f",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/energydebate-b9c81f/w/produces.mp3",
+  "source_site": "energydebate-b9c81f",
+  "voice": "Remy"
+ },
+ "say": null
+}

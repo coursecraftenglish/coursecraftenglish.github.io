@@ -1,0 +1,44 @@
+{
+ "key": "rocks__noun",
+ "word": "rocks",
+ "exact_form": "rocks",
+ "headword": "rock",
+ "part_of_speech": "noun (more than one)",
+ "definition": "more than one rock; hard pieces of stone",
+ "example": "The rocks are big and gray.",
+ "sense_note": "Meaning: more than one rock; hard pieces of stone",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1126,
+ "source_sites": [
+  "placestolive-e96309",
+  "stayingalive-672099"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a hard piece of stone",
+   "example": "I sit on a big rock.",
+   "site": "placestolive-e96309"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/pics/n_rock.jpg",
+  "source_site": "stayingalive-672099",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/stayingalive-672099/w/rocks.mp3",
+  "source_site": "stayingalive-672099",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
+  "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ }
+}

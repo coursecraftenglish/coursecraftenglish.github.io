@@ -1,0 +1,40 @@
+{
+ "key": "peace__noun",
+ "word": "peace",
+ "exact_form": "peace",
+ "headword": "peace",
+ "part_of_speech": "noun",
+ "definition": "a quiet, calm time with no fighting",
+ "example": "The two cats sleep together in peace.",
+ "sense_note": "Meaning: a quiet, calm time with no fighting",
+ "tier": "content",
+ "frequency": {
+  "sites": 2,
+  "tokens": 2
+ },
+ "rank": 1110,
+ "source_sites": [
+  "roadrunner-e1251c",
+  "surprisereunion-97620c"
+ ],
+ "other_definitions": [
+  {
+   "definition": "a time with no fighting",
+   "example": "The two villages lived in peace.",
+   "site": "surprisereunion-97620c"
+  }
+ ],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/pics/n_peace.jpg",
+  "source_site": "roadrunner-e1251c",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/roadrunner-e1251c/w/peace.mp3",
+  "source_site": "roadrunner-e1251c",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
