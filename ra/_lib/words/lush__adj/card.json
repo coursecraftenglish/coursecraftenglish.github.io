@@ -1,0 +1,33 @@
+{
+ "key": "lush__adj",
+ "word": "lush",
+ "exact_form": "lush",
+ "headword": "lush",
+ "part_of_speech": "adjective",
+ "definition": "full of thick, green, healthy plants",
+ "example": "The park is lush and green after the rain.",
+ "sense_note": "Meaning: full of thick, green, healthy plants",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1549,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/lush.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/lush.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

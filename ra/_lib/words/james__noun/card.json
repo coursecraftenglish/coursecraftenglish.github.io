@@ -1,0 +1,33 @@
+{
+ "key": "james__noun",
+ "word": "james",
+ "exact_form": "james",
+ "headword": "james",
+ "part_of_speech": "noun (person)",
+ "definition": "King James, the king of England in 1607",
+ "example": "Jamestown was named after King James.",
+ "sense_note": "Meaning: King James, the king of England in 1607",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1538,
+ "source_sites": [
+  "wherebegan-e64cc0"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/pics/n_james.jpg",
+  "source_site": "wherebegan-e64cc0",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/wherebegan-e64cc0/w/james.mp3",
+  "source_site": "wherebegan-e64cc0",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,33 @@
+{
+ "key": "howling__noun",
+ "word": "howling",
+ "exact_form": "howling",
+ "headword": "howl",
+ "part_of_speech": "noun / verb",
+ "definition": "a long, loud cry, like a dog or wolf; strong wind can howl too",
+ "example": "The wolf howls at the moon.",
+ "sense_note": "Meaning: a long, loud cry, like a dog or wolf; strong wind can howl too",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1530,
+ "source_sites": [
+  "sleddogs-42bde8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/pics/n_howl.jpg",
+  "source_site": "sleddogs-42bde8",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sleddogs-42bde8/w/howling.mp3",
+  "source_site": "sleddogs-42bde8",
+  "voice": "Remy"
+ },
+ "say": null
+}

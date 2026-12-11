@@ -1,0 +1,33 @@
+{
+ "key": "heal__verb",
+ "word": "heal",
+ "exact_form": "heal",
+ "headword": "heal",
+ "part_of_speech": "verb",
+ "definition": "to make someone well again after they are hurt",
+ "example": "The doctor healed my broken arm.",
+ "sense_note": "Meaning: to make someone well again after they are hurt",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1524,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/heal.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/heal.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

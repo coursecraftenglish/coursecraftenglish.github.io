@@ -1,0 +1,33 @@
+{
+ "key": "jeweled__adj",
+ "word": "jeweled",
+ "exact_form": "jeweled",
+ "headword": "jeweled",
+ "part_of_speech": "adjective",
+ "definition": "with shiny stones (jewels) on it",
+ "example": "She wore a jeweled crown.",
+ "sense_note": "Meaning: with shiny stones (jewels) on it",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1539,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_jeweled.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/jeweled.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

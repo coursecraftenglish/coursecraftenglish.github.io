@@ -1,0 +1,33 @@
+{
+ "key": "heap__noun",
+ "word": "heap",
+ "exact_form": "heap",
+ "headword": "heap",
+ "part_of_speech": "noun",
+ "definition": "a messy pile",
+ "example": "There was a heap of clothes on the floor.",
+ "sense_note": "Meaning: a messy pile",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1525,
+ "source_sites": [
+  "sophiarainbow-2e4f17"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/pics/heap.jpg",
+  "source_site": "sophiarainbow-2e4f17",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/sophiarainbow-2e4f17/w/heap.mp3",
+  "source_site": "sophiarainbow-2e4f17",
+  "voice": "unknown"
+ },
+ "say": null
+}

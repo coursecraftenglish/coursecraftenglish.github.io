@@ -1,0 +1,33 @@
+{
+ "key": "inventions__noun",
+ "word": "inventions",
+ "exact_form": "inventions",
+ "headword": "invention",
+ "part_of_speech": "noun",
+ "definition": "a new thing that someone made for the first time",
+ "example": "The light bulb was a great invention.",
+ "sense_note": "Meaning: a new thing that someone made for the first time",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1537,
+ "source_sites": [
+  "allaboard-190c13"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/pics/n_invention.jpg",
+  "source_site": "allaboard-190c13",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/allaboard-190c13/w/inventions.mp3",
+  "source_site": "allaboard-190c13",
+  "voice": "unknown"
+ },
+ "say": null
+}

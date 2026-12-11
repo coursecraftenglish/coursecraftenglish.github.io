@@ -1,0 +1,33 @@
+{
+ "key": "jews__noun",
+ "word": "jews",
+ "exact_form": "jews",
+ "headword": "jews",
+ "part_of_speech": "noun",
+ "definition": "people who follow the Jewish religion (Judaism)",
+ "example": "Julie's grandparents are Jews.",
+ "sense_note": "Meaning: people who follow the Jewish religion (Judaism)",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1540,
+ "source_sites": [
+  "castle-f8893a"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/pics/n_jews.jpg",
+  "source_site": "castle-f8893a",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/castle-f8893a/w/jews.mp3",
+  "source_site": "castle-f8893a",
+  "voice": "Mark"
+ },
+ "say": null
+}

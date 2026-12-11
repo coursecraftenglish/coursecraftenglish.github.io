@@ -1,0 +1,33 @@
+{
+ "key": "lion__noun",
+ "word": "lion",
+ "exact_form": "lion",
+ "headword": "lion",
+ "part_of_speech": "noun",
+ "definition": "a big wild cat; the father has long hair around his head",
+ "example": "The lion is the king of the animals.",
+ "sense_note": "Meaning: a big wild cat; the father has long hair around his head",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 2
+ },
+ "rank": 1548,
+ "source_sites": [
+  "animalgroups-c5e465"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/pics/n_lion.jpg",
+  "source_site": "animalgroups-c5e465",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/animalgroups-c5e465/w/lion.mp3",
+  "source_site": "animalgroups-c5e465",
+  "voice": "Mark"
+ },
+ "say": null
+}
