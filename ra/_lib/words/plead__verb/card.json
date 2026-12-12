@@ -1,0 +1,33 @@
+{
+ "key": "plead__verb",
+ "word": "plead",
+ "exact_form": "plead",
+ "headword": "plead",
+ "part_of_speech": "verb",
+ "definition": "ask in a very serious way for something",
+ "example": "They plead with Mom to let them stay up.",
+ "sense_note": "Meaning: ask in a very serious way for something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "bigredlollipop-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-12"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}

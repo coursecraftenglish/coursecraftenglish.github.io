@@ -1,0 +1,30 @@
+{
+ "key": "sally__name",
+ "word": "sally",
+ "exact_form": "Sally",
+ "headword": "Sally",
+ "part_of_speech": "name",
+ "definition": "Rubina's friend who has a birthday party",
+ "example": "Sally invites Rubina.",
+ "sense_note": "Meaning: Rubina's friend who has a birthday party",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "bigredlollipop-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}

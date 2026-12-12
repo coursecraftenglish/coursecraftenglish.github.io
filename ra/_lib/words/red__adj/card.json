@@ -1,0 +1,33 @@
+{
+ "key": "red__adj",
+ "word": "red",
+ "exact_form": "Red",
+ "headword": "red",
+ "part_of_speech": "adjective",
+ "definition": "the color of strawberries and fire trucks",
+ "example": "I have a big red lollipop.",
+ "sense_note": "Meaning: the color of strawberries and fire trucks",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "bigredlollipop-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-12"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "key": "ring__noun",
+ "word": "ring",
+ "exact_form": "ring",
+ "headword": "ring",
+ "part_of_speech": "noun",
+ "definition": "a small circle you wear on your finger",
+ "example": "The ring has a red stone.",
+ "sense_note": "Meaning: a small circle you wear on your finger",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "bigredlollipop-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-12"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}

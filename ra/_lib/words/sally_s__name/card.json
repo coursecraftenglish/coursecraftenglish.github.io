@@ -1,0 +1,30 @@
+{
+ "key": "sally_s__name",
+ "word": "sally's",
+ "exact_form": "Sally's",
+ "headword": "Sally",
+ "part_of_speech": "name",
+ "definition": "belonging to Sally",
+ "example": "Sally's mom gives us bags.",
+ "sense_note": "Meaning: belonging to Sally",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "bigredlollipop-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}
