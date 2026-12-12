@@ -31,5 +31,8 @@
   "source_site": "roadrunner-e1251c",
   "voice": "Omar V2"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
 }

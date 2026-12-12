@@ -1,0 +1,33 @@
+{
+ "key": "ami__name",
+ "word": "ami",
+ "exact_form": "Ami",
+ "headword": "Ami",
+ "part_of_speech": "name",
+ "definition": "the word for \"mom\" in Rubina's family",
+ "example": "Ami makes dinner.",
+ "sense_note": "Meaning: the word for \"mom\" in Rubina's family",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "bigredlollipop-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-12"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}
