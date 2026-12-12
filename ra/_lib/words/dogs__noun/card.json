@@ -29,5 +29,95 @@
   "source_site": "sleddogs-42bde8",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "dog",
+    "say": "dog",
+    "ph": [
+     "D",
+     "AA",
+     "G"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "D",
+   "AA1",
+   "G",
+   "Z"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Remy",
+   "base_clip": "dog__noun",
+   "tts_text": null,
+   "per_part": [
+    "word",
+    "word"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.959,
+    "join": {
+     "whisper": "Dogs.",
+     "parakeet": "Dogs",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -0.165,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Dog.",
+      "parakeet": "Dog.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": 1.195,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

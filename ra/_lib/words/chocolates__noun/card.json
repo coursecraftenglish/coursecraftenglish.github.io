@@ -29,5 +29,136 @@
   "source_site": "castle-f8893a",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "cho",
+    "say": "CHAW",
+    "ph": [
+     "CH",
+     "AO"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "colates",
+    "say": "kluts",
+    "ph": [
+     "K",
+     "L",
+     "AH",
+     "T",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "CH",
+   "AO1",
+   "K",
+   "L",
+   "AH0",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Chaw.",
+    "Kluts."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.101,
+    "join": {
+     "whisper": "Chocolates.",
+     "parakeet": "Chocolates",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.656,
+      "gop_alt": [
+       "AO",
+       "AA"
+      ],
+      "whisper": "Chalk.",
+      "parakeet": "Chalk",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.64,
+      "gop": -0.004,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "Eclipse.",
+      "parakeet": "Chocolates.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.175,
+    "join": {
+     "whisper": "Ciao, clots!",
+     "parakeet": "Chong cluts.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.43,
+      "gop": -0.658,
+      "gop_alt": [
+       "AO",
+       "AA"
+      ],
+      "whisper": "Ciao!",
+      "parakeet": "Chaw.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": -0.502,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Clots.",
+      "parakeet": "Clutz",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

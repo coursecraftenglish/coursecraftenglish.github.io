@@ -1,0 +1,124 @@
+{
+ "key": "dinner__noun",
+ "word": "dinner",
+ "exact_form": "dinner",
+ "headword": "dinner",
+ "part_of_speech": "noun",
+ "definition": "the meal we eat in the evening",
+ "example": "We eat dinner at six o'clock.",
+ "sense_note": "Meaning: the meal we eat in the evening",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "din",
+    "say": "DIN",
+    "ph": [
+     "D",
+     "IH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ner",
+    "say": "ner",
+    "ph": [
+     "N",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "D",
+   "IH1",
+   "N",
+   "ER0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.295,
+    "join": {
+     "whisper": "dinner.",
+     "parakeet": "Dinner",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.24,
+      "gop": -1.046,
+      "gop_alt": [
+       "D",
+       "T"
+      ],
+      "whisper": "dinner.",
+      "parakeet": "Dinner",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -0.219,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Inner.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}
