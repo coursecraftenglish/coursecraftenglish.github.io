@@ -1,0 +1,30 @@
+{
+ "key": "exactly__adv",
+ "word": "exactly",
+ "exact_form": "exactly",
+ "headword": "exactly",
+ "part_of_speech": "adverb",
+ "definition": "\"not exactly\" means \"not really\" or \"not quite\"",
+ "example": "It is not exactly a secret.",
+ "sense_note": "Meaning: \"not exactly\" means \"not really\" or \"not quite\"",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "help-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}

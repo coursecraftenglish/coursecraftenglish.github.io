@@ -1,0 +1,33 @@
+{
+ "key": "fox__noun",
+ "word": "fox",
+ "exact_form": "Fox",
+ "headword": "fox",
+ "part_of_speech": "noun",
+ "definition": "a wild animal like a small dog with red fur and a bushy tail",
+ "example": "The fox runs into the woods.",
+ "sense_note": "Meaning: a wild animal like a small dog with red fur and a bushy tail",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "help-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-12"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}
