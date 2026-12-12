@@ -1,0 +1,30 @@
+{
+ "key": "holly__name",
+ "word": "holly",
+ "exact_form": "Holly",
+ "headword": "Holly",
+ "part_of_speech": "name",
+ "definition": "a woman's name; Holly Keller wrote this story",
+ "example": "Holly Keller wrote Help!",
+ "sense_note": "Meaning: a woman's name; Holly Keller wrote this story",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "help-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
+}
