@@ -23,6 +23,13 @@
   "source_site": "wolfwolf-3aa3cb",
   "checked": "checked when its site was built"
  },
- "clip": null,
- "say": null
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
 }
