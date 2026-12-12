@@ -36,5 +36,130 @@
   "source_site": "castle-f8893a",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "l",
+    "say": "l",
+    "ph": [
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ooked",
+    "say": "ookt",
+    "ph": [
+     "UH",
+     "K",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "L",
+   "UH1",
+   "K",
+   "T"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "L.",
+    "Ookt."
+   ],
+   "per_part": [
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.285,
+    "join": {
+     "whisper": "Looked.",
+     "parakeet": "Looked.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.32,
+      "gop": -2.15,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "[Music]",
+      "parakeet": "No",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.26,
+      "gop_alt": [
+       "UH",
+       "AH"
+      ],
+      "whisper": "Looked.",
+      "parakeet": "Looked.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.519,
+    "join": {
+     "whisper": "Elle, oaked.",
+     "parakeet": "L hooked.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": -0.14,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "L.",
+      "parakeet": "L",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.483,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Ouch!",
+      "parakeet": "Oct.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

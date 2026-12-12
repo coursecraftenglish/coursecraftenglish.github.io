@@ -1,0 +1,121 @@
+{
+ "key": "mouse__noun",
+ "word": "mouse",
+ "exact_form": "Mouse",
+ "headword": "mouse",
+ "part_of_speech": "noun",
+ "definition": "a very small animal with a long tail",
+ "example": "The little mouse eats cheese.",
+ "sense_note": "Meaning: a very small animal with a long tail",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Reading Practice Pages",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "m",
+    "say": "m",
+    "ph": [
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ouse",
+    "say": "ows",
+    "ph": [
+     "AW",
+     "S"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "M",
+   "AW1",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.2,
+    "join": {
+     "whisper": "Mouse.",
+     "parakeet": "Mouse",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.26,
+      "gop": -1.223,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "M",
+      "parakeet": "Mm",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.63,
+      "gop": -1.028,
+      "gop_alt": [
+       "AW",
+       "AA"
+      ],
+      "whisper": "House.",
+      "parakeet": "Yeus.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

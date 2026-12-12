@@ -1,0 +1,118 @@
+{
+ "key": "lot__noun",
+ "word": "lot",
+ "exact_form": "lot",
+ "headword": "a lot",
+ "part_of_speech": "phrase (a lot)",
+ "definition": "\"A lot\" means \"very much\" or \"many\"",
+ "example": "I have a lot of toys.",
+ "sense_note": "Meaning: \"A lot\" means \"very much\" or \"many\"",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "l",
+    "say": "l",
+    "ph": [
+     "L"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ot",
+    "say": "aht",
+    "ph": [
+     "AA",
+     "T"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "L",
+   "AA1",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.05,
+    "join": {
+     "whisper": "Lot.",
+     "parakeet": "Lot.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": 1.809,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "Love.",
+      "parakeet": "No",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -1.279,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "But",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

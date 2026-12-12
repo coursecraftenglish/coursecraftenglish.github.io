@@ -1,0 +1,122 @@
+{
+ "key": "often__adv",
+ "word": "often",
+ "exact_form": "often",
+ "headword": "often",
+ "part_of_speech": "adverb",
+ "definition": "many times",
+ "example": "I often play in the park.",
+ "sense_note": "Meaning: many times",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "of",
+    "say": "AWF",
+    "ph": [
+     "AO",
+     "F"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ten",
+    "say": "tun",
+    "ph": [
+     "T",
+     "AH",
+     "N"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "AO1",
+   "F",
+   "T",
+   "AH0",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.033,
+    "join": {
+     "whisper": "Oven.",
+     "parakeet": "Oven",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": 0.114,
+      "gop_alt": [
+       "AO",
+       "AA"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Oh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.38,
+      "gop": 0.017,
+      "gop_alt": [
+       "N",
+       "L"
+      ],
+      "whisper": "thin.",
+      "parakeet": "Friend.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

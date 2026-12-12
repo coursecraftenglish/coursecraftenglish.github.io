@@ -1,0 +1,117 @@
+{
+ "key": "much__adv",
+ "word": "much",
+ "exact_form": "much",
+ "headword": "much",
+ "part_of_speech": "adverb",
+ "definition": "a lot",
+ "example": "Thank you very much!",
+ "sense_note": "Meaning: a lot",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "m",
+    "say": "m",
+    "ph": [
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "uch",
+    "say": "uch",
+    "ph": [
+     "AH",
+     "CH"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "M",
+   "AH1",
+   "CH"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.109,
+    "join": {
+     "whisper": "Munch.",
+     "parakeet": "Much",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.064,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "M",
+      "parakeet": "No",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -1.319,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Much.",
+      "parakeet": "Much",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

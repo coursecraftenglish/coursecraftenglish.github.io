@@ -1,0 +1,161 @@
+{
+ "key": "nap__noun",
+ "word": "nap",
+ "exact_form": "nap",
+ "headword": "nap",
+ "part_of_speech": "noun",
+ "definition": "a short sleep in the day",
+ "example": "The baby takes a nap after lunch.",
+ "sense_note": "Meaning: a short sleep in the day",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "n",
+    "say": "n",
+    "ph": [
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ap",
+    "say": "ap",
+    "ph": [
+     "AE",
+     "P"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "N",
+   "AE1",
+   "P"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "N.",
+    "Ap."
+   ],
+   "per_part": [
+    "tts",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.143,
+    "join": {
+     "whisper": "Nah.",
+     "parakeet": "Nap.",
+     "heard_word": true,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.26,
+      "gop": -0.42,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "[Music]",
+      "parakeet": "No",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.27,
+      "gop": -0.353,
+      "gop_alt": [
+       "AE",
+       "EH"
+      ],
+      "whisper": "Now.",
+      "parakeet": "Now",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": -0.083,
+    "join": {
+     "whisper": "end.",
+     "parakeet": "And of",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": -0.332,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "N.",
+      "parakeet": "N",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.11,
+      "gop": -1.04,
+      "gop_alt": [
+       "P",
+       "T"
+      ],
+      "whisper": "Oh.",
+      "parakeet": "Oh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "key": "lola__name",
+ "word": "lola",
+ "exact_form": "Lola",
+ "headword": "Lola",
+ "part_of_speech": "name",
+ "definition": "the baby black rhino in this story",
+ "example": "Lola drinks milk from a bottle.",
+ "sense_note": "Meaning: the baby black rhino in this story",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "lo",
+    "say": "LOH",
+    "ph": [
+     "L",
+     "OW"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "la",
+    "say": "luh",
+    "ph": [
+     "L",
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "L",
+   "OW1",
+   "L",
+   "AH0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.541,
+    "join": {
+     "whisper": "Lola.",
+     "parakeet": "Lola",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.614,
+      "gop_alt": [
+       "OW",
+       "AO"
+      ],
+      "whisper": "Low.",
+      "parakeet": "Low",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.39,
+      "gop": -0.034,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Hola.",
+      "parakeet": "Hula.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

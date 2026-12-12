@@ -1,0 +1,125 @@
+{
+ "key": "mother_s__noun",
+ "word": "mother's",
+ "exact_form": "mother's",
+ "headword": "mother",
+ "part_of_speech": "noun",
+ "definition": "belonging to the mother",
+ "example": "The calf drank its mother's milk.",
+ "sense_note": "Meaning: belonging to the mother",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "moth",
+    "say": "MUTH",
+    "ph": [
+     "M",
+     "AH",
+     "DH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "er's",
+    "say": "erz",
+    "ph": [
+     "ER",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "M",
+   "AH1",
+   "DH",
+   "ER0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.489,
+    "join": {
+     "whisper": "Mothers.",
+     "parakeet": "Mothers",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": 0.011,
+      "gop_alt": [
+       "DH",
+       "V"
+      ],
+      "whisper": "Mother.",
+      "parakeet": "Mother",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.056,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "others.",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}
