@@ -1,0 +1,118 @@
+{
+ "key": "well__adv",
+ "word": "well",
+ "exact_form": "well",
+ "headword": "well",
+ "part_of_speech": "adverb",
+ "definition": "\"as well as\" means \"the same as\"",
+ "example": "She sings as well as her sister.",
+ "sense_note": "Meaning: \"as well as\" means \"the same as\"",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "w",
+    "say": "w",
+    "ph": [
+     "W"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ell",
+    "say": "el",
+    "ph": [
+     "EH",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "W",
+   "EH1",
+   "L"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.123,
+    "join": {
+     "whisper": "Wow.",
+     "parakeet": "Wow.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.17,
+      "gop": 0.109,
+      "gop_alt": [
+       "W",
+       "L"
+      ],
+      "whisper": "What?",
+      "parakeet": "What",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.33,
+      "gop": -0.819,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Well.",
+      "parakeet": "Well",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

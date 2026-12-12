@@ -1,0 +1,122 @@
+{
+ "key": "wore__verb",
+ "word": "wore",
+ "exact_form": "wore",
+ "headword": "wear out",
+ "part_of_speech": "verb",
+ "definition": "\"wore them out\" means made them very tired",
+ "example": "Playing all day wore them out.",
+ "sense_note": "Meaning: \"wore them out\" means made them very tired",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "w",
+    "say": "w",
+    "ph": [
+     "W"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ore",
+    "say": "or",
+    "ph": [
+     "AO",
+     "R"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "W",
+   "AO1",
+   "R"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.267,
+    "join": {
+     "whisper": "More.",
+     "parakeet": "War",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -1.19,
+      "gop_alt": [
+       "W",
+       "L"
+      ],
+      "whisper": "Whoa.",
+      "parakeet": "Right.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": -0.468,
+      "gop_alt": [
+       "AO",
+       "AA"
+      ],
+      "whisper": ">> Four.",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

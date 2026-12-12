@@ -6,15 +6,15 @@
  "layout": "words/<key>/{card.json,picture.jpg,clip.mp3,say.json,part1.mp3...}",
  "key_rule": "exact printed form + \"__\" + sense id (part of speech, or a meaning tag when one spelling has two meanings)",
  "counts": {
-  "entries": 3157,
+  "entries": 3259,
   "little": 217,
-  "pictures": 3055,
-  "clips": 2763,
-  "say": 554,
-  "uploaded": 3157,
+  "pictures": 3146,
+  "clips": 2869,
+  "say": 794,
+  "uploaded": 3259,
   "content": 2932,
   "distinct_words": 3065,
-  "parts": 314
+  "parts": 443
  },
  "upload": {
   "uploaded_entries": 3149,
@@ -1183,7 +1183,7 @@
    "ex": "My sister is afraid of the dark.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "roadrunner-e1251c"
@@ -1193,6 +1193,29 @@
     "heard": "Afraid.",
     "fit": -0.32
    }
+  },
+  {
+   "key": "africa__noun",
+   "word": "africa",
+   "headword": "Africa",
+   "pos": "noun (place)",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a very big land with many countries; Kenya is in Africa",
+   "ex": "Lions and elephants live in Africa.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "af·ri·ca",
+   "parts_say": "AF·rih·kuh",
+   "parts_audio": "cut",
+   "parts_flags": 3
   },
   {
    "key": "after__prep",
@@ -1206,7 +1229,7 @@
    "ex": "We eat cake after dinner.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wherebegan-e64cc0"
    ],
@@ -1242,7 +1265,11 @@
    "clip_check": {
     "heard": "Again.",
     "fit": -0.43
-   }
+   },
+   "parts": "a·gain",
+   "parts_say": "uh·GAYN",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "against__prep",
@@ -1596,7 +1623,7 @@
    "ex": "All the kids are here.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "allkindsanimals-8bc3e1",
@@ -1740,6 +1767,29 @@
    }
   },
   {
+   "key": "allowed__adj",
+   "word": "allowed",
+   "headword": "allow",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "OK to do; you have permission",
+   "ex": "Dogs are not allowed in the shop.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "al·lowed",
+   "parts_say": "ul·LOWD",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "allows__verb",
    "word": "allows",
    "headword": "allow",
@@ -1795,7 +1845,7 @@
    "ex": "I almost won the race!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "fortmose-ac42aa",
     "mountain-454289",
@@ -1882,7 +1932,7 @@
    "ex": "He can draw. He can also sing.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -1904,7 +1954,7 @@
    "ex": "I always brush my teeth before bed.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -2302,7 +2352,7 @@
    "parts": "an·i·mal",
    "parts_say": "AN·uh·mul",
    "parts_audio": "tts",
-   "parts_flags": 2
+   "parts_flags": 0
   },
   {
    "key": "animals__noun",
@@ -2393,7 +2443,7 @@
    "ex": "Can I have another cookie?",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -2631,7 +2681,7 @@
    "ex": "Do you have any pencils?",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -3092,7 +3142,7 @@
    "ex": "This area of the park is for dogs.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wherebegan-e64cc0"
    ],
@@ -3177,7 +3227,7 @@
    "ex": "We traveled around the city.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "familiesworking-531dc5",
@@ -3224,7 +3274,7 @@
    "ex": "We arrived at school at eight.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "fortmose-ac42aa",
@@ -3459,7 +3509,7 @@
    "ex": "Ask your teacher for help.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010",
     "mountain-454289",
@@ -3837,6 +3887,75 @@
    }
   },
   {
+   "key": "author__noun",
+   "word": "author",
+   "headword": "author",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a person who writes a book",
+   "ex": "The author signs her new book.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "au·thor",
+   "parts_say": "AW·ther",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
+   "key": "author_s__noun",
+   "word": "author's",
+   "headword": "author",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "belonging to the author (the writer)",
+   "ex": "The author's book is on the table.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "au·thor's",
+   "parts_say": "AW·therz",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
+   "key": "authors__noun",
+   "word": "authors",
+   "headword": "author",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "people who write books",
+   "ex": "The authors wrote the book together.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "au·thors",
+   "parts_say": "AW·therz",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "away__adv",
    "word": "away",
    "headword": "away",
@@ -3942,7 +4061,7 @@
    "ex": "The baby is sleeping.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465",
     "animalsgrow-0be8f3",
@@ -4555,6 +4674,29 @@
    "uploaded": true
   },
   {
+   "key": "baths__noun",
+   "word": "baths",
+   "headword": "bath",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "times when you wash your body in water",
+   "ex": "The baby rhino takes mud baths.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "bath·s",
+   "parts_say": "bath·s",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "bats__noun",
    "word": "bats",
    "headword": "bat",
@@ -4792,7 +4934,7 @@
    "ex": "The little seed will become a big plant.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wherebegan-e64cc0",
     "worldupclose-cf9cba"
@@ -4801,7 +4943,11 @@
    "clip_check": {
     "heard": "became.",
     "fit": -1.64
-   }
+   },
+   "parts": "be·came",
+   "parts_say": "bih·KAYM",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "because__conj",
@@ -4837,7 +4983,7 @@
    "ex": "A little girl can become a teacher.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalsgrow-0be8f3",
@@ -4991,6 +5137,29 @@
    },
    "parts": "be·gan",
    "parts_say": "bih·GAN",
+   "parts_audio": "tts",
+   "parts_flags": 0
+  },
+  {
+   "key": "begged__verb",
+   "word": "begged",
+   "headword": "beg",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "asked again and again for something you want",
+   "ex": "The dog begged for a piece of my cake.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "b·egged",
+   "parts_say": "b·egd",
    "parts_audio": "tts",
    "parts_flags": 0
   },
@@ -5415,7 +5584,7 @@
    "ex": "She is the best singer in our class.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalneeds-3ef9c9",
@@ -5439,7 +5608,7 @@
    "ex": "The cat sits between two dogs.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wherebegan-e64cc0"
    ],
@@ -5797,6 +5966,29 @@
    }
   },
   {
+   "key": "biting__verb",
+   "word": "biting",
+   "headword": "bite",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "cutting something with teeth",
+   "ex": "The bugs are biting my arm.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "bi·ting",
+   "parts_say": "BY·ting",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "bitten__verb",
    "word": "bitten",
    "headword": "bite",
@@ -5946,6 +6138,29 @@
     "heard": "Blend.",
     "fit": -0.43
    }
+  },
+  {
+   "key": "blind__adj",
+   "word": "blind",
+   "headword": "blind",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "not able to see",
+   "ex": "The blind man walks with a white cane.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "bl·ind",
+   "parts_say": "bl·iend",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "blinded__adj",
@@ -6371,6 +6586,29 @@
    "uploaded": true
   },
   {
+   "key": "book__noun",
+   "word": "book",
+   "headword": "book",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "pages with words and pictures to read",
+   "ex": "I read a book before bed.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "b·ook",
+   "parts_say": "b·ook",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "books__noun",
    "word": "books",
    "headword": "books",
@@ -6492,7 +6730,7 @@
    "ex": "My sister was born today.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalsgrow-0be8f3",
@@ -6556,6 +6794,29 @@
     "heard": "Both.",
     "fit": -0.76
    }
+  },
+  {
+   "key": "bottle__noun",
+   "word": "bottle",
+   "headword": "bottle",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a tall container for milk or water",
+   "ex": "The baby drinks milk from a bottle.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "bo·ttle",
+   "parts_say": "BAH·tul",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "bought__verb",
@@ -7088,7 +7349,7 @@
    "ex": "Please bring your book to class.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010",
     "roadrunner-e1251c",
@@ -7098,7 +7359,11 @@
    "clip_check": {
     "heard": "Bring.",
     "fit": -0.68
-   }
+   },
+   "parts": "br·ing",
+   "parts_say": "br·ing",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "brings__verb",
@@ -7112,7 +7377,7 @@
    "ex": "My dog brings me the ball.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5"
    ],
@@ -7120,7 +7385,11 @@
    "clip_check": {
     "heard": "Brings.",
     "fit": -0.9
-   }
+   },
+   "parts": "bring·s",
+   "parts_say": "bring·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "brother__noun",
@@ -7172,6 +7441,29 @@
    "parts_say": "BRUTH·erz",
    "parts_audio": "mixed",
    "parts_flags": 0
+  },
+  {
+   "key": "brought__verb",
+   "word": "brought",
+   "headword": "bring",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "took something or someone to a place",
+   "ex": "Mom brought a cake to the party.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "br·ought",
+   "parts_say": "br·awt",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "brow__noun",
@@ -7427,7 +7719,7 @@
    "ex": "There is a bug on my sandwich!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010"
    ],
@@ -7435,7 +7727,11 @@
    "clip_check": {
     "heard": "Bugs.",
     "fit": -0.76
-   }
+   },
+   "parts": "bug·s",
+   "parts_say": "bug·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "build__verb",
@@ -7927,7 +8223,7 @@
    "ex": "I am tired, but I am happy.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -8195,6 +8491,29 @@
     "heard": "Cactus.",
     "fit": -1.77
    }
+  },
+  {
+   "key": "calf__noun",
+   "word": "calf",
+   "headword": "calf",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a baby rhino, cow, or elephant",
+   "ex": "The calf stays close to its mother.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "c·alf",
+   "parts_say": "k·af",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "call__verb",
@@ -8479,7 +8798,7 @@
    "ex": "I can't reach the top shelf.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "sleddogs-42bde8",
@@ -8702,7 +9021,7 @@
    "ex": "Carry the eggs with care.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c"
    ],
@@ -8710,7 +9029,11 @@
    "clip_check": {
     "heard": "Care.",
     "fit": -0.85
-   }
+   },
+   "parts": "c·are",
+   "parts_say": "k·air",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "care__verb",
@@ -8752,6 +9075,29 @@
     "familiesworking-531dc5"
    ],
    "uploaded": true
+  },
+  {
+   "key": "cared__verb",
+   "word": "cared",
+   "headword": "care",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "looked after someone and helped them",
+   "ex": "The girl cared for her sick cat.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "c·ared",
+   "parts_say": "k·aird",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "careful__adj",
@@ -8810,7 +9156,7 @@
    "ex": "I take care of my little brother.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9"
    ],
@@ -9352,6 +9698,29 @@
    }
   },
   {
+   "key": "chairs__noun",
+   "word": "chairs",
+   "headword": "chair",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "seats for one person, with legs and a back",
+   "ex": "We put chairs around the table.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "chair·s",
+   "parts_say": "chair·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "challenges__noun",
    "word": "challenges",
    "headword": "challenges",
@@ -9476,7 +9845,7 @@
    "ex": "The leaves change color in autumn.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "energydebate-b9c81f",
     "surprisereunion-97620c"
@@ -9610,7 +9979,7 @@
    "ex": "We made a chart of our favorite fruits.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "placestolive-e96309"
@@ -9656,7 +10025,7 @@
    "ex": "I check my bike tires before I ride.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5"
    ],
@@ -10080,7 +10449,7 @@
    "ex": "I love chocolate!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -10088,7 +10457,11 @@
    "clip_check": {
     "heard": "Chocolates.",
     "fit": -0.98
-   }
+   },
+   "parts": "cho·colates",
+   "parts_say": "CHAW·kluts",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "choice__noun",
@@ -10751,7 +11124,7 @@
    "parts": "cl·imb",
    "parts_say": "kl·iem",
    "parts_audio": "cut",
-   "parts_flags": 1
+   "parts_flags": 0
   },
   {
    "key": "cling__verb",
@@ -10809,7 +11182,7 @@
    "ex": "The cat sits close to the fire.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "plantsplaces-624ed6",
     "worldupclose-cf9cba"
@@ -11931,6 +12304,29 @@
    }
   },
   {
+   "key": "connections__noun",
+   "word": "connections",
+   "headword": "connection",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "ways that two things go together",
+   "ex": "We find connections between the story and our life.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "con·nec·tions",
+   "parts_say": "kun·NEK·shunz",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "consequences__noun",
    "word": "consequences",
    "headword": "consequence",
@@ -11951,6 +12347,29 @@
     "heard": "Consequences.",
     "fit": -0.31
    }
+  },
+  {
+   "key": "conservancy__noun",
+   "word": "conservancy",
+   "headword": "conservancy",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a big safe place where wild animals are kept safe",
+   "ex": "Rhinos and zebras live in the conservancy.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "con·ser·van·cy",
+   "parts_say": "kun·SER·vun·see",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "constant__adj",
@@ -12447,7 +12866,7 @@
    "ex": "I could swim when I was five.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "allkindsanimals-8bc3e1",
@@ -12578,6 +12997,52 @@
     "heard": "Countries.",
     "fit": -5.1
    }
+  },
+  {
+   "key": "couple__noun",
+   "word": "couple",
+   "headword": "couple",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "two; a small number",
+   "ex": "I ate a couple of cookies.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "coup·le",
+   "parts_say": "KUP·ul",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
+   "key": "course__noun",
+   "word": "course",
+   "headword": "of course",
+   "pos": "phrase (of course)",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "\"Of course\" means \"yes, surely\"",
+   "ex": "Of course you can play with us!",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "c·ourse",
+   "parts_say": "k·ors",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "cousin__noun",
@@ -12821,6 +13286,29 @@
     "heard": "Crackling.",
     "fit": -0.92
    }
+  },
+  {
+   "key": "craig__name",
+   "word": "craig",
+   "headword": "Craig",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a man's name; Craig Hatkoff is one of the writers of this book",
+   "ex": "Craig writes books with his daughters.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "cr·aig",
+   "parts_say": "kr·ayg",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "crane__noun",
@@ -13868,7 +14356,7 @@
    "ex": "A hungry fox is a danger to a rabbit.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9"
    ],
@@ -14195,7 +14683,7 @@
    "parts": "d·ay",
    "parts_say": "d·ay",
    "parts_audio": "cut",
-   "parts_flags": 2
+   "parts_flags": 0
   },
   {
    "key": "days__noun",
@@ -15235,7 +15723,7 @@
    "ex": "I did my homework.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalgroups-c5e465",
@@ -15390,7 +15878,7 @@
    "parts": "dif·fer·ent",
    "parts_say": "DIF·fer·unt",
    "parts_audio": "tts",
-   "parts_flags": 1
+   "parts_flags": 0
   },
   {
    "key": "difficult__adj",
@@ -15522,6 +16010,29 @@
     "sophiarainbow-2e4f17"
    ],
    "uploaded": true
+  },
+  {
+   "key": "dinner__noun",
+   "word": "dinner",
+   "headword": "dinner",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the meal we eat in the evening",
+   "ex": "We eat dinner at six o'clock.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "din·ner",
+   "parts_say": "DIN·ner",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "dip__verb",
@@ -16187,7 +16698,11 @@
    "clip_check": {
     "heard": "Dog.",
     "fit": -0.77
-   }
+   },
+   "parts": "d·og",
+   "parts_say": "d·awg",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "dogs__noun",
@@ -16201,7 +16716,7 @@
    "ex": "My dog likes to play ball.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sleddogs-42bde8"
    ],
@@ -16209,7 +16724,11 @@
    "clip_check": {
     "heard": "Dogs.",
     "fit": -0.63
-   }
+   },
+   "parts": "dog·s",
+   "parts_say": "dog·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "doing__verb",
@@ -16333,7 +16852,7 @@
    "ex": "I don't like rain.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "deltona-c5f010",
@@ -16549,6 +17068,29 @@
     "heard": "Dragonfly.",
     "fit": -0.45
    }
+  },
+  {
+   "key": "drank__verb",
+   "word": "drank",
+   "headword": "drink",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "took water or milk into your mouth and swallowed it",
+   "ex": "She drank a glass of milk.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "dr·ank",
+   "parts_say": "dr·angk",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "drastic__adj",
@@ -16782,7 +17324,7 @@
    "ex": "My dream is to be a doctor.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13"
    ],
@@ -16917,6 +17459,29 @@
    }
   },
   {
+   "key": "dries__verb",
+   "word": "dries",
+   "headword": "dry",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "becomes not wet any more",
+   "ex": "The shirt dries in the sun.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "dr·ies",
+   "parts_say": "dr·iez",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "drills__noun",
    "word": "drills",
    "headword": "drills",
@@ -16950,7 +17515,7 @@
    "ex": "I drink milk at breakfast.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "wherebegan-e64cc0"
@@ -17749,7 +18314,7 @@
    "ex": "A rabbit has long ears.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9",
     "wolfwolf-3aa3cb"
@@ -17970,7 +18535,11 @@
    "clip_check": {
     "heard": "It's...",
     "fit": -1.19
-   }
+   },
+   "parts": "eat·s",
+   "parts_say": "eat·s",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "echoed__verb",
@@ -18920,7 +19489,7 @@
    "ex": "I enjoy swimming.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -18964,7 +19533,7 @@
    "ex": "Is the water hot enough?",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "energydebate-b9c81f"
@@ -19481,7 +20050,7 @@
    "ex": "Everyone is happy.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "fortmose-ac42aa",
@@ -19599,6 +20168,52 @@
     "surprisereunion-97620c"
    ],
    "uploaded": true
+  },
+  {
+   "key": "examples__noun",
+   "word": "examples",
+   "headword": "example",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "things that show what you mean",
+   "ex": "Apples and bananas are examples of fruit.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "ex·am·ples",
+   "parts_say": "ig·ZAM·pulz",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
+   "key": "excited__adj",
+   "word": "excited",
+   "headword": "excited",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "very happy and full of energy about something",
+   "ex": "The children are excited about the trip.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "ex·ci·ted",
+   "parts_say": "ik·SY·tud",
+   "parts_audio": "cut",
+   "parts_flags": 3
   },
   {
    "key": "excitement__noun",
@@ -20851,7 +21466,7 @@
    "ex": "My father is tall.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -21103,7 +21718,7 @@
    "ex": "I am feeding my fish.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalsgrow-0be8f3",
@@ -21300,7 +21915,7 @@
    "ex": "He fell off his bike.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c"
    ],
@@ -21970,7 +22585,7 @@
    "ex": "I was first in line for lunch.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9",
     "castle-f8893a",
@@ -23050,6 +23665,29 @@
    }
   },
   {
+   "key": "forgets__verb",
+   "word": "forgets",
+   "headword": "forget",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "does not remember",
+   "ex": "He often forgets his hat.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "for·gets",
+   "parts_say": "fer·GETS",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "forgotten__adj",
    "word": "forgotten",
    "headword": "forgotten",
@@ -23232,7 +23870,7 @@
    "ex": "I found my lost shoe under the bed.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "castle-f8893a",
@@ -23421,6 +24059,29 @@
    }
   },
   {
+   "key": "frames__noun",
+   "word": "frames",
+   "headword": "frame",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "sentence frames: the first words of a sentence that help you finish it",
+   "ex": "Use the sentence frames to write.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "frame·s",
+   "parts_say": "frame·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "frantically__adv",
    "word": "frantically",
    "headword": "frantically",
@@ -23454,7 +24115,7 @@
    "ex": "The bird is free to fly.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "fortmose-ac42aa",
@@ -23613,6 +24274,52 @@
    "parts": "friend·s",
    "parts_say": "friend·z",
    "parts_audio": "word",
+   "parts_flags": 0
+  },
+  {
+   "key": "friendship__noun",
+   "word": "friendship",
+   "headword": "friendship",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "being friends",
+   "ex": "Their friendship is very strong.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "friend·ship",
+   "parts_say": "FREND·ship",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
+   "key": "friendships__noun",
+   "word": "friendships",
+   "headword": "friendship",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "times when people or animals are friends",
+   "ex": "There are many friendships at school.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "friend·ships",
+   "parts_say": "FREND·ships",
+   "parts_audio": "cut",
    "parts_flags": 0
   },
   {
@@ -23992,7 +24699,7 @@
    "ex": "My cup is full of milk.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "sleddogs-42bde8"
@@ -24020,6 +24727,29 @@
     "wolfwolf-3aa3cb"
    ],
    "uploaded": true
+  },
+  {
+   "key": "fun__noun",
+   "word": "fun",
+   "headword": "fun",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a good, happy time",
+   "ex": "We have fun at the park.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "f·un",
+   "parts_say": "f·un",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "fur__noun",
@@ -24197,6 +24927,29 @@
    "uploaded": true
   },
   {
+   "key": "gallon__noun",
+   "word": "gallon",
+   "headword": "gallon",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a big amount of milk or water (almost 4 liters)",
+   "ex": "We buy a gallon of milk.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "gal·lon",
+   "parts_say": "GAL·lun",
+   "parts_audio": "tts",
+   "parts_flags": 0
+  },
+  {
    "key": "gallop__verb",
    "word": "gallop",
    "headword": "gallop",
@@ -24274,7 +25027,7 @@
    "ex": "We play board games on Sunday.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5",
     "surprisereunion-97620c"
@@ -24283,7 +25036,11 @@
    "clip_check": {
     "heard": "Games.",
     "fit": -0.52
-   }
+   },
+   "parts": "game·s",
+   "parts_say": "game·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "gang_line__phrase",
@@ -24456,7 +25213,7 @@
    "ex": "We gasped when the magician made the rabbit disappear.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17",
     "wolfwolf-3aa3cb"
@@ -24465,7 +25222,11 @@
    "clip_check": {
     "heard": "Gasped.",
     "fit": -0.53
-   }
+   },
+   "parts": "g·asped",
+   "parts_say": "g·aspt",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "gasping__verb",
@@ -25043,7 +25804,7 @@
    "parts": "gi·ant",
    "parts_say": "JY·unt",
    "parts_audio": "cut",
-   "parts_flags": 1
+   "parts_flags": 0
   },
   {
    "key": "gift__noun",
@@ -25226,7 +25987,7 @@
    "ex": "The girl is reading.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -25339,7 +26100,7 @@
    "ex": "Grandma gives me a gift.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289",
     "sleddogs-42bde8"
@@ -25348,7 +26109,11 @@
    "clip_check": {
     "heard": "Gives.",
     "fit": -0.76
-   }
+   },
+   "parts": "give·s",
+   "parts_say": "give·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "giving__verb",
@@ -26113,7 +26878,7 @@
    "ex": "Grab your coat. It's cold!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -26659,6 +27424,25 @@
    }
   },
   {
+   "key": "greste__name",
+   "word": "greste",
+   "headword": "Greste",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a family name; Peter Greste took the photos for this book",
+   "ex": "Peter Greste takes photos.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true
+  },
+  {
    "key": "grew__verb",
    "word": "grew",
    "headword": "grow",
@@ -27081,6 +27865,29 @@
    "parts_say": "gr·owld",
    "parts_audio": "tts",
    "parts_flags": 0
+  },
+  {
+   "key": "grown__adj",
+   "word": "grown",
+   "headword": "grown",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "full-grown: as big as it will ever get",
+   "ex": "The grown rhino is very big.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "gr·own",
+   "parts_say": "gr·ohn",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "grows__verb",
@@ -27607,7 +28414,7 @@
    "ex": "Wash your hands before you eat.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13"
    ],
@@ -27615,7 +28422,11 @@
    "clip_check": {
     "heard": "Hands!",
     "fit": -1.24
-   }
+   },
+   "parts": "hand·s",
+   "parts_say": "hand·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "hang__verb",
@@ -28080,6 +28891,25 @@
    }
   },
   {
+   "key": "hatkoff__name",
+   "word": "hatkoff",
+   "headword": "Hatkoff",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a family name; the Hatkoffs wrote this book",
+   "ex": "The Hatkoff family writes books.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true
+  },
+  {
    "key": "haughty__adj",
    "word": "haughty",
    "headword": "haughty",
@@ -28516,7 +29346,7 @@
    "ex": "I hear music.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "fortmose-ac42aa",
@@ -28526,7 +29356,11 @@
    "clip_check": {
     "heard": "Here.",
     "fit": -4.41
-   }
+   },
+   "parts": "h·ear",
+   "parts_say": "h·eer",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "heard__verb",
@@ -28704,6 +29538,29 @@
    }
   },
   {
+   "key": "hedgehog__noun",
+   "word": "hedgehog",
+   "headword": "hedgehog",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a small animal with sharp spikes on its back",
+   "ex": "The hedgehog rolls into a ball.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "hedge·hog",
+   "parts_say": "HEJ·hog",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "heel__noun",
    "word": "heel",
    "headword": "heel",
@@ -28818,7 +29675,7 @@
    "ex": "I help Mom carry the bags.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5",
     "fortmose-ac42aa",
@@ -28830,7 +29687,11 @@
    "clip_check": {
     "heard": "helped.",
     "fit": -2.3
-   }
+   },
+   "parts": "h·elped",
+   "parts_say": "h·elpt",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "helpful__adj",
@@ -28940,7 +29801,7 @@
    "ex": "I like her red bag.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9",
     "castle-f8893a",
@@ -29474,6 +30335,29 @@
    }
   },
   {
+   "key": "hippo__noun",
+   "word": "hippo",
+   "headword": "hippo",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a very big gray animal that lives near rivers",
+   "ex": "The hippo opens its big mouth.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "hip·po",
+   "parts_say": "HIP·poh",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "hired__verb",
    "word": "hired",
    "headword": "hire",
@@ -29759,7 +30643,7 @@
    "ex": "The rabbit jumped into its hole.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "roadrunner-e1251c"
@@ -29768,7 +30652,11 @@
    "clip_check": {
     "heard": "whole.",
     "fit": -3.73
-   }
+   },
+   "parts": "h·ole",
+   "parts_say": "h·ohl",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "home__noun",
@@ -29960,6 +30848,29 @@
    }
   },
   {
+   "key": "hook__noun",
+   "word": "hook",
+   "headword": "hook",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a bent piece that can catch or hold things",
+   "ex": "Hang your coat on the hook.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "h·ook",
+   "parts_say": "h·ook",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "hooray__interj",
    "word": "hooray",
    "headword": "hooray",
@@ -30046,7 +30957,34 @@
    "clip_check": {
     "heard": "Hop!",
     "fit": -1.14
-   }
+   },
+   "parts": "h·op",
+   "parts_say": "h·ahp",
+   "parts_audio": "mixed",
+   "parts_flags": 0
+  },
+  {
+   "key": "hope__noun",
+   "word": "hope",
+   "headword": "hope",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a happy wish that something good will happen",
+   "ex": "With hope, she planted the seed.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "h·ope",
+   "parts_say": "h·ohp",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "hopeful__adj",
@@ -30300,7 +31238,7 @@
    "ex": "My house is blue.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -30308,7 +31246,11 @@
    "clip_check": {
     "heard": "House.",
     "fit": -0.4
-   }
+   },
+   "parts": "h·ouse",
+   "parts_say": "h·ows",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "houses__noun",
@@ -31807,7 +32749,7 @@
    "ex": "This book has information about bugs.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9"
    ],
@@ -32075,6 +33017,29 @@
     "heard": "installed.",
     "fit": -2.62
    }
+  },
+  {
+   "key": "instead__adv",
+   "word": "instead",
+   "headword": "instead",
+   "pos": "adverb",
+   "tier": "little",
+   "sites": 0,
+   "tokens": 0,
+   "d": "in place of something else",
+   "ex": "I want juice instead of milk.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "in·stead",
+   "parts_say": "in·STED",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "instead_of__phrase",
@@ -32529,6 +33494,29 @@
    }
   },
   {
+   "key": "isabella__name",
+   "word": "isabella",
+   "headword": "Isabella",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a girl's name; Isabella Hatkoff is one of the writers of this book",
+   "ex": "Isabella likes animals.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "is·a·bel·la",
+   "parts_say": "iz·uh·BEL·luh",
+   "parts_audio": "cut",
+   "parts_flags": 3
+  },
+  {
    "key": "island__noun",
    "word": "island",
    "headword": "island",
@@ -32561,8 +33549,8 @@
    "d": "is not",
    "ex": "It isn't cold today.",
    "pic": false,
-   "clip": false,
-   "say": false,
+   "clip": true,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17"
    ],
@@ -33253,6 +34241,29 @@
    }
   },
   {
+   "key": "juliana__name",
+   "word": "juliana",
+   "headword": "Juliana",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a girl's name; Juliana Hatkoff is one of the writers of this book",
+   "ex": "Juliana writes stories.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "ju·li·an·a",
+   "parts_say": "joo·lee·AN·uh",
+   "parts_audio": "cut",
+   "parts_flags": 3
+  },
+  {
    "key": "julie__noun",
    "word": "julie",
    "headword": "julie",
@@ -33405,7 +34416,7 @@
    "ex": "I just want one cookie, please.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -33561,6 +34572,29 @@
    }
   },
   {
+   "key": "kenya__noun",
+   "word": "kenya",
+   "headword": "Kenya",
+   "pos": "noun (place)",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a country in Africa with many wild animals",
+   "ex": "Kenya has lions and rhinos.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "ken·ya",
+   "parts_say": "KEN·yuh",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "kept__verb",
    "word": "kept",
    "headword": "keep",
@@ -33610,6 +34644,29 @@
    }
   },
   {
+   "key": "key__adj",
+   "word": "key",
+   "headword": "key",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "most important",
+   "ex": "Find the key details in the story.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "k·ey",
+   "parts_say": "k·ee",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "kick__noun",
    "word": "kick",
    "headword": "kick",
@@ -33653,6 +34710,29 @@
     "heard": "Kids.",
     "fit": -0.61
    }
+  },
+  {
+   "key": "kind__noun",
+   "word": "kind",
+   "headword": "kind",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a type or sort",
+   "ex": "A rose is a kind of flower.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "k·ind",
+   "parts_say": "k·iend",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "kinds__noun",
@@ -33905,7 +34985,7 @@
    "ex": "I know the answer.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1",
     "animalneeds-3ef9c9",
@@ -35404,6 +36484,29 @@
    }
   },
   {
+   "key": "letter__noun",
+   "word": "letter",
+   "headword": "letter",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a message you write to someone",
+   "ex": "I wrote a letter to my grandma.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "let·ter",
+   "parts_say": "LET·ter",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "letters__noun",
    "word": "letters",
    "headword": "letter",
@@ -35428,6 +36531,25 @@
    "parts_say": "LET·terz",
    "parts_audio": "mixed",
    "parts_flags": 0
+  },
+  {
+   "key": "lewa__noun",
+   "word": "lewa",
+   "headword": "Lewa",
+   "pos": "noun (place)",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "Lewa Wildlife Conservancy, a big safe place for animals in Kenya",
+   "ex": "Rhinos live safely at Lewa.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true
   },
   {
    "key": "lewis__noun",
@@ -35468,6 +36590,29 @@
     "surprisereunion-97620c"
    ],
    "uploaded": true
+  },
+  {
+   "key": "licked__verb",
+   "word": "licked",
+   "headword": "lick",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "touched something with the tongue",
+   "ex": "The puppy licked my face.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "l·icked",
+   "parts_say": "l·ikt",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "lie_down__phrase",
@@ -35740,7 +36885,7 @@
    "ex": "I like ice cream.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9"
    ],
@@ -35891,7 +37036,7 @@
    "ex": "The lion is the king of the animals.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465"
    ],
@@ -35922,6 +37067,29 @@
     "heard": "Lions.",
     "fit": -0.75
    }
+  },
+  {
+   "key": "lip__noun",
+   "word": "lip",
+   "headword": "lip",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the soft edge of your mouth",
+   "ex": "She put a finger on her lip.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "l·ip",
+   "parts_say": "l·ip",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "lips__noun",
@@ -36091,7 +37259,7 @@
    "ex": "My grandma lived in a small village.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "mountain-454289",
@@ -36357,6 +37525,71 @@
    }
   },
   {
+   "key": "lola__name",
+   "word": "lola",
+   "headword": "Lola",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the baby black rhino in this story",
+   "ex": "Lola drinks milk from a bottle.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "lo·la",
+   "parts_say": "LOH·luh",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
+   "key": "lola_s__name",
+   "word": "lola's",
+   "headword": "Lola",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "belonging to Lola, the baby rhino",
+   "ex": "Lola's skin is gray.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true
+  },
+  {
+   "key": "lollipop__noun",
+   "word": "lollipop",
+   "headword": "lollipop",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a hard candy on a stick",
+   "ex": "He licks a big red lollipop.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "lol·li·pop",
+   "parts_say": "LAHL·lee·pop",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "london__noun",
    "word": "london",
    "headword": "london",
@@ -36597,7 +37830,7 @@
    "ex": "That cake looks yummy!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "wolfwolf-3aa3cb"
@@ -36606,7 +37839,11 @@
    "clip_check": {
     "heard": "Looked!",
     "fit": -0.92
-   }
+   },
+   "parts": "l·ooked",
+   "parts_say": "l·ookt",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "looked__verb",
@@ -36695,7 +37932,7 @@
    "ex": "You look sad.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "wolfwolf-3aa3cb",
@@ -36751,6 +37988,29 @@
     "heard": "Lost.",
     "fit": -0.32
    }
+  },
+  {
+   "key": "lot__noun",
+   "word": "lot",
+   "headword": "a lot",
+   "pos": "phrase (a lot)",
+   "tier": "little",
+   "sites": 0,
+   "tokens": 0,
+   "d": "\"A lot\" means \"very much\" or \"many\"",
+   "ex": "I have a lot of toys.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "l·ot",
+   "parts_say": "l·aht",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "lots_of__phrase",
@@ -36848,7 +38108,7 @@
    "ex": "I love my family.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "familiesworking-531dc5",
@@ -36859,6 +38119,52 @@
     "heard": "Love.",
     "fit": -0.69
    }
+  },
+  {
+   "key": "loved__verb",
+   "word": "loved",
+   "headword": "love",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "liked very, very much",
+   "ex": "She loved her little dog.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "l·oved",
+   "parts_say": "l·uvd",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
+   "key": "lover_s__noun",
+   "word": "lover's",
+   "headword": "lover",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "an animal lover is a person who loves animals; lover's means belonging to them",
+   "ex": "It is an animal lover's dream.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "lov·er's",
+   "parts_say": "LUV·erz",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "lowered__verb",
@@ -37111,7 +38417,7 @@
    "ex": "I make a card for my mom.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalneeds-3ef9c9",
@@ -38219,7 +39525,7 @@
    "ex": "It may rain today.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "energydebate-b9c81f",
@@ -38375,6 +39681,29 @@
    }
   },
   {
+   "key": "meal__noun",
+   "word": "meal",
+   "headword": "meal",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "food you eat at one time, like breakfast or lunch",
+   "ex": "Lunch is my favorite meal.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "m·eal",
+   "parts_say": "m·eel",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "means__verb",
    "word": "means",
    "headword": "means",
@@ -38490,7 +39819,7 @@
    "parts": "m·eet",
    "parts_say": "m·eet",
    "parts_audio": "cut",
-   "parts_flags": 1
+   "parts_flags": 0
   },
   {
    "key": "meet__verb",
@@ -39088,7 +40417,7 @@
    "ex": "The baby goat drinks milk from its mother.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465",
     "animalsgrow-0be8f3"
@@ -39696,7 +41025,7 @@
    "ex": "Winter is three months long.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "familiesworking-531dc5"
@@ -39900,7 +41229,7 @@
    "ex": "Most apples are red.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "allkindsanimals-8bc3e1",
@@ -39942,6 +41271,29 @@
    "parts": "moth·er",
    "parts_say": "MUTH·er",
    "parts_audio": "tts",
+   "parts_flags": 1
+  },
+  {
+   "key": "mother_s__noun",
+   "word": "mother's",
+   "headword": "mother",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "belonging to the mother",
+   "ex": "The calf drank its mother's milk.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "moth·er's",
+   "parts_say": "MUTH·erz",
+   "parts_audio": "cut",
    "parts_flags": 1
   },
   {
@@ -40046,6 +41398,29 @@
     "surprisereunion-97620c"
    ],
    "uploaded": true
+  },
+  {
+   "key": "mouse__noun",
+   "word": "mouse",
+   "headword": "mouse",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a very small animal with a long tail",
+   "ex": "The little mouse eats cheese.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "m·ouse",
+   "parts_say": "m·ows",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "moustache__noun",
@@ -40305,6 +41680,29 @@
    }
   },
   {
+   "key": "much__adv",
+   "word": "much",
+   "headword": "much",
+   "pos": "adverb",
+   "tier": "little",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a lot",
+   "ex": "Thank you very much!",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "m·uch",
+   "parts_say": "m·uch",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "mud__noun",
    "word": "mud",
    "headword": "mud",
@@ -40316,7 +41714,7 @@
    "ex": "My boots were covered in mud.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17"
    ],
@@ -40726,6 +42124,29 @@
    "uploaded": true
   },
   {
+   "key": "nap__noun",
+   "word": "nap",
+   "headword": "nap",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a short sleep in the day",
+   "ex": "The baby takes a nap after lunch.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "n·ap",
+   "parts_say": "n·ap",
+   "parts_audio": "tts",
+   "parts_flags": 1
+  },
+  {
    "key": "narrow__adj",
    "word": "narrow",
    "headword": "narrow",
@@ -40914,7 +42335,7 @@
    "ex": "We walk in nature.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sleddogs-42bde8"
    ],
@@ -40936,7 +42357,7 @@
    "ex": "My school is near my house.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "fortmose-ac42aa",
     "placestolive-e96309",
@@ -41383,7 +42804,11 @@
    "clip_check": {
     "heard": "Night.",
     "fit": -0.62
-   }
+   },
+   "parts": "n·ight",
+   "parts_say": "n·iet",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "nipped__verb",
@@ -41693,7 +43118,7 @@
    "ex": "I am not sleepy.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "allkindsanimals-8bc3e1",
@@ -42132,7 +43557,7 @@
    "ex": "Turn off the light.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "placestolive-e96309",
@@ -42229,6 +43654,29 @@
     "heard": "Officials.",
     "fit": -0.49
    }
+  },
+  {
+   "key": "often__adv",
+   "word": "often",
+   "headword": "often",
+   "pos": "adverb",
+   "tier": "little",
+   "sites": 0,
+   "tokens": 0,
+   "d": "many times",
+   "ex": "I often play in the park.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "of·ten",
+   "parts_say": "AWF·tun",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "oh__interj",
@@ -42490,7 +43938,7 @@
    "ex": "My grandpa is old. He has white hair.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -42584,7 +44032,7 @@
    "ex": "The once tiny puppy is now a big dog.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c"
    ],
@@ -42777,8 +44225,8 @@
    "d": "to a place on top of something",
    "ex": "The cat jumped onto the table.",
    "pic": false,
-   "clip": false,
-   "say": false,
+   "clip": true,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -43027,7 +44475,7 @@
    "ex": "This is our class.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9",
     "energydebate-b9c81f",
@@ -43188,7 +44636,7 @@
    "ex": "The bird flew over the house.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "energydebate-b9c81f",
@@ -44343,7 +45791,7 @@
    "ex": "The two cats sleep together in peace.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c",
     "surprisereunion-97620c"
@@ -44572,7 +46020,7 @@
    "ex": "Many people are at the park.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -44793,6 +46241,75 @@
    }
   },
   {
+   "key": "pet__noun",
+   "word": "pet",
+   "headword": "pet",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "an animal that lives with you at home",
+   "ex": "My pet cat sleeps on my bed.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "p·et",
+   "parts_say": "p·et",
+   "parts_audio": "tts",
+   "parts_flags": 1
+  },
+  {
+   "key": "pet__verb",
+   "word": "pet",
+   "headword": "pet",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "touch an animal gently with your hand",
+   "ex": "You can pet the dog softly.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "p·et",
+   "parts_say": "p·et",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
+   "key": "peter__name",
+   "word": "peter",
+   "headword": "Peter",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a man's name; Peter Greste took the photos for this book",
+   "ex": "Peter takes photos.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "pe·ter",
+   "parts_say": "PEE·ter",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "pets__noun",
    "word": "pets",
    "headword": "pet",
@@ -44804,7 +46321,7 @@
    "ex": "My pet is a goldfish.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9"
    ],
@@ -44895,7 +46412,7 @@
    "ex": "We photographed the ducks at the lake.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -44917,7 +46434,7 @@
    "ex": "This is a photograph of my family.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "worldupclose-cf9cba"
@@ -44993,6 +46510,29 @@
     "heard": "Photo Microography.",
     "fit": -3.05
    }
+  },
+  {
+   "key": "photos__noun",
+   "word": "photos",
+   "headword": "photo",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "pictures you take with a camera",
+   "ex": "We took photos at the zoo.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "pho·tos",
+   "parts_say": "FOH·tohz",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "pick__verb",
@@ -45813,6 +47353,29 @@
    }
   },
   {
+   "key": "play__verb",
+   "word": "play",
+   "headword": "play",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "have fun with toys or games",
+   "ex": "Let's play ball!",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "pl·ay",
+   "parts_say": "pl·ay",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "played__verb",
    "word": "played",
    "headword": "play",
@@ -46433,6 +47996,29 @@
    }
   },
   {
+   "key": "posed__verb",
+   "word": "posed",
+   "headword": "pose",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "stayed still so someone could take a picture",
+   "ex": "The kids posed for a photo.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "p·osed",
+   "parts_say": "p·ohzd",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "possibilities__noun",
    "word": "possibilities",
    "headword": "possibility",
@@ -46599,7 +48185,7 @@
    "ex": "I practice the piano every day.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c"
    ],
@@ -47191,6 +48777,29 @@
    }
   },
   {
+   "key": "protects__verb",
+   "word": "protects",
+   "headword": "protect",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "keeps someone or something safe",
+   "ex": "A helmet protects your head.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "pro·tects",
+   "parts_say": "pruh·TEKTS",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "protested__verb",
    "word": "protested",
    "headword": "protest",
@@ -47714,6 +49323,29 @@
    }
   },
   {
+   "key": "purpose__noun",
+   "word": "purpose",
+   "headword": "purpose",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the reason for doing something",
+   "ex": "The purpose of a pencil is to write.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "pur·pose",
+   "parts_say": "PER·pus",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "pushcart__noun",
    "word": "pushcart",
    "headword": "pushcart",
@@ -48012,7 +49644,7 @@
    "ex": "She asked many questions about space.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465",
     "deltona-c5f010",
@@ -48181,7 +49813,7 @@
    "ex": "The rabbit ate a carrot.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "surprisereunion-97620c"
    ],
@@ -48189,7 +49821,11 @@
    "clip_check": {
     "heard": "Rabbit.",
     "fit": -0.37
-   }
+   },
+   "parts": "rab·bit",
+   "parts_say": "RAB·bit",
+   "parts_audio": "slow",
+   "parts_flags": 2
   },
   {
    "key": "rabbits__noun",
@@ -48577,6 +50213,29 @@
    "parts_flags": 0
   },
   {
+   "key": "rangers__noun",
+   "word": "rangers",
+   "headword": "ranger",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "people whose job is to watch over a park and its animals",
+   "ex": "The rangers look after the rhinos.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "ran·gers",
+   "parts_say": "RAYN·jerz",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "rarely__adv",
    "word": "rarely",
    "headword": "rarely",
@@ -48862,7 +50521,7 @@
    "ex": "My sister is a good reader.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5"
    ],
@@ -48955,7 +50614,7 @@
    "ex": "This is a real diamond.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "wolfwolf-3aa3cb"
@@ -49075,7 +50734,7 @@
    "ex": "The reason I am happy is my new puppy.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289"
    ],
@@ -49970,7 +51629,7 @@
    "ex": "Please respond to my question.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289"
    ],
@@ -50170,6 +51829,94 @@
     "surprisereunion-97620c"
    ],
    "uploaded": true
+  },
+  {
+   "key": "rhino__noun",
+   "word": "rhino",
+   "headword": "rhino",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a big animal with thick gray skin and a horn on its nose",
+   "ex": "The rhino eats grass.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "rhi·no",
+   "parts_say": "RY·noh",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
+   "key": "rhino_s__noun",
+   "word": "rhino's",
+   "headword": "rhino",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "belonging to the rhino",
+   "ex": "The rhino's skin is thick.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true
+  },
+  {
+   "key": "rhinoceros__noun",
+   "word": "rhinoceros",
+   "headword": "rhinoceros",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the long name for a rhino",
+   "ex": "A rhinoceros has a horn.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "rhi·no·cer·os",
+   "parts_say": "ry·NAH·ser·us",
+   "parts_audio": "tts",
+   "parts_flags": 2
+  },
+  {
+   "key": "rhinos__noun",
+   "word": "rhinos",
+   "headword": "rhino",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "more than one rhino",
+   "ex": "The rhinos walk in the grass.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "rhi·nos",
+   "parts_say": "RY·nohz",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "rib_cage__phrase",
@@ -50595,6 +52342,29 @@
    }
   },
   {
+   "key": "roam__verb",
+   "word": "roam",
+   "headword": "roam",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "walk around freely with no fence",
+   "ex": "Zebras roam on the grassland.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "r·oam",
+   "parts_say": "r·ohm",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "rock__noun",
    "word": "rock",
    "headword": "rock",
@@ -50752,6 +52522,29 @@
     "heard": "ROLD!",
     "fit": -2.53
    }
+  },
+  {
+   "key": "rolls__verb",
+   "word": "rolls",
+   "headword": "roll",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "turns over and over",
+   "ex": "The puppy rolls on the grass.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "roll·s",
+   "parts_say": "roll·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "roof__noun",
@@ -51373,7 +53166,7 @@
    "ex": "I run to the bus stop.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sleddogs-42bde8"
    ],
@@ -51381,7 +53174,11 @@
    "clip_check": {
     "heard": "Runs.",
     "fit": -0.79
-   }
+   },
+   "parts": "run·s",
+   "parts_say": "run·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "russia__noun",
@@ -52068,7 +53865,7 @@
    "ex": "The lifeguard saved the swimmer.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289",
     "wherebegan-e64cc0"
@@ -52077,7 +53874,11 @@
    "clip_check": {
     "heard": "saved",
     "fit": -1.61
-   }
+   },
+   "parts": "s·aved",
+   "parts_say": "s·ayvd",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "saved__money",
@@ -52112,8 +53913,8 @@
    "d": "to use your eyes",
    "ex": "I see a bird in the tree.",
    "pic": true,
-   "clip": false,
-   "say": false,
+   "clip": true,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -52662,6 +54463,29 @@
    }
   },
   {
+   "key": "screams__verb",
+   "word": "screams",
+   "headword": "scream",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "shouts in a very loud, high voice",
+   "ex": "She screams when she sees a spider.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "scream·s",
+   "parts_say": "scream·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "screech__noun",
    "word": "screech",
    "headword": "screech",
@@ -52832,6 +54656,29 @@
     "heard": "Search.",
     "fit": -0.84
    }
+  },
+  {
+   "key": "searched__verb",
+   "word": "searched",
+   "headword": "search",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "looked carefully to find something",
+   "ex": "We searched for my lost shoe.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "se·arched",
+   "parts_say": "s·ercht",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "searches__verb",
@@ -53138,6 +54985,29 @@
    }
   },
   {
+   "key": "sentence__noun",
+   "word": "sentence",
+   "headword": "sentence",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a group of words that tells a full idea",
+   "ex": "Start a sentence with a capital letter.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "sen·tence",
+   "parts_say": "SEN·tuns",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "september__noun",
    "word": "september",
    "headword": "september",
@@ -53349,7 +55219,7 @@
    "ex": "I have several pencils in my bag.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13"
    ],
@@ -53357,7 +55227,11 @@
    "clip_check": {
     "heard": "Several.",
     "fit": -0.48
-   }
+   },
+   "parts": "seve·ral",
+   "parts_say": "SEV·rul",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "sewed__verb",
@@ -53415,7 +55289,7 @@
    "ex": "Her dress was a light shade of blue.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17"
    ],
@@ -53423,7 +55297,11 @@
    "clip_check": {
     "heard": "Shade.",
     "fit": -0.48
-   }
+   },
+   "parts": "sh·ade",
+   "parts_say": "sh·ayd",
+   "parts_audio": "tts",
+   "parts_flags": 2
   },
   {
    "key": "shade__shadow",
@@ -53584,6 +55462,29 @@
    }
   },
   {
+   "key": "shaped__verb",
+   "word": "shaped",
+   "headword": "shape",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "having a certain shape",
+   "ex": "The cookie is shaped like a star.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "sh·aped",
+   "parts_say": "sh·aypt",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "shaped_like__phrase",
    "word": "shaped like",
    "headword": "shaped like",
@@ -53667,7 +55568,7 @@
    "ex": "I share my room with my brother.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -54441,6 +56342,29 @@
    }
   },
   {
+   "key": "shrubs__noun",
+   "word": "shrubs",
+   "headword": "shrub",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "small bushes",
+   "ex": "Rhinos eat the leaves of shrubs.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "shrub·s",
+   "parts_say": "shrub·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "shuffled__verb",
    "word": "shuffled",
    "headword": "shuffle",
@@ -54485,6 +56409,29 @@
    }
   },
   {
+   "key": "shy__adj",
+   "word": "shy",
+   "headword": "shy",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a little afraid to meet people",
+   "ex": "The shy girl hides behind her mom.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "sh·y",
+   "parts_say": "sh·eye",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "shyly__adv",
    "word": "shyly",
    "headword": "shyly",
@@ -54518,7 +56465,7 @@
    "ex": "I was sick, so I stayed in bed.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -55016,7 +56963,7 @@
    "ex": "I put sun cream on my skin at the beach.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1",
     "animalgroups-c5e465",
@@ -55116,7 +57063,11 @@
    "clip_check": {
     "heard": "Scung.",
     "fit": -1.44
-   }
+   },
+   "parts": "sk·unk",
+   "parts_say": "sk·ungk",
+   "parts_audio": "slow",
+   "parts_flags": 2
   },
   {
    "key": "skunks__noun",
@@ -55668,7 +57619,7 @@
    "ex": "The kitchen smelled like cookies.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13"
    ],
@@ -55917,7 +57868,7 @@
    "ex": "We saw a green snake in the grass.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1",
     "placestolive-e96309",
@@ -55927,7 +57878,11 @@
    "clip_check": {
     "heard": "Snake.",
     "fit": -0.42
-   }
+   },
+   "parts": "sn·ake",
+   "parts_say": "sn·ayk",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "snake_s__noun",
@@ -57002,7 +58957,7 @@
    "ex": "Someone is at the door.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "sophiarainbow-2e4f17"
@@ -57700,7 +59655,7 @@
    "ex": "My birthday is a special day.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289",
     "surprisereunion-97620c"
@@ -57816,6 +59771,29 @@
     "heard": "Spend.",
     "fit": -0.37
    }
+  },
+  {
+   "key": "spent__verb",
+   "word": "spent",
+   "headword": "spend",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "used time doing something",
+   "ex": "We spent the day at the beach.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "sp·ent",
+   "parts_say": "sp·ent",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "spider__noun",
@@ -58319,7 +60297,7 @@
    "ex": "The squirrel eats a nut.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "placestolive-e96309"
    ],
@@ -58327,7 +60305,11 @@
    "clip_check": {
     "heard": "Squirrel.",
     "fit": -0.7
-   }
+   },
+   "parts": "squirr·el",
+   "parts_say": "SKWER·ul",
+   "parts_audio": "tts",
+   "parts_flags": 2
   },
   {
    "key": "st_augustine__phrase",
@@ -58832,7 +60814,7 @@
    "ex": "The race starts now!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "wolfwolf-3aa3cb"
@@ -59068,6 +61050,29 @@
     "heard": "staying",
     "fit": -1.1
    }
+  },
+  {
+   "key": "stays__verb",
+   "word": "stays",
+   "headword": "stay",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "remains in one place",
+   "ex": "The calf stays near its mother.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "stay·s",
+   "parts_say": "stay·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "stealthy__adj",
@@ -59406,7 +61411,7 @@
    "ex": "You are still my best friend.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -59587,7 +61592,7 @@
    "ex": "The bus stopped at the corner.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "familiesworking-531dc5",
@@ -59742,8 +61747,8 @@
    "d": "words that tell about what happened, real or made-up",
    "ex": "Grandpa tells us stories at night.",
    "pic": true,
-   "clip": false,
-   "say": false,
+   "clip": true,
+   "say": true,
    "src": [
     "surprisereunion-97620c"
    ],
@@ -60586,7 +62591,7 @@
    "parts": "sum·mar·ize",
    "parts_say": "SUM·mer·iez",
    "parts_audio": "tts",
-   "parts_flags": 1
+   "parts_flags": 0
   },
   {
    "key": "summer__noun",
@@ -60716,6 +62721,29 @@
    }
   },
   {
+   "key": "sunscreen__noun",
+   "word": "sunscreen",
+   "headword": "sunscreen",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "cream that keeps the sun from burning your skin",
+   "ex": "Put on sunscreen at the beach.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "sun·screen",
+   "parts_say": "sun·SKREEN",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "suppertime__noun",
    "word": "suppertime",
    "headword": "suppertime",
@@ -60779,6 +62807,29 @@
    }
   },
   {
+   "key": "support__verb",
+   "word": "support",
+   "headword": "support",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "show why your idea is right",
+   "ex": "Support your answer with a fact.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "sup·port",
+   "parts_say": "sup·PORT",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "suppose__verb",
    "word": "suppose",
    "headword": "suppose",
@@ -60799,6 +62850,29 @@
     "heard": "Suppose.",
     "fit": -0.91
    }
+  },
+  {
+   "key": "sure__adj",
+   "word": "sure",
+   "headword": "sure",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "made sure = checked that something happens",
+   "ex": "Make sure you brush your teeth.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "s·ure",
+   "parts_say": "sh·oor",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "surely__adv",
@@ -61507,7 +63581,7 @@
    "ex": "We eat at the table.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5"
    ],
@@ -61577,7 +63651,7 @@
    "ex": "Dad took a picture of me at the park.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -61599,7 +63673,7 @@
    "ex": "I take my lunch to school.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "fortmose-ac42aa",
     "roadrunner-e1251c",
@@ -61610,7 +63684,11 @@
    "clip_check": {
     "heard": "Take.",
     "fit": -0.63
-   }
+   },
+   "parts": "t·ake",
+   "parts_say": "t·ayk",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "take_a_closer_look__phrase",
@@ -61776,7 +63854,7 @@
    "ex": "It takes ten minutes to walk to school.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalsgrow-0be8f3",
@@ -61801,7 +63879,7 @@
    "ex": "Who is taking my cookies?",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -61809,7 +63887,11 @@
    "clip_check": {
     "heard": "Taking.",
     "fit": -0.65
-   }
+   },
+   "parts": "ta·king",
+   "parts_say": "TAY·king",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "tales__noun",
@@ -62236,7 +64318,7 @@
    "parts": "t·ell",
    "parts_say": "t·el",
    "parts_audio": "cut",
-   "parts_flags": 1
+   "parts_flags": 0
   },
   {
    "key": "telling__verb",
@@ -62476,7 +64558,7 @@
    "ex": "Read the text and answer the questions.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289"
    ],
@@ -63303,7 +65385,7 @@
    "ex": "Look at those birds!",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "deltona-c5f010",
@@ -63752,7 +65834,7 @@
    "ex": "I tie my shoes.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -63760,7 +65842,11 @@
    "clip_check": {
     "heard": "Tie.",
     "fit": -1.19
-   }
+   },
+   "parts": "t·ie",
+   "parts_say": "t·eye",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "tigers__noun",
@@ -63891,7 +65977,7 @@
    "ex": "An elephant is many times bigger than a dog.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -64122,6 +66208,44 @@
    }
   },
   {
+   "key": "tiva__name",
+   "word": "tiva",
+   "headword": "Tiva",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the girl in this story who takes care of Lola",
+   "ex": "Tiva feeds Lola milk.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true
+  },
+  {
+   "key": "tiva_s__name",
+   "word": "tiva's",
+   "headword": "Tiva",
+   "pos": "name",
+   "tier": "name",
+   "sites": 0,
+   "tokens": 0,
+   "d": "belonging to Tiva",
+   "ex": "Tiva's house is near the rhinos.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true
+  },
+  {
    "key": "to__prep",
    "word": "to",
    "headword": "to",
@@ -64235,7 +66359,7 @@
    "ex": "Mom told me a story.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -64248,7 +66372,11 @@
    "clip_check": {
     "heard": "Told.",
     "fit": -0.43
-   }
+   },
+   "parts": "t·old",
+   "parts_say": "t·ohld",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "tom__name",
@@ -64328,7 +66456,7 @@
    "ex": "I like cats, too.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -64350,7 +66478,7 @@
    "ex": "This soup is too hot to eat.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -64556,7 +66684,7 @@
    "ex": "The tortoise walks very slowly.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c",
     "sophiarainbow-2e4f17"
@@ -64756,6 +66884,29 @@
     "heard": "Tounds.",
     "fit": -1.29
    }
+  },
+  {
+   "key": "toys__noun",
+   "word": "toys",
+   "headword": "toy",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "things children play with",
+   "ex": "My toys are in the box.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "toy·s",
+   "parts_say": "toy·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "traces__noun",
@@ -66111,6 +68262,29 @@
    }
   },
   {
+   "key": "twigs__noun",
+   "word": "twigs",
+   "headword": "twig",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "small thin sticks from a tree",
+   "ex": "The bird uses twigs to make a nest.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "twig·s",
+   "parts_say": "twig·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "twinkle__noun",
    "word": "twinkle",
    "headword": "twinkle",
@@ -66683,6 +68857,29 @@
    }
   },
   {
+   "key": "unlikely__adj",
+   "word": "unlikely",
+   "headword": "unlikely",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "not expected; surprising",
+   "ex": "A cat and a bird are unlikely friends.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "un·like·ly",
+   "parts_say": "un·LIEK·lee",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "untied__verb",
    "word": "untied",
    "headword": "untie",
@@ -66848,6 +69045,29 @@
     "heard": "upon.",
     "fit": -0.91
    }
+  },
+  {
+   "key": "upper__adj",
+   "word": "upper",
+   "headword": "upper",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "on top; higher",
+   "ex": "My upper teeth are on top.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "up·per",
+   "parts_say": "UP·per",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "upside_down__phrase",
@@ -67077,7 +69297,7 @@
    "ex": "I usually eat breakfast at seven.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1"
    ],
@@ -67224,7 +69444,7 @@
    "ex": "The cake is very sweet.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "energydebate-b9c81f",
@@ -67745,7 +69965,7 @@
    "ex": "I walk to school.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1",
     "animalsgrow-0be8f3"
@@ -67830,6 +70050,75 @@
     "heard": "WOW.",
     "fit": -2.14
    }
+  },
+  {
+   "key": "wallow__verb",
+   "word": "wallow",
+   "headword": "wallow",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "roll around in mud or water",
+   "ex": "Rhinos wallow in the mud.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "wal·low",
+   "parts_say": "WAHL·loh",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
+   "key": "wallowing__verb",
+   "word": "wallowing",
+   "headword": "wallow",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "rolling around in mud or water",
+   "ex": "The rhino is wallowing in the mud.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "wal·low·ing",
+   "parts_say": "WAHL·loh·ing",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
+   "key": "wandered__verb",
+   "word": "wandered",
+   "headword": "wander",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "walked away with no plan",
+   "ex": "The puppy wandered off into the garden.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "wan·dered",
+   "parts_say": "WAHN·derd",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "want__verb",
@@ -68098,6 +70387,29 @@
    }
   },
   {
+   "key": "wash__verb",
+   "word": "wash",
+   "headword": "wash",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "clean with water",
+   "ex": "Wash your hands before you eat.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "w·ash",
+   "parts_say": "w·ahsh",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "wasn_t__verb",
    "word": "wasn't",
    "headword": "wasn't",
@@ -68133,7 +70445,7 @@
    "ex": "The brothers watched their sister.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "plantsplaces-624ed6",
@@ -68189,6 +70501,29 @@
    "parts": "w·atched",
    "parts_say": "w·ahcht",
    "parts_audio": "mixed",
+   "parts_flags": 0
+  },
+  {
+   "key": "watches__verb",
+   "word": "watches",
+   "headword": "watch",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "looks at and takes care of",
+   "ex": "The mother bird watches her babies.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "wa·tches",
+   "parts_say": "WAH·chuz",
+   "parts_audio": "tts",
    "parts_flags": 0
   },
   {
@@ -68358,7 +70693,7 @@
    "ex": "We play after school.",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465",
     "castle-f8893a",
@@ -68667,6 +71002,29 @@
     "surprisereunion-97620c"
    ],
    "uploaded": true
+  },
+  {
+   "key": "well__adv",
+   "word": "well",
+   "headword": "well",
+   "pos": "adverb",
+   "tier": "little",
+   "sites": 0,
+   "tokens": 0,
+   "d": "\"as well as\" means \"the same as\"",
+   "ex": "She sings as well as her sister.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": false,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "w·ell",
+   "parts_say": "w·el",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "went__verb",
@@ -69254,7 +71612,7 @@
    "ex": "Who is your teacher?",
    "pic": false,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "deltona-c5f010",
@@ -69500,6 +71858,29 @@
    "uploaded": true
   },
   {
+   "key": "wild__noun",
+   "word": "wild",
+   "headword": "wild",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "nature, where animals live free, not with people",
+   "ex": "Lions live in the wild.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "w·ild",
+   "parts_say": "w·ield",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "wildfire__noun",
    "word": "wildfire",
    "headword": "wildfire",
@@ -69518,6 +71899,29 @@
    "uploaded": true
   },
   {
+   "key": "wildlife__noun",
+   "word": "wildlife",
+   "headword": "wildlife",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "wild animals",
+   "ex": "We saw wildlife on our trip.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "wild·life",
+   "parts_say": "WIELD·lief",
+   "parts_audio": "cut",
+   "parts_flags": 0
+  },
+  {
    "key": "will__noun",
    "word": "will",
    "headword": "will",
@@ -69529,7 +71933,7 @@
    "ex": "Will wants to learn to read.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "fortmose-ac42aa"
    ],
@@ -69848,7 +72252,7 @@
    "ex": "A worm is an animal without legs.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "animalgroups-c5e465"
@@ -70161,6 +72565,29 @@
    "parts_flags": 0
   },
   {
+   "key": "wore__verb",
+   "word": "wore",
+   "headword": "wear out",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "\"wore them out\" means made them very tired",
+   "ex": "Playing all day wore them out.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "w·ore",
+   "parts_say": "w·or",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "work__force",
    "word": "work",
    "headword": "work",
@@ -70249,7 +72676,7 @@
    "ex": "My mom works at a hospital.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -70261,7 +72688,11 @@
    "clip_check": {
     "heard": "worked.",
     "fit": -1.32
-   }
+   },
+   "parts": "w·orked",
+   "parts_say": "w·erkt",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "workers__noun",
@@ -70345,7 +72776,7 @@
    "ex": "The world is big.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "energydebate-b9c81f",
@@ -70491,6 +72922,29 @@
     "heard": "Wouldn't...",
     "fit": -1.6
    }
+  },
+  {
+   "key": "wrap__verb",
+   "word": "wrap",
+   "headword": "wrap",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "put something all the way around another thing",
+   "ex": "Wrap the gift in paper.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "wr·ap",
+   "parts_say": "r·ap",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "wrapped__verb",
@@ -70676,7 +73130,7 @@
    "ex": "I wrote a letter to my grandma.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wherebegan-e64cc0"
    ],
@@ -71041,7 +73495,7 @@
    "ex": "The mother cat feeds her young.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1",
     "animalgroups-c5e465",
@@ -76936,7 +79390,8 @@
    "drummed__verb"
   ],
   "duck": [
-   "duck__verb"
+   "duck__verb",
+   "duck__noun"
   ],
   "ducks": [
    "ducks__noun"
@@ -80468,6 +82923,322 @@
   ],
   "nutrients": [
    "nutrients__noun"
+  ],
+  "africa": [
+   "africa__noun"
+  ],
+  "allowed": [
+   "allowed__adj"
+  ],
+  "author": [
+   "author__noun"
+  ],
+  "author's": [
+   "author_s__noun"
+  ],
+  "authors": [
+   "authors__noun"
+  ],
+  "baths": [
+   "baths__noun"
+  ],
+  "begged": [
+   "begged__verb"
+  ],
+  "biting": [
+   "biting__verb"
+  ],
+  "blind": [
+   "blind__adj"
+  ],
+  "book": [
+   "book__noun"
+  ],
+  "bottle": [
+   "bottle__noun"
+  ],
+  "bracelet": [
+   "bracelet__noun"
+  ],
+  "brought": [
+   "brought__verb"
+  ],
+  "calf": [
+   "calf__noun"
+  ],
+  "cared": [
+   "cared__verb"
+  ],
+  "connections": [
+   "connections__noun"
+  ],
+  "conservancy": [
+   "conservancy__noun"
+  ],
+  "couple": [
+   "couple__noun"
+  ],
+  "course": [
+   "course__noun"
+  ],
+  "cow": [
+   "cow__noun"
+  ],
+  "craig": [
+   "craig__name"
+  ],
+  "dinner": [
+   "dinner__noun"
+  ],
+  "drank": [
+   "drank__verb"
+  ],
+  "dries": [
+   "dries__verb"
+  ],
+  "examples": [
+   "examples__noun"
+  ],
+  "excited": [
+   "excited__adj"
+  ],
+  "forgets": [
+   "forgets__verb"
+  ],
+  "frames": [
+   "frames__noun"
+  ],
+  "friendship": [
+   "friendship__noun"
+  ],
+  "friendships": [
+   "friendships__noun"
+  ],
+  "fun": [
+   "fun__noun"
+  ],
+  "gallon": [
+   "gallon__noun"
+  ],
+  "greste": [
+   "greste__name"
+  ],
+  "grown": [
+   "grown__adj"
+  ],
+  "hatkoff": [
+   "hatkoff__name"
+  ],
+  "hippo": [
+   "hippo__noun"
+  ],
+  "hook": [
+   "hook__noun"
+  ],
+  "hope": [
+   "hope__noun"
+  ],
+  "instead": [
+   "instead__adv"
+  ],
+  "isabella": [
+   "isabella__name"
+  ],
+  "jade": [
+   "jade__noun"
+  ],
+  "juliana": [
+   "juliana__name"
+  ],
+  "kenya": [
+   "kenya__noun"
+  ],
+  "key": [
+   "key__adj"
+  ],
+  "kind": [
+   "kind__noun"
+  ],
+  "letter": [
+   "letter__noun"
+  ],
+  "lewa": [
+   "lewa__noun"
+  ],
+  "licked": [
+   "licked__verb"
+  ],
+  "lip": [
+   "lip__noun"
+  ],
+  "lola": [
+   "lola__name"
+  ],
+  "lola's": [
+   "lola_s__name"
+  ],
+  "lot": [
+   "lot__noun"
+  ],
+  "loved": [
+   "loved__verb"
+  ],
+  "lover's": [
+   "lover_s__noun"
+  ],
+  "meal": [
+   "meal__noun"
+  ],
+  "mother's": [
+   "mother_s__noun"
+  ],
+  "much": [
+   "much__adv"
+  ],
+  "nap": [
+   "nap__noun"
+  ],
+  "often": [
+   "often__adv"
+  ],
+  "pet": [
+   "pet__noun",
+   "pet__verb"
+  ],
+  "peter": [
+   "peter__name"
+  ],
+  "photos": [
+   "photos__noun"
+  ],
+  "play": [
+   "play__verb"
+  ],
+  "posed": [
+   "posed__verb"
+  ],
+  "protects": [
+   "protects__verb"
+  ],
+  "purpose": [
+   "purpose__noun"
+  ],
+  "rangers": [
+   "rangers__noun"
+  ],
+  "rhino": [
+   "rhino__noun"
+  ],
+  "rhino's": [
+   "rhino_s__noun"
+  ],
+  "rhinoceros": [
+   "rhinoceros__noun"
+  ],
+  "rhinos": [
+   "rhinos__noun"
+  ],
+  "roam": [
+   "roam__verb"
+  ],
+  "rolls": [
+   "rolls__verb"
+  ],
+  "rope": [
+   "rope__noun"
+  ],
+  "searched": [
+   "searched__verb"
+  ],
+  "sentence": [
+   "sentence__noun"
+  ],
+  "shaped": [
+   "shaped__verb"
+  ],
+  "shrubs": [
+   "shrubs__noun"
+  ],
+  "shy": [
+   "shy__adj"
+  ],
+  "spent": [
+   "spent__verb"
+  ],
+  "stays": [
+   "stays__verb"
+  ],
+  "sunscreen": [
+   "sunscreen__noun"
+  ],
+  "support": [
+   "support__verb"
+  ],
+  "sure": [
+   "sure__adj"
+  ],
+  "tiva": [
+   "tiva__name"
+  ],
+  "tiva's": [
+   "tiva_s__name"
+  ],
+  "twigs": [
+   "twigs__noun"
+  ],
+  "unlikely": [
+   "unlikely__adj"
+  ],
+  "upper": [
+   "upper__adj"
+  ],
+  "wallow": [
+   "wallow__verb"
+  ],
+  "wallowing": [
+   "wallowing__verb"
+  ],
+  "wandered": [
+   "wandered__verb"
+  ],
+  "wash": [
+   "wash__verb"
+  ],
+  "watches": [
+   "watches__verb"
+  ],
+  "well": [
+   "well__adv"
+  ],
+  "wild": [
+   "wild__noun"
+  ],
+  "wildlife": [
+   "wildlife__noun"
+  ],
+  "wore": [
+   "wore__verb"
+  ],
+  "wrap": [
+   "wrap__verb"
+  ],
+  "chairs": [
+   "chairs__noun"
+  ],
+  "hedgehog": [
+   "hedgehog__noun"
+  ],
+  "lollipop": [
+   "lollipop__noun"
+  ],
+  "mouse": [
+   "mouse__noun"
+  ],
+  "screams": [
+   "screams__verb"
+  ],
+  "toys": [
+   "toys__noun"
   ]
  },
  "pending": [],
