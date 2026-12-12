@@ -1,0 +1,28 @@
+{
+ "student": "Gavin",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-23-lola-and-tiva",
+   "title": "Reading 4 · Lola and Tiva: An Unlikely Friendship",
+   "book": "Wonders G2 Anthology (pgs. 88-92)",
+   "date": "2026-11-23",
+   "file": "sets/set3.json"
+  },
+  {
+   "id": "2026-11-07-big-red-lollipop",
+   "title": "Reading 2 · Big Red Lollipop",
+   "book": "Wonders G2 Anthology (pgs. 34-55)",
+   "date": "2026-11-07",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-10-29-help",
+   "title": "Reading 1 · Help! A Story of Friendship",
+   "book": "Wonders G2 Anthology (pgs. 10-30)",
+   "date": "2026-10-29",
+   "file": "sets/set1.json"
+  }
+ ]
+}

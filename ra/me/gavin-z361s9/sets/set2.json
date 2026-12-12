@@ -1,0 +1,420 @@
+{
+ "id": "2026-11-07-big-red-lollipop",
+ "title": "Reading 2 · Big Red Lollipop",
+ "book": "Wonders G2 Anthology (pgs. 34-55)",
+ "date": "2026-11-07",
+ "recording": "",
+ "lesson": "Big Red Lollipop, Reading 2",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "screams__verb",
+  "toys__noun",
+  "chairs__noun",
+  "again__adv",
+  "bring__verb"
+ ],
+ "why": {
+  "screams__verb": "dropped the -s (screams -> green)",
+  "toys__noun": "dropped the -s (toys -> horse)",
+  "chairs__noun": "dropped the -s (chairs -> chest)",
+  "again__adv": "again -> \"ever\"",
+  "bring__verb": "bring -> \"the\""
+ },
+ "queue": [
+  "hedgehog__noun",
+  "asked__verb",
+  "friend__noun",
+  "snake__noun",
+  "saved__keep_safe",
+  "taking__verb",
+  "stick__noun",
+  "peered__verb",
+  "squirrel__noun",
+  "rabbit__noun",
+  "tie__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "games__noun",
+   "falls__verb",
+   "says__verb",
+   "friends__noun"
+  ]
+ },
+ "sentence": {
+  "text": "There's going to be games and toys, cake and ice cream!",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set2.mp3",
+  "source": "remy tts",
+  "check": {
+   "words": [
+    "There's",
+    "going",
+    "to",
+    "be",
+    "games",
+    "and",
+    "toys,",
+    "cake",
+    "and",
+    "ice",
+    "cream!"
+   ],
+   "ids": [
+    1318,
+    338,
+    1016,
+    284,
+    307,
+    1830,
+    290,
+    14958,
+    11,
+    12187,
+    290,
+    4771,
+    8566,
+    0
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "rv": [
+    {
+     "i": 4,
+     "ids": [
+      1318,
+      338,
+      1016,
+      284,
+      307,
+      4461,
+      290,
+      14958,
+      11,
+      12187,
+      290,
+      4771,
+      8566,
+      0
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 5,
+     "ids": [
+      1318,
+      338,
+      1016,
+      284,
+      307,
+      1830,
+      545,
+      14958,
+      11,
+      12187,
+      290,
+      4771,
+      8566,
+      0
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 6,
+     "ids": [
+      1318,
+      338,
+      1016,
+      284,
+      307,
+      1830,
+      290,
+      8223,
+      11,
+      12187,
+      290,
+      4771,
+      8566,
+      0
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 8,
+     "ids": [
+      1318,
+      338,
+      1016,
+      284,
+      307,
+      1830,
+      290,
+      14958,
+      11,
+      12187,
+      545,
+      4771,
+      8566,
+      0
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      1318,
+      338,
+      1016,
+      284,
+      307,
+      1830,
+      290,
+      14958,
+      11,
+      12187,
+      290,
+      4771,
+      21108,
+      8566,
+      0
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13,
+       14
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 79.2,
+  "wcpm": 86
+ }
+}

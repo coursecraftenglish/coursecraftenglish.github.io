@@ -1,0 +1,277 @@
+{
+ "id": "2026-11-23-lola-and-tiva",
+ "title": "Reading 4 · Lola and Tiva: An Unlikely Friendship",
+ "book": "Wonders G2 Anthology (pgs. 88-92)",
+ "date": "2026-11-23",
+ "recording": "",
+ "lesson": "Lola and Tiva: An Unlikely Friendship, Reading 4",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "leaves__plant",
+  "dogs__noun",
+  "tried__verb",
+  "worked__verb",
+  "take__verb"
+ ],
+ "why": {
+  "leaves__plant": "dropped the -s (leaves -> these)",
+  "dogs__noun": "dropped the -s (dogs -> that)",
+  "tried__verb": "tried -> \"turned\" x2",
+  "worked__verb": "worked -> \"looked\"",
+  "take__verb": "take -> \"to\""
+ },
+ "queue": [
+  "care__noun",
+  "climb__verb",
+  "rhinos__noun",
+  "house__noun",
+  "dog__noun",
+  "became__verb",
+  "gallon__noun",
+  "licked__verb",
+  "begged__verb",
+  "nap__noun",
+  "pet__noun",
+  "screams__verb",
+  "toys__noun",
+  "chairs__noun",
+  "again__adv"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "rhinos__noun",
+   "rangers__noun",
+   "things__noun",
+   "pictures__noun"
+  ]
+ },
+ "sentence": {
+  "text": "She tried to climb things.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set3.mp3",
+  "source": "narration lolativa-9cef4f",
+  "check": {
+   "words": [
+    "She",
+    "tried",
+    "to",
+    "climb",
+    "things."
+   ],
+   "ids": [
+    1375,
+    3088,
+    284,
+    12080,
+    1243,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      1375,
+      2900,
+      284,
+      12080,
+      1243,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      1375,
+      2111,
+      284,
+      12080,
+      1243,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1375,
+      3088,
+      673,
+      12080,
+      1243,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      1375,
+      3088,
+      1210,
+      12080,
+      1243,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      1375,
+      3088,
+      284,
+      4618,
+      1243,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1375,
+      3088,
+      284,
+      12080,
+      766,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 81.8,
+  "wcpm": 86
+ }
+}

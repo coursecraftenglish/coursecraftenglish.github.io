@@ -1,9 +1,9 @@
 {
  "id": "2026-11-08-parts-of-plants",
  "title": "Chapter 1 Lessons 2-3 · Parts of Plants",
- "book": "A Closer Look G1 (pgs. 28-39)",
+ "book": "A Closer Look G1 (pgs. 28-41)",
  "date": "2026-11-08",
- "recording": "",
+ "recording": " + part 3 (pp.40-41, analysed 2026-12-12)",
  "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
  "made": "2026-12-11",
  "show": 5,
@@ -22,6 +22,7 @@
   "seeds__noun": "dropped the -s (seeds -> large)"
  },
  "queue": [
+  "classify__verb",
   "observe__verb",
   "infer__verb",
   "describe__verb",
@@ -387,6 +388,6 @@
  },
  "analysis": {
   "accuracy": 80.1,
-  "wcpm": 33
+  "wcpm": 36
  }
 }

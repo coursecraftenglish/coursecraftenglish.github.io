@@ -1,0 +1,493 @@
+{
+ "id": "2026-11-15-lola-and-tiva",
+ "title": "Reading 4 · Lola and Tiva: An Unlikely Friendship",
+ "book": "Wonders G2 Anthology (pgs. 82-99)",
+ "date": "2026-11-15",
+ "recording": "",
+ "lesson": "Lola and Tiva: An Unlikely Friendship, Reading 4",
+ "made": "2026-12-11",
+ "show": 5,
+ "words": [
+  "things__noun",
+  "rangers__noun",
+  "needed__verb",
+  "bugs__insect",
+  "rhinos__noun"
+ ],
+ "why": {
+  "things__noun": "dropped the -s (things -> since)",
+  "rangers__noun": "dropped the -s (rangers -> stingered)",
+  "needed__verb": "needed -> \"needs\" x4",
+  "bugs__insect": "dropped the -s (bugs -> baby)",
+  "rhinos__noun": "dropped the -s (rhinos -> reno)"
+ },
+ "queue": [
+  "baths__noun",
+  "called__verb",
+  "knew__verb",
+  "wanted__verb",
+  "shrubs__noun",
+  "twigs__noun",
+  "calf__noun",
+  "stays__verb",
+  "watches__verb",
+  "rhinoceros__noun",
+  "became__verb",
+  "animal__noun",
+  "worked__verb",
+  "big__adj",
+  "really__adv"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "shrubs__noun",
+   "twigs__noun",
+   "sticks__noun",
+   "stays__verb"
+  ]
+ },
+ "sentence": {
+  "text": "When a rhino rolls in the mud, it is called wallowing.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set3.mp3",
+  "source": "narration lolativa-9cef4f",
+  "check": {
+   "words": [
+    "When",
+    "a",
+    "rhino",
+    "rolls",
+    "in",
+    "the",
+    "mud,",
+    "it",
+    "is",
+    "called",
+    "wallowing."
+   ],
+   "ids": [
+    1649,
+    257,
+    9529,
+    2879,
+    14088,
+    287,
+    262,
+    17492,
+    11,
+    340,
+    318,
+    1444,
+    3355,
+    7855,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12,
+     13,
+     14
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      531,
+      257,
+      9529,
+      2879,
+      14088,
+      287,
+      262,
+      17492,
+      11,
+      340,
+      318,
+      1444,
+      3355,
+      7855,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      810,
+      257,
+      9529,
+      2879,
+      14088,
+      287,
+      262,
+      17492,
+      11,
+      340,
+      318,
+      1444,
+      3355,
+      7855,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      11752,
+      257,
+      9529,
+      2879,
+      14088,
+      287,
+      262,
+      17492,
+      11,
+      340,
+      318,
+      1444,
+      3355,
+      7855,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      810,
+      257,
+      9529,
+      2879,
+      14088,
+      287,
+      262,
+      17492,
+      11,
+      340,
+      318,
+      1444,
+      3355,
+      7855,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      1649,
+      530,
+      9529,
+      2879,
+      14088,
+      287,
+      262,
+      17492,
+      11,
+      340,
+      318,
+      1444,
+      3355,
+      7855,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      1649,
+      286,
+      9529,
+      2879,
+      14088,
+      287,
+      262,
+      17492,
+      11,
+      340,
+      318,
+      1444,
+      3355,
+      7855,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13,
+       14
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 73.7,
+  "wcpm": 48
+ }
+}
