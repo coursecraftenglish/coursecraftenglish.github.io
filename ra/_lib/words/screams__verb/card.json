@@ -1,0 +1,125 @@
+{
+ "key": "screams__verb",
+ "word": "screams",
+ "exact_form": "screams",
+ "headword": "scream",
+ "part_of_speech": "verb",
+ "definition": "shouts in a very loud, high voice",
+ "example": "She screams when she sees a spider.",
+ "sense_note": "Meaning: shouts in a very loud, high voice",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Reading Practice Pages",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "scream",
+    "say": "scream",
+    "ph": [
+     "S",
+     "K",
+     "R",
+     "IY",
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "S",
+   "K",
+   "R",
+   "IY1",
+   "M",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.678,
+    "join": {
+     "whisper": "Screams.",
+     "parakeet": "Screams!",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.9,
+      "gop": -0.487,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "Scream!",
+      "parakeet": "Scream",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": -1.126,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.76,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

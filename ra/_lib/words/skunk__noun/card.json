@@ -33,5 +33,64 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sk",
+    "say": "sk",
+    "ph": [
+     "S",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "unk",
+    "say": "ungk",
+    "ph": [
+     "AH",
+     "NG",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "S",
+   "K",
+   "AH1",
+   "NG",
+   "K"
+  ],
+  "audio": {
+   "method": "slow",
+   "take": "slow",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {},
+  "flags": [
+   "phone alignment failed on the library clip"
+  ],
+  "built": "2026-12-12",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "the word clip could not be split into parts, so every part plays the whole word slowly",
+  "file": "slow.mp3"
  }
 }
