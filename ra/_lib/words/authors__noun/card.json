@@ -1,0 +1,123 @@
+{
+ "key": "authors__noun",
+ "word": "authors",
+ "exact_form": "authors",
+ "headword": "author",
+ "part_of_speech": "noun",
+ "definition": "people who write books",
+ "example": "The authors wrote the book together.",
+ "sense_note": "Meaning: people who write books",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "au",
+    "say": "AW",
+    "ph": [
+     "AO"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "thors",
+    "say": "therz",
+    "ph": [
+     "TH",
+     "ER",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "AO1",
+   "TH",
+   "ER0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.117,
+    "join": {
+     "whisper": "authors.",
+     "parakeet": "Authors",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.2,
+      "gop": -0.396,
+      "gop_alt": [
+       "AO",
+       "AA"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Others",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.63,
+      "gop": -0.236,
+      "gop_alt": [
+       "TH",
+       "DH"
+      ],
+      "whisper": "others.",
+      "parakeet": "Authors",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

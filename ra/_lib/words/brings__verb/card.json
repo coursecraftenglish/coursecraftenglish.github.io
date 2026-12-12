@@ -29,5 +29,97 @@
   "source_site": "familiesworking-531dc5",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "bring",
+    "say": "bring",
+    "ph": [
+     "B",
+     "R",
+     "IH",
+     "NG"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "B",
+   "R",
+   "IH1",
+   "NG",
+   "Z"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Mark",
+   "base_clip": "bring__verb",
+   "tts_text": null,
+   "per_part": [
+    "word",
+    "word"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.957,
+    "join": {
+     "whisper": "Bring.",
+     "parakeet": "Bring",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.54,
+      "gop": 0.026,
+      "gop_alt": [
+       "NG",
+       "N"
+      ],
+      "whisper": "Bring.",
+      "parakeet": "Bring",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.3,
+      "gop": 0.614,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

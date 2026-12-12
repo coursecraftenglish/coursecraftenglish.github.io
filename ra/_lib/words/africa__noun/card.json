@@ -1,0 +1,150 @@
+{
+ "key": "africa__noun",
+ "word": "africa",
+ "exact_form": "Africa",
+ "headword": "Africa",
+ "part_of_speech": "noun (place)",
+ "definition": "a very big land with many countries; Kenya is in Africa",
+ "example": "Lions and elephants live in Africa.",
+ "sense_note": "Meaning: a very big land with many countries; Kenya is in Africa",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "af",
+    "say": "AF",
+    "ph": [
+     "AE",
+     "F"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ri",
+    "say": "rih",
+    "ph": [
+     "R",
+     "IH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ca",
+    "say": "kuh",
+    "ph": [
+     "K",
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: AF · rih · kuh.",
+  "pron": [
+   "AE1",
+   "F",
+   "R",
+   "IH0",
+   "K",
+   "AH0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.014,
+    "join": {
+     "whisper": "Africa.",
+     "parakeet": "Africa",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.163,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Africa",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.12,
+      "gop": 0.051,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "for",
+      "parakeet": "Trick",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -0.873,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Okay.",
+      "parakeet": "Yeah",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1,
+   2
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

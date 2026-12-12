@@ -1,0 +1,125 @@
+{
+ "key": "biting__verb",
+ "word": "biting",
+ "exact_form": "biting",
+ "headword": "bite",
+ "part_of_speech": "verb",
+ "definition": "cutting something with teeth",
+ "example": "The bugs are biting my arm.",
+ "sense_note": "Meaning: cutting something with teeth",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "bi",
+    "say": "BY",
+    "ph": [
+     "B",
+     "AY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ting",
+    "say": "ting",
+    "ph": [
+     "T",
+     "IH",
+     "NG"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "B",
+   "AY1",
+   "T",
+   "IH0",
+   "NG"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.381,
+    "join": {
+     "whisper": "Bye, ring.",
+     "parakeet": "Biting.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.39,
+      "gop": 0.122,
+      "gop_alt": [
+       "B",
+       "P"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "Bye.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": -0.859,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

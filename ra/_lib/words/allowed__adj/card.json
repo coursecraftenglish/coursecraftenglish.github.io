@@ -1,0 +1,124 @@
+{
+ "key": "allowed__adj",
+ "word": "allowed",
+ "exact_form": "allowed",
+ "headword": "allow",
+ "part_of_speech": "adjective",
+ "definition": "OK to do; you have permission",
+ "example": "Dogs are not allowed in the shop.",
+ "sense_note": "Meaning: OK to do; you have permission",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "al",
+    "say": "ul",
+    "ph": [
+     "AH",
+     "L"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "lowed",
+    "say": "LOWD",
+    "ph": [
+     "L",
+     "AW",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "AH0",
+   "L",
+   "AW1",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.401,
+    "join": {
+     "whisper": "a loud.",
+     "parakeet": "Aloud.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -0.102,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "A",
+      "parakeet": "A lack.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.6,
+      "gop": -0.095,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "allowed.",
+      "parakeet": "Allowed.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}
