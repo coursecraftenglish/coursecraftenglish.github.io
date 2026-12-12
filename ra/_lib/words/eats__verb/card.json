@@ -40,5 +40,90 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "eat",
+    "say": "eat",
+    "ph": [
+     "IY",
+     "T"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end: sss!",
+  "pron": [
+   "IY1",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Remy",
+   "base_clip": "eat__verb",
+   "tts_text": null,
+   "per_part": [
+    "word",
+    "word"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.772,
+    "join": {
+     "whisper": "Eat.",
+     "parakeet": "Eat.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.4,
+      "gop": -0.512,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "Eat.",
+      "parakeet": "Eat.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.3,
+      "gop": 0.0,
+      "gop_alt": null,
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.96,
+       "dur": 0.3,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

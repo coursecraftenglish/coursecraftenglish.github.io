@@ -29,5 +29,97 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hand",
+    "say": "hand",
+    "ph": [
+     "HH",
+     "AE",
+     "N",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "HH",
+   "AE1",
+   "N",
+   "D",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.93,
+    "join": {
+     "whisper": "Hands!",
+     "parakeet": "Hands.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.92,
+      "gop": -0.279,
+      "gop_alt": [
+       "AE",
+       "AA"
+      ],
+      "whisper": "Hands!",
+      "parakeet": "Hands",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.28,
+      "gop": 2.219,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "[SOUND]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.98,
+       "dur": 0.26,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

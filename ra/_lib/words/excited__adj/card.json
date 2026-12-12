@@ -1,0 +1,152 @@
+{
+ "key": "excited__adj",
+ "word": "excited",
+ "exact_form": "excited",
+ "headword": "excited",
+ "part_of_speech": "adjective",
+ "definition": "very happy and full of energy about something",
+ "example": "The children are excited about the trip.",
+ "sense_note": "Meaning: very happy and full of energy about something",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ex",
+    "say": "ik",
+    "ph": [
+     "IH",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ci",
+    "say": "SY",
+    "ph": [
+     "S",
+     "AY"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ted",
+    "say": "tud",
+    "ph": [
+     "T",
+     "AH",
+     "D"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "x says two sounds: ks.",
+  "pron": [
+   "IH0",
+   "K",
+   "S",
+   "AY1",
+   "T",
+   "AH0",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.25,
+    "join": {
+     "whisper": "Excited.",
+     "parakeet": "Excited.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": -999999974.606,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "It's not a good idea.",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.683,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Excited.",
+      "parakeet": "Site",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.38,
+      "gop": -2.278,
+      "gop_alt": [
+       "D",
+       "G"
+      ],
+      "whisper": "It did.",
+      "parakeet": "He did.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1,
+   2
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

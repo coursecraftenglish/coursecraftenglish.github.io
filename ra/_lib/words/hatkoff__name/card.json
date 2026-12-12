@@ -1,0 +1,27 @@
+{
+ "key": "hatkoff__name",
+ "word": "hatkoff",
+ "exact_form": "Hatkoff",
+ "headword": "Hatkoff",
+ "part_of_speech": "name",
+ "definition": "a family name; the Hatkoffs wrote this book",
+ "example": "The Hatkoff family writes books.",
+ "sense_note": "Meaning: a family name; the Hatkoffs wrote this book",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null
+}

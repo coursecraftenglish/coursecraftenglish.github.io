@@ -1,0 +1,120 @@
+{
+ "key": "forgets__verb",
+ "word": "forgets",
+ "exact_form": "forgets",
+ "headword": "forget",
+ "part_of_speech": "verb",
+ "definition": "does not remember",
+ "example": "He often forgets his hat.",
+ "sense_note": "Meaning: does not remember",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "for",
+    "say": "fer",
+    "ph": [
+     "F",
+     "ER"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "gets",
+    "say": "GETS",
+    "ph": [
+     "G",
+     "EH",
+     "T",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "F",
+   "ER0",
+   "G",
+   "EH1",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.778,
+    "join": {
+     "whisper": "For gets.",
+     "parakeet": "Forgets.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.15,
+      "gop": 0.567,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "For",
+      "parakeet": "For",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.66,
+      "gop": 0.011,
+      "gop_alt": [
+       "G",
+       "K"
+      ],
+      "whisper": "Get.",
+      "parakeet": "Forgets.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

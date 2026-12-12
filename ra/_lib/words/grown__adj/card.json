@@ -1,0 +1,124 @@
+{
+ "key": "grown__adj",
+ "word": "grown",
+ "exact_form": "grown",
+ "headword": "grown",
+ "part_of_speech": "adjective",
+ "definition": "full-grown: as big as it will ever get",
+ "example": "The grown rhino is very big.",
+ "sense_note": "Meaning: full-grown: as big as it will ever get",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "gr",
+    "say": "gr",
+    "ph": [
+     "G",
+     "R"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "own",
+    "say": "ohn",
+    "ph": [
+     "OW",
+     "N"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "G",
+   "R",
+   "OW1",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.006,
+    "join": {
+     "whisper": "Ground.",
+     "parakeet": "Grown",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -0.063,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Grub",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": -0.113,
+      "gop_alt": [
+       "OW",
+       "UW"
+      ],
+      "whisper": "[MUSIC PLAYING]",
+      "parakeet": "Prone",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}
