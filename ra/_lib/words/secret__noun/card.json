@@ -29,5 +29,8 @@
   "source_site": "deltona-c5f010",
   "voice": "unknown"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
 }

@@ -21,6 +21,13 @@
  "other_definitions": [],
  "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
  "picture": null,
- "clip": null,
- "say": null
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
 }
