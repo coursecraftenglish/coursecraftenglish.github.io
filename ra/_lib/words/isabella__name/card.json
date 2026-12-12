@@ -1,0 +1,170 @@
+{
+ "key": "isabella__name",
+ "word": "isabella",
+ "exact_form": "Isabella",
+ "headword": "Isabella",
+ "part_of_speech": "name",
+ "definition": "a girl's name; Isabella Hatkoff is one of the writers of this book",
+ "example": "Isabella likes animals.",
+ "sense_note": "Meaning: a girl's name; Isabella Hatkoff is one of the writers of this book",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "is",
+    "say": "iz",
+    "ph": [
+     "IH",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "a",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "bel",
+    "say": "BEL",
+    "ph": [
+     "B",
+     "EH",
+     "L"
+    ],
+    "clip": "part3.mp3"
+   },
+   {
+    "t": "la",
+    "say": "luh",
+    "ph": [
+     "L",
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 2,
+  "tip": "Clap the parts: iz · uh · BEL · luh.",
+  "pron": [
+   "IH2",
+   "Z",
+   "AH0",
+   "B",
+   "EH1",
+   "L",
+   "AH0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow",
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.031,
+    "join": {
+     "whisper": "Isabella.",
+     "parakeet": "Isabella",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.2,
+      "gop": 0.142,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "Is it?",
+      "parakeet": "Is it",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.11,
+      "gop": -0.353,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "The",
+      "parakeet": "The",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.284,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Bella.",
+      "parakeet": "Abela.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": 0.149,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "Hello.",
+      "parakeet": "Hoa.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1,
+   3
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

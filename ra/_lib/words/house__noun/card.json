@@ -29,5 +29,122 @@
   "source_site": "castle-f8893a",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "h",
+    "say": "h",
+    "ph": [
+     "HH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ouse",
+    "say": "ows",
+    "ph": [
+     "AW",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "HH",
+   "AW1",
+   "S"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "H.",
+    "Ows."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.119,
+    "join": {
+     "whisper": "House.",
+     "parakeet": "House",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.14,
+      "gop": 90909089.643,
+      "gop_alt": null,
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.62,
+      "gop": 0.075,
+      "gop_alt": [
+       "S",
+       "SH"
+      ],
+      "whisper": "House.",
+      "parakeet": "House",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.506,
+    "join": {
+     "whisper": "H. O.",
+     "parakeet": "H. Ows.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.49,
+      "gop": 199999997.358,
+      "gop_alt": null,
+      "whisper": "H.",
+      "parakeet": "Ouch.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": 0.024,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Ours.",
+      "parakeet": "Ows",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

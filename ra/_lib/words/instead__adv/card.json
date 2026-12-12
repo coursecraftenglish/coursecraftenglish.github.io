@@ -1,0 +1,123 @@
+{
+ "key": "instead__adv",
+ "word": "instead",
+ "exact_form": "Instead",
+ "headword": "instead",
+ "part_of_speech": "adverb",
+ "definition": "in place of something else",
+ "example": "I want juice instead of milk.",
+ "sense_note": "Meaning: in place of something else",
+ "tier": "little",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "in",
+    "say": "in",
+    "ph": [
+     "IH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "stead",
+    "say": "STED",
+    "ph": [
+     "S",
+     "T",
+     "EH",
+     "D"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "IH2",
+   "N",
+   "S",
+   "T",
+   "EH1",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.144,
+    "join": {
+     "whisper": "Instead.",
+     "parakeet": "Instead,",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": -0.392,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "in",
+      "parakeet": "And",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.133,
+      "gop_alt": [
+       "D",
+       "T"
+      ],
+      "whisper": "Instead.",
+      "parakeet": "Instead.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

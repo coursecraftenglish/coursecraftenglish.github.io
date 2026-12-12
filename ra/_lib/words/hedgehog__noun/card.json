@@ -1,0 +1,127 @@
+{
+ "key": "hedgehog__noun",
+ "word": "hedgehog",
+ "exact_form": "Hedgehog",
+ "headword": "hedgehog",
+ "part_of_speech": "noun",
+ "definition": "a small animal with sharp spikes on its back",
+ "example": "The hedgehog rolls into a ball.",
+ "sense_note": "Meaning: a small animal with sharp spikes on its back",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Reading Practice Pages",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hedge",
+    "say": "HEJ",
+    "ph": [
+     "HH",
+     "EH",
+     "JH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "hog",
+    "say": "hog",
+    "ph": [
+     "HH",
+     "AA",
+     "G"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "HH",
+   "EH1",
+   "JH",
+   "HH",
+   "AA2",
+   "G"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.316,
+    "join": {
+     "whisper": "Hedgehog!",
+     "parakeet": "Hedgehog",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": -0.674,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Hedge.",
+      "parakeet": "Hedge",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.38,
+      "gop": -0.135,
+      "gop_alt": [
+       "G",
+       "D"
+      ],
+      "whisper": "Todd.",
+      "parakeet": "Tog",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

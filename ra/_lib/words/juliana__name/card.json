@@ -1,0 +1,169 @@
+{
+ "key": "juliana__name",
+ "word": "juliana",
+ "exact_form": "Juliana",
+ "headword": "Juliana",
+ "part_of_speech": "name",
+ "definition": "a girl's name; Juliana Hatkoff is one of the writers of this book",
+ "example": "Juliana writes stories.",
+ "sense_note": "Meaning: a girl's name; Juliana Hatkoff is one of the writers of this book",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ju",
+    "say": "joo",
+    "ph": [
+     "JH",
+     "UW"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "li",
+    "say": "lee",
+    "ph": [
+     "L",
+     "IY"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "an",
+    "say": "AN",
+    "ph": [
+     "AE",
+     "N"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "a",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "part4.mp3"
+   }
+  ],
+  "stress": 2,
+  "tip": "Clap the parts: joo · lee · AN · uh.",
+  "pron": [
+   "JH",
+   "UW2",
+   "L",
+   "IY0",
+   "AE1",
+   "N",
+   "AH0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow",
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.02,
+    "join": {
+     "whisper": "Julianna.",
+     "parakeet": "Juliana",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.19,
+      "gop": -1.562,
+      "gop_alt": [
+       "UW",
+       "UH"
+      ],
+      "whisper": "You",
+      "parakeet": "Ju",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.24,
+      "gop": -1.188,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Julia?",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.32,
+      "gop": -1.348,
+      "gop_alt": [
+       "AE",
+       "AA"
+      ],
+      "whisper": "Yeah, I know.",
+      "parakeet": "Beyond them.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.25,
+      "gop": -0.56,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1,
+   2
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

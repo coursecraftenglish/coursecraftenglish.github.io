@@ -34,5 +34,153 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "h",
+    "say": "h",
+    "ph": [
+     "HH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "op",
+    "say": "ahp",
+    "ph": [
+     "AA",
+     "P"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "HH",
+   "AA1",
+   "P"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.125,
+    "join": {
+     "whisper": "Hop!",
+     "parakeet": "Hop.",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.09,
+      "gop": 249999998.387,
+      "gop_alt": null,
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.829,
+      "gop_alt": [
+       "AA",
+       "AO"
+      ],
+      "whisper": "Up.",
+      "parakeet": "Hop",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.19,
+    "join": {
+     "whisper": "H.",
+     "parakeet": "H a",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.52,
+      "gop": 0.0,
+      "gop_alt": null,
+      "whisper": "H.",
+      "parakeet": "Eight.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.2,
+      "gop": -0.14,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Ah.",
+      "parakeet": "Oh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.3,
+    "join": {
+     "whisper": "H.",
+     "parakeet": "H pop.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.52,
+      "gop": 0.0,
+      "gop_alt": null,
+      "whisper": "H.",
+      "parakeet": "Eight.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.829,
+      "gop_alt": [
+       "AA",
+       "AO"
+      ],
+      "whisper": "Up.",
+      "parakeet": "Hop",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
