@@ -30,5 +30,8 @@
   "source_site": "castle-f8893a",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ }
 }
