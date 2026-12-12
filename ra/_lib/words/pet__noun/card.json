@@ -1,0 +1,161 @@
+{
+ "key": "pet__noun",
+ "word": "pet",
+ "exact_form": "pet",
+ "headword": "pet",
+ "part_of_speech": "noun",
+ "definition": "an animal that lives with you at home",
+ "example": "My pet cat sleeps on my bed.",
+ "sense_note": "Meaning: an animal that lives with you at home",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), made 2026-12-12 for the Lola and Tiva read-along",
+  "checked": "checked 2026-12-12 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "p",
+    "say": "p",
+    "ph": [
+     "P"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "et",
+    "say": "et",
+    "ph": [
+     "EH",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "P",
+   "EH1",
+   "T"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "P.",
+    "Et."
+   ],
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.051,
+    "join": {
+     "whisper": "Pat.",
+     "parakeet": "Pet",
+     "heard_word": true,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.14,
+      "gop": -0.469,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": 0.063,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "At",
+      "parakeet": "Peter.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.182,
+    "join": {
+     "whisper": "at",
+     "parakeet": "B et",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.18,
+      "gop": 0.58,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Buh",
+      "parakeet": "Buh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.371,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "EH",
+      "parakeet": "Et",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

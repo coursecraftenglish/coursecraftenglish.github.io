@@ -1,0 +1,120 @@
+{
+ "key": "peter__name",
+ "word": "peter",
+ "exact_form": "Peter",
+ "headword": "Peter",
+ "part_of_speech": "name",
+ "definition": "a man's name; Peter Greste took the photos for this book",
+ "example": "Peter takes photos.",
+ "sense_note": "Meaning: a man's name; Peter Greste took the photos for this book",
+ "tier": "name",
+ "frequency": {
+  "sites": 1,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "lolativa-site"
+ ],
+ "other_definitions": [],
+ "picture": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-12",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pe",
+    "say": "PEE",
+    "ph": [
+     "P",
+     "IY"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ter",
+    "say": "ter",
+    "ph": [
+     "T",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "P",
+   "IY1",
+   "T",
+   "ER0"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.237,
+    "join": {
+     "whisper": "Peter.",
+     "parakeet": "Peter",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -1.393,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Peace.",
+      "parakeet": "Pete",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": -0.549,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Peter.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}
