@@ -4,6 +4,13 @@
  "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
  "sets": [
   {
+   "id": "2026-12-12-what-animals-need",
+   "title": "Chapter 3 Lesson 2 · What Animals Need to Live",
+   "book": "A Closer Look G1 (pgs. 94-101)",
+   "date": "2026-12-12",
+   "file": "sets/set7.json"
+  },
+  {
    "id": "2026-12-01-all-kinds-of-animals",
    "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
    "book": "A Closer Look G1 (pgs. 86-93)",
