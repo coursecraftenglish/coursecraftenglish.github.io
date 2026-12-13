@@ -1,0 +1,247 @@
+{
+ "id": "2026-12-12-what-animals-need",
+ "title": "Chapter 3 Lesson 2 · What Animals Need to Live",
+ "book": "A Closer Look G1 (pgs. 94-101)",
+ "date": "2026-12-12",
+ "recording": "",
+ "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
+ "made": "2026-12-12",
+ "show": 5,
+ "words": [
+  "needs__noun",
+  "noses__noun",
+  "kinds__noun",
+  "gills__noun",
+  "think__verb"
+ ],
+ "why": {
+  "needs__noun": "dropped the -s (needs -> need x2); \"meet its needs\" comes back in every Chapter 3 lesson",
+  "noses__noun": "dropped the -s (noses -> nose x2)",
+  "kinds__noun": "dropped the -s (kinds -> kind x2)",
+  "gills__noun": "gills -> \"girls\", \"airs\"; lesson vocabulary word",
+  "think__verb": "th said like s (think -> \"sink\"); Think, Talk, and Write comes back in every lesson"
+ },
+ "queue": [
+  "animals__noun",
+  "parts__noun",
+  "investigate__verb",
+  "meet__need",
+  "classify__verb",
+  "water__noun",
+  "insects__noun",
+  "giraffes__noun",
+  "reptiles__noun",
+  "ants__noun",
+  "nests__noun",
+  "spiders__noun",
+  "swim__verb",
+  "amphibians__noun",
+  "groups__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "animals__noun",
+   "parts__noun",
+   "wings__noun",
+   "legs__noun",
+   "eyes__noun"
+  ]
+ },
+ "sentence": {
+  "text": "Gills help fish breathe under water.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set7.mp3",
+  "source": "narration animalneeds-3ef9c9",
+  "check": {
+   "words": [
+    "Gills",
+    "help",
+    "fish",
+    "breathe",
+    "under",
+    "water."
+   ],
+   "ids": [
+    402,
+    2171,
+    1037,
+    5916,
+    18044,
+    739,
+    1660,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      37112,
+      1037,
+      5916,
+      18044,
+      739,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      4813,
+      1037,
+      5916,
+      18044,
+      739,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      402,
+      2171,
+      703,
+      5916,
+      18044,
+      739,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      402,
+      2171,
+      1037,
+      5916,
+      9059,
+      739,
+      1660,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 76.9,
+  "wcpm": 42
+ }
+}
