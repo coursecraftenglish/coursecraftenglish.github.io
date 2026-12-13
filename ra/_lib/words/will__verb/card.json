@@ -1,0 +1,15 @@
+{
+ "word": "will",
+ "exact_form": "will",
+ "headword": "will",
+ "part_of_speech": "verb",
+ "definition": "a word we use to talk about what is going to happen",
+ "example": "I will see you tomorrow.",
+ "tier": "little",
+ "source_sites": [
+  "turtle-11b68a"
+ ],
+ "picture_from": null,
+ "clip_from": null,
+ "sense_note": "Other meaning: will__noun; clip can reuse ../will__noun/clip.mp3"
+}
