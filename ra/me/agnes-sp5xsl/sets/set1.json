@@ -1,0 +1,324 @@
+{
+ "id": "2026-11-27-animal-groups",
+ "title": "Chapter 2 Lesson 1 · Animal Groups",
+ "book": "A Closer Look G2 (pgs. 48-55)",
+ "date": "2026-11-27",
+ "recording": "",
+ "lesson": "Animal Groups, Chapter 2 Lesson 1",
+ "made": "2026-12-13",
+ "show": 5,
+ "words": [
+  "vocabulary__noun",
+  "classify__verb",
+  "animals__noun",
+  "stay__verb",
+  "safe__adj"
+ ],
+ "why": {
+  "vocabulary__noun": "vocabulary -> \"octopus\" x2; comes back in every lesson",
+  "classify__verb": "classify -> \"certified\" x2; comes back in every lesson",
+  "animals__noun": "animals -> \"from\" x2",
+  "stay__verb": "stay -> \"say\"",
+  "safe__adj": "safe -> \"take\""
+ },
+ "queue": [
+  "big__adj",
+  "mammal__noun",
+  "body__noun",
+  "pictures__noun",
+  "live__verb",
+  "young__adj",
+  "helps__verb",
+  "birds__noun",
+  "lives__noun",
+  "cycle__noun",
+  "hatch__verb",
+  "eggs__noun",
+  "larva__noun",
+  "adaptation__noun",
+  "amphibian__noun"
+ ],
+ "sound": null,
+ "sentence": {
+  "text": "Scientists classify animals into two main groups.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "narration animalgroups-c5e465",
+  "check": {
+   "words": [
+    "Scientists",
+    "classify",
+    "animals",
+    "into",
+    "two",
+    "main",
+    "groups."
+   ],
+   "ids": [
+    23782,
+    36509,
+    4695,
+    656,
+    734,
+    1388,
+    2628,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      5176,
+      36509,
+      4695,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      23782,
+      15704,
+      4695,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      23782,
+      923,
+      4695,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      23782,
+      10090,
+      4695,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "ids": [
+      23782,
+      269,
+      824,
+      4695,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "ids": [
+      23782,
+      36509,
+      422,
+      656,
+      734,
+      1388,
+      2628,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 73.5,
+  "wcpm": 73
+ }
+}

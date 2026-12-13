@@ -36,5 +36,143 @@
   "source_site": "energydebate-b9c81f",
   "voice": "Remy"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "mil",
+    "say": "MIL",
+    "ph": [
+     "M",
+     "IH",
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "lions",
+    "say": "yunz",
+    "ph": [
+     "Y",
+     "AH",
+     "N",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "M",
+   "IH1",
+   "L",
+   "Y",
+   "AH0",
+   "N",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.147,
+    "join": {
+     "whisper": "Millions.",
+     "parakeet": "Millions.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": -0.13,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "Millie.",
+      "parakeet": "Million",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.66,
+      "gop": -0.382,
+      "gop_alt": [
+       "N",
+       "M"
+      ],
+      "whisper": "Please.",
+      "parakeet": "Billions.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.059,
+    "join": {
+     "whisper": "May the humans.",
+     "parakeet": "Mer Juns.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.4,
+      "gop": -1.482,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "Minnie.",
+      "parakeet": "Min",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.51,
+      "gop": -0.066,
+      "gop_alt": [
+       "Y",
+       "IY"
+      ],
+      "whisper": "Yuns.",
+      "parakeet": "Yuns",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

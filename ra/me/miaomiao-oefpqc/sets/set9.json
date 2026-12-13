@@ -1,0 +1,465 @@
+{
+ "id": "2026-12-06-mountain-of-history",
+ "title": "Reading 5 · A Mountain of History",
+ "book": "Wonders G3 Anthology (pgs. 94-97)",
+ "date": "2026-12-06",
+ "recording": "2026-12-06 A Mountain of History (pgs. 94-97)",
+ "lesson": "A Mountain of History, Reading 5",
+ "made": "2026-12-13",
+ "show": 5,
+ "words": [
+  "presidents__noun",
+  "faces__noun",
+  "visitors__noun",
+  "workers__noun",
+  "symbols__noun"
+ ],
+ "why": {
+  "presidents__noun": "dropped the -s (presidents -> president)",
+  "faces__noun": "dropped the -s (faces -> face)",
+  "visitors__noun": "dropped the -s (visitors -> let)",
+  "workers__noun": "dropped the -s (workers -> water)",
+  "symbols__noun": "dropped the -s (symbols -> simple)"
+ },
+ "queue": [
+  "monument__noun",
+  "noses__noun",
+  "millions__num",
+  "heads__noun",
+  "parks__noun",
+  "gives__verb",
+  "landmarks__noun",
+  "qualities__noun",
+  "traces__noun",
+  "clues__noun",
+  "teaches__verb",
+  "facts__noun",
+  "visit__verb",
+  "american__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "landmarks__noun",
+   "country_s__noun",
+   "millions__num",
+   "heads__noun",
+   "qualities__noun"
+  ]
+ },
+ "sentence": {
+  "text": "For this reason, the monument includes a Native American Heritage Village.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set9.mp3",
+  "source": "narration mountain-454289",
+  "check": {
+   "words": [
+    "For",
+    "this",
+    "reason,",
+    "the",
+    "monument",
+    "includes",
+    "a",
+    "Native",
+    "American",
+    "Heritage",
+    "Village."
+   ],
+   "ids": [
+    1114,
+    428,
+    1738,
+    11,
+    262,
+    17757,
+    3407,
+    257,
+    12547,
+    1605,
+    18518,
+    14812,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11,
+     12
+    ]
+   ],
+   "rv": [
+    {
+     "i": 3,
+     "ids": [
+      1114,
+      428,
+      1738,
+      11,
+      511,
+      17757,
+      3407,
+      257,
+      12547,
+      1605,
+      18518,
+      14812,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      1114,
+      428,
+      1738,
+      11,
+      26684,
+      17757,
+      3407,
+      257,
+      12547,
+      1605,
+      18518,
+      14812,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      1114,
+      428,
+      1738,
+      11,
+      36264,
+      17757,
+      3407,
+      257,
+      12547,
+      1605,
+      18518,
+      14812,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1114,
+      428,
+      1738,
+      11,
+      262,
+      8598,
+      3407,
+      257,
+      12547,
+      1605,
+      18518,
+      14812,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1114,
+      428,
+      1738,
+      11,
+      262,
+      8598,
+      3407,
+      257,
+      12547,
+      1605,
+      18518,
+      14812,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      1114,
+      428,
+      1738,
+      11,
+      262,
+      1227,
+      3407,
+      257,
+      12547,
+      1605,
+      18518,
+      14812,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 64.2,
+  "wcpm": 51
+ }
+}

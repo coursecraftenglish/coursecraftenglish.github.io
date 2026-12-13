@@ -29,5 +29,98 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "clue",
+    "say": "clue",
+    "ph": [
+     "K",
+     "L",
+     "UW"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "K",
+   "L",
+   "UW1",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.9,
+    "join": {
+     "whisper": "Clues.",
+     "parakeet": "Clues",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.56,
+      "gop": -0.4,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "Clued.",
+      "parakeet": "Clues",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": 1.075,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "hiss": {
+       "hi_ratio": 0.95,
+       "dur": 0.29,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

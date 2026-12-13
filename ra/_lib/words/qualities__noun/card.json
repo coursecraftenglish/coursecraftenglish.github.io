@@ -29,5 +29,183 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "qua",
+    "say": "KWAH",
+    "ph": [
+     "K",
+     "W",
+     "AA"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "li",
+    "say": "luh",
+    "ph": [
+     "L",
+     "AH"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ties",
+    "say": "teez",
+    "ph": [
+     "T",
+     "IY",
+     "Z"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "q and u together say kw.",
+  "pron": [
+   "K",
+   "W",
+   "AA1",
+   "L",
+   "AH0",
+   "T",
+   "IY0",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Kwah.",
+    "Luh.",
+    "Teez."
+   ],
+   "per_part": [
+    "slow",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.161,
+    "join": {
+     "whisper": "Qualities.",
+     "parakeet": "Qualities",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -0.065,
+      "gop_alt": [
+       "W",
+       "L"
+      ],
+      "whisper": ">>",
+      "parakeet": "Quality",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.22,
+      "gop": -2.396,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "All it",
+      "parakeet": "Call it",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.652,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "at ease.",
+      "parakeet": "at ease.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.357,
+    "join": {
+     "whisper": "Quah, the tees.",
+     "parakeet": "Croix le tease.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -0.852,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Caw!",
+      "parakeet": "Croix.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.36,
+      "gop": 0.03,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "Look.",
+      "parakeet": "Leh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.7,
+      "gop": 0.01,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Tease.",
+      "parakeet": "T's",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

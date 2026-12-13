@@ -29,5 +29,103 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "land",
+    "say": "LAND",
+    "ph": [
+     "L",
+     "AE",
+     "N",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "marks",
+    "say": "marks",
+    "ph": [
+     "M",
+     "AA",
+     "R",
+     "K",
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "L",
+   "AE1",
+   "N",
+   "D",
+   "M",
+   "AA2",
+   "R",
+   "K",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.973,
+    "join": {
+     "whisper": "Landmarks.",
+     "parakeet": "Landmarks",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": 0.088,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "Land",
+      "parakeet": "Land",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.65,
+      "gop": 0.002,
+      "gop_alt": [
+       "S",
+       "Z"
+      ],
+      "whisper": "marks.",
+      "parakeet": "Marx",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

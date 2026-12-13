@@ -29,5 +29,140 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "fa",
+    "say": "FAY",
+    "ph": [
+     "F",
+     "EY"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ces",
+    "say": "suz",
+    "ph": [
+     "S",
+     "AH",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "F",
+   "EY1",
+   "S",
+   "AH0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.195,
+    "join": {
+     "whisper": "Faces.",
+     "parakeet": "Faces",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.23,
+      "gop": -0.605,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "Please.",
+      "parakeet": "Face",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.52,
+      "gop": -0.38,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "This is...",
+      "parakeet": "Pieces.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": -0.288,
+    "join": {
+     "whisper": "Say, \"Sous\"",
+     "parakeet": "Fay Suze.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.38,
+      "gop": -0.552,
+      "gop_alt": [
+       "EY",
+       "EH"
+      ],
+      "whisper": "Hey.",
+      "parakeet": "Say",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.67,
+      "gop": -0.851,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "Seuss.",
+      "parakeet": "Suze.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

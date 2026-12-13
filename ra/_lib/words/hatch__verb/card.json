@@ -31,5 +31,96 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "h",
+    "say": "h",
+    "ph": [
+     "HH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "atch",
+    "say": "ach",
+    "ph": [
+     "AE",
+     "CH"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "HH",
+   "AE1",
+   "CH"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.15,
+    "join": {
+     "whisper": "Hah!",
+     "parakeet": "Hatch",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.15,
+      "gop": 142857141.643,
+      "gop_alt": null,
+      "whisper": "Happy",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.55,
+      "gop": 0.583,
+      "gop_alt": [
+       "CH",
+       "JH"
+      ],
+      "whisper": "Hatch.",
+      "parakeet": "Thatch",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

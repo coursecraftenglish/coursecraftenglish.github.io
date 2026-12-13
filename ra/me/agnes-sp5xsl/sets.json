@@ -1,0 +1,14 @@
+{
+ "student": "Agnes",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-11-27-animal-groups",
+   "title": "Chapter 2 Lesson 1 · Animal Groups",
+   "book": "A Closer Look G2 (pgs. 48-55)",
+   "date": "2026-11-27",
+   "file": "sets/set1.json"
+  }
+ ]
+}

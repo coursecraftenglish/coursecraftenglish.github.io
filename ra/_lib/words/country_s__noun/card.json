@@ -29,5 +29,139 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "coun",
+    "say": "KUN",
+    "ph": [
+     "K",
+     "AH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "try's",
+    "say": "treez",
+    "ph": [
+     "T",
+     "R",
+     "IY",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "K",
+   "AH1",
+   "N",
+   "T",
+   "R",
+   "IY0",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Kun.",
+    "Treez."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.374,
+    "join": {
+     "whisper": "countries.",
+     "parakeet": "Countries",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -0.053,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "country.",
+      "parakeet": "Country.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.61,
+      "gop": -0.251,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Trees.",
+      "parakeet": "Trees.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.532,
+    "join": {
+     "whisper": "Cun trees.",
+     "parakeet": "Kun trees.",
+     "heard_word": false,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -0.487,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "\"Cun!\"",
+      "parakeet": "Kun.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.084,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Trees.",
+      "parakeet": "Trees",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

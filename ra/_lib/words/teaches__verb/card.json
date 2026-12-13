@@ -29,5 +29,135 @@
   "source_site": "mountain-454289",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "tea",
+    "say": "TEE",
+    "ph": [
+     "T",
+     "IY"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ches",
+    "say": "chuz",
+    "ph": [
+     "CH",
+     "AH",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "T",
+   "IY1",
+   "CH",
+   "AH0",
+   "Z"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": [
+    "Tee.",
+    "Chuz."
+   ],
+   "per_part": [
+    "cut",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.42,
+    "join": {
+     "whisper": "Teachers.",
+     "parakeet": "Teachers",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.23,
+      "gop": -0.102,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "T.",
+      "parakeet": "T",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.6,
+      "gop": -0.017,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "Cheers!",
+      "parakeet": "",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.6,
+    "join": {
+     "whisper": "T choose.",
+     "parakeet": "T choose.",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.38,
+      "gop": -0.997,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "T.",
+      "parakeet": "T",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.61,
+      "gop": -0.718,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "Choose.",
+      "parakeet": "Choose",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

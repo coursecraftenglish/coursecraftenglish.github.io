@@ -36,5 +36,139 @@
   "source_site": "familiesworking-531dc5",
   "voice": "Mark"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-13"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "wor",
+    "say": "WER",
+    "ph": [
+     "W",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "kers",
+    "say": "kerz",
+    "ph": [
+     "K",
+     "ER",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "W",
+   "ER1",
+   "K",
+   "ER0",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.151,
+    "join": {
+     "whisper": "Workers.",
+     "parakeet": "Workers",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.25,
+      "gop": -0.112,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Work.",
+      "parakeet": "Work",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.57,
+      "gop": -0.384,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "occurs.",
+      "parakeet": "",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.035,
+    "join": {
+     "whisper": "Where? Curse.",
+     "parakeet": "Where? Curs.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.56,
+      "gop": -1.241,
+      "gop_alt": [
+       "W",
+       "R"
+      ],
+      "whisper": "Where?",
+      "parakeet": "Where?",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.66,
+      "gop": -0.162,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "Curse.",
+      "parakeet": "Kurs",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }
