@@ -1,0 +1,15 @@
+{
+ "word": "gather",
+ "exact_form": "gather",
+ "headword": "gather",
+ "part_of_speech": "verb",
+ "definition": "come together in one place",
+ "example": "The children gather around the teacher.",
+ "tier": "content",
+ "source_sites": [
+  "turtle-11b68a"
+ ],
+ "picture_from": "Nano Banana Pro Unlimited (Higgsfield website), Dec 13 2026",
+ "clip_from": null,
+ "sense_note": "Other meaning: gather__verb; clip can reuse ../gather__verb/clip.mp3"
+}
