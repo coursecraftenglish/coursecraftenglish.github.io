@@ -1,0 +1,21 @@
+{
+ "student": "Your child",
+ "lib": "../../_lib/words/",
+ "note": "DEMO page for class screenshots (no real child, no saved stars). Built 2026-12-13.",
+ "sets": [
+  {
+   "id": "2026-12-10-staying-alive",
+   "title": "Chapter 2 Lesson 3 · Staying Alive",
+   "book": "A Closer Look G2 (pgs. 68-75)",
+   "date": "2026-12-10",
+   "file": "sets/set1.json"
+  },
+  {
+   "id": "2026-11-29-all-aboard",
+   "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
+   "book": "Wonders G3 Anthology (pgs. 74-90)",
+   "date": "2026-11-29",
+   "file": "sets/set2.json"
+  }
+ ]
+}
