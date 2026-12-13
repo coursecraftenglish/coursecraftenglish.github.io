@@ -1,0 +1,15 @@
+{
+ "word": "past",
+ "exact_form": "past",
+ "headword": "past",
+ "part_of_speech": "preposition",
+ "definition": "going by something, from one side of it to the other",
+ "example": "The bus drives past my house.",
+ "tier": "little",
+ "source_sites": [
+  "turtle-11b68a"
+ ],
+ "picture_from": null,
+ "clip_from": null,
+ "sense_note": "Other meaning: past__noun; clip can reuse ../past__noun/clip.mp3"
+}

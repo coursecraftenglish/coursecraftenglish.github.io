@@ -1,0 +1,15 @@
+{
+ "word": "rocks",
+ "exact_form": "rocks",
+ "headword": "rock",
+ "part_of_speech": "verb",
+ "definition": "moves slowly from side to side",
+ "example": "Mom rocks the baby to sleep.",
+ "tier": "content",
+ "source_sites": [
+  "turtle-11b68a"
+ ],
+ "picture_from": "Nano Banana Pro Unlimited (Higgsfield website), Dec 13 2026",
+ "clip_from": null,
+ "sense_note": "Other meaning: rocks__noun; clip can reuse ../rocks__noun/clip.mp3"
+}
