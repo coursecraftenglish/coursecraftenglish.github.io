@@ -33,5 +33,129 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "sear",
+    "say": "SER",
+    "ph": [
+     "S",
+     "ER"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ches",
+    "say": "chiz",
+    "ph": [
+     "CH",
+     "IH",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "S",
+   "ER1",
+   "CH",
+   "IH0",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.431,
+    "join": {
+     "whisper": "searches.",
+     "parakeet": "Searches",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.36,
+      "gop": -0.148,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Search.",
+      "parakeet": "Sir",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.65,
+      "gop": -0.126,
+      "gop_alt": [
+       "CH",
+       "JH"
+      ],
+      "whisper": "Cheers.",
+      "parakeet": "Riches",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.375,
+    "join": {
+     "whisper": "\"Set, Chees!\"",
+     "parakeet": "Sir, cheese.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -0.838,
+      "gop_alt": [
+       "ER",
+       "R"
+      ],
+      "whisper": "Set.",
+      "parakeet": "Sir.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.56,
+      "gop": -1.924,
+      "gop_alt": [
+       "Z",
+       "DH"
+      ],
+      "whisper": "Cheers!",
+      "parakeet": "Cheese",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

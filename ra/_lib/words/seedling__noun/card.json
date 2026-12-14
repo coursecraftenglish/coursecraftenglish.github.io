@@ -1,0 +1,160 @@
+{
+ "key": "seedling__noun",
+ "word": "seedling",
+ "exact_form": "seedling",
+ "headword": "seedling",
+ "part_of_speech": "noun",
+ "definition": "a very young plant that has just grown from a seed",
+ "example": "The seedling has two small leaves.",
+ "sense_note": "Meaning: a very young plant that has just grown from a seed",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana (Higgsfield, credits), made 2026-12-13 for the Reading Practice Pages",
+  "checked": "checked 2026-12-13 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "seed",
+    "say": "SEED",
+    "ph": [
+     "S",
+     "IY",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ling",
+    "say": "ling",
+    "ph": [
+     "L",
+     "IH",
+     "NG"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "S",
+   "IY1",
+   "D",
+   "L",
+   "IH0",
+   "NG"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Seed.",
+    "Ling."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.14,
+    "join": {
+     "whisper": "seedling.",
+     "parakeet": "Seedling",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.41,
+      "gop": -0.532,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "See you later.",
+      "parakeet": "See blue.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.44,
+      "gop": -0.01,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "Bling.",
+      "parakeet": "Lang",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.924,
+    "join": {
+     "whisper": "Seed Ling",
+     "parakeet": "Seed Ling",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.52,
+      "gop": -0.026,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Seed.",
+      "parakeet": "Seed",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": -0.08,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "Ling.",
+      "parakeet": "Ling.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

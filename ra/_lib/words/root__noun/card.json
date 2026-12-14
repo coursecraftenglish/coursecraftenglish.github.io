@@ -1,0 +1,122 @@
+{
+ "key": "root__noun",
+ "word": "root",
+ "exact_form": "root",
+ "headword": "root",
+ "part_of_speech": "noun",
+ "definition": "the part of a plant that grows under the ground and takes in water",
+ "example": "The root holds the plant in the ground.",
+ "sense_note": "Meaning: the part of a plant that grows under the ground and takes in water",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana (Higgsfield, credits), made 2026-12-13 for the Reading Practice Pages",
+  "checked": "checked 2026-12-13 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "r",
+    "say": "r",
+    "ph": [
+     "R"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "oot",
+    "say": "oot",
+    "ph": [
+     "UW",
+     "T"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "R",
+   "UW1",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.226,
+    "join": {
+     "whisper": "Root.",
+     "parakeet": "Root",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": -2.644,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "Ruth.",
+      "parakeet": "Root",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": -0.506,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "Root.",
+      "parakeet": "Root.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

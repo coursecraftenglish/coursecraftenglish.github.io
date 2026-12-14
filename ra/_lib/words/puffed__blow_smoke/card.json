@@ -29,5 +29,97 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "p",
+    "say": "p",
+    "ph": [
+     "P"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "uffed",
+    "say": "uft",
+    "ph": [
+     "AH",
+     "F",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "P",
+   "AH1",
+   "F",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.15,
+    "join": {
+     "whisper": "PFFT!",
+     "parakeet": "Huff",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.17,
+      "gop": -0.961,
+      "gop_alt": [
+       "P",
+       "T"
+      ],
+      "whisper": "[scream]",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.62,
+      "gop": -1.026,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Puffed.",
+      "parakeet": "Puffed.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

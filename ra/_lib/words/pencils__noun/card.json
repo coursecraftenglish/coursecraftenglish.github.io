@@ -1,0 +1,159 @@
+{
+ "key": "pencils__noun",
+ "word": "pencils",
+ "exact_form": "pencils",
+ "headword": "pencils",
+ "part_of_speech": "noun",
+ "definition": "more than one pencil: thin sticks you write or draw with",
+ "example": "I have six pencils in my bag.",
+ "sense_note": "Meaning: more than one pencil: thin sticks you write or draw with",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana (Higgsfield, credits), made 2026-12-13 for the Reading Practice Pages",
+  "checked": "checked 2026-12-13 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "pen",
+    "say": "PEN",
+    "ph": [
+     "P",
+     "EH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "cils",
+    "say": "sulz",
+    "ph": [
+     "S",
+     "AH",
+     "L",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "P",
+   "EH1",
+   "N",
+   "S",
+   "AH0",
+   "L",
+   "Z"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.707,
+    "join": {
+     "whisper": "pencils.",
+     "parakeet": "Pencils",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.26,
+      "gop": -0.023,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Penz",
+      "parakeet": "Pen",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.65,
+      "gop": -0.048,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "Souls.",
+      "parakeet": "Souls.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.324,
+    "join": {
+     "whisper": "pen salts.",
+     "parakeet": "Pen Salts",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": 0.095,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "Pen.",
+      "parakeet": "Pen",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.76,
+      "gop": -0.778,
+      "gop_alt": [
+       "AH",
+       "AA"
+      ],
+      "whisper": "Salts.",
+      "parakeet": "Salts",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
+}

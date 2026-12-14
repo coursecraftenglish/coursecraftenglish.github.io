@@ -23,6 +23,178 @@
   "source_site": "surprisereunion-97620c",
   "checked": "checked when its site was built"
  },
- "clip": null,
- "say": null
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "re",
+    "say": "rih",
+    "ph": [
+     "R",
+     "IH"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "mem",
+    "say": "MEM",
+    "ph": [
+     "M",
+     "EH",
+     "M"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "bered",
+    "say": "berd",
+    "ph": [
+     "B",
+     "ER",
+     "D"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "Clap the parts: rih · MEM · berd.",
+  "pron": [
+   "R",
+   "IH0",
+   "M",
+   "EH1",
+   "M",
+   "B",
+   "ER0",
+   "D"
+  ],
+  "audio": {
+   "method": "mixed",
+   "take": "mixed",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Rih.",
+    "Mem.",
+    "Berd."
+   ],
+   "per_part": [
+    "tts",
+    "tts",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.339,
+    "join": {
+     "whisper": "remembered.",
+     "parakeet": "Remembered.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.17,
+      "gop": -0.191,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": ">> [BLANK_AUDIO]",
+      "parakeet": "Rip",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.026,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Remember.",
+      "parakeet": "And then",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": 0.152,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Bird.",
+      "parakeet": "Bird.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.493,
+    "join": {
+     "whisper": "Rie Meme Bird",
+     "parakeet": "Re, mem, bird.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": -1.24,
+      "gop_alt": [
+       "IH",
+       "IY"
+      ],
+      "whisper": "Re",
+      "parakeet": "Really?",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.131,
+      "gop_alt": [
+       "EH",
+       "AE"
+      ],
+      "whisper": "Meme.",
+      "parakeet": "None.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.51,
+      "gop": 0.092,
+      "gop_alt": [
+       "ER",
+       "AH"
+      ],
+      "whisper": "Bird.",
+      "parakeet": "Bird",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

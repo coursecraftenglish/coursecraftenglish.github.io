@@ -29,5 +29,134 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "par",
+    "say": "PAR",
+    "ph": [
+     "P",
+     "AA",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ties",
+    "say": "teez",
+    "ph": [
+     "T",
+     "IY",
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "ies at the end says eez.",
+  "pron": [
+   "P",
+   "AA1",
+   "R",
+   "T",
+   "IY0",
+   "Z"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Par.",
+    "Teez."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.269,
+    "join": {
+     "whisper": "Hardness.",
+     "parakeet": "Parties",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": 0.607,
+      "gop_alt": [
+       "P",
+       "B"
+      ],
+      "whisper": "Party.",
+      "parakeet": "Part",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.58,
+      "gop": -0.224,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "Please.",
+      "parakeet": "Pretty.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.781,
+    "join": {
+     "whisper": "Par tees.",
+     "parakeet": "Par teas.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.4,
+      "gop": -0.396,
+      "gop_alt": [
+       "P",
+       "K"
+      ],
+      "whisper": "PAR.",
+      "parakeet": "Par",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.7,
+      "gop": -0.078,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Tease",
+      "parakeet": "T's",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

@@ -36,5 +36,97 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "r",
+    "say": "r",
+    "ph": [
+     "R"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "olled",
+    "say": "ohld",
+    "ph": [
+     "OW",
+     "L",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "R",
+   "OW1",
+   "L",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.441,
+    "join": {
+     "whisper": "ROLD!",
+     "parakeet": "Raid",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 2.785,
+      "gop_alt": [
+       "R",
+       "L"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Mike",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.65,
+      "gop": -0.236,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "Bold.",
+      "parakeet": "Bold",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }
