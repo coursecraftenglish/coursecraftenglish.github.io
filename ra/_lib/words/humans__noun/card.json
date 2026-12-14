@@ -29,5 +29,140 @@
   "source_site": "animalsgrow-0be8f3",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hu",
+    "say": "HYOO",
+    "ph": [
+     "HH",
+     "Y",
+     "UW"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "mans",
+    "say": "munz",
+    "ph": [
+     "M",
+     "AH",
+     "N",
+     "Z"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "HH",
+   "Y",
+   "UW1",
+   "M",
+   "AH0",
+   "N",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.477,
+    "join": {
+     "whisper": "Humans.",
+     "parakeet": "Humans",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": 0.062,
+      "gop_alt": [
+       "UW",
+       "UH"
+      ],
+      "whisper": "You",
+      "parakeet": "Hugh.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.58,
+      "gop": -0.153,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "comments.",
+      "parakeet": "Comments",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.117,
+    "join": {
+     "whisper": "C'á! Months!",
+     "parakeet": "Phew months.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.58,
+      "gop": -0.279,
+      "gop_alt": [
+       "UW",
+       "UH"
+      ],
+      "whisper": "You're...",
+      "parakeet": "Phew.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.152,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "Months.",
+      "parakeet": "Months.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

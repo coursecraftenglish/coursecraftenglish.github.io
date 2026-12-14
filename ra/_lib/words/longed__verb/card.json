@@ -29,5 +29,97 @@
   "source_site": "sophiarainbow-2e4f17",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "l",
+    "say": "l",
+    "ph": [
+     "L"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "onged",
+    "say": "awngd",
+    "ph": [
+     "AO",
+     "NG",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "L",
+   "AO1",
+   "NG",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.012,
+    "join": {
+     "whisper": "Longed.",
+     "parakeet": "longed",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.3,
+      "gop": -1.229,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "Love.",
+      "parakeet": "Yeah",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.548,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Longed.",
+      "parakeet": "Bonged.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

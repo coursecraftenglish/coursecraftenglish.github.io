@@ -36,5 +36,95 @@
   "source_site": "sophiarainbow-2e4f17",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "l",
+    "say": "l",
+    "ph": [
+     "L"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "awn",
+    "say": "awn",
+    "ph": [
+     "AO",
+     "N"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "L",
+   "AO1",
+   "N"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.075,
+    "join": {
+     "whisper": "Lorn.",
+     "parakeet": "Lorn",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": -1.357,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "[Music]",
+      "parakeet": "No",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.854,
+      "gop_alt": [
+       "AO",
+       "OW"
+      ],
+      "whisper": "On.",
+      "parakeet": "Born.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

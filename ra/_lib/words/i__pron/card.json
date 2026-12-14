@@ -38,5 +38,63 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "i",
+    "say": "eye",
+    "ph": [
+     "AY"
+    ],
+    "clip": "part1.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "AY1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.726,
+    "join": {
+     "whisper": "I",
+     "parakeet": "I",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.84,
+      "gop": -0.448,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "I",
+      "parakeet": "I",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

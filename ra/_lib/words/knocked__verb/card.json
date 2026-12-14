@@ -1,0 +1,123 @@
+{
+ "key": "knocked__verb",
+ "word": "knocked",
+ "exact_form": "knocked",
+ "headword": "knocked",
+ "part_of_speech": "verb",
+ "definition": "hit a door with your hand to say \"I am here\" (past)",
+ "example": "He knocked on the door.",
+ "sense_note": "Meaning: hit a door with your hand to say \"I am here\" (past)",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana (Higgsfield, credits), made 2026-12-13 for the Reading Practice Pages",
+  "checked": "checked 2026-12-13 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "kn",
+    "say": "n",
+    "ph": [
+     "N"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ocked",
+    "say": "ahkt",
+    "ph": [
+     "AA",
+     "K",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "N",
+   "AA1",
+   "K",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.091,
+    "join": {
+     "whisper": "N-n-n-n-n-n-",
+     "parakeet": "Knocked.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.3,
+      "gop": -0.334,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "No.",
+      "parakeet": "No",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.53,
+      "gop": -0.403,
+      "gop_alt": [
+       "T",
+       "K"
+      ],
+      "whisper": "Nocked.",
+      "parakeet": "Knocked.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

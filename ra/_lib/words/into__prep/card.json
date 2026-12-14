@@ -33,5 +33,130 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "in",
+    "say": "IN",
+    "ph": [
+     "IH",
+     "N"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "to",
+    "say": "too",
+    "ph": [
+     "T",
+     "UW"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "IH1",
+   "N",
+   "T",
+   "UW0"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "In.",
+    "Too."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.64,
+    "join": {
+     "whisper": "into.",
+     "parakeet": "In two",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.26,
+      "gop": -0.205,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "in.",
+      "parakeet": "Bing.",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.49,
+      "gop": -0.135,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Chew.",
+      "parakeet": "Two",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.843,
+    "join": {
+     "whisper": "in two.",
+     "parakeet": "In two.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.37,
+      "gop": -0.428,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "in.",
+      "parakeet": "In",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": 0.501,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Two.",
+      "parakeet": "Two",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

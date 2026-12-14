@@ -35,5 +35,86 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "m",
+    "say": "m",
+    "ph": [
+     "M"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "y",
+    "say": "eye",
+    "ph": [
+     "AY"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "M",
+   "AY1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.4,
+    "join": {
+     "whisper": "My",
+     "parakeet": "My",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.31,
+      "gop": 0.262,
+      "gop_alt": [
+       "M",
+       "NG"
+      ],
+      "whisper": "M",
+      "parakeet": "No",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.48,
+      "gop": -1.216,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "I",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }
