@@ -29,5 +29,98 @@
   "source_site": "familiesworking-531dc5",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "st",
+    "say": "st",
+    "ph": [
+     "S",
+     "T"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ove",
+    "say": "ohv",
+    "ph": [
+     "OW",
+     "V"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "S",
+   "T",
+   "OW1",
+   "V"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.25,
+    "join": {
+     "whisper": "Still.",
+     "parakeet": "Stove",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.33,
+      "gop": -0.819,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "",
+      "parakeet": "Still",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.47,
+      "gop": -0.74,
+      "gop_alt": [
+       "OW",
+       "UW"
+      ],
+      "whisper": "So.",
+      "parakeet": "Stove",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

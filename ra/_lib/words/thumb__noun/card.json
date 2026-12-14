@@ -1,0 +1,119 @@
+{
+ "key": "thumb__noun",
+ "word": "thumb",
+ "exact_form": "thumb",
+ "headword": "thumb",
+ "part_of_speech": "noun",
+ "definition": "the short, thick finger on the side of your hand",
+ "example": "She gives me a thumbs up with her thumb.",
+ "sense_note": "Meaning: the short, thick finger on the side of your hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana (Higgsfield, credits), made 2026-12-13 for the Reading Practice Pages",
+  "checked": "checked 2026-12-13 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "th",
+    "say": "th",
+    "ph": [
+     "TH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "umb",
+    "say": "um",
+    "ph": [
+     "AH",
+     "M"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "For th, let your tongue peek out between your teeth.",
+  "pron": [
+   "TH",
+   "AH1",
+   "M"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.385,
+    "join": {
+     "whisper": "[BLANK_AUDIO]",
+     "parakeet": "The dumb",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.05,
+      "gop": 0.0,
+      "gop_alt": null,
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "The",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.37,
+      "gop": -0.341,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "Thumb.",
+      "parakeet": "Thumb",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}

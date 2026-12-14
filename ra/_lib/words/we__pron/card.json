@@ -35,5 +35,94 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "w",
+    "say": "w",
+    "ph": [
+     "W"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "e",
+    "say": "ee",
+    "ph": [
+     "IY"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "W",
+   "IY1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.25,
+    "join": {
+     "whisper": "We",
+     "parakeet": "Woody",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.22,
+      "gop": -2.327,
+      "gop_alt": [
+       "W",
+       "R"
+      ],
+      "whisper": "We",
+      "parakeet": "We",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": -1.487,
+      "gop_alt": [
+       "IY",
+       "IH"
+      ],
+      "whisper": "B.",
+      "parakeet": "We",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

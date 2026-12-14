@@ -29,5 +29,102 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ound",
+    "say": "ownd",
+    "ph": [
+     "AW",
+     "N",
+     "D"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "S",
+   "AW1",
+   "N",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.35,
+    "join": {
+     "whisper": "Sit down.",
+     "parakeet": "Sit down.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.34,
+      "gop": 0.33,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "[MUSIC PLAYING]",
+      "parakeet": "So",
+      "hiss": {
+       "hi_ratio": 0.85,
+       "dur": 0.34,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.46,
+      "gop": -0.63,
+      "gop_alt": [
+       "AW",
+       "OW"
+      ],
+      "whisper": "Down.",
+      "parakeet": "Down.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }

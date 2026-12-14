@@ -11,5 +11,95 @@
  ],
  "picture_from": "Nano Banana Pro Unlimited (Higgsfield website), Dec 13 2026",
  "clip_from": "ElevenLabs v4 Turbo, Omar V2, Dec 13 2026",
- "sense_note": ""
+ "sense_note": "",
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "whale",
+    "say": "whale",
+    "ph": [
+     "W",
+     "EY",
+     "L"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "W",
+   "EY1",
+   "L",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.671,
+    "join": {
+     "whisper": "Wales.",
+     "parakeet": "Wales",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.62,
+      "gop": -0.317,
+      "gop_alt": [
+       "L",
+       "R"
+      ],
+      "whisper": "Wales.",
+      "parakeet": "Whale",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": -999999957.506,
+      "gop_alt": [
+       "Z",
+       "ZH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Yeah.",
+      "hiss": {
+       "hi_ratio": 1.0,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

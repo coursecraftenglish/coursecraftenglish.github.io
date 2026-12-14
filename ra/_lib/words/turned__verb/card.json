@@ -31,5 +31,97 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "t",
+    "say": "t",
+    "ph": [
+     "T"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "urned",
+    "say": "ernd",
+    "ph": [
+     "ER",
+     "N",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "T",
+   "ER1",
+   "N",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.086,
+    "join": {
+     "whisper": "Turned.",
+     "parakeet": "turned.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": -1.638,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Sure.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.59,
+      "gop": -0.156,
+      "gop_alt": [
+       "N",
+       "NG"
+      ],
+      "whisper": "\"Hurned.\"",
+      "parakeet": "Turned.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }
