@@ -8,8 +8,8 @@
  "words": [
   "shapes__noun",
   "essential__adj",
-  "question__noun",
-  "vocabulary__noun",
+  "colored__adj",
+  "leaves__plant",
   "groups__noun"
  ],
  "queue": [
@@ -211,8 +211,8 @@
  "why": {
   "shapes__noun": "shapes -> \"saves\" (x3, 0:37, checked)",
   "essential__adj": "essential -> \"a\" (x2, 4:33, checked)",
-  "question__noun": "question -> \"always\" (1:08, checked)",
-  "vocabulary__noun": "vocabulary -> \"webery\" (1:13, checked)",
+  "colored__adj": "colored -> \"colour\" (1:01, checked)",
+  "leaves__plant": "leaves -> \"live\" (1:43, checked)",
   "groups__noun": "groups -> \"throughop\" (3:13, checked)",
   "shells__noun": "shells -> \"tails\" (x2, 3:49, checked)",
   "puppies__noun": "puppies -> \"puppy\" (x5, 5:46, checked)",

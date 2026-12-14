@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-10-staying-alive",
+ "title": "Chapter 2 Lesson 3 · Staying Alive",
+ "book": "A Closer Look G2 (pgs. 68-75)",
+ "date": "2026-12-10",
+ "recording": "2026-12-10 Staying Alive (pgs. 68-75)",
+ "lesson": "Staying Alive, Chapter 2 Lesson 3",
+ "made": "2026-12-13",
+ "show": 5,
+ "words": [
+  "shapes__noun",
+  "essential__adj",
+  "colored__adj",
+  "leaves__plant",
+  "groups__noun"
+ ],
+ "queue": [
+  "shells__noun",
+  "puppies__noun",
+  "adaptation__noun",
+  "themselves__pron",
+  "camouflage__noun",
+  "liquid__noun",
+  "anteater__noun",
+  "tarsier__noun",
+  "ptarmigan__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "searches__verb",
+   "acts__do",
+   "tops__noun",
+   "homes__noun",
+   "parts__noun",
+   "puppies__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 8 different words in this recording."
+ },
+ "sentence": {
+  "text": "The color or shape of an animal helps it hide.",
+  "page": 71,
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/sentence.mp3",
+  "check": {
+   "words": [
+    "The",
+    "color",
+    "or",
+    "shape",
+    "of",
+    "an",
+    "animal",
+    "helps",
+    "it",
+    "hide."
+   ],
+   "ids": [
+    383,
+    3124,
+    393,
+    5485,
+    286,
+    281,
+    5044,
+    5419,
+    340,
+    7808,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "rv": [
+    {
+     "i": 3,
+     "ids": [
+      383,
+      3124,
+      393,
+      3338,
+      286,
+      281,
+      5044,
+      5419,
+      340,
+      7808,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      383,
+      3124,
+      393,
+      5485,
+      286,
+      281,
+      5044,
+      1037,
+      340,
+      7808,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 69.9,
+  "wcpm": 66
+ },
+ "why": {
+  "shapes__noun": "shapes -> \"saves\" (x3, 0:37, checked)",
+  "essential__adj": "essential -> \"a\" (x2, 4:33, checked)",
+  "colored__adj": "colored -> \"colour\" (1:01, checked)",
+  "leaves__plant": "leaves -> \"live\" (1:43, checked)",
+  "groups__noun": "groups -> \"throughop\" (3:13, checked)",
+  "shells__noun": "shells -> \"tails\" (x2, 3:49, checked)",
+  "puppies__noun": "puppies -> \"puppy\" (x5, 5:46, checked)",
+  "adaptation__noun": "adaptation -> \"abduction\" (x2, 1:30, checked)",
+  "themselves__pron": "themselves -> \"turtles\" (4:11, checked)",
+  "camouflage__noun": "camouflage -> \"half\" (x3, 2:01, checked)",
+  "liquid__noun": "liquid -> \"told\" (4:48, checked)",
+  "anteater__noun": "anteater -> \"anterhand\" (1:55, checked)",
+  "tarsier__noun": "tarsier -> \"tiger\" (1:47, checked)",
+  "ptarmigan__noun": "ptarmigan -> \"pratusium\" (x3, 2:26, checked)"
+ }
+}
