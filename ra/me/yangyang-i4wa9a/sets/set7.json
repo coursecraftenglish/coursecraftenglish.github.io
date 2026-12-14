@@ -1,0 +1,615 @@
+{
+ "id": "2026-12-13-what-animals-need",
+ "title": "Chapter 3 Lesson 2 · What Animals Need to Live",
+ "book": "A Closer Look G1 (pgs. 94-101)",
+ "date": "2026-12-13",
+ "recording": "",
+ "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
+ "made": "2026-12-14",
+ "show": 5,
+ "words": [
+  "needs__noun",
+  "kinds__noun",
+  "compare__verb",
+  "birds__noun",
+  "smells__noun"
+ ],
+ "why": {
+  "needs__noun": "needs -> \"knees\" (x6, 3:45, checked)",
+  "kinds__noun": "kinds -> \"kind\" (7:24, checked)",
+  "compare__verb": "compare -> \"compile\" (1:38, checked)",
+  "birds__noun": "birds -> \"words\" (x2, 5:49, checked)",
+  "smells__noun": "smells -> \"smiles\" (4:51, checked)",
+  "observe__verb": "observe -> \"one\" (1:11, checked)",
+  "essential__adj": "essential -> \"said\" (x2, 1:59, checked)",
+  "write__verb": "write -> \"writes\" (x3, 6:41, checked)",
+  "ears__noun": "ears -> \"early\" (3:57, checked)",
+  "fins__noun": "fins -> \"feet\" (4:01, checked)",
+  "animals__noun": "animals -> \"most\" (x6, 1:40, checked)",
+  "gills__noun": "gills -> \"galls\" (x2, 2:07, checked)",
+  "wings__noun": "wings -> \"fleas\" (4:06, checked)",
+  "things__noun": "things -> \"says\" (2:31, checked)",
+  "amphibians__noun": "amphibians: in the 2026-12-06 recording she/he said \"and\" at 5:07 (x6, checked)",
+  "animal__noun": "animal -> \"ammoly\" (x3, 2:26, checked)",
+  "different__adj": "different -> \"even\" (5:23, checked)",
+  "nests__noun": "nests: in the 2026-12-06 recording she/he said \"nest\" at 3:49 (x2, checked)",
+  "feathers__noun": "feathers: in the 2026-12-06 recording she/he said \"flas\" at 3:27 (x2, checked)",
+  "groups__noun": "groups: in the 2026-12-06 recording she/he said \"you\" at 1:13 (checked)"
+ },
+ "queue": [
+  "observe__verb",
+  "essential__adj",
+  "write__verb",
+  "ears__noun",
+  "fins__noun",
+  "animals__noun",
+  "gills__noun",
+  "wings__noun",
+  "things__noun",
+  "amphibians__noun",
+  "animal__noun",
+  "different__adj",
+  "nests__noun",
+  "feathers__noun",
+  "groups__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "kinds__noun",
+   "eyes__noun",
+   "sounds__noun",
+   "mammals__noun",
+   "needs__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 5 different words in this recording."
+ },
+ "sentence": {
+  "text": "Animals tell others where food is by moving their bodies, making sounds, or leaving smells.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set7.mp3",
+  "source": "narration animalneeds-3ef9c9",
+  "check": {
+   "words": [
+    "Animals",
+    "tell",
+    "others",
+    "where",
+    "food",
+    "is",
+    "by",
+    "moving",
+    "their",
+    "bodies,",
+    "making",
+    "sounds,",
+    "or",
+    "leaving",
+    "smells."
+   ],
+   "ids": [
+    25390,
+    1560,
+    1854,
+    810,
+    2057,
+    318,
+    416,
+    3867,
+    511,
+    5920,
+    11,
+    1642,
+    5238,
+    11,
+    393,
+    4305,
+    25760,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     11
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "rv": [
+    {
+     "i": 6,
+     "ids": [
+      25390,
+      1560,
+      1854,
+      810,
+      2057,
+      318,
+      9642,
+      5165,
+      3867,
+      511,
+      5920,
+      11,
+      1642,
+      5238,
+      11,
+      393,
+      4305,
+      25760,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17,
+       18
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      25390,
+      1560,
+      1854,
+      810,
+      2057,
+      318,
+      416,
+      655,
+      511,
+      5920,
+      11,
+      1642,
+      5238,
+      11,
+      393,
+      4305,
+      25760,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 8,
+     "ids": [
+      25390,
+      1560,
+      1854,
+      810,
+      2057,
+      318,
+      416,
+      3867,
+      284,
+      5920,
+      11,
+      1642,
+      5238,
+      11,
+      393,
+      4305,
+      25760,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      25390,
+      1560,
+      1854,
+      810,
+      2057,
+      318,
+      416,
+      3867,
+      511,
+      5770,
+      11,
+      1642,
+      5238,
+      11,
+      393,
+      4305,
+      25760,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 11,
+     "ids": [
+      25390,
+      1560,
+      1854,
+      810,
+      2057,
+      318,
+      416,
+      3867,
+      511,
+      5920,
+      11,
+      1642,
+      2128,
+      11,
+      393,
+      4305,
+      25760,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "i": 14,
+     "ids": [
+      25390,
+      1560,
+      1854,
+      810,
+      2057,
+      318,
+      416,
+      3867,
+      511,
+      5920,
+      11,
+      1642,
+      5238,
+      11,
+      393,
+      4305,
+      21845,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 63.7,
+  "wcpm": 39
+ }
+}
