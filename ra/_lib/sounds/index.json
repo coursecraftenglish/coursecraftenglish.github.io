@@ -1,0 +1,2298 @@
+{
+ "name": "ReadAlong Library · Sound lessons",
+ "built": "2026-12-13",
+ "source": "One lesson per Phonics Tracker Sound Map row (Grading\\_tools\\phonics_tracker\\tp.py), CLR order. Routine rows and capitals have no lesson.",
+ "voice": "Remy (ElevenLabs v4 Turbo); clips checked by 2 listeners (Whisper + Parakeet)",
+ "lessons": [
+  {
+   "row": 1,
+   "id": "r01-short-a",
+   "row_name": "a = /a/ (short a, as in apple)",
+   "big": "a",
+   "title": "Short a, like in apple",
+   "how": "The letter a often says a short /a/ sound: back, black, ran, hatch.",
+   "tip": "Open your mouth wide and smile a little: a, a, apple.",
+   "audio": "r01-short-a.mp3",
+   "clip_text": "Listen. Back. Black. Ran. Hatch.",
+   "words": [
+    "back__adv",
+    "black__adj",
+    "ran__verb",
+    "hatch__verb",
+    "plant__noun"
+   ],
+   "example_forms": [
+    "back",
+    "black",
+    "ran",
+    "hatch",
+    "plant"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 1"
+  },
+  {
+   "row": 2,
+   "id": "r02-b",
+   "row_name": "b = /b/",
+   "big": "b",
+   "title": "The b sound",
+   "how": "Say the b clearly: back, big, birds, bring.",
+   "tip": "Press your lips together, then pop them open with your voice on: b.",
+   "audio": "r02-b.mp3",
+   "clip_text": "Listen. Back. Big. Birds. Bring.",
+   "words": [
+    "back__adv",
+    "big__adj",
+    "birds__noun",
+    "bring__verb",
+    "black__adj"
+   ],
+   "example_forms": [
+    "back",
+    "big",
+    "birds",
+    "bring",
+    "black"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 2"
+  },
+  {
+   "row": 4,
+   "id": "r04-hard-c",
+   "row_name": "c = /k/ (hard c: cab, cat)",
+   "big": "c",
+   "title": "c says /k/",
+   "how": "In cat, cold and cut, the c says /k/, not /t/.",
+   "tip": "Keep your tongue tip down. Lift the BACK of your tongue, then let a puff of air out: k.",
+   "audio": "r04-hard-c.mp3",
+   "clip_text": "Listen. Cold. Cut. Climb. Coal.",
+   "words": [
+    "cold__adj",
+    "cut__verb",
+    "climb__verb",
+    "coal__noun",
+    "care__noun"
+   ],
+   "example_forms": [
+    "cold",
+    "cut",
+    "climb",
+    "coal",
+    "care"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 4"
+  },
+  {
+   "row": 5,
+   "id": "r05-t",
+   "row_name": "t = /t/",
+   "big": "t",
+   "title": "The t sound",
+   "how": "Say the t clearly, even at the end: get, feet, told, next.",
+   "tip": "Tap your tongue tip just behind your top teeth and let a little puff out: t.",
+   "audio": "r05-t.mp3",
+   "clip_text": "Listen. Get. Feet. Told. Next.",
+   "words": [
+    "get__verb",
+    "feet__measure",
+    "told__verb",
+    "next__adj",
+    "take__verb"
+   ],
+   "example_forms": [
+    "get",
+    "feet",
+    "told",
+    "next",
+    "take"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 5"
+  },
+  {
+   "row": 9,
+   "id": "r09-short-u",
+   "row_name": "u = /u/ (short u, \"uh\")",
+   "big": "u",
+   "title": "Short u, like in up",
+   "how": "The letter u often says a short /u/ sound: run, sun, cut, jump.",
+   "tip": "Open your mouth a little and say uh, relaxed: up, run.",
+   "audio": "r09-short-u.mp3",
+   "clip_text": "Listen. Run. Sun. Cut. Jump.",
+   "words": [
+    "run__verb",
+    "sun__noun",
+    "cut__verb",
+    "jump__verb",
+    "bugs__insect"
+   ],
+   "example_forms": [
+    "run",
+    "sun",
+    "cut",
+    "jump",
+    "bugs"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 9"
+  },
+  {
+   "row": 10,
+   "id": "r10-s",
+   "row_name": "s = /s/",
+   "big": "s",
+   "title": "The s sound",
+   "how": "Say the s clearly: safe, sun, snake, stay.",
+   "tip": "Tongue tip near your top teeth, let a snake sound out: sss.",
+   "audio": "r10-s.mp3",
+   "clip_text": "Listen. Safe. Sun. Snake. Stay.",
+   "words": [
+    "safe__adj",
+    "sun__noun",
+    "snake__noun",
+    "stay__verb",
+    "soon__adv"
+   ],
+   "example_forms": [
+    "safe",
+    "sun",
+    "snake",
+    "stay",
+    "soon"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 10"
+  },
+  {
+   "row": 11,
+   "id": "final-s",
+   "row_name": "Plural -s: add s for more than one (bat -> bats)",
+   "big": "-s",
+   "title": "Keep the s at the end",
+   "how": "When a word ends in s, say the s! trees, helps, parts.",
+   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+   "audio": "final-s.mp3",
+   "clip_text": null,
+   "words": [
+    "days__noun",
+    "legs__noun",
+    "birds__noun",
+    "things__noun",
+    "parts__noun"
+   ],
+   "example_forms": [
+    "days",
+    "legs",
+    "birds",
+    "things",
+    "parts"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 1 Lesson 10"
+  },
+  {
+   "row": 12,
+   "id": "r12-s-blends",
+   "row_name": "s-blends: st at the start or end (stub, cast, past)",
+   "big": "st",
+   "title": "s-blends: st, sn, sw, sp",
+   "how": "Say BOTH sounds at the start: st-ay, sn-ake, sw-im, st-ick.",
+   "tip": "Start with a hiss, then slide straight into the next sound: sss-t, stay.",
+   "audio": "r12-s-blends.mp3",
+   "clip_text": "Listen. Stay. Snake. Swim. Stick.",
+   "words": [
+    "stay__verb",
+    "snake__noun",
+    "swim__verb",
+    "stick__noun",
+    "stood__verb"
+   ],
+   "example_forms": [
+    "stay",
+    "snake",
+    "swim",
+    "stick",
+    "stood"
+   ],
+   "row_type": "Pattern",
+   "clr": "Stage 1 Lesson 10"
+  },
+  {
+   "row": 13,
+   "id": "r13-p",
+   "row_name": "p = /p/",
+   "big": "p",
+   "title": "The p sound",
+   "how": "Say the p clearly, even at the end: keep, plant, help, parts.",
+   "tip": "Press your lips together and pop out a puff of air, no voice: p.",
+   "audio": "r13-p.mp3",
+   "clip_text": "Listen. Keep. Plant. Parts. Helped.",
+   "words": [
+    "keep__verb",
+    "plant__noun",
+    "parts__noun",
+    "helped__verb",
+    "groups__noun"
+   ],
+   "example_forms": [
+    "keep",
+    "plant",
+    "parts",
+    "helped",
+    "groups"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 11"
+  },
+  {
+   "row": 15,
+   "id": "r15-the",
+   "row_name": "THE (first sight word); 2-word phrases (THE BUS)",
+   "big": "the",
+   "title": "The word \"the\"",
+   "how": "\"the\" is a word to know by heart. Read it fast: the cat, the bus.",
+   "tip": "Put your tongue between your teeth for th, then a quick uh: the.",
+   "audio": "r15-the.mp3",
+   "clip_text": "The. The cat. The bus. The sun.",
+   "words": [
+    "the__art"
+   ],
+   "example_forms": [
+    "the"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 12"
+  },
+  {
+   "row": 16,
+   "id": "r16-short-o",
+   "row_name": "o = /o/ (short o, \"awe\")",
+   "big": "o",
+   "title": "Short o, like in hop",
+   "how": "The letter o often says a short /o/ sound: dog, hop, long, top.",
+   "tip": "Open your mouth tall and round, like at the doctor: o, hop.",
+   "audio": "r16-short-o.mp3",
+   "clip_text": "Listen. Dog. Hop. Long. Tops.",
+   "words": [
+    "dog__noun",
+    "hop__verb",
+    "long__adj",
+    "tops__noun",
+    "boss__noun"
+   ],
+   "example_forms": [
+    "dog",
+    "hop",
+    "long",
+    "tops",
+    "boss"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 13"
+  },
+  {
+   "row": 18,
+   "id": "r18-h",
+   "row_name": "h = /h/",
+   "big": "h",
+   "title": "The h sound",
+   "how": "Say the h at the start: hard, hear, hatch, hole.",
+   "tip": "Just breathe out, like fogging up a window: h.",
+   "audio": "r18-h.mp3",
+   "clip_text": "Listen. Hard. Hear. Hatch. Hole.",
+   "words": [
+    "hard__difficult",
+    "hear__verb",
+    "hatch__verb",
+    "hole__noun",
+    "hands__noun"
+   ],
+   "example_forms": [
+    "hard",
+    "hear",
+    "hatch",
+    "hole",
+    "hands"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 14"
+  },
+  {
+   "row": 19,
+   "id": "r19-open-he-no-so",
+   "row_name": "Open-syllable words read as sight words: HE (L14), NO (L17), SO (L20), BE (L22), also me, we, go, she",
+   "big": "he",
+   "title": "he, no, so, go",
+   "how": "In he, no, so and go the vowel says its name. Read them fast.",
+   "tip": "Let the vowel ring out long: he, no, so.",
+   "audio": "r19-open-he-no-so.mp3",
+   "clip_text": "He. No. So. Go. We.",
+   "words": [
+    "he__pron",
+    "no__det",
+    "so__conj",
+    "go__verb",
+    "we__pron"
+   ],
+   "example_forms": [
+    "he",
+    "no",
+    "so",
+    "go",
+    "we"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 14"
+  },
+  {
+   "row": 20,
+   "id": "r20-n",
+   "row_name": "n = /n/",
+   "big": "n",
+   "title": "The n sound",
+   "how": "Say the n, even at the end: now, next, plant, sun.",
+   "tip": "Tongue tip up behind your top teeth, hum through your nose: nnn.",
+   "audio": "r20-n.mp3",
+   "clip_text": "Listen. Now. Next. Night. Sun.",
+   "words": [
+    "now__adv",
+    "next__adj",
+    "night__noun",
+    "sun__noun",
+    "kinds__noun"
+   ],
+   "example_forms": [
+    "now",
+    "next",
+    "night",
+    "sun",
+    "kinds"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 15"
+  },
+  {
+   "row": 21,
+   "id": "r21-nt",
+   "row_name": "Final blends -nt and -nts (bunt, pant, pants)",
+   "big": "-nt",
+   "title": "End with -nt",
+   "how": "Say the n AND the t at the end: plant, ant, spent, giant.",
+   "tip": "Hum the n, then tap the t: pla-n-t.",
+   "audio": "r21-nt.mp3",
+   "clip_text": "Listen. Plant. Plants. Ants. Spent.",
+   "words": [
+    "plant__noun",
+    "plants__noun",
+    "ants__noun",
+    "spent__verb",
+    "giant__adj"
+   ],
+   "example_forms": [
+    "plant",
+    "plants",
+    "ants",
+    "spent",
+    "giant"
+   ],
+   "row_type": "Pattern",
+   "clr": "Stage 1 Lesson 15"
+  },
+  {
+   "row": 22,
+   "id": "r22-i",
+   "row_name": "I (I CAN HOP)",
+   "big": "I",
+   "title": "The word \"I\"",
+   "how": "The word I is always a capital letter and says its name: I.",
+   "tip": "Say it like eye: I can hop.",
+   "audio": "r22-i.mp3",
+   "clip_text": "I. I can hop. I can run.",
+   "words": [
+    "i__pron"
+   ],
+   "example_forms": [
+    "I"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 15"
+  },
+  {
+   "row": 23,
+   "id": "r23-verb-s",
+   "row_name": "Verb + s after one person or thing (THE CAT HOPS UP; THE HOG TUGS; HE HITS THE BUS)",
+   "big": "-s",
+   "title": "One person or thing? Add s",
+   "how": "After one person or thing, the action word ends in s: she helps, it grows, he makes.",
+   "tip": "Finish the word with a tiny snake sound: help-s, grow-s.",
+   "audio": "r23-verb-s.mp3",
+   "clip_text": "Listen. Helps. Makes. Grows. Shows.",
+   "words": [
+    "helps__verb",
+    "makes__verb",
+    "grows__verb",
+    "shows__verb",
+    "stays__verb"
+   ],
+   "example_forms": [
+    "helps",
+    "makes",
+    "grows",
+    "shows",
+    "stays"
+   ],
+   "row_type": "Rule (inferred)",
+   "clr": "Stage 1 Lesson 16"
+  },
+  {
+   "row": 24,
+   "id": "r24-hard-g",
+   "row_name": "g = /g/ (hard g)",
+   "big": "g",
+   "title": "g says /g/",
+   "how": "In go, big and grow, the g says /g/, not /d/.",
+   "tip": "Keep your tongue tip down. Lift the BACK of your tongue, voice on: g.",
+   "audio": "r24-hard-g.mp3",
+   "clip_text": "Listen. Go. Big. Grow. Legs.",
+   "words": [
+    "go__verb",
+    "big__adj",
+    "grow__verb",
+    "legs__noun",
+    "groups__noun"
+   ],
+   "example_forms": [
+    "go",
+    "big",
+    "grow",
+    "legs",
+    "groups"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 17"
+  },
+  {
+   "row": 25,
+   "id": "r25-d",
+   "row_name": "d = /d/",
+   "big": "d",
+   "title": "The d sound",
+   "how": "Say the d clearly, even at the end: food, day, cold, told.",
+   "tip": "Tap your tongue tip behind your top teeth with your voice on: d.",
+   "audio": "r25-d.mp3",
+   "clip_text": "Listen. Food. Day. Cold. Told.",
+   "words": [
+    "food__noun",
+    "day__noun",
+    "cold__adj",
+    "told__verb",
+    "hard__difficult"
+   ],
+   "example_forms": [
+    "food",
+    "day",
+    "cold",
+    "told",
+    "hard"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 18"
+  },
+  {
+   "row": 26,
+   "id": "r26-nd",
+   "row_name": "Final blend -nd (and, hand, sand, stand)",
+   "big": "-nd",
+   "title": "End with -nd",
+   "how": "Say the n AND the d at the end: friend, wind, find, sound.",
+   "tip": "Hum the n, then tap the d: frie-n-d.",
+   "audio": "r26-nd.mp3",
+   "clip_text": "Listen. Friend. Wind. Find. Sound.",
+   "words": [
+    "friend__noun",
+    "wind__noun",
+    "find__verb",
+    "sound__noun",
+    "kind__noun"
+   ],
+   "example_forms": [
+    "friend",
+    "wind",
+    "find",
+    "sound",
+    "kind"
+   ],
+   "row_type": "Pattern",
+   "clr": "Stage 1 Lesson 18"
+  },
+  {
+   "row": 28,
+   "id": "r28-short-i",
+   "row_name": "i = /i/ (short i)",
+   "big": "i",
+   "title": "Short i, like in big",
+   "how": "The letter i often says a short /i/ sound: big, wings, give, bring.",
+   "tip": "Smile a little and keep it short: i, big.",
+   "audio": "r28-short-i.mp3",
+   "clip_text": "Listen. Big. Wings. Give. Bring.",
+   "words": [
+    "big__adj",
+    "wings__noun",
+    "give__verb",
+    "bring__verb",
+    "thing__noun"
+   ],
+   "example_forms": [
+    "big",
+    "wings",
+    "give",
+    "bring",
+    "thing"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 19"
+  },
+  {
+   "row": 29,
+   "id": "r29-f",
+   "row_name": "f = /f/",
+   "big": "f",
+   "title": "The f sound",
+   "how": "Say the f clearly: food, life, safe, feet.",
+   "tip": "Top teeth on your bottom lip, then blow: fff.",
+   "audio": "r29-f.mp3",
+   "clip_text": "Listen. Food. Life. Safe. Feet.",
+   "words": [
+    "food__noun",
+    "life__noun",
+    "safe__adj",
+    "feet__measure",
+    "fly__verb"
+   ],
+   "example_forms": [
+    "food",
+    "life",
+    "safe",
+    "feet",
+    "fly"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 20"
+  },
+  {
+   "row": 30,
+   "id": "r30-dont",
+   "row_name": "DON'T (o says \"oh\") and SO; first lesson story (BOB IS IN THE TUB)",
+   "big": "n't",
+   "title": "don't, can't, didn't",
+   "how": "The 't at the end means not. Say the t: don't, can't, didn't.",
+   "tip": "Finish with a tiny t tap: don-t.",
+   "audio": "r30-dont.mp3",
+   "clip_text": "Don't. Can't. Didn't. Wasn't.",
+   "words": [
+    "don_t__verb",
+    "can_t__verb",
+    "didn_t__verb",
+    "wasn_t__verb"
+   ],
+   "example_forms": [
+    "don't",
+    "can't",
+    "didn't",
+    "wasn't"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 20"
+  },
+  {
+   "row": 31,
+   "id": "r31-r",
+   "row_name": "r = /r/",
+   "big": "r",
+   "title": "The r sound",
+   "how": "Say a clear r, not w or l: run, ran, rain, grow.",
+   "tip": "Round your lips a little and pull your tongue back, not touching anything: rrr.",
+   "audio": "r31-r.mp3",
+   "clip_text": "Listen. Ran. Rain. Grow. Air.",
+   "words": [
+    "ran__verb",
+    "rain__noun",
+    "grow__verb",
+    "air__noun",
+    "care__noun"
+   ],
+   "example_forms": [
+    "ran",
+    "rain",
+    "grow",
+    "air",
+    "care"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 21"
+  },
+  {
+   "row": 32,
+   "id": "r32-r-blends",
+   "row_name": "r-blends: br, cr, dr, fr, gr, tr (brat, crust, drip, frog, grand, trust)",
+   "big": "tr",
+   "title": "r-blends: br, dr, fr, gr, tr",
+   "how": "Say BOTH sounds at the start: tr-ees, dr-y, fr-uit, br-ing.",
+   "tip": "Say the first sound, then glide into the r: t-rees, trees.",
+   "audio": "r32-r-blends.mp3",
+   "clip_text": "Listen. Trees. Dry. Fruit. Bring.",
+   "words": [
+    "trees__noun",
+    "dry__adj",
+    "fruit__noun",
+    "bring__verb",
+    "friend__noun"
+   ],
+   "example_forms": [
+    "trees",
+    "dry",
+    "fruit",
+    "bring",
+    "friend"
+   ],
+   "row_type": "Pattern",
+   "clr": "Stage 1 Lesson 21"
+  },
+  {
+   "row": 33,
+   "id": "r33-of",
+   "row_name": "OF (A CAN OF POP); hotdog (first compound word in a story)",
+   "big": "of",
+   "title": "The word \"of\"",
+   "how": "In of, the f says /v/: a can of pop. Read it fast.",
+   "tip": "Top teeth on your bottom lip, voice on: ov.",
+   "audio": "r33-of.mp3",
+   "clip_text": "Of. A can of pop. A lot of fun.",
+   "words": [
+    "of__prep"
+   ],
+   "example_forms": [
+    "of"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 21"
+  },
+  {
+   "row": 34,
+   "id": "r34-m",
+   "row_name": "m = /m/",
+   "big": "m",
+   "title": "The m sound",
+   "how": "Say the m clearly: make, move, climb, games.",
+   "tip": "Close your lips and hum: mmm.",
+   "audio": "r34-m.mp3",
+   "clip_text": "Listen. Make. Move. Climb. Games.",
+   "words": [
+    "make__verb",
+    "move__verb",
+    "climb__verb",
+    "games__noun",
+    "jumped__verb"
+   ],
+   "example_forms": [
+    "make",
+    "move",
+    "climb",
+    "games",
+    "jumped"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 22"
+  },
+  {
+   "row": 35,
+   "id": "r35-beats",
+   "row_name": "First 2-syllable word: MUFFIN (read it beat by beat)",
+   "big": "··",
+   "title": "Read long words beat by beat",
+   "how": "Clap each beat, then say the whole word: wa·ter, pic·tures, ques·tion.",
+   "tip": "Say each part, then put them together fast.",
+   "audio": "r35-beats.mp3",
+   "clip_text": "Listen. Water. Pictures. Question. Again.",
+   "words": [
+    "water__noun",
+    "pictures__noun",
+    "question__noun",
+    "again__adv",
+    "body__noun"
+   ],
+   "example_forms": [
+    "water",
+    "pictures",
+    "question",
+    "again",
+    "body"
+   ],
+   "row_type": "Pattern",
+   "clr": "Stage 1 Lesson 22"
+  },
+  {
+   "row": 36,
+   "id": "r36-to-into",
+   "row_name": "TO and INTO (to says \"too\"); BE",
+   "big": "to",
+   "title": "to and into",
+   "how": "to says \"too\": go to bed, jump into the pool.",
+   "tip": "Round your lips: too, in-too.",
+   "audio": "r36-to-into.mp3",
+   "clip_text": "To. Into. Go to bed. Jump into the pool.",
+   "words": [
+    "to__prep",
+    "into__prep"
+   ],
+   "example_forms": [
+    "to",
+    "into"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 22"
+  },
+  {
+   "row": 37,
+   "id": "r37-short-e",
+   "row_name": "e = /e/ (short e)",
+   "big": "e",
+   "title": "Short e, like in egg",
+   "how": "The letter e often says a short /e/ sound: get, tell, legs, next.",
+   "tip": "Smile a little, mouth half open: e, egg.",
+   "audio": "r37-short-e.mp3",
+   "clip_text": "Listen. Get. Tell. Legs. Next.",
+   "words": [
+    "get__verb",
+    "tell__verb",
+    "legs__noun",
+    "next__adj",
+    "helped__verb"
+   ],
+   "example_forms": [
+    "get",
+    "tell",
+    "legs",
+    "next",
+    "helped"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 23"
+  },
+  {
+   "row": 38,
+   "id": "r38-possessive",
+   "row_name": "Possessive 's (TED'S PET)",
+   "big": "'s",
+   "title": "'s means it belongs to someone",
+   "how": "Say the s in 's: the bird's nest, my friend's dog.",
+   "tip": "Finish with a tiny snake sound: bird-s.",
+   "audio": "r38-possessive.mp3",
+   "clip_text": "Listen. Bird's. Friend's. Mother's. Country's.",
+   "words": [
+    "bird_s__noun",
+    "friend_s__noun",
+    "mother_s__noun",
+    "country_s__noun"
+   ],
+   "example_forms": [
+    "bird's",
+    "friend's",
+    "mother's",
+    "country's"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 1 Lesson 23"
+  },
+  {
+   "row": 39,
+   "id": "r39-j",
+   "row_name": "j = /j/",
+   "big": "j",
+   "title": "The j sound",
+   "how": "Say the j clearly, not d or y: jump, jade, jaw, enjoy.",
+   "tip": "Lips push forward a little, tongue taps the roof of your mouth, voice on: j.",
+   "audio": "r39-j.mp3",
+   "clip_text": "Listen. Jump. Jumped. Jade. Jaw.",
+   "words": [
+    "jump__verb",
+    "jumped__verb",
+    "jade__noun",
+    "jaw__noun",
+    "enjoy__verb"
+   ],
+   "example_forms": [
+    "jump",
+    "jumped",
+    "jade",
+    "jaw",
+    "enjoy"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 24"
+  },
+  {
+   "row": 40,
+   "id": "r40-k-ck",
+   "row_name": "k and ck = /k/ (back, pack, kick, sick, pick, ticket)",
+   "big": "k",
+   "title": "k and ck say /k/",
+   "how": "k and ck both say /k/: back, take, work, keep.",
+   "tip": "Lift the BACK of your tongue, tongue tip down, puff of air: k.",
+   "audio": "r40-k-ck.mp3",
+   "clip_text": "Listen. Back. Take. Work. Keep.",
+   "words": [
+    "back__adv",
+    "take__verb",
+    "work__verb",
+    "keep__verb",
+    "looked__seem"
+   ],
+   "example_forms": [
+    "back",
+    "take",
+    "work",
+    "keep",
+    "looked"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 24"
+  },
+  {
+   "row": 41,
+   "id": "r41-your",
+   "row_name": "YOUR (PICK UP THE TICKET IN YOUR JACKET POCKET)",
+   "big": "your",
+   "title": "The word \"your\"",
+   "how": "your says \"yor\": your jacket, your book.",
+   "tip": "Start with a y glide: y-or.",
+   "audio": "r41-your.mp3",
+   "clip_text": "Your. Your book. Your jacket.",
+   "words": [
+    "your__det"
+   ],
+   "example_forms": [
+    "your"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 24"
+  },
+  {
+   "row": 42,
+   "id": "past-ed",
+   "row_name": "Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)",
+   "big": "-ed",
+   "title": "Say the -ed at the end",
+   "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+   "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+   "audio": "past-ed.mp3",
+   "clip_text": null,
+   "words": [
+    "asked__verb",
+    "looked__seem",
+    "called__verb",
+    "helped__verb",
+    "named__adj"
+   ],
+   "example_forms": [
+    "asked",
+    "looked",
+    "called",
+    "helped",
+    "named"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 1 Lesson 24"
+  },
+  {
+   "row": 44,
+   "id": "r44-l",
+   "row_name": "l = /l/ (light L) and l-blends (pl, sl, cl, bl, fl)",
+   "big": "l",
+   "title": "The l sound",
+   "how": "Say a clear l, not r or n: live, long, legs, plant.",
+   "tip": "Tongue tip up behind your top teeth, let the sound flow around it: lll.",
+   "audio": "r44-l.mp3",
+   "clip_text": "Listen. Live. Long. Legs. Life.",
+   "words": [
+    "live__verb",
+    "long__adj",
+    "legs__noun",
+    "life__noun",
+    "black__adj"
+   ],
+   "example_forms": [
+    "live",
+    "long",
+    "legs",
+    "life",
+    "black"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 26"
+  },
+  {
+   "row": 45,
+   "id": "r45-dark-l",
+   "row_name": "Dark L after the vowel (ball, fall, bill, fill, bell, fell)",
+   "big": "-ll",
+   "title": "l at the end of a word",
+   "how": "Say the l at the end too: tell, fall, cold, school.",
+   "tip": "Tongue tip up behind your top teeth to finish: te-ll.",
+   "audio": "r45-dark-l.mp3",
+   "clip_text": "Listen. Tell. Fall. Cold. School.",
+   "words": [
+    "tell__verb",
+    "fall__noun",
+    "cold__adj",
+    "school__learning",
+    "told__verb"
+   ],
+   "example_forms": [
+    "tell",
+    "fall",
+    "cold",
+    "school",
+    "told"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 26"
+  },
+  {
+   "row": 46,
+   "id": "r46-x",
+   "row_name": "x = /ks/",
+   "big": "x",
+   "title": "x says /ks/",
+   "how": "x says two sounds, k and s: fox, six, next, extra.",
+   "tip": "Say k and s fast together: ks, fox.",
+   "audio": "r46-x.mp3",
+   "clip_text": "Listen. Fox. Next. Extra. Text.",
+   "words": [
+    "fox__noun",
+    "next__adj",
+    "extra__adj",
+    "text__noun",
+    "excited__adj"
+   ],
+   "example_forms": [
+    "fox",
+    "next",
+    "extra",
+    "text",
+    "excited"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 27"
+  },
+  {
+   "row": 47,
+   "id": "r47-y-ee",
+   "row_name": "y = /ee/ at the end of a 2-syllable word (funny, happy, silly)",
+   "big": "-y",
+   "title": "y at the end says ee",
+   "how": "At the end of a 2-beat word, y says ee: story, body, carry, money.",
+   "tip": "Smile and say ee: stor-ee.",
+   "audio": "r47-y-ee.mp3",
+   "clip_text": "Listen. Story. Body. Carry. Money.",
+   "words": [
+    "story__noun",
+    "body__noun",
+    "carry__verb",
+    "money__noun",
+    "hungry__adj"
+   ],
+   "example_forms": [
+    "story",
+    "body",
+    "carry",
+    "money",
+    "hungry"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 28"
+  },
+  {
+   "row": 48,
+   "id": "r48-y-igh",
+   "row_name": "y = /igh/ at the end of a 1-syllable word (my, cry, fly, sky)",
+   "big": "-y",
+   "title": "y at the end says i",
+   "how": "At the end of a short word, y says its long i: fly, dry, cry, why.",
+   "tip": "Say eye: fl-eye, fly.",
+   "audio": "r48-y-igh.mp3",
+   "clip_text": "Listen. Fly. Dry. Cry. Why.",
+   "words": [
+    "fly__verb",
+    "dry__adj",
+    "cry__noun",
+    "why__adv",
+    "try__verb"
+   ],
+   "example_forms": [
+    "fly",
+    "dry",
+    "cry",
+    "why",
+    "try"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 28"
+  },
+  {
+   "row": 49,
+   "id": "r49-y-start",
+   "row_name": "y = /y/ at the start (yes, yum, yell)",
+   "big": "y",
+   "title": "y at the start says /y/",
+   "how": "At the start of a word, y says /y/: yes, young, years, yell.",
+   "tip": "Smile, tongue high, and glide: y-es.",
+   "audio": "r49-y-start.mp3",
+   "clip_text": "Listen. Young. Years. Yelled. Year.",
+   "words": [
+    "young__adj",
+    "years__noun",
+    "yelled__verb",
+    "year__noun",
+    "yell__verb"
+   ],
+   "example_forms": [
+    "young",
+    "years",
+    "yelled",
+    "year",
+    "yell"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 28"
+  },
+  {
+   "row": 50,
+   "id": "r50-qu",
+   "row_name": "qu = /kw/ (\"koo\")",
+   "big": "qu",
+   "title": "qu says /kw/",
+   "how": "q and u go together and say kw: quiet, question, quick.",
+   "tip": "Say k, then round your lips for w: kw, quick.",
+   "audio": "r50-qu.mp3",
+   "clip_text": "Listen. Quiet. Question. Quick. Squirrel.",
+   "words": [
+    "quiet__adj",
+    "question__noun",
+    "quick__adj",
+    "squirrel__noun",
+    "liquid__noun"
+   ],
+   "example_forms": [
+    "quiet",
+    "question",
+    "quick",
+    "squirrel",
+    "liquid"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 29"
+  },
+  {
+   "row": 51,
+   "id": "r51-w",
+   "row_name": "w = /w/ (\"woo\")",
+   "big": "w",
+   "title": "The w sound",
+   "how": "Say a clear w, not v: way, work, wet, wings.",
+   "tip": "Make your lips small and round, then open: w.",
+   "audio": "r51-w.mp3",
+   "clip_text": "Listen. Way. Work. Wet. Wings.",
+   "words": [
+    "way__noun",
+    "work__verb",
+    "wet__adj",
+    "wings__noun",
+    "wind__noun"
+   ],
+   "example_forms": [
+    "way",
+    "work",
+    "wet",
+    "wings",
+    "wind"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 30"
+  },
+  {
+   "row": 52,
+   "id": "r52-wh",
+   "row_name": "wh = /w/ (why, when, what, where)",
+   "big": "wh",
+   "title": "wh says /w/",
+   "how": "wh says /w/: why, white, wheels, whistle.",
+   "tip": "Round your lips like for w: why.",
+   "audio": "r52-wh.mp3",
+   "clip_text": "Listen. Why. White. Wheels. Whistle.",
+   "words": [
+    "why__adv",
+    "white__adj",
+    "wheels__noun",
+    "whistle__noun",
+    "whales__noun"
+   ],
+   "example_forms": [
+    "why",
+    "white",
+    "wheels",
+    "whistle",
+    "whales"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 30"
+  },
+  {
+   "row": 53,
+   "id": "r53-wa",
+   "row_name": "a after w or qu says short o (wand, wasp, wash)",
+   "big": "wa",
+   "title": "a after w says short o",
+   "how": "After w, the a often says short o: wash, watched, water, want.",
+   "tip": "Open your mouth tall and round: w-o, wash.",
+   "audio": "r53-wa.mp3",
+   "clip_text": "Listen. Wash. Watched. Water. Wanted.",
+   "words": [
+    "wash__verb",
+    "watched__verb",
+    "water__noun",
+    "wanted__verb",
+    "warm__adj"
+   ],
+   "example_forms": [
+    "wash",
+    "watched",
+    "water",
+    "wanted",
+    "warm"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 1 Lesson 30"
+  },
+  {
+   "row": 54,
+   "id": "r54-v",
+   "row_name": "v = /v/",
+   "big": "v",
+   "title": "The v sound",
+   "how": "Say a clear v, not w or b: give, move, live, leaves.",
+   "tip": "Top teeth on your bottom lip, voice on, it buzzes: vvv.",
+   "audio": "r54-v.mp3",
+   "clip_text": "Listen. Give. Move. Live. Leaves.",
+   "words": [
+    "give__verb",
+    "move__verb",
+    "live__verb",
+    "leaves__go_away",
+    "nonliving__adj"
+   ],
+   "example_forms": [
+    "give",
+    "move",
+    "live",
+    "leaves",
+    "nonliving"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 31"
+  },
+  {
+   "row": 55,
+   "id": "r55-ve",
+   "row_name": "Words end in ve, not v; the vowel stays short (have, give, live)",
+   "big": "-ve",
+   "title": "Words end in ve",
+   "how": "English words don't end in v, so we add e: give, live, love, move.",
+   "tip": "The e is quiet; finish with the buzzing v: gi-v.",
+   "audio": "r55-ve.mp3",
+   "clip_text": "Listen. Give. Live. Love. Move.",
+   "words": [
+    "give__verb",
+    "live__verb",
+    "love__verb",
+    "move__verb",
+    "stove__noun"
+   ],
+   "example_forms": [
+    "give",
+    "live",
+    "love",
+    "move",
+    "stove"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 1 Lesson 31"
+  },
+  {
+   "row": 56,
+   "id": "r56-put",
+   "row_name": "PUT (u is a short oo)",
+   "big": "put",
+   "title": "The word \"put\"",
+   "how": "In put, the u says the short oo sound, like in book.",
+   "tip": "Round your lips a little: p-oo-t.",
+   "audio": "r56-put.mp3",
+   "clip_text": "Put. Put it here. Put on your hat.",
+   "words": [
+    "put__verb"
+   ],
+   "example_forms": [
+    "put"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 1 Lesson 31"
+  },
+  {
+   "row": 57,
+   "id": "r57-z",
+   "row_name": "z = /z/",
+   "big": "z",
+   "title": "The z sound",
+   "how": "Say the z with a buzz: size, froze, buzz, gazed.",
+   "tip": "Like s, but turn your voice on so it buzzes: zzz.",
+   "audio": "r57-z.mp3",
+   "clip_text": "Listen. Size. Froze. Buzz. Gazed.",
+   "words": [
+    "size__noun",
+    "froze__verb",
+    "buzz__noun",
+    "gazed__noun",
+    "summarize__verb"
+   ],
+   "example_forms": [
+    "size",
+    "froze",
+    "buzz",
+    "gazed",
+    "summarize"
+   ],
+   "row_type": "Sound",
+   "clr": "Stage 1 Lesson 32"
+  },
+  {
+   "row": 58,
+   "id": "r58-s-z",
+   "row_name": "When s sounds like z (is, has, his, was; s after a voiced sound)",
+   "big": "s=z",
+   "title": "Sometimes s says /z/",
+   "how": "In is, has, his, as and was, the s buzzes like z.",
+   "tip": "Turn your voice on at the end: i-z.",
+   "audio": "r58-s-z.mp3",
+   "clip_text": "Is. Has. His. As. Was.",
+   "words": [
+    "is__verb",
+    "has__verb",
+    "his__pron",
+    "as__prep",
+    "was__verb"
+   ],
+   "example_forms": [
+    "is",
+    "has",
+    "his",
+    "as",
+    "was"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 1 Lesson 32"
+  },
+  {
+   "row": 59,
+   "id": "r59-voiced-th",
+   "row_name": "Voiced th (the, that, this, then, them, they, there)",
+   "big": "th",
+   "title": "th with a buzz",
+   "how": "In this, that, mother and breathe, the th buzzes. Say th, not d or z.",
+   "tip": "Put your tongue between your teeth and buzz: th, this.",
+   "audio": "r59-voiced-th.mp3",
+   "clip_text": "Listen. Mother. Feathers. Breathe. Father.",
+   "words": [
+    "mother__noun",
+    "feathers__noun",
+    "breathe__verb",
+    "father__noun",
+    "others__adj"
+   ],
+   "example_forms": [
+    "mother",
+    "feathers",
+    "breathe",
+    "father",
+    "others"
+   ],
+   "row_type": "Digraph",
+   "clr": "Stage 2 Lesson 1"
+  },
+  {
+   "row": 60,
+   "id": "r60-ar",
+   "row_name": "ar (car, farm, park)",
+   "big": "ar",
+   "title": "ar, like in car",
+   "how": "a and r together say ar: car, farm, hard, park.",
+   "tip": "Open your mouth wide, then pull your tongue back for r: ar.",
+   "audio": "r60-ar.mp3",
+   "clip_text": "Listen. Farm. Hard. Parts. Parks.",
+   "words": [
+    "farm__noun",
+    "hard__difficult",
+    "parts__noun",
+    "parks__noun",
+    "gardens__noun"
+   ],
+   "example_forms": [
+    "farm",
+    "hard",
+    "parts",
+    "parks",
+    "gardens"
+   ],
+   "row_type": "Vowel (r)",
+   "clr": "Stage 2 Lesson 2"
+  },
+  {
+   "row": 61,
+   "id": "r61-sh",
+   "row_name": "sh (ship, shop, fish)",
+   "big": "sh",
+   "title": "sh, like in ship",
+   "how": "s and h together say sh, not s: ship, shells, shapes, pushed.",
+   "tip": "Push your lips forward and say shhh, like \"be quiet\".",
+   "audio": "r61-sh.mp3",
+   "clip_text": "Listen. Shells. Shapes. Show. Share.",
+   "words": [
+    "shells__noun",
+    "shapes__noun",
+    "show__verb",
+    "share__verb",
+    "pushed__verb"
+   ],
+   "example_forms": [
+    "shells",
+    "shapes",
+    "show",
+    "share",
+    "pushed"
+   ],
+   "row_type": "Digraph",
+   "clr": "Stage 2 Lesson 3"
+  },
+  {
+   "row": 62,
+   "id": "r62-my",
+   "row_name": "MY (treat as a sight word)",
+   "big": "my",
+   "title": "The word \"my\"",
+   "how": "In my, the y says its long i: my book, my cat.",
+   "tip": "Say m, then eye: my.",
+   "audio": "r62-my.mp3",
+   "clip_text": "My. My book. My cat.",
+   "words": [
+    "my__pron"
+   ],
+   "example_forms": [
+    "my"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 2 Lesson 3"
+  },
+  {
+   "row": 63,
+   "id": "r63-ee",
+   "row_name": "ee = long e (see, seed, keep, tree)",
+   "big": "ee",
+   "title": "ee says its name",
+   "how": "Two e's together say ee: see, feet, trees, keep.",
+   "tip": "Smile wide and say ee.",
+   "audio": "r63-ee.mp3",
+   "clip_text": "Listen. Feet. Trees. Keep. Meet.",
+   "words": [
+    "feet__measure",
+    "trees__noun",
+    "keep__verb",
+    "meet__need",
+    "needs__noun"
+   ],
+   "example_forms": [
+    "feet",
+    "trees",
+    "keep",
+    "meet",
+    "needs"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 4"
+  },
+  {
+   "row": 64,
+   "id": "r64-he-she-we",
+   "row_name": "be, he, she, me, we as sight words",
+   "big": "he",
+   "title": "be, he, she, me, we",
+   "how": "In be, he, she, me and we, the e says its name: ee.",
+   "tip": "Smile and let the ee ring: sh-ee.",
+   "audio": "r64-he-she-we.mp3",
+   "clip_text": "He. She. Me. We. Be.",
+   "words": [
+    "he__pron",
+    "she__pron",
+    "me__pron",
+    "we__pron",
+    "be__verb"
+   ],
+   "example_forms": [
+    "he",
+    "she",
+    "me",
+    "we",
+    "be"
+   ],
+   "row_type": "Sight word",
+   "clr": "Stage 2 Lesson 4"
+  },
+  {
+   "row": 65,
+   "id": "r65-ea",
+   "row_name": "ea = long e (ear, beak, beans, treat)",
+   "big": "ea",
+   "title": "ea says ee",
+   "how": "e and a together often say ee: leaf, eats, hear, steam.",
+   "tip": "Smile wide and say ee: l-ee-f.",
+   "audio": "r65-ea.mp3",
+   "clip_text": "Listen. Leaf. Eats. Hear. Steam.",
+   "words": [
+    "leaf__noun",
+    "eats__verb",
+    "hear__verb",
+    "steam__noun",
+    "leaves__go_away"
+   ],
+   "example_forms": [
+    "leaf",
+    "eats",
+    "hear",
+    "steam",
+    "leaves"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 5"
+  },
+  {
+   "row": 66,
+   "id": "r66-er",
+   "row_name": "er (her, better, sister)",
+   "big": "er",
+   "title": "er, like in her",
+   "how": "e and r together say er: water, mother, never, paper.",
+   "tip": "Pull your tongue back and growl a little: er.",
+   "audio": "r66-er.mp3",
+   "clip_text": "Listen. Water. Mother. Never. Paper.",
+   "words": [
+    "water__noun",
+    "mother__noun",
+    "never__adv",
+    "paper__noun",
+    "older__adj"
+   ],
+   "example_forms": [
+    "water",
+    "mother",
+    "never",
+    "paper",
+    "older"
+   ],
+   "row_type": "Vowel (r)",
+   "clr": "Stage 2 Lesson 6"
+  },
+  {
+   "row": 67,
+   "id": "r67-ir",
+   "row_name": "ir (bird, girl, first)",
+   "big": "ir",
+   "title": "ir, like in bird",
+   "how": "i and r together say er: bird, first, girl, third.",
+   "tip": "Pull your tongue back and growl a little: er, bird.",
+   "audio": "r67-ir.mp3",
+   "clip_text": "Listen. Bird. Birds. First. Girl.",
+   "words": [
+    "bird__noun",
+    "birds__noun",
+    "first__adj",
+    "girl__noun",
+    "third__noun"
+   ],
+   "example_forms": [
+    "bird",
+    "birds",
+    "first",
+    "girl",
+    "third"
+   ],
+   "row_type": "Vowel (r)",
+   "clr": "Stage 2 Lesson 7"
+  },
+  {
+   "row": 68,
+   "id": "r68-ur",
+   "row_name": "ur (fur, hurt, turn)",
+   "big": "ur",
+   "title": "ur, like in fur",
+   "how": "u and r together say er: fur, turn, hurt, pictures.",
+   "tip": "Pull your tongue back and growl a little: er, fur.",
+   "audio": "r68-ur.mp3",
+   "clip_text": "Listen. Fur. Turn. Hurt. Pictures.",
+   "words": [
+    "fur__noun",
+    "turn__change",
+    "hurt__verb",
+    "pictures__noun",
+    "survive__verb"
+   ],
+   "example_forms": [
+    "fur",
+    "turn",
+    "hurt",
+    "pictures",
+    "survive"
+   ],
+   "row_type": "Vowel (r)",
+   "clr": "Stage 2 Lesson 8"
+  },
+  {
+   "row": 69,
+   "id": "r69-ng",
+   "row_name": "ng (ang, ing, ong, ung)",
+   "big": "ng",
+   "title": "ng, like in sing",
+   "how": "n and g together make one sound at the back: long, things, wings, bring.",
+   "tip": "Lift the back of your tongue and hum through your nose, no g pop: ng.",
+   "audio": "r69-ng.mp3",
+   "clip_text": "Listen. Long. Things. Wings. Bring.",
+   "words": [
+    "long__adj",
+    "things__noun",
+    "wings__noun",
+    "bring__verb",
+    "young__adj"
+   ],
+   "example_forms": [
+    "long",
+    "things",
+    "wings",
+    "bring",
+    "young"
+   ],
+   "row_type": "Digraph",
+   "clr": "Stage 2 Lesson 9"
+  },
+  {
+   "row": 70,
+   "id": "r70-ch",
+   "row_name": "ch, tch (chop, catch, teach)",
+   "big": "ch",
+   "title": "ch, like in chair",
+   "how": "ch (and tch) say ch, not sh or t: chairs, change, hatch, children.",
+   "tip": "Lips forward, tongue taps the roof of your mouth, then a puff: ch.",
+   "audio": "r70-ch.mp3",
+   "clip_text": "Listen. Chairs. Change. Hatch. Children.",
+   "words": [
+    "chairs__noun",
+    "change__verb",
+    "hatch__verb",
+    "children__noun",
+    "watched__verb"
+   ],
+   "example_forms": [
+    "chairs",
+    "change",
+    "hatch",
+    "children",
+    "watched"
+   ],
+   "row_type": "Digraph",
+   "clr": "Stage 2 Lesson 10"
+  },
+  {
+   "row": 71,
+   "id": "r71-ow-cow",
+   "row_name": "ow = /ow/ (cow, down, how)",
+   "big": "ow",
+   "title": "ow, like in cow",
+   "how": "o and w together often say ow, like when you get hurt: cow, now, how, brown.",
+   "tip": "Open wide, then close your lips to a small circle: ow.",
+   "audio": "r71-ow-cow.mp3",
+   "clip_text": "Listen. Cow. Now. How. Brown.",
+   "words": [
+    "cow__noun",
+    "now__adv",
+    "how__adv",
+    "brown__adj",
+    "flowers__noun"
+   ],
+   "example_forms": [
+    "cow",
+    "now",
+    "how",
+    "brown",
+    "flowers"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 11"
+  },
+  {
+   "row": 72,
+   "id": "r72-ou",
+   "row_name": "ou = /ow/ (out, loud, house)",
+   "big": "ou",
+   "title": "ou says ow",
+   "how": "o and u together often say ow: house, mouse, found, sound.",
+   "tip": "Open wide, then close your lips to a small circle: ow.",
+   "audio": "r72-ou.mp3",
+   "clip_text": "Listen. House. Mouse. Found. Sound.",
+   "words": [
+    "house__noun",
+    "mouse__noun",
+    "found__verb",
+    "sound__noun",
+    "south__noun"
+   ],
+   "example_forms": [
+    "house",
+    "mouse",
+    "found",
+    "sound",
+    "south"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 12"
+  },
+  {
+   "row": 73,
+   "id": "r73-or",
+   "row_name": "or, ore (for, store, short)",
+   "big": "or",
+   "title": "or, like in for",
+   "how": "o and r together say or: for, sort, story, forest.",
+   "tip": "Round your lips, then pull your tongue back: or.",
+   "audio": "r73-or.mp3",
+   "clip_text": "Listen. Sort. Story. Forest. Wore.",
+   "words": [
+    "sort__verb",
+    "story__noun",
+    "forest__noun",
+    "wore__verb",
+    "horse__noun"
+   ],
+   "example_forms": [
+    "sort",
+    "story",
+    "forest",
+    "wore",
+    "horse"
+   ],
+   "row_type": "Vowel (r)",
+   "clr": "Stage 2 Lesson 13"
+  },
+  {
+   "row": 74,
+   "id": "r74-unvoiced-th",
+   "row_name": "Unvoiced th (thin, think, with, bath)",
+   "big": "th",
+   "title": "th with no buzz",
+   "how": "In thin, think and things, the th is just air. Say th, not s, f or t.",
+   "tip": "Put your tongue between your teeth and blow, no voice: th.",
+   "audio": "r74-unvoiced-th.mp3",
+   "clip_text": "Listen. Things. Thin. Thick. Thought.",
+   "words": [
+    "things__noun",
+    "thin__adj",
+    "thick__adj",
+    "thought__verb",
+    "breath__noun"
+   ],
+   "example_forms": [
+    "things",
+    "thin",
+    "thick",
+    "thought",
+    "breath"
+   ],
+   "row_type": "Digraph",
+   "clr": "Stage 2 Lesson 14"
+  },
+  {
+   "row": 75,
+   "id": "r75-short-oo",
+   "row_name": "oo short (book, look, good)",
+   "big": "oo",
+   "title": "oo, like in book",
+   "how": "Sometimes oo says the short sound in book: look, good, took, stood.",
+   "tip": "Round your lips a little, short and soft: oo, book.",
+   "audio": "r75-short-oo.mp3",
+   "clip_text": "Listen. Book. Look. Good. Took.",
+   "words": [
+    "book__noun",
+    "look__seem",
+    "good__adj",
+    "took__verb",
+    "stood__verb"
+   ],
+   "example_forms": [
+    "book",
+    "look",
+    "good",
+    "took",
+    "stood"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 15"
+  },
+  {
+   "row": 76,
+   "id": "r76-long-oo",
+   "row_name": "oo long (food, moon, school)",
+   "big": "oo",
+   "title": "oo, like in moon",
+   "how": "Often oo says the long sound in moon: food, soon, school, roots.",
+   "tip": "Make your lips small and round: oooo.",
+   "audio": "r76-long-oo.mp3",
+   "clip_text": "Listen. Food. Soon. School. Roots.",
+   "words": [
+    "food__noun",
+    "soon__adv",
+    "school__learning",
+    "roots__noun",
+    "boots__noun"
+   ],
+   "example_forms": [
+    "food",
+    "soon",
+    "school",
+    "roots",
+    "boots"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 15"
+  },
+  {
+   "row": 77,
+   "id": "r77-ew",
+   "row_name": "ew (flew, grew, new, few)",
+   "big": "ew",
+   "title": "ew says oo",
+   "how": "e and w together say oo: new, grew, flew, knew.",
+   "tip": "Make your lips small and round: oo, new.",
+   "audio": "r77-ew.mp3",
+   "clip_text": "Listen. New. Grew. Flew. Knew.",
+   "words": [
+    "new__adj",
+    "grew__verb",
+    "flew__verb",
+    "knew__verb",
+    "few__adj"
+   ],
+   "example_forms": [
+    "new",
+    "grew",
+    "flew",
+    "knew",
+    "few"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 16"
+  },
+  {
+   "row": 78,
+   "id": "r78-ai",
+   "row_name": "ai = long a (rain, mail, wait)",
+   "big": "ai",
+   "title": "ai says its name: a",
+   "how": "a and i together say the long a: rain, tail, train, waited.",
+   "tip": "Smile and say ay: r-ay-n.",
+   "audio": "r78-ai.mp3",
+   "clip_text": "Listen. Rain. Tail. Train. Waited.",
+   "words": [
+    "rain__noun",
+    "tail__noun",
+    "train__noun",
+    "waited__verb",
+    "plain__adj"
+   ],
+   "example_forms": [
+    "rain",
+    "tail",
+    "train",
+    "waited",
+    "plain"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 17"
+  },
+  {
+   "row": 79,
+   "id": "r79-ay",
+   "row_name": "ay = long a (day, play, stay)",
+   "big": "ay",
+   "title": "ay says its name: a",
+   "how": "a and y together say the long a: day, way, stay, play.",
+   "tip": "Smile and say ay: d-ay.",
+   "audio": "r79-ay.mp3",
+   "clip_text": "Listen. Day. Way. Stay. Played.",
+   "words": [
+    "day__noun",
+    "way__noun",
+    "stay__verb",
+    "played__verb",
+    "days__noun"
+   ],
+   "example_forms": [
+    "day",
+    "way",
+    "stay",
+    "played",
+    "days"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 18"
+  },
+  {
+   "row": 80,
+   "id": "r80-oi",
+   "row_name": "oi (oil, soil, coin)",
+   "big": "oi",
+   "title": "oi, like in coin",
+   "how": "o and i together say oy: soil, coins, oil, boiler.",
+   "tip": "Round your lips, then smile: o-ee, oy.",
+   "audio": "r80-oi.mp3",
+   "clip_text": "Listen. Soil. Coins. Oil. Boiler.",
+   "words": [
+    "soil__noun",
+    "coins__noun",
+    "oil__fuel",
+    "boiler__noun",
+    "choice__noun"
+   ],
+   "example_forms": [
+    "soil",
+    "coins",
+    "oil",
+    "boiler",
+    "choice"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 19"
+  },
+  {
+   "row": 81,
+   "id": "r81-oy",
+   "row_name": "oy (boy, toy, joy)",
+   "big": "oy",
+   "title": "oy, like in boy",
+   "how": "o and y together say oy: boy, toys, enjoy, joy.",
+   "tip": "Round your lips, then smile: o-ee, oy.",
+   "audio": "r81-oy.mp3",
+   "clip_text": "Listen. Boy. Toys. Enjoy. Joy.",
+   "words": [
+    "boy__noun",
+    "toys__noun",
+    "enjoy__verb",
+    "joy__noun",
+    "boys__noun"
+   ],
+   "example_forms": [
+    "boy",
+    "toys",
+    "enjoy",
+    "joy",
+    "boys"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 20"
+  },
+  {
+   "row": 82,
+   "id": "r82-aw",
+   "row_name": "aw (saw, draw, straw)",
+   "big": "aw",
+   "title": "aw, like in saw",
+   "how": "a and w together say aw: saw, draw, jaw, lawn.",
+   "tip": "Open your mouth tall and round: aw.",
+   "audio": "r82-aw.mp3",
+   "clip_text": "Listen. Saw. Draw. Jaw. Lawn.",
+   "words": [
+    "saw__verb",
+    "draw__verb",
+    "jaw__noun",
+    "lawn__noun",
+    "drawings__noun"
+   ],
+   "example_forms": [
+    "saw",
+    "draw",
+    "jaw",
+    "lawn",
+    "drawings"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 21"
+  },
+  {
+   "row": 83,
+   "id": "r83-au",
+   "row_name": "au (cause, launch)",
+   "big": "au",
+   "title": "au says aw",
+   "how": "a and u together often say aw: author, cause, laugh (here au says a short a!).",
+   "tip": "Open your mouth tall and round: aw.",
+   "audio": "r83-au.mp3",
+   "clip_text": "Listen. Author. Cause. Authors. Sauntered.",
+   "words": [
+    "author__noun",
+    "cause__noun",
+    "authors__noun",
+    "sauntered__verb"
+   ],
+   "example_forms": [
+    "author",
+    "cause",
+    "authors",
+    "sauntered"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 22"
+  },
+  {
+   "row": 84,
+   "id": "r84-silent-e",
+   "row_name": "Silent e makes the vowel say its name (bit -> bite, tap -> tape)",
+   "big": "e",
+   "title": "Silent e: the vowel says its name",
+   "how": "A silent e at the end makes the vowel say its name: hop, hope; tap, tape.",
+   "tip": "The e makes no sound. Say the long vowel: m-ay-k, make.",
+   "audio": "r84-silent-e.mp3",
+   "clip_text": "Listen. Hop. Hope. Tap. Tape. Make. Ride.",
+   "words": [
+    "make__verb",
+    "safe__adj",
+    "ride__verb",
+    "hope__noun",
+    "use__verb"
+   ],
+   "example_forms": [
+    "make",
+    "safe",
+    "ride",
+    "hope",
+    "use"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 2 Lesson 22-23"
+  },
+  {
+   "row": 85,
+   "id": "r85-a-e",
+   "row_name": "a_e (ate, plate, game, lake)",
+   "big": "a_e",
+   "title": "a_e says ay",
+   "how": "a, a letter, then e: the a says its name: make, safe, snake, take.",
+   "tip": "Smile and say ay: m-ay-k.",
+   "audio": "r85-a-e.mp3",
+   "clip_text": "Listen. Make. Safe. Snake. Take.",
+   "words": [
+    "make__verb",
+    "safe__adj",
+    "snake__noun",
+    "take__verb",
+    "shade__color"
+   ],
+   "example_forms": [
+    "make",
+    "safe",
+    "snake",
+    "take",
+    "shade"
+   ],
+   "row_type": "Vowel (silent e)",
+   "clr": "Stage 2 Lesson 23"
+  },
+  {
+   "row": 86,
+   "id": "r86-e-e",
+   "row_name": "e_e (these, here)",
+   "big": "e_e",
+   "title": "e_e says ee",
+   "how": "e, a letter, then e: the first e says its name: these, here, extreme.",
+   "tip": "Smile wide and say ee.",
+   "audio": "r86-e-e.mp3",
+   "clip_text": "Listen. Extreme. These. Here.",
+   "words": [
+    "extreme__adj",
+    "these__det",
+    "here__adv"
+   ],
+   "example_forms": [
+    "extreme",
+    "these",
+    "here"
+   ],
+   "row_type": "Vowel (silent e)",
+   "clr": "Stage 2 Lesson 24"
+  },
+  {
+   "row": 87,
+   "id": "r87-i-e",
+   "row_name": "i_e (bike, like, ride, time)",
+   "big": "i_e",
+   "title": "i_e says i",
+   "how": "i, a letter, then e: the i says its name: ride, wide, life, ripe.",
+   "tip": "Say eye: r-eye-d, ride.",
+   "audio": "r87-i-e.mp3",
+   "clip_text": "Listen. Ride. Wide. Life. Ripe.",
+   "words": [
+    "ride__verb",
+    "wide__adj",
+    "life__noun",
+    "ripe__adj",
+    "lime__noun"
+   ],
+   "example_forms": [
+    "ride",
+    "wide",
+    "life",
+    "ripe",
+    "lime"
+   ],
+   "row_type": "Vowel (silent e)",
+   "clr": "Stage 2 Lesson 25"
+  },
+  {
+   "row": 88,
+   "id": "r88-o-e",
+   "row_name": "o_e (note, home, rope, those)",
+   "big": "o_e",
+   "title": "o_e says o",
+   "how": "o, a letter, then e: the o says its name: hope, rope, home, hole.",
+   "tip": "Round your lips and say oh: h-oh-p.",
+   "audio": "r88-o-e.mp3",
+   "clip_text": "Listen. Hope. Rope. Home. Hole.",
+   "words": [
+    "hope__noun",
+    "rope__noun",
+    "home__noun",
+    "hole__noun",
+    "close__adv"
+   ],
+   "example_forms": [
+    "hope",
+    "rope",
+    "home",
+    "hole",
+    "close"
+   ],
+   "row_type": "Vowel (silent e)",
+   "clr": "Stage 2 Lesson 26"
+  },
+  {
+   "row": 89,
+   "id": "r89-u-e",
+   "row_name": "u_e (cube, use, tune)",
+   "big": "u_e",
+   "title": "u_e says you or oo",
+   "how": "u, a letter, then e: the u says its name: use, huge, include.",
+   "tip": "Say you: y-oo-z, use.",
+   "audio": "r89-u-e.mp3",
+   "clip_text": "Listen. Use. Huge. Include. Spruce.",
+   "words": [
+    "use__verb",
+    "huge__adj",
+    "include__verb",
+    "spruce__noun"
+   ],
+   "example_forms": [
+    "use",
+    "huge",
+    "include",
+    "spruce"
+   ],
+   "row_type": "Vowel (silent e)",
+   "clr": "Stage 2 Lesson 27"
+  },
+  {
+   "row": 90,
+   "id": "r90-soft-c",
+   "row_name": "Soft c: ce, ci say /s/ (face, race, city)",
+   "big": "ce",
+   "title": "ce, ci, cy say /s/",
+   "how": "When c comes before e, i or y it says /s/: places, faces, fence, cycle.",
+   "tip": "Hiss like a snake: s, fa-s-es.",
+   "audio": "r90-soft-c.mp3",
+   "clip_text": "Listen. Places. Faces. Fence. Cycle.",
+   "words": [
+    "places__noun",
+    "faces__noun",
+    "fence__noun",
+    "cycle__noun",
+    "practiced__verb"
+   ],
+   "example_forms": [
+    "places",
+    "faces",
+    "fence",
+    "cycle",
+    "practiced"
+   ],
+   "row_type": "Rule",
+   "clr": "Stage 2 Lesson 28"
+  },
+  {
+   "row": 91,
+   "id": "r91-igh",
+   "row_name": "igh (high, light, night)",
+   "big": "igh",
+   "title": "igh says i",
+   "how": "i, g and h together say the long i; the gh is quiet: night, light, right.",
+   "tip": "Say eye: n-eye-t.",
+   "audio": "r91-igh.mp3",
+   "clip_text": "Listen. Night. Light. Right. Tight.",
+   "words": [
+    "night__noun",
+    "light__noun",
+    "right__adj",
+    "tight__adj",
+    "sunlight__noun"
+   ],
+   "example_forms": [
+    "night",
+    "light",
+    "right",
+    "tight",
+    "sunlight"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 29"
+  },
+  {
+   "row": 92,
+   "id": "r92-oa",
+   "row_name": "oa (boat, coat, road)",
+   "big": "oa",
+   "title": "oa says o",
+   "how": "o and a together say the long o: boat, coat, goat, coal.",
+   "tip": "Round your lips and say oh.",
+   "audio": "r92-oa.mp3",
+   "clip_text": "Listen. Boat. Goat. Coal. Coats.",
+   "words": [
+    "boat__noun",
+    "goat__noun",
+    "coal__noun",
+    "coats__noun",
+    "roam__verb"
+   ],
+   "example_forms": [
+    "boat",
+    "goat",
+    "coal",
+    "coats",
+    "roam"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 30"
+  },
+  {
+   "row": 93,
+   "id": "r93-ow-snow",
+   "row_name": "ow = long o (snow, grow, show)",
+   "big": "ow",
+   "title": "ow, like in snow",
+   "how": "Sometimes ow says the long o: grow, show, own, slow.",
+   "tip": "Round your lips and say oh: gr-oh.",
+   "audio": "r93-ow-snow.mp3",
+   "clip_text": "Listen. Grow. Show. Own. Grows.",
+   "words": [
+    "grow__verb",
+    "show__verb",
+    "own__adj",
+    "grows__verb",
+    "shows__verb"
+   ],
+   "example_forms": [
+    "grow",
+    "show",
+    "own",
+    "grows",
+    "shows"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 31"
+  },
+  {
+   "row": 94,
+   "id": "r94-ol",
+   "row_name": "ol (old, cold, wolf)",
+   "big": "ol",
+   "title": "ol says ole",
+   "how": "In old, cold and told, the o says its name: oh-l.",
+   "tip": "Round your lips for oh, then lift your tongue tip for l.",
+   "audio": "r94-ol.mp3",
+   "clip_text": "Listen. Old. Cold. Told. Older.",
+   "words": [
+    "old__adj",
+    "cold__adj",
+    "told__verb",
+    "older__adj",
+    "holding__verb"
+   ],
+   "example_forms": [
+    "old",
+    "cold",
+    "told",
+    "older",
+    "holding"
+   ],
+   "row_type": "Vowel team",
+   "clr": "Stage 2 Lesson 32"
+  },
+  {
+   "row": 95,
+   "id": "r95-ph",
+   "row_name": "ph = /f/ (phone, photo)",
+   "big": "ph",
+   "title": "ph says /f/",
+   "how": "p and h together say f: photo, phone, amphibian.",
+   "tip": "Top teeth on your bottom lip and blow: f.",
+   "audio": "r95-ph.mp3",
+   "clip_text": "Listen. Photo. Photos. Amphibian. Amphibians.",
+   "words": [
+    "photo__noun",
+    "photos__noun",
+    "amphibian__noun",
+    "amphibians__noun",
+    "photographs__noun"
+   ],
+   "example_forms": [
+    "photo",
+    "photos",
+    "amphibian",
+    "amphibians",
+    "photographs"
+   ],
+   "row_type": "Digraph",
+   "clr": "Stage 2 Lesson 33"
+  }
+ ],
+ "legacy": [
+  {
+   "id": "back-kg",
+   "note": "Kept for old links; new sets use r04-hard-c / r24-hard-g / r40-k-ck.",
+   "audio": "back-kg.mp3"
+  }
+ ]
+}

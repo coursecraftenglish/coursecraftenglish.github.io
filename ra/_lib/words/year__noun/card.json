@@ -42,5 +42,96 @@
   "source_site": "fortmose-ac42aa",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "y",
+    "say": "y",
+    "ph": [
+     "Y"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "ear",
+    "say": "ir",
+    "ph": [
+     "IH",
+     "R"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "Y",
+   "IH1",
+   "R"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.143,
+    "join": {
+     "whisper": "Yeah.",
+     "parakeet": "Year",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": 0.363,
+      "gop_alt": [
+       "Y",
+       "IY"
+      ],
+      "whisper": "Yeee!",
+      "parakeet": "Yep.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.33,
+      "gop": 0.173,
+      "gop_alt": [
+       "R",
+       "W"
+      ],
+      "whisper": "Here.",
+      "parakeet": "Here.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0,
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

@@ -6,15 +6,15 @@
  "layout": "words/<key>/{card.json,picture.jpg,clip.mp3,say.json,part1.mp3...}",
  "key_rule": "exact printed form + \"__\" + sense id (part of speech, or a meaning tag when one spelling has two meanings)",
  "counts": {
-  "entries": 3506,
+  "entries": 3514,
   "little": 219,
-  "pictures": 3377,
-  "clips": 3115,
-  "say": 1032,
-  "uploaded": 3506,
+  "pictures": 3385,
+  "clips": 3124,
+  "say": 1078,
+  "uploaded": 3514,
   "content": 3060,
   "distinct_words": 3065,
-  "parts": 461
+  "parts": 596
  },
  "upload": {
   "uploaded_entries": 3149,
@@ -932,7 +932,11 @@
    "clip_check": {
     "heard": "Acts.",
     "fit": -0.98
-   }
+   },
+   "parts": "act·s",
+   "parts_say": "act·s",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "acts__verb",
@@ -2659,7 +2663,11 @@
    "clip_check": {
     "heard": "And.",
     "fit": -2.12
-   }
+   },
+   "parts": "ant",
+   "parts_say": "ant",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "anteater__noun",
@@ -3257,7 +3265,11 @@
    "clip_check": {
     "heard": "Are.",
     "fit": -1.47
-   }
+   },
+   "parts": "are",
+   "parts_say": "ar",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "area__noun",
@@ -3548,7 +3560,11 @@
    "clip_check": {
     "heard": "As.",
     "fit": -1.19
-   }
+   },
+   "parts": "a·s",
+   "parts_say": "a·z",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "as_soon_as__phrase",
@@ -5017,7 +5033,11 @@
    "clip_check": {
     "heard": "B.",
     "fit": -2.27
-   }
+   },
+   "parts": "b·e",
+   "parts_say": "b·ee",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "beach__noun",
@@ -6232,7 +6252,11 @@
    "clip_check": {
     "heard": "Bird.",
     "fit": -0.78
-   }
+   },
+   "parts": "b·ird",
+   "parts_say": "b·erd",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "bird_s__noun",
@@ -6254,7 +6278,11 @@
    "clip_check": {
     "heard": "Birds.",
     "fit": -5.53
-   }
+   },
+   "parts": "b·ird's",
+   "parts_say": "b·erdz",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "birds__noun",
@@ -6822,7 +6850,7 @@
    "ex": "We went on a boat on the lake.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "surprisereunion-97620c"
@@ -6831,7 +6859,11 @@
    "clip_check": {
     "heard": "Boat.",
     "fit": -0.85
-   }
+   },
+   "parts": "b·oat",
+   "parts_say": "b·oht",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "bodies__noun",
@@ -6898,7 +6930,7 @@
    "ex": "Mom boiled water for tea.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13"
    ],
@@ -6906,7 +6938,11 @@
    "clip_check": {
     "heard": "Boyled.",
     "fit": -2.44
-   }
+   },
+   "parts": "b·oiled",
+   "parts_say": "b·oyld",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "boiler__noun",
@@ -7032,7 +7068,7 @@
    "ex": "I read books before bed.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5"
    ],
@@ -7040,7 +7076,11 @@
    "clip_check": {
     "heard": "Books.",
     "fit": -0.64
-   }
+   },
+   "parts": "book·s",
+   "parts_say": "book·s",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "boom__noun",
@@ -7363,7 +7403,7 @@
    "ex": "The boy plays soccer.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "fortmose-ac42aa",
@@ -7373,7 +7413,11 @@
    "clip_check": {
     "heard": "Boy.",
     "fit": -1.0
-   }
+   },
+   "parts": "b·oy",
+   "parts_say": "b·oy",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "boy_s__noun",
@@ -8011,7 +8055,11 @@
    "clip_check": {
     "heard": "Brown.",
     "fit": -0.44
-   }
+   },
+   "parts": "br·own",
+   "parts_say": "br·own",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "brush__noun",
@@ -8779,7 +8827,7 @@
    "ex": "A butterfly sits on a flower.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1",
     "animalgroups-c5e465",
@@ -8789,7 +8837,11 @@
    "clip_check": {
     "heard": "Butterflies.",
     "fit": -0.74
-   }
+   },
+   "parts": "but·ter·flies",
+   "parts_say": "BUT·ter·fliez",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "butterfly__noun",
@@ -8893,7 +8945,7 @@
    "ex": "I hear the buzz of a bee near the flowers.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010"
    ],
@@ -8901,7 +8953,11 @@
    "clip_check": {
     "heard": "Buzz.",
     "fit": -0.79
-   }
+   },
+   "parts": "b·uzz",
+   "parts_say": "b·uz",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "buzzed__verb",
@@ -9351,7 +9407,11 @@
    "clip_check": {
     "heard": "Can't.",
     "fit": -1.33
-   }
+   },
+   "parts": "c·an't",
+   "parts_say": "k·ant",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "can_t_stand__phrase",
@@ -10116,7 +10176,11 @@
    "clip_check": {
     "heard": "Cause.",
     "fit": -0.72
-   }
+   },
+   "parts": "c·ause",
+   "parts_say": "k·ahz",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "causes__verb",
@@ -11117,7 +11181,11 @@
    "clip_check": {
     "heard": "Choice.",
     "fit": -0.7
-   }
+   },
+   "parts": "ch·oice",
+   "parts_say": "ch·oys",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "choke__verb",
@@ -11637,7 +11705,7 @@
    "ex": "My classmates sit near me.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allkindsanimals-8bc3e1"
    ],
@@ -11645,7 +11713,11 @@
    "clip_check": {
     "heard": "Classmates.",
     "fit": -0.7
-   }
+   },
+   "parts": "clas·smates",
+   "parts_say": "KLAS·smayts",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "classroom__noun",
@@ -11897,7 +11969,11 @@
    "clip_check": {
     "heard": "Close.",
     "fit": -0.3
-   }
+   },
+   "parts": "cl·ose",
+   "parts_say": "kl·ohs",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "close__close_friends",
@@ -12249,7 +12325,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "coat·s",
+   "parts_say": "coat·s",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "coiled__verb",
@@ -12943,6 +13023,29 @@
     "heard": "Complain.",
     "fit": -0.47
    }
+  },
+  {
+   "key": "complained__verb",
+   "word": "complained",
+   "headword": "complained",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "said that you were not happy about something (past)",
+   "ex": "He complained that the game was not fair.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "com·plained",
+   "parts_say": "kum·PLAYND",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "concentrated__verb",
@@ -13693,7 +13796,11 @@
    "clip_check": {
     "heard": "Couldn't.",
     "fit": -0.78
-   }
+   },
+   "parts": "coul·dn't",
+   "parts_say": "KOOD·unt",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "count__verb",
@@ -14754,7 +14861,11 @@
    "clip_check": {
     "heard": "Cry.",
     "fit": -0.27
-   }
+   },
+   "parts": "cr·y",
+   "parts_say": "kr·eye",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "crybaby__noun",
@@ -16330,7 +16441,7 @@
    "ex": "I designed my own shirt.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "mountain-454289"
    ],
@@ -16338,7 +16449,11 @@
    "clip_check": {
     "heard": "Designed.",
     "fit": -0.37
-   }
+   },
+   "parts": "de·signed",
+   "parts_say": "dih·ZIEND",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "desperately__adv",
@@ -16679,7 +16794,11 @@
    "clip_check": {
     "heard": "Didn't!",
     "fit": -1.15
-   }
+   },
+   "parts": "d·idn't",
+   "parts_say": "d·idnt",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "didn_t_mind__phrase",
@@ -17539,7 +17658,11 @@
    "clip_check": {
     "heard": "Do.",
     "fit": -0.97
-   }
+   },
+   "parts": "d·o",
+   "parts_say": "d·oo",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "docked__verb",
@@ -17816,7 +17939,11 @@
    "clip_check": {
     "heard": "Don't.",
     "fit": -0.33
-   }
+   },
+   "parts": "d·on't",
+   "parts_say": "d·ohnt",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "done__verb",
@@ -18128,7 +18255,11 @@
    "clip_check": {
     "heard": "Draw.",
     "fit": -0.47
-   }
+   },
+   "parts": "dr·aw",
+   "parts_say": "dr·aw",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "draw_close__phrase",
@@ -19634,6 +19765,29 @@
    }
   },
   {
+   "key": "educated__adj",
+   "word": "educated",
+   "headword": "educated",
+   "pos": "adjective",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "has learned a lot at school",
+   "ex": "The educated dog can read books.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "ed·u·ca·ted",
+   "parts_say": "EJ·uh·kay·tid",
+   "parts_audio": "tts",
+   "parts_flags": 1
+  },
+  {
    "key": "effect__noun",
    "word": "effect",
    "headword": "effect",
@@ -20541,7 +20695,11 @@
    "clip_check": {
     "heard": "Enjoy!",
     "fit": -1.08
-   }
+   },
+   "parts": "en·joy",
+   "parts_say": "en·JOY",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "enormous__adj",
@@ -21756,7 +21914,7 @@
    "ex": "The North Pole has extreme cold.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -21764,7 +21922,11 @@
    "clip_check": {
     "heard": "Extreme.",
     "fit": -0.58
-   }
+   },
+   "parts": "ex·treme",
+   "parts_say": "ek·STREEM",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "eye__noun",
@@ -22585,7 +22747,11 @@
    "clip_check": {
     "heard": "Father.",
     "fit": -0.49
-   }
+   },
+   "parts": "fa·ther",
+   "parts_say": "FAH·ther",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "father_de_las_casas__phrase",
@@ -22889,7 +23055,7 @@
    "ex": "I feed my fish every morning.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465"
    ],
@@ -22897,7 +23063,11 @@
    "clip_check": {
     "heard": "feeds.",
     "fit": -1.22
-   }
+   },
+   "parts": "feed·s",
+   "parts_say": "feed·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "feel__verb",
@@ -23170,7 +23340,7 @@
    "ex": "There are a few cookies left.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3",
     "roadrunner-e1251c",
@@ -23181,7 +23351,11 @@
    "clip_check": {
     "heard": "Few.",
     "fit": -1.32
-   }
+   },
+   "parts": "fe·w",
+   "parts_say": "fy·oo",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "fiddled__verb",
@@ -23365,7 +23539,11 @@
    "clip_check": {
     "heard": "FIND.",
     "fit": -2.09
-   }
+   },
+   "parts": "f·ind",
+   "parts_say": "f·iend",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "find_out__phrase",
@@ -23725,7 +23903,11 @@
    "clip_check": {
     "heard": "First.",
     "fit": -0.47
-   }
+   },
+   "parts": "f·irst",
+   "parts_say": "f·erst",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "fish__noun",
@@ -23935,7 +24117,7 @@
    "ex": "Birds fly in the sky.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a"
    ],
@@ -23943,7 +24125,11 @@
    "clip_check": {
     "heard": "Flue.",
     "fit": -4.04
-   }
+   },
+   "parts": "fl·ew",
+   "parts_say": "fl·oo",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "flicked__verb",
@@ -24169,7 +24355,7 @@
    "ex": "Please pick up your toys from the floor.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "fortmose-ac42aa",
@@ -24179,7 +24365,11 @@
    "clip_check": {
     "heard": "Floor!",
     "fit": -1.85
-   }
+   },
+   "parts": "flo·or",
+   "parts_say": "fl·or",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "floppy_haired__adj",
@@ -25115,7 +25305,11 @@
    "clip_check": {
     "heard": "Found.",
     "fit": -0.67
-   }
+   },
+   "parts": "f·ound",
+   "parts_say": "f·ownd",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "foundation__noun",
@@ -25244,7 +25438,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "f·ox",
+   "parts_say": "f·ahks",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "fraction__noun",
@@ -25538,7 +25736,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "fri·end's",
+   "parts_say": "fr·endz",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "friends__noun",
@@ -25865,7 +26067,7 @@
    "ex": "The kids froze when the music stopped.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c",
     "wolfwolf-3aa3cb"
@@ -25874,7 +26076,11 @@
    "clip_check": {
     "heard": "Fros.",
     "fit": -2.16
-   }
+   },
+   "parts": "fr·oze",
+   "parts_say": "fr·ohz",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "frozen__adj",
@@ -26103,7 +26309,11 @@
    "clip_check": {
     "heard": "FUR.",
     "fit": -1.65
-   }
+   },
+   "parts": "f·ur",
+   "parts_say": "f·er",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "furious__adj",
@@ -26745,7 +26955,7 @@
    "ex": "The cat kept its gaze on the bird.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17",
     "wolfwolf-3aa3cb"
@@ -26754,7 +26964,11 @@
    "clip_check": {
     "heard": "Gazed.",
     "fit": -0.65
-   }
+   },
+   "parts": "g·azed",
+   "parts_say": "g·ayzd",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "gee__interj",
@@ -27361,7 +27575,11 @@
    "clip_check": {
     "heard": "Girl.",
     "fit": -0.5
-   }
+   },
+   "parts": "g·irl",
+   "parts_say": "g·erl",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "girls__noun",
@@ -27832,7 +28050,7 @@
    "ex": "The goat eats grass.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "wolfwolf-3aa3cb"
@@ -27841,7 +28059,11 @@
    "clip_check": {
     "heard": "Goat.",
     "fit": -0.69
-   }
+   },
+   "parts": "g·oat",
+   "parts_say": "g·oht",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "goats__noun",
@@ -28328,7 +28550,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "gr·abbed",
+   "parts_say": "gr·abd",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "grabbing__verb",
@@ -30355,7 +30581,11 @@
    "clip_check": {
     "heard": "Has.",
     "fit": -1.15
-   }
+   },
+   "parts": "ha·s",
+   "parts_say": "ha·z",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "hatch__verb",
@@ -30692,7 +30922,11 @@
    "clip_check": {
     "heard": "He.",
     "fit": -1.23
-   }
+   },
+   "parts": "h·e",
+   "parts_say": "h·ee",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "he_d__contr",
@@ -31440,7 +31674,11 @@
    "clip_check": {
     "heard": "Here.",
     "fit": -0.79
-   }
+   },
+   "parts": "h·ere",
+   "parts_say": "h·eer",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "here_s__contr",
@@ -32061,7 +32299,11 @@
    "clip_check": {
     "heard": "His...",
     "fit": -1.58
-   }
+   },
+   "parts": "hi·s",
+   "parts_say": "hi·z",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "hiss__verb",
@@ -32297,7 +32539,11 @@
    "clip_check": {
     "heard": "Holding.",
     "fit": -0.43
-   }
+   },
+   "parts": "hold·ing",
+   "parts_say": "HOHLD·ing",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "hole__noun",
@@ -32392,7 +32638,11 @@
    "clip_check": {
     "heard": "Home.",
     "fit": -0.45
-   }
+   },
+   "parts": "h·ome",
+   "parts_say": "h·ohm",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "homes__noun",
@@ -32829,7 +33079,7 @@
    "ex": "The horse runs very fast.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "castle-f8893a",
@@ -32839,7 +33089,11 @@
    "clip_check": {
     "heard": "Horse!",
     "fit": -1.05
-   }
+   },
+   "parts": "h·orse",
+   "parts_say": "h·ors",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "horses__noun",
@@ -33018,7 +33272,11 @@
    "clip_check": {
     "heard": "How?",
     "fit": -1.94
-   }
+   },
+   "parts": "h·ow",
+   "parts_say": "h·ow",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "however__adv",
@@ -33184,7 +33442,7 @@
    "ex": "An elephant is huge.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "energydebate-b9c81f",
     "worldupclose-cf9cba"
@@ -33193,7 +33451,11 @@
    "clip_check": {
     "heard": "Huge.",
     "fit": -0.76
-   }
+   },
+   "parts": "hu·ge",
+   "parts_say": "hy·ooj",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "hum__noun",
@@ -33273,7 +33535,7 @@
    "ex": "Humans walk on two legs.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalsgrow-0be8f3"
    ],
@@ -33281,7 +33543,11 @@
    "clip_check": {
     "heard": "Humans.",
     "fit": -0.73
-   }
+   },
+   "parts": "hu·mans",
+   "parts_say": "HYOO·munz",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "humid__adj",
@@ -33481,7 +33747,11 @@
    "clip_check": {
     "heard": "Hurt!",
     "fit": -1.16
-   }
+   },
+   "parts": "h·urt",
+   "parts_say": "h·ert",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "huts__noun",
@@ -33557,7 +33827,11 @@
    "clip_check": {
     "heard": "Bye!",
     "fit": -2.69
-   }
+   },
+   "parts": "i",
+   "parts_say": "eye",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "i_d__contr",
@@ -34331,7 +34605,7 @@
    "ex": "The lunch box includes an apple.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "energydebate-b9c81f",
     "familiesworking-531dc5"
@@ -34340,7 +34614,11 @@
    "clip_check": {
     "heard": "Include.",
     "fit": -0.69
-   }
+   },
+   "parts": "in·clude",
+   "parts_say": "in·KLOOD",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "includes__verb",
@@ -34945,7 +35223,11 @@
    "clip_check": {
     "heard": "into.",
     "fit": -1.14
-   }
+   },
+   "parts": "in·to",
+   "parts_say": "IN·too",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "invent__verb",
@@ -35327,7 +35609,11 @@
    "clip_check": {
     "heard": "Is.",
     "fit": -0.77
-   }
+   },
+   "parts": "i·s",
+   "parts_say": "i·z",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "isabella__name",
@@ -35674,7 +35960,11 @@
    "clip_check": {
     "heard": "JAW",
     "fit": -3.02
-   }
+   },
+   "parts": "j·aw",
+   "parts_say": "j·aw",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "jaws__noun",
@@ -36075,7 +36365,7 @@
    "ex": "She jumped for joy when she saw the puppy.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "sleddogs-42bde8"
@@ -36084,7 +36374,11 @@
    "clip_check": {
     "heard": "Joy!",
     "fit": -1.76
-   }
+   },
+   "parts": "j·oy",
+   "parts_say": "j·oy",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "juice__noun",
@@ -36877,6 +37171,29 @@
    "uploaded": true
   },
   {
+   "key": "knocked__verb",
+   "word": "knocked",
+   "headword": "knocked",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "hit a door with your hand to say \"I am here\" (past)",
+   "ex": "He knocked on the door.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "kn·ocked",
+   "parts_say": "n·ahkt",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
    "key": "knockoffs__noun",
    "word": "knockoffs",
    "headword": "knockoff",
@@ -37541,7 +37858,7 @@
    "ex": "Dad mows the lawn on Sunday.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "sophiarainbow-2e4f17"
@@ -37550,7 +37867,11 @@
    "clip_check": {
     "heard": "Lorn.",
     "fit": -3.15
-   }
+   },
+   "parts": "l·awn",
+   "parts_say": "l·awn",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "lay__verb",
@@ -38424,7 +38745,11 @@
    "clip_check": {
     "heard": "lesson",
     "fit": -0.83
-   }
+   },
+   "parts": "les·son",
+   "parts_say": "LES·sun",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "lessons__noun",
@@ -39318,7 +39643,11 @@
    "clip_check": {
     "heard": "Lived.",
     "fit": -1.46
-   }
+   },
+   "parts": "l·ived",
+   "parts_say": "l·ivd",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "lives__noun",
@@ -39748,7 +40077,7 @@
    "ex": "I longed for a puppy of my own.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17"
    ],
@@ -39756,7 +40085,11 @@
    "clip_check": {
     "heard": "Longed.",
     "fit": -0.48
-   }
+   },
+   "parts": "l·onged",
+   "parts_say": "l·awngd",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "longingly__adv",
@@ -39800,7 +40133,11 @@
    "clip_check": {
     "heard": "Look.",
     "fit": -0.83
-   }
+   },
+   "parts": "l·ook",
+   "parts_say": "l·ook",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "look__verb",
@@ -40188,7 +40525,11 @@
    "clip_check": {
     "heard": "Love.",
     "fit": -0.69
-   }
+   },
+   "parts": "l·ove",
+   "parts_say": "l·uv",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "loved__verb",
@@ -41628,7 +41969,11 @@
    "clip_check": {
     "heard": "Math.",
     "fit": -0.9
-   }
+   },
+   "parts": "m·ath",
+   "parts_say": "m·ath",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "matoaka__noun",
@@ -41795,7 +42140,11 @@
    "clip_check": {
     "heard": "Me!",
     "fit": -1.52
-   }
+   },
+   "parts": "m·e",
+   "parts_say": "m·ee",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "meadow__noun",
@@ -44291,7 +44640,11 @@
    "clip_check": {
     "heard": "My.",
     "fit": -1.21
-   }
+   },
+   "parts": "m·y",
+   "parts_say": "m·eye",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "myself__pron",
@@ -45068,7 +45421,7 @@
    "ex": "I have new shoes!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "fortmose-ac42aa",
@@ -45079,7 +45432,11 @@
    "clip_check": {
     "heard": "New.",
     "fit": -0.71
-   }
+   },
+   "parts": "n·ew",
+   "parts_say": "n·oo",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "new_world__phrase",
@@ -45252,7 +45609,11 @@
    "clip_check": {
     "heard": "No.",
     "fit": -0.6
-   }
+   },
+   "parts": "n·o",
+   "parts_say": "n·oh",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "no_longer__phrase",
@@ -45951,7 +46312,11 @@
    "clip_check": {
     "heard": "of",
     "fit": -1.0
-   }
+   },
+   "parts": "of",
+   "parts_say": "uv",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "off__adv",
@@ -46116,7 +46481,7 @@
    "ex": "Oil comes from deep under the ground.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "energydebate-b9c81f"
    ],
@@ -46124,7 +46489,11 @@
    "clip_check": {
     "heard": "Oil.",
     "fit": -0.45
-   }
+   },
+   "parts": "oil",
+   "parts_say": "oyl",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "oil__machine",
@@ -46358,7 +46727,11 @@
    "clip_check": {
     "heard": "old.",
     "fit": -1.3
-   }
+   },
+   "parts": "old",
+   "parts_say": "ohld",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "older__adj",
@@ -46859,7 +47232,11 @@
    "clip_check": {
     "heard": "others.",
     "fit": -1.05
-   }
+   },
+   "parts": "oth·ers",
+   "parts_say": "UTH·erz",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "others__pron",
@@ -47767,7 +48144,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "par·ties",
+   "parts_say": "PAR·teez",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "partner__noun",
@@ -48534,6 +48915,29 @@
    }
   },
   {
+   "key": "pencils__noun",
+   "word": "pencils",
+   "headword": "pencils",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "more than one pencil: thin sticks you write or draw with",
+   "ex": "I have six pencils in my bag.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "pen·cils",
+   "parts_say": "PEN·sulz",
+   "parts_audio": "mixed",
+   "parts_flags": 0
+  },
+  {
    "key": "pennies__noun",
    "word": "pennies",
    "headword": "penny",
@@ -48921,7 +49325,11 @@
    "clip_check": {
     "heard": "Pets.",
     "fit": -0.63
-   }
+   },
+   "parts": "pet·s",
+   "parts_say": "pet·s",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "pharmacist__noun",
@@ -48967,7 +49375,11 @@
    "clip_check": {
     "heard": "Photo.",
     "fit": -0.3
-   }
+   },
+   "parts": "pho·to",
+   "parts_say": "FOH·toh",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "photograph__noun",
@@ -49035,7 +49447,11 @@
    "clip_check": {
     "heard": "Photographs.",
     "fit": -0.82
-   }
+   },
+   "parts": "pho·to·graphs",
+   "parts_say": "FOH·tuh·grafs",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "photomicrograph__noun",
@@ -49165,7 +49581,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "p·icked",
+   "parts_say": "p·ikt",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "picks__verb",
@@ -49704,7 +50124,11 @@
    "clip_check": {
     "heard": "Plain.",
     "fit": -1.02
-   }
+   },
+   "parts": "pl·ain",
+   "parts_say": "pl·ayn",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "plait__verb",
@@ -49837,7 +50261,7 @@
    "ex": "My plant needs water every day.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "plantsplaces-624ed6"
    ],
@@ -49845,7 +50269,11 @@
    "clip_check": {
     "heard": "Plants.",
     "fit": -4.68
-   }
+   },
+   "parts": "pl·ant's",
+   "parts_say": "pl·ants",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "plantation__noun",
@@ -51761,7 +52189,7 @@
    "ex": "The old train puffed smoke.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13"
    ],
@@ -51769,7 +52197,11 @@
    "clip_check": {
     "heard": "Puffed.",
     "fit": -0.79
-   }
+   },
+   "parts": "p·uffed",
+   "parts_say": "p·uft",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "puffed__breathe",
@@ -52249,7 +52681,11 @@
    "clip_check": {
     "heard": "Put.",
     "fit": -0.96
-   }
+   },
+   "parts": "p·ut",
+   "parts_say": "p·oot",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "puts__verb",
@@ -52537,7 +52973,11 @@
    "clip_check": {
     "heard": "quick",
     "fit": -0.88
-   }
+   },
+   "parts": "qu·ick",
+   "parts_say": "kw·ik",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "quickly__adv",
@@ -54051,12 +54491,16 @@
    "d": "to keep something in your mind; to think of something from the past",
    "ex": "I remember my first day of school.",
    "pic": true,
-   "clip": false,
-   "say": false,
+   "clip": true,
+   "say": true,
    "src": [
     "surprisereunion-97620c"
    ],
-   "uploaded": true
+   "uploaded": true,
+   "parts": "re·mem·bered",
+   "parts_say": "rih·MEM·berd",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "remembering__verb",
@@ -54430,7 +54874,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "res·cued",
+   "parts_say": "RES·kyood",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "research__verb",
@@ -54996,7 +55444,11 @@
    "clip_check": {
     "heard": "Right.",
     "fit": -0.29
-   }
+   },
+   "parts": "r·ight",
+   "parts_say": "r·iet",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "right__adv",
@@ -55533,7 +55985,7 @@
    "ex": "The ball rolled down the hill.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "allaboard-190c13",
     "surprisereunion-97620c"
@@ -55542,7 +55994,11 @@
    "clip_check": {
     "heard": "ROLD!",
     "fit": -2.53
-   }
+   },
+   "parts": "r·olled",
+   "parts_say": "r·ohld",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "rolls__verb",
@@ -55610,6 +56066,29 @@
     "heard": "Room.",
     "fit": -0.53
    }
+  },
+  {
+   "key": "root__noun",
+   "word": "root",
+   "headword": "root",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the part of a plant that grows under the ground and takes in water",
+   "ex": "The root holds the plant in the ground.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "r·oot",
+   "parts_say": "r·oot",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "roots__noun",
@@ -57069,7 +57548,7 @@
    "ex": "He sauntered into class late.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sophiarainbow-2e4f17"
    ],
@@ -57077,7 +57556,11 @@
    "clip_check": {
     "heard": "Sauntered.",
     "fit": -0.91
-   }
+   },
+   "parts": "saun·tered",
+   "parts_say": "SAWN·terd",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "save__money",
@@ -57166,7 +57649,11 @@
    "src": [
     "wolfwolf-3aa3cb"
    ],
-   "uploaded": true
+   "uploaded": true,
+   "parts": "s·aw",
+   "parts_say": "s·aw",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "say__verb",
@@ -58094,7 +58581,11 @@
    "clip_check": {
     "heard": "searches.",
     "fit": -1.07
-   }
+   },
+   "parts": "sear·ches",
+   "parts_say": "SER·chiz",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "seaward__adv",
@@ -58205,6 +58696,52 @@
     "heard": "See!",
     "fit": -1.85
    }
+  },
+  {
+   "key": "seed__noun",
+   "word": "seed",
+   "headword": "seed",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a small part of a plant that can grow into a new plant",
+   "ex": "A seed grows in the soil.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "s·eed",
+   "parts_say": "s·eed",
+   "parts_audio": "cut",
+   "parts_flags": 1
+  },
+  {
+   "key": "seedling__noun",
+   "word": "seedling",
+   "headword": "seedling",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "a very young plant that has just grown from a seed",
+   "ex": "The seedling has two small leaves.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "seed·ling",
+   "parts_say": "SEED·ling",
+   "parts_audio": "tts",
+   "parts_flags": 0
   },
   {
    "key": "seeds__noun",
@@ -59163,7 +59700,11 @@
    "clip_check": {
     "heard": "She.",
     "fit": -0.94
-   }
+   },
+   "parts": "sh·e",
+   "parts_say": "sh·ee",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "she_d__contr",
@@ -60627,7 +61168,7 @@
    "ex": "These shoes are the wrong size. They are too small.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -60635,7 +61176,11 @@
    "clip_check": {
     "heard": "Size.",
     "fit": -0.59
-   }
+   },
+   "parts": "s·ize",
+   "parts_say": "s·iez",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "skidding__verb",
@@ -61372,7 +61917,11 @@
    "clip_check": {
     "heard": "Smelled!",
     "fit": -1.14
-   }
+   },
+   "parts": "sm·elled",
+   "parts_say": "sm·eld",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "smells__noun",
@@ -62185,7 +62734,11 @@
    "clip_check": {
     "heard": "So...",
     "fit": -1.91
-   }
+   },
+   "parts": "s·o",
+   "parts_say": "s·oh",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "soaked__verb",
@@ -62944,7 +63497,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "s·ound",
+   "parts_say": "s·ownd",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "sounded__verb",
@@ -62980,7 +63537,7 @@
    "ex": "A bell makes a loud sound.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalneeds-3ef9c9",
     "deltona-c5f010"
@@ -62989,7 +63546,11 @@
    "clip_check": {
     "heard": "Sounds.",
     "fit": -0.52
-   }
+   },
+   "parts": "sound·s",
+   "parts_say": "sound·z",
+   "parts_audio": "word",
+   "parts_flags": 0
   },
   {
    "key": "sour__adj",
@@ -63078,7 +63639,11 @@
    "clip_check": {
     "heard": "South.",
     "fit": -0.89
-   }
+   },
+   "parts": "s·outh",
+   "parts_say": "s·owth",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "south_carolina__phrase",
@@ -64044,7 +64609,7 @@
    "ex": "Spruce trees grow in the cold north.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sleddogs-42bde8"
    ],
@@ -64052,7 +64617,11 @@
    "clip_check": {
     "heard": "Spruce.",
     "fit": -0.56
-   }
+   },
+   "parts": "spr·uce",
+   "parts_say": "spr·oos",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "spun__verb",
@@ -65653,7 +66222,7 @@
    "ex": "The wood stove keeps our house warm.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "familiesworking-531dc5"
    ],
@@ -65661,7 +66230,11 @@
    "clip_check": {
     "heard": "Stove.",
     "fit": -1.68
-   }
+   },
+   "parts": "st·ove",
+   "parts_say": "st·ohv",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "straight__adj",
@@ -68589,7 +69162,11 @@
    "clip_check": {
     "heard": "Text.",
     "fit": -0.68
-   }
+   },
+   "parts": "t·ext",
+   "parts_say": "t·ekst",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "text_to_self__phrase",
@@ -68785,7 +69362,11 @@
    "clip_check": {
     "heard": "The",
     "fit": -2.44
-   }
+   },
+   "parts": "th·e",
+   "parts_say": "th·uh",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "the_other_side__phrase",
@@ -69107,7 +69688,11 @@
    "clip_check": {
     "heard": "These.",
     "fit": -0.79
-   }
+   },
+   "parts": "th·ese",
+   "parts_say": "th·eez",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "they__pron",
@@ -69326,7 +69911,11 @@
    "clip_check": {
     "heard": "Think.",
     "fit": -0.89
-   }
+   },
+   "parts": "th·ink",
+   "parts_say": "th·ingk",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "thinks__verb",
@@ -69367,7 +69956,11 @@
    "clip_check": {
     "heard": "Third.",
     "fit": -0.62
-   }
+   },
+   "parts": "th·ird",
+   "parts_say": "th·erd",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "thirst__noun",
@@ -69834,6 +70427,29 @@
    "uploaded": true
   },
   {
+   "key": "thumb__noun",
+   "word": "thumb",
+   "headword": "thumb",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 0,
+   "tokens": 0,
+   "d": "the short, thick finger on the side of your hand",
+   "ex": "She gives me a thumbs up with her thumb.",
+   "src": [
+    "practice-pages"
+   ],
+   "made": "2026-12-11",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "uploaded": true,
+   "parts": "th·umb",
+   "parts_say": "th·um",
+   "parts_audio": "cut",
+   "parts_flags": 2
+  },
+  {
    "key": "thunderstorm__noun",
    "word": "thunderstorm",
    "headword": "thunderstorm",
@@ -70023,7 +70639,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "t·ight",
+   "parts_say": "t·iet",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "till__prep",
@@ -70420,7 +71040,11 @@
    "clip_check": {
     "heard": "Two.",
     "fit": -2.69
-   }
+   },
+   "parts": "t·o",
+   "parts_say": "t·oo",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "today__noun",
@@ -72050,7 +72674,7 @@
    "ex": "Try this new fruit!",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010",
     "familiesworking-531dc5"
@@ -72059,7 +72683,11 @@
    "clip_check": {
     "heard": "Try.",
     "fit": -0.3
-   }
+   },
+   "parts": "tr·y",
+   "parts_say": "tr·eye",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "trying__verb",
@@ -72078,7 +72706,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "try·ing",
+   "parts_say": "TRY·ing",
+   "parts_audio": "mixed",
+   "parts_flags": 0
   },
   {
    "key": "tuck__verb",
@@ -72296,7 +72928,11 @@
    "clip_check": {
     "heard": "Turn.",
     "fit": -0.52
-   }
+   },
+   "parts": "t·urn",
+   "parts_say": "t·ern",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "turn__noun",
@@ -72357,7 +72993,11 @@
    "src": [
     "surprisereunion-97620c"
    ],
-   "uploaded": true
+   "uploaded": true,
+   "parts": "t·urned",
+   "parts_say": "t·ernd",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "turns__verb",
@@ -74785,7 +75425,11 @@
    "clip_check": {
     "heard": "was.",
     "fit": -1.19
-   }
+   },
+   "parts": "wa·s",
+   "parts_say": "wa·z",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "wash__verb",
@@ -74832,7 +75476,11 @@
    "clip_check": {
     "heard": "Wasn't.",
     "fit": -0.84
-   }
+   },
+   "parts": "wa·sn't",
+   "parts_say": "WAH·zunt",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "watch__verb",
@@ -75130,7 +75778,11 @@
    "clip_check": {
     "heard": "We.",
     "fit": -0.94
-   }
+   },
+   "parts": "w·e",
+   "parts_say": "w·ee",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "we_d__contr",
@@ -75610,11 +76262,15 @@
    "ex": "Whales are the biggest animals.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "turtle-11b68a"
    ],
-   "uploaded": true
+   "uploaded": true,
+   "parts": "whale·s",
+   "parts_say": "whale·z",
+   "parts_audio": "cut",
+   "parts_flags": 0
   },
   {
    "key": "what__pron",
@@ -75785,7 +76441,11 @@
    "clip_check": {
     "heard": "Where?",
     "fit": -2.35
-   }
+   },
+   "parts": "wh·ere",
+   "parts_say": "w·air",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "wherever__conj",
@@ -76050,7 +76710,11 @@
    "pic": true,
    "clip": true,
    "say": true,
-   "uploaded": true
+   "uploaded": true,
+   "parts": "whis·tle",
+   "parts_say": "WIS·ul",
+   "parts_audio": "tts",
+   "parts_flags": 1
   },
   {
    "key": "white__adj",
@@ -76073,7 +76737,11 @@
    "clip_check": {
     "heard": "White.",
     "fit": -0.5
-   }
+   },
+   "parts": "wh·ite",
+   "parts_say": "w·iet",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "whizzed__verb",
@@ -76286,7 +76954,11 @@
    "clip_check": {
     "heard": "Why?",
     "fit": -2.41
-   }
+   },
+   "parts": "wh·y",
+   "parts_say": "w·eye",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "wide__adj",
@@ -77632,7 +78304,11 @@
    "clip_check": {
     "heard": "Right.",
     "fit": -3.01
-   }
+   },
+   "parts": "wr·ite",
+   "parts_say": "r·iet",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "writhed__verb",
@@ -77781,7 +78457,7 @@
    "ex": "I go to school every year.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "castle-f8893a",
     "fortmose-ac42aa",
@@ -77791,7 +78467,11 @@
    "clip_check": {
     "heard": "Here.",
     "fit": -2.02
-   }
+   },
+   "parts": "y·ear",
+   "parts_say": "y·ir",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "years__noun",
@@ -77837,7 +78517,7 @@
    "ex": "Don't yell, please.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "sleddogs-42bde8"
    ],
@@ -77845,7 +78525,11 @@
    "clip_check": {
     "heard": "Yell.",
     "fit": -1.47
-   }
+   },
+   "parts": "y·ell",
+   "parts_say": "y·el",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "yelled__verb",
@@ -77868,7 +78552,11 @@
    "clip_check": {
     "heard": "YELLED!",
     "fit": -1.93
-   }
+   },
+   "parts": "y·elled",
+   "parts_say": "y·eld",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "yelling__verb",
@@ -78139,7 +78827,11 @@
    "clip_check": {
     "heard": "You're...",
     "fit": -1.71
-   }
+   },
+   "parts": "y·our",
+   "parts_say": "y·or",
+   "parts_audio": "cut",
+   "parts_flags": 2
   },
   {
    "key": "yours__pron",
@@ -88582,6 +89274,30 @@
   ],
   "yolk": [
    "yolk__noun"
+  ],
+  "complained": [
+   "complained__verb"
+  ],
+  "educated": [
+   "educated__adj"
+  ],
+  "knocked": [
+   "knocked__verb"
+  ],
+  "pencils": [
+   "pencils__noun"
+  ],
+  "root": [
+   "root__noun"
+  ],
+  "seed": [
+   "seed__noun"
+  ],
+  "seedling": [
+   "seedling__noun"
+  ],
+  "thumb": [
+   "thumb__noun"
   ]
  },
  "pending": [
