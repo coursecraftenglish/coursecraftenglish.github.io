@@ -5,7 +5,7 @@
  "date": "2026-11-07",
  "recording": "",
  "lesson": "Big Red Lollipop, Reading 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "screams__verb",
@@ -15,11 +15,22 @@
   "bring__verb"
  ],
  "why": {
-  "screams__verb": "dropped the -s (screams -> green)",
-  "toys__noun": "dropped the -s (toys -> horse)",
-  "chairs__noun": "dropped the -s (chairs -> chest)",
-  "again__adv": "again -> \"ever\"",
-  "bring__verb": "bring -> \"the\""
+  "screams__verb": "screams -> \"green\" (x3, 0:21, checked)",
+  "toys__noun": "toys -> \"horse\" (0:18, checked)",
+  "chairs__noun": "chairs -> \"chest\" (2:01, checked)",
+  "again__adv": "again -> \"ever\" (1:09, checked)",
+  "bring__verb": "bring -> \"the\" (0:00, checked)",
+  "hedgehog__noun": "hedgehog: in the 2026-10-29 recording she/he said \"hedchock\" at 0:19 (x21, checked)",
+  "asked__verb": "asked: in the 2026-10-29 recording she/he said \"said\" at 0:25 (x3, checked)",
+  "friend__noun": "friend: in the 2026-10-29 recording she/he said \"and\" at 0:24 (x2, checked)",
+  "snake__noun": "snake: in the 2026-10-29 recording she/he said \"snakes\" at 1:46 (x7, checked)",
+  "saved__keep_safe": "saved: in the 2026-10-29 recording she/he said \"save\" at 5:02 (checked)",
+  "taking__verb": "taking: in the 2026-10-29 recording she/he said \"talking\" at 5:38 (checked)",
+  "stick__noun": "stick: in the 2026-10-29 recording she/he said \"snake\" at 4:59 (x2, checked)",
+  "peered__verb": "peered: in the 2026-10-29 recording she/he said \"peer\" at 1:16 (checked)",
+  "squirrel__noun": "squirrel: in the 2026-10-29 recording she/he said \"scrolling\" at 3:19 (x5, checked)",
+  "rabbit__noun": "rabbit: in the 2026-10-29 recording she/he said \"baby\" at 3:23 (checked)",
+  "tie__verb": "tie: in the 2026-10-29 recording she/he said \"how\" at 4:26 (checked)"
  },
  "queue": [
   "hedgehog__noun",
@@ -34,20 +45,7 @@
   "rabbit__noun",
   "tie__verb"
  ],
- "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "games__noun",
-   "falls__verb",
-   "says__verb",
-   "friends__noun"
-  ]
- },
+ "sound": null,
  "sentence": {
   "text": "There's going to be games and toys, cake and ice cream!",
   "note": "Read it 3 times. Then record and listen to yourself.",

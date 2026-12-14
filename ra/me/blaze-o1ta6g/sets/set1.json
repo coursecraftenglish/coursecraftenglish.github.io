@@ -5,7 +5,7 @@
  "date": "2026-10-30",
  "recording": "",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "animals__noun",
@@ -14,10 +14,23 @@
   "run__verb"
  ],
  "why": {
-  "animals__noun": "animals -> \"animal\" x2",
-  "even__adv": "even -> \"you\"",
-  "big__adj": "big -> \"skipped\"",
-  "run__verb": "run -> \"running\""
+  "animals__noun": "animals -> \"and\" (x4, 1:14 part 2, checked)",
+  "even__adv": "even -> \"you\" (1:55 part 1, checked)",
+  "big__adj": "big: skipped (0:00 part 2, checked)",
+  "run__verb": "run -> \"running\" (x2, 1:45 part 1, checked)",
+  "lives__verb": "lives -> \"house\" (2:34 part 2, checked)",
+  "duck__noun": "duck -> \"in\" (x2, 2:36 part 2, checked)",
+  "never__adv": "never -> \"hour\" (4:32 part 2, checked)",
+  "opened__verb": "opened -> \"opens\" (1:33 part 1, checked)",
+  "village__noun": "village -> \"wooded\" (0:41 part 2, checked)",
+  "replied__verb": "replied -> \"quite\" (3:39 part 2, checked)",
+  "class__noun": "class -> \"same\" (x2, 1:09 part 1, checked)",
+  "feeling__verb": "feeling -> \"quiteing\" (0:00 part 1, checked)",
+  "chickens__noun": "chickens -> \"chicken\" (2:28 part 2, checked)",
+  "ignored__verb": "ignored -> \"more\" (3:16 part 2, checked)",
+  "giving__verb": "giving -> \"give\" (4:23 part 2, checked)",
+  "growled__verb": "growled -> \"growl\" (3:24 part 2, checked)",
+  "farm__noun": "farm -> \"it\" (4:02 part 2, checked)"
  },
  "queue": [
   "lives__verb",
@@ -34,7 +47,23 @@
   "growled__verb",
   "farm__noun"
  ],
- "sound": null,
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "opened__verb",
+   "growled__verb",
+   "jumped__verb",
+   "remembered__verb",
+   "leaped__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 5 checked errors on 5 different words in this recording."
+ },
  "sentence": {
   "text": "This is a farm for educated animals.",
   "note": "Read it 3 times. Then record and listen to yourself.",

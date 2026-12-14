@@ -5,7 +5,7 @@
  "date": "2026-11-10",
  "recording": "",
  "lesson": "Plants Make New Plants, Chapter 1 Lesson 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "seeds__noun",
@@ -14,11 +14,19 @@
   "observe__verb"
  ],
  "why": {
-  "seeds__noun": "dropped the -s (seeds -> feet)",
-  "parts__noun": "dropped the -s (parts -> part)",
-  "plants__noun": "dropped the -s (plants -> plant)",
-  "observe__verb": "observe -> \"after\"; comes back in every lesson",
-  "lens__noun": "dropped the -s (lens -> in)"
+  "seeds__noun": "seeds -> \"feet\" (x7, 0:30, checked)",
+  "parts__noun": "parts -> \"part\" (0:48, checked)",
+  "plants__noun": "plants -> \"plans\" (x3, 3:47, checked)",
+  "observe__verb": "observe -> \"after\" (x2, 3:09, checked)",
+  "flowers__noun": "flowers -> \"flower\" (4:34, checked)",
+  "wet__adj": "wet -> \"when\" (x3, 2:11, checked)",
+  "drawings__noun": "drawings -> \"drawing\" (3:00, checked)",
+  "fruits__noun": "fruits -> \"fruit\" (4:21, checked)",
+  "compare__verb": "compare -> \"compares\" (2:54, checked)",
+  "dry__adj": "dry -> \"grand\" (1:13, checked)",
+  "fruit__noun": "fruit -> \"root\" (6:24, checked)",
+  "needed__verb": "needed -> \"made\" (5:07, checked)",
+  "plant__noun": "plant -> \"plants\" (x3, 6:00, checked)"
  },
  "queue": [
   "flowers__noun",
@@ -33,18 +41,21 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
+   "parts__noun",
    "drawings__noun",
    "fruits__noun",
    "flowers__noun",
-   "grows__verb",
+   "seeds__noun",
    "birds__noun"
-  ]
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 6 different words in this recording."
  },
  "sentence": {
   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",

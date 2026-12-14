@@ -5,7 +5,7 @@
  "date": "2026-11-28",
  "recording": "",
  "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "plants__noun",
@@ -15,11 +15,25 @@
   "live__verb"
  ],
  "why": {
-  "plants__noun": "dropped the -s (plants -> plans)",
-  "rain__noun": "rain -> \"firsts\" x5",
-  "essential__adj": "essential -> \"central\" x2; comes back in every lesson",
-  "vocabulary__noun": "vocabulary -> \"where\"; comes back in every lesson",
-  "live__verb": "live -> \"then\" x3"
+  "plants__noun": "plants -> \"seen\" (x14, 1:06, checked)",
+  "rain__noun": "rain -> \"very\" (x6, 0:00, checked)",
+  "essential__adj": "essential -> \"the\" (x2, 5:28, checked)",
+  "vocabulary__noun": "vocabulary -> \"where\" (1:41, checked)",
+  "live__verb": "live -> \"then\" (x4, 1:51, checked)",
+  "helps__verb": "helps -> \"help\" (5:00, checked)",
+  "coins__noun": "coins -> \"cord\" (x2, 7:04, checked)",
+  "classify__verb": "classify -> \"classic\" (1:11, checked)",
+  "observe__verb": "observe -> \"others\" (0:50, checked)",
+  "happens__verb": "happens -> \"we\" (x2, 1:05, checked)",
+  "studies__verb": "studies -> \"survey\" (5:37, checked)",
+  "predict__verb": "predict -> \"pretext\" (0:42, checked)",
+  "flowers__noun": "flowers: skipped (0:00, checked)",
+  "arctic__noun": "arctic -> \"act\" (x8, 1:44, checked)",
+  "melts__verb": "melts: skipped (0:00, checked)",
+  "kinds__noun": "kinds -> \"kids\" (1:13, checked)",
+  "places__noun": "places -> \"tastes\" (x2, 1:37, checked)",
+  "water__noun": "water -> \"what\" (x3, 0:36, checked)",
+  "cold__adj": "cold -> \"hope\" (3:44, checked)"
  },
  "queue": [
   "helps__verb",
@@ -38,19 +52,18 @@
   "cold__adj"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r05-t",
+  "row": 5,
+  "title": "The t sound",
+  "how": "Say the t clearly, even at the end: get, feet, told, next.",
+  "tip": "Tap your tongue tip just behind your top teeth and let a little puff out: t.",
+  "audio": "../../_lib/sounds/r05-t.mp3",
+  "big": "t",
   "words": [
-   "happens__verb",
-   "melts__verb",
-   "flowers__noun",
-   "studies__verb",
-   "coins__noun"
-  ]
+   "write__verb",
+   "plant_s__noun"
+  ],
+  "why": "Sound Map #5 (t = /t/): 2 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "Plants have parts that help them store water in the desert.",

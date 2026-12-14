@@ -5,7 +5,7 @@
  "date": "2026-11-22",
  "recording": "",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "liked__verb",
@@ -15,11 +15,23 @@
   "fruit__noun"
  ],
  "why": {
-  "liked__verb": "liked -> \"like\" x5",
-  "looking__verb": "looking -> \"look\"",
-  "collected__verb": "collected -> \"collect\" x2",
-  "pennies__noun": "pennies -> \"pannies\" x2",
-  "fruit__noun": "fruit -> \"food\""
+  "liked__verb": "liked -> \"like\" (x6, 3:54, checked)",
+  "looking__verb": "looking -> \"look\" (5:21, checked)",
+  "collected__verb": "collected -> \"collect\" (x2, 6:16, checked)",
+  "pennies__noun": "pennies -> \"pannies\" (x3, 6:31, checked)",
+  "fruit__noun": "fruit -> \"food\" (2:56, checked)",
+  "little__adj": "little -> \"bit\" (1:21, checked)",
+  "stayed__verb": "stayed -> \"stay\" (9:38, checked)",
+  "grew__verb": "grew -> \"g\" (0:00, checked)",
+  "american__adj": "american -> \"america\" (15:18, checked)",
+  "men__noun": "men -> \"my\" (0:00, checked)",
+  "war__noun": "war -> \"water\" (3:29, checked)",
+  "jumping__verb": "jumping -> \"jumped\" (4:33, checked)",
+  "sticks__noun": "sticks -> \"i\" (10:10, checked)",
+  "tree__noun": "tree -> \"too\" (0:00, checked)",
+  "scooped__verb": "scooped -> \"swoop\" (13:43, checked)",
+  "patted__verb": "patted -> \"bath\" (13:50, checked)",
+  "culture__noun": "culture -> \"podcast\" (15:19, checked)"
  },
  "queue": [
   "little__adj",
@@ -36,19 +48,19 @@
   "culture__noun"
  ],
  "sound": {
-  "id": "past-ed",
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
   "words": [
-   "stayed__verb",
-   "scooped__verb",
-   "patted__verb",
-   "seemed__verb",
-   "watched__verb"
-  ]
+   "classmates__noun",
+   "pencils__noun",
+   "books__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 8 checked errors on 8 different words in this recording."
  },
  "sentence": {
   "text": "I liked dodge ball, kickball, and foursquare.",

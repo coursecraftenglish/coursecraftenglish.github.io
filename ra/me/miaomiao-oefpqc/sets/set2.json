@@ -5,42 +5,43 @@
  "date": "2026-11-06",
  "recording": "2026-11-06 What Living Things Need",
  "lesson": "What Living Things Need, Chapter 1 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "grow__verb",
-  "keep__verb",
   "like__prep",
   "give__verb",
-  "change__verb"
+  "change__verb",
+  "sometimes__adv"
  ],
  "why": {
-  "grow__verb": "grow -> \"draw / drop\" (6 of 8)",
-  "keep__verb": "keep -> \"tip\"",
-  "like__prep": "like -> \"light\"",
-  "give__verb": "give -> \"have\"",
-  "change__verb": "change -> \"taint / ten\""
+  "grow__verb": "grow -> \"draw\" (0:32, checked)",
+  "like__prep": "like -> \"light\" (0:33, checked)",
+  "give__verb": "give -> \"have\" (1:32, checked)",
+  "change__verb": "change -> \"tense\" (x2, 0:04, checked)",
+  "sometimes__adv": "sometimes -> \"something\" (0:04, checked)",
+  "living__adj": "living -> \"l\" (x4, 0:35, checked)",
+  "make__verb": "make -> \"made\" (x2, 1:02, checked)",
+  "called__verb": "called -> \"at\" (1:35, checked)"
  },
  "queue": [
   "living__adj",
-  "observe__verb",
   "make__verb",
   "called__verb"
  ],
  "sound": {
-  "id": "back-kg",
-  "title": "k and g at the back",
-  "how": "Say k and g at the BACK of your mouth, not t or d: cow, duck, go, grow.",
-  "tip": "Lift the back of your tongue to touch the roof of your mouth, then let it go: k (just air), g (voice on). Your tongue tip stays down.",
-  "audio": "../../_lib/sounds/back-kg.mp3",
-  "big": "k g",
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
   "words": [
-   "make__verb",
-   "called__verb",
-   "can__verb",
-   "get__verb",
-   "good__adj"
-  ]
+   "humans__noun",
+   "plants__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 6 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "Like all living things, plants need air, water, and space to live and grow.",

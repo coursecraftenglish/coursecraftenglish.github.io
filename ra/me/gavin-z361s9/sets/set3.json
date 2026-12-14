@@ -5,7 +5,7 @@
  "date": "2026-11-23",
  "recording": "",
  "lesson": "Lola and Tiva: An Unlikely Friendship, Reading 4",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "leaves__plant",
@@ -15,11 +15,26 @@
   "take__verb"
  ],
  "why": {
-  "leaves__plant": "dropped the -s (leaves -> these)",
-  "dogs__noun": "dropped the -s (dogs -> that)",
-  "tried__verb": "tried -> \"turned\" x2",
-  "worked__verb": "worked -> \"looked\"",
-  "take__verb": "take -> \"to\""
+  "leaves__plant": "leaves -> \"these\" (x2, 2:00, checked)",
+  "dogs__noun": "dogs -> \"that\" (1:33, checked)",
+  "tried__verb": "tried -> \"trying\" (x2, 1:14, checked)",
+  "worked__verb": "worked -> \"looked\" (0:07, checked)",
+  "take__verb": "take -> \"to\" (0:00, checked)",
+  "care__noun": "care -> \"have\" (0:30, checked)",
+  "climb__verb": "climb -> \"plant\" (1:01, checked)",
+  "rhinos__noun": "rhinos -> \"lamas\" (x2, 1:31, checked)",
+  "house__noun": "house -> \"help\" (0:17, checked)",
+  "dog__noun": "dog -> \"that\" (1:35, checked)",
+  "became__verb": "became -> \"these\" (2:20, checked)",
+  "gallon__noun": "gallon -> \"galley\" (0:49, checked)",
+  "licked__verb": "licked -> \"mixed\" (1:03, checked)",
+  "begged__verb": "begged -> \"bagged\" (1:06, checked)",
+  "nap__noun": "nap -> \"snap\" (1:18, checked)",
+  "pet__noun": "pet -> \"catch\" (1:24, checked)",
+  "screams__verb": "screams: in the 2026-11-07 recording she/he said \"green\" at 0:21 (x3, checked)",
+  "toys__noun": "toys: in the 2026-11-07 recording she/he said \"horse\" at 0:18 (checked)",
+  "chairs__noun": "chairs: in the 2026-11-07 recording she/he said \"chest\" at 2:01 (checked)",
+  "again__adv": "again: in the 2026-11-07 recording she/he said \"ever\" at 1:09 (checked)"
  },
  "queue": [
   "care__noun",
@@ -39,18 +54,18 @@
   "again__adv"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r44-l",
+  "row": 44,
+  "title": "The l sound",
+  "how": "Say a clear l, not r or n: live, long, legs, plant.",
+  "tip": "Tongue tip up behind your top teeth, let the sound flow around it: lll.",
+  "audio": "../../_lib/sounds/r44-l.mp3",
+  "big": "l",
   "words": [
-   "rhinos__noun",
-   "rangers__noun",
-   "things__noun",
-   "pictures__noun"
-  ]
+   "licked__verb",
+   "leaves__plant"
+  ],
+  "why": "Sound Map #44 (l = /l/ (light L) and l-blends (pl, sl, cl, bl, fl)): 2 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "She tried to climb things.",

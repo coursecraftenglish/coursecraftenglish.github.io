@@ -5,7 +5,7 @@
  "date": "2026-10-28",
  "recording": "",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "feet__noun",
@@ -15,11 +15,21 @@
   "ran__verb"
  ],
  "why": {
-  "feet__noun": "feet -> \"seat\"",
-  "cow__noun": "cow -> \"calm\" x3; NOT IN LIBRARY (make it)",
-  "really__adv": "really -> \"already\"",
-  "took__verb": "took -> \"tow\"",
-  "ran__verb": "ran -> \"from\""
+  "feet__noun": "feet -> \"seat\" (0:30, checked)",
+  "cow__noun": "cow -> \"calm\" (x3, 1:40, checked)",
+  "really__adv": "really -> \"already\" (2:25, checked)",
+  "took__verb": "took -> \"tow\" (2:50, checked)",
+  "ran__verb": "ran -> \"from\" (3:17, checked)",
+  "lives__verb": "lives -> \"lift\" (3:19, checked)",
+  "walking__verb": "walking -> \"working\" (0:00, checked)",
+  "money__noun": "money -> \"many\" (0:38, checked)",
+  "stood__verb": "stood -> \"the\" (2:48, checked)",
+  "breath__noun": "breath -> \"and\" (2:59, checked)",
+  "howl__noun": "howl -> \"house\" (3:07, checked)",
+  "peered__verb": "peered -> \"cared\" (1:19, checked)",
+  "fence__noun": "fence -> \"face\" (1:29, checked)",
+  "tricks__noun": "tricks -> \"truck\" (2:12, checked)",
+  "leaped__verb": "leaped -> \"laugh\" (3:02, checked)"
  },
  "queue": [
   "lives__verb",

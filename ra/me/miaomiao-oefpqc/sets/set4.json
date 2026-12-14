@@ -5,7 +5,7 @@
  "date": "2026-11-13",
  "recording": "2026-11-13 Plants Make New Plants",
  "lesson": "Plants Make New Plants, Chapter 1 Lesson 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "cycle__noun",
@@ -15,11 +15,14 @@
   "ride__verb"
  ],
  "why": {
-  "cycle__noun": "cycle -> \"seed\" / skipped",
-  "life__noun": "life -> \"alive / lives\"",
-  "carry__verb": "carry -> \"had\"",
-  "move__verb": "move -> \"have\"",
-  "ride__verb": "ride -> \"arrived\""
+  "cycle__noun": "cycle: skipped (x2, 3:47, checked)",
+  "life__noun": "life -> \"ev\" (x3, 4:04, checked)",
+  "carry__verb": "carry -> \"had\" (2:31, checked)",
+  "move__verb": "move -> \"have\" (x2, 1:52, checked)",
+  "ride__verb": "ride -> \"arrived\" (2:40, checked)",
+  "observe__verb": "observe -> \"owes\" (2:47, checked)",
+  "hard__difficult": "hard -> \"heart\" (3:13, checked)",
+  "make__verb": "make -> \"made\" (x2, 2:05, checked)"
  },
  "queue": [
   "observe__verb",
@@ -28,6 +31,7 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
@@ -35,11 +39,12 @@
   "big": "-s",
   "words": [
    "seeds__noun",
-   "helps__verb",
-   "grows__verb",
-   "lives__verb",
-   "kinds__noun"
-  ]
+   "plants__noun",
+   "kinds__noun",
+   "fruits__noun",
+   "flowers__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 21 checked errors on 7 different words in this recording."
  },
  "sentence": {
   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",

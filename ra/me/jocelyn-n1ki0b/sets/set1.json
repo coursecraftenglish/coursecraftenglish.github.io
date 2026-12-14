@@ -5,7 +5,7 @@
  "date": "2026-10-31",
  "recording": "",
  "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "nonliving__adj",
@@ -14,10 +14,18 @@
   "classify__verb"
  ],
  "why": {
-  "nonliving__adj": "nonliving -> \"living\" x12; comes back in every lesson; NOT IN LIBRARY (make it)",
-  "essential__adj": "essential -> \"pair\" x2; comes back in every lesson",
-  "parts__noun": "parts -> \"part\" x3",
-  "classify__verb": "classify -> \"cases\"; comes back in every lesson"
+  "nonliving__adj": "nonliving -> \"living\" (x15, 0:19, checked)",
+  "essential__adj": "essential -> \"pair\" (x2, 4:36, checked)",
+  "parts__noun": "parts -> \"part\" (x3, 0:29, checked)",
+  "classify__verb": "classify -> \"cases\" (4:01, checked)",
+  "living__adj": "living -> \"navy\" (x8, 8:50, checked)",
+  "survive__verb": "survive -> \"serve\" (x3, 5:48, checked)",
+  "plants__noun": "plants -> \"and\" (x3, 7:40, checked)",
+  "thing__noun": "thing -> \"since\" (x3, 0:46, checked)",
+  "things__noun": "things -> \"since\" (x8, 0:21, checked)",
+  "helps__verb": "helps -> \"help\" (6:48, checked)",
+  "keeps__verb": "keeps -> \"keep\" (2:03, checked)",
+  "sort__verb": "sort -> \"shorts\" (4:07, checked)"
  },
  "queue": [
   "living__adj",
@@ -29,7 +37,22 @@
   "keeps__verb",
   "sort__verb"
  ],
- "sound": null,
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "parts__noun",
+   "keeps__verb",
+   "plants__noun",
+   "needs__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 4 different words in this recording."
+ },
  "sentence": {
   "text": "Draw a picture with living and nonliving things in it.",
   "note": "Read it 3 times. Then record and listen to yourself.",

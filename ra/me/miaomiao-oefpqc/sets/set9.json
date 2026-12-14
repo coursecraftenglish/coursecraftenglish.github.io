@@ -15,11 +15,25 @@
   "symbols__noun"
  ],
  "why": {
-  "presidents__noun": "dropped the -s (presidents -> president)",
-  "faces__noun": "dropped the -s (faces -> face)",
-  "visitors__noun": "dropped the -s (visitors -> let)",
-  "workers__noun": "dropped the -s (workers -> water)",
-  "symbols__noun": "dropped the -s (symbols -> simple)"
+  "presidents__noun": "presidents -> \"president\" (x5, 3:31, checked)",
+  "faces__noun": "faces -> \"face\" (x4, 2:50, checked)",
+  "visitors__noun": "visitors -> \"let\" (x3, 4:18, checked)",
+  "workers__noun": "workers -> \"water\" (x2, 2:53, checked)",
+  "symbols__noun": "symbols -> \"simple\" (x2, 1:20, checked)",
+  "monument__noun": "monument -> \"mountain\" (x5, 0:26, checked)",
+  "noses__noun": "noses -> \"nose\" (3:41, checked)",
+  "millions__num": "millions -> \"many\" (0:28, checked)",
+  "heads__noun": "heads -> \"head\" (0:44, checked)",
+  "parks__noun": "parks -> \"part\" (1:58, checked)",
+  "gives__verb": "gives -> \"the\" (4:33, checked)",
+  "landmarks__noun": "landmarks -> \"landmark\" (0:04, checked)",
+  "qualities__noun": "qualities -> \"quality\" (1:27, checked)",
+  "traces__noun": "traces -> \"praise\" (4:23, checked)",
+  "clues__noun": "clues -> \"flu\" (4:33, checked)",
+  "teaches__verb": "teaches -> \"teacher\" (4:36, checked)",
+  "facts__noun": "facts -> \"fact\" (x2, 4:46, checked)",
+  "visit__verb": "visit -> \"live\" (x3, 4:48, checked)",
+  "american__adj": "american -> \"america\" (x4, 3:50, checked)"
  },
  "queue": [
   "monument__noun",
@@ -38,19 +52,18 @@
   "american__adj"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r44-l",
+  "row": 44,
+  "title": "The l sound",
+  "how": "Say a clear l, not r or n: live, long, legs, plant.",
+  "tip": "Tongue tip up behind your top teeth, let the sound flow around it: lll.",
+  "audio": "../../_lib/sounds/r44-l.mp3",
+  "big": "l",
   "words": [
-   "landmarks__noun",
-   "country_s__noun",
-   "millions__num",
-   "heads__noun",
-   "qualities__noun"
-  ]
+   "floor__noun",
+   "black__adj"
+  ],
+  "why": "Sound Map #44 (l = /l/ (light L) and l-blends (pl, sl, cl, bl, fl)): 2 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "For this reason, the monument includes a Native American Heritage Village.",

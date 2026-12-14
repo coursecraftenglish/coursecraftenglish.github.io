@@ -5,7 +5,7 @@
  "date": "2026-11-20",
  "recording": "2026-11-20 How Plants Are Alike and Different",
  "lesson": "How Plants Are Alike and Different, Chapter 1 Lesson 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "traits__noun",
@@ -15,11 +15,13 @@
   "plant__noun"
  ],
  "why": {
-  "traits__noun": "traits -> \"trade\"; trait -> \"trick\"",
-  "different__adj": "different -> skipped",
-  "survive__verb": "survive -> \"s\"",
-  "change__verb": "change -> \"tend\"",
-  "plant__noun": "plants -> \"plans\""
+  "traits__noun": "traits -> \"trade\" (x2, 2:45, checked)",
+  "different__adj": "different -> \"the\" (x3, 3:36, checked)",
+  "survive__verb": "survive -> \"s\" (3:31, checked)",
+  "change__verb": "change -> \"tend\" (x2, 4:21, checked)",
+  "plant__noun": "plant -> \"plants\" (x5, 2:58, checked)",
+  "make__verb": "make -> \"made\" (3:47, checked)",
+  "grow__verb": "grow -> \"store\" (x6, 0:52, checked)"
  },
  "queue": [
   "make__verb",
@@ -27,6 +29,7 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
@@ -34,11 +37,12 @@
   "big": "-s",
   "words": [
    "roots__noun",
-   "flowers__noun",
-   "homes__noun",
+   "seeds__noun",
    "ways__noun",
-   "traits__noun"
-  ]
+   "plants__noun",
+   "homes__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 20 checked errors on 9 different words in this recording."
  },
  "sentence": {
   "text": "This Joshua tree and other plants in very dry places have few or no leaves.",

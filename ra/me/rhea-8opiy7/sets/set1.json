@@ -5,7 +5,7 @@
  "date": "2026-11-01",
  "recording": "",
  "lesson": "What Living Things Need, Chapter 1 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "living__adj",
@@ -15,16 +15,31 @@
   "live__verb"
  ],
  "why": {
-  "living__adj": "living -> \"levites\" x2; comes back in every lesson",
-  "things__noun": "things -> \"veryces\" x2",
-  "animals__noun": "animals -> \"animal\" x2",
-  "change__verb": "change -> \"unchanged\"",
-  "live__verb": "live -> \"this\""
+  "living__adj": "living -> \"levites\" (x3, 0:01, checked)",
+  "things__noun": "things -> \"veryces\" (x4, 0:00, checked)",
+  "animals__noun": "animals -> \"animal\" (x3, 1:17, checked)",
+  "change__verb": "change -> \"unchanged\" (0:04, checked)",
+  "live__verb": "live -> \"this\" (1:41, checked)",
+  "breathe__verb": "breathe -> \"breeze\" (x2, 0:15, checked)"
  },
  "queue": [
   "breathe__verb"
  ],
- "sound": null,
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "animals__noun",
+   "plants__noun",
+   "parts__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 3 different words in this recording."
+ },
  "sentence": {
   "text": "Like all living things, plants need air, water, and space to live and grow.",
   "note": "Read it 3 times. Then record and listen to yourself.",

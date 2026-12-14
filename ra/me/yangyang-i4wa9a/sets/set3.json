@@ -5,7 +5,7 @@
  "date": "2026-11-14",
  "recording": "",
  "lesson": "Flowers, Fruits, and Seeds, Chapter 2 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "seeds__noun",
@@ -15,11 +15,18 @@
   "compare__verb"
  ],
  "why": {
-  "seeds__noun": "dropped the -s (seeds -> things)",
-  "parts__noun": "dropped the -s (parts -> hearts)",
-  "fruits__noun": "dropped the -s (fruits -> boost)",
-  "essential__adj": "essential -> \"central\"; comes back in every lesson",
-  "compare__verb": "compare -> \"compiler\"; comes back in every lesson"
+  "seeds__noun": "seeds -> \"things\" (x23, 0:16, checked)",
+  "parts__noun": "parts -> \"hearts\" (x4, 3:09, checked)",
+  "fruits__noun": "fruits -> \"boost\" (x4, 4:07, checked)",
+  "essential__adj": "essential -> \"central\" (2:51, checked)",
+  "compare__verb": "compare -> \"compiler\" (2:27, checked)",
+  "plant__noun": "plant -> \"hand\" (0:37, checked)",
+  "fruit__noun": "fruit -> \"food\" (x2, 3:58, checked)",
+  "wind__noun": "wind -> \"thing\" (7:22, checked)",
+  "carry__verb": "carry -> \"c\" (0:00, checked)",
+  "arctic__noun": "arctic -> \"architects\" (0:53, checked)",
+  "icy__adj": "icy -> \"c\" (0:00, checked)",
+  "roots__noun": "roots: in the 2026-11-08 recording she/he said \"which\" at 4:44 (part 1) (x3, checked)"
  },
  "queue": [
   "plant__noun",
@@ -32,18 +39,18 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "makes__verb",
-   "flowers__noun",
+   "seeds__noun",
    "plants__noun",
-   "animals__noun",
-   "places__noun"
-  ]
+   "flowers__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 3 different words in this recording."
  },
  "sentence": {
   "text": "How are flowers, fruits, and seeds important to plants?",

@@ -5,7 +5,7 @@
  "date": "2026-10-28",
  "recording": "",
  "lesson": "Help! A Story of Friendship, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "hedgehog__noun",
@@ -15,11 +15,26 @@
   "asked__verb"
  ],
  "why": {
-  "hedgehog__noun": "hedgehog -> \"hatch\" x22",
-  "squirrel__noun": "squirrel -> \"her\" x5",
-  "skunk__noun": "skunk -> \"kk\" x4",
-  "mouse__noun": "mouse -> \"master\" x4",
-  "asked__verb": "asked -> \"has\" x2"
+  "hedgehog__noun": "hedgehog -> \"hatch\" (x26, 0:00, checked)",
+  "squirrel__noun": "squirrel -> \"her\" (x6, 3:35, checked)",
+  "skunk__noun": "skunk -> \"chunk\" (x4, 0:25, checked)",
+  "mouse__noun": "mouse -> \"mal\" (x9, 3:08, checked)",
+  "asked__verb": "asked -> \"has\" (x2, 0:14, checked)",
+  "told__verb": "told -> \"said\" (x2, 0:23, checked)",
+  "looked__seem": "looked -> \"could\" (x2, 1:08, checked)",
+  "now__adv": "now -> \"how\" (0:00, checked)",
+  "helped__verb": "helped -> \"have\" (7:53, checked)",
+  "snake__noun": "snake -> \"steve\" (x6, 6:42, checked)",
+  "rabbit__noun": "rabbit -> \"where\" (x4, 6:43, checked)",
+  "climb__verb": "climb -> \"kind\" (7:08, checked)",
+  "whispered__verb": "whispered -> \"whisper\" (0:19, checked)",
+  "little__adj": "little -> \"his\" (0:59, checked)",
+  "dangerous__adj": "dangerous -> \"buttons\" (5:26, checked)",
+  "hole__noun": "hole -> \"coook\" (x3, 4:28, checked)",
+  "hop__verb": "hop -> \"hug\" (4:55, checked)",
+  "gasped__verb": "gasped -> \"gas\" (0:00, checked)",
+  "shade__color": "shade -> \"shape\" (7:38, checked)",
+  "several__adj": "several -> \"just\" (8:13, checked)"
  },
  "queue": [
   "told__verb",
@@ -38,7 +53,22 @@
   "shade__color",
   "several__adj"
  ],
- "sound": null,
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "picked__verb",
+   "looked__seem",
+   "gasped__verb",
+   "turned__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 4 checked errors on 4 different words in this recording."
+ },
  "sentence": {
   "text": "Snake, Squirrel, Hedgehog, and Rabbit helped Mouse hobble home.",
   "note": "Read it 3 times. Then record and listen to yourself.",

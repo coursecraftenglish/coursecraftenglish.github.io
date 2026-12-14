@@ -5,21 +5,26 @@
  "date": "2026-11-05",
  "recording": "2026-11-05 Wolf!",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "duck__noun",
   "cow__noun",
   "quiet__adj",
   "began__verb",
-  "children__noun"
+  "walking__verb"
  ],
  "why": {
-  "duck__noun": "duck -> \"dot / dog\" (0 of 11 right)",
-  "cow__noun": "cow -> \"tow / towel\" (0 of 9 right)",
-  "quiet__adj": "quiet -> \"twice\" (kw -> tw)",
-  "began__verb": "began -> \"bidden\"",
-  "children__noun": "children -> \"torrent\""
+  "duck__noun": "duck -> \"dog\" (x10, 1:43, checked)",
+  "cow__noun": "cow -> \"tow\" (x8, 0:41, checked)",
+  "quiet__adj": "quiet -> \"twice\" (0:05, checked)",
+  "began__verb": "began -> \"be\" (x2, 4:43, checked)",
+  "walking__verb": "walking -> \"watching\" (0:00, checked)",
+  "thought__verb": "thought -> \"said\" (x2, 3:33, checked)",
+  "public__adj": "public -> \"private\" (4:06, checked)",
+  "picnic__noun": "picnic -> \"night\" (x2, 7:13, checked)",
+  "called__verb": "called -> \"told\" (4:51, checked)",
+  "kept__verb": "kept -> \"tipped\" (0:21, checked)"
  },
  "queue": [
   "thought__verb",
@@ -29,19 +34,18 @@
   "kept__verb"
  ],
  "sound": {
-  "id": "back-kg",
-  "title": "k and g at the back",
-  "how": "Say k and g at the BACK of your mouth, not t or d: cow, duck, go, grow.",
-  "tip": "Lift the back of your tongue to touch the roof of your mouth, then let it go: k (just air), g (voice on). Your tongue tip stays down.",
-  "audio": "../../_lib/sounds/back-kg.mp3",
-  "big": "k g",
+  "id": "r04-hard-c",
+  "row": 4,
+  "title": "c says /k/",
+  "how": "In cat, cold and cut, the c says /k/, not /t/.",
+  "tip": "Keep your tongue tip down. Lift the BACK of your tongue, then let a puff of air out: k.",
+  "audio": "../../_lib/sounds/r04-hard-c.mp3",
+  "big": "c",
   "words": [
-   "go__verb",
-   "pig__noun",
-   "big__adj",
-   "kept__verb",
-   "called__verb"
-  ]
+   "called__verb",
+   "cow__noun"
+  ],
+  "why": "Sound Map #4 (c = /k/ (hard c: cab, cat)): 3 checked errors on 3 different words in this recording."
  },
  "sentence": {
   "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",

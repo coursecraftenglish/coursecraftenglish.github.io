@@ -5,7 +5,7 @@
  "date": "2026-11-15",
  "recording": "",
  "lesson": "How Plants Are Alike and Different, Chapter 1 Lesson 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "plants__noun",
@@ -15,11 +15,25 @@
   "flowers__noun"
  ],
  "why": {
-  "plants__noun": "dropped the -s (plants -> parents)",
-  "parts__noun": "dropped the -s (parts -> part)",
-  "places__noun": "dropped the -s (places -> place)",
-  "classify__verb": "classify -> \"classic\"; comes back in every lesson",
-  "flowers__noun": "dropped the -s (flowers -> flower)"
+  "plants__noun": "plants -> \"parents\" (x13, 1:36, checked)",
+  "parts__noun": "parts -> \"part\" (2:34, checked)",
+  "places__noun": "places -> \"place\" (x2, 0:00, checked)",
+  "classify__verb": "classify -> \"classic\" (4:05, checked)",
+  "flowers__noun": "flowers -> \"flower\" (2:14, checked)",
+  "seeds__noun": "seeds -> \"sea\" (x2, 2:51, checked)",
+  "thick__adj": "thick -> \"six\" (x2, 3:19, checked)",
+  "way__noun": "way -> \"weak\" (1:45, checked)",
+  "plant__noun": "plant -> \"france\" (2:33, checked)",
+  "food__noun": "food -> \"look\" (2:46, checked)",
+  "stay__verb": "stay -> \"say\" (3:37, checked)",
+  "wet__adj": "wet -> \"with\" (0:48, checked)",
+  "leaves__plant": "leaves -> \"names\" (x2, 3:27, checked)",
+  "paper__noun": "paper -> \"tape\" (x2, 0:16, checked)",
+  "act__do": "act -> \"at\" (x2, 1:49, checked)",
+  "little__adj": "little -> \"like\" (2:03, checked)",
+  "forest__noun": "forest -> \"ways\" (3:33, checked)",
+  "grows__verb": "grows -> \"goes\" (0:30, checked)",
+  "roots__noun": "roots -> \"rules\" (x3, 1:03, checked)"
  },
  "queue": [
   "seeds__noun",
@@ -39,18 +53,19 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "seeds__noun",
-   "grows__verb",
-   "roots__noun",
-   "stems__noun",
-   "leaves__plant"
-  ]
+   "flowers__noun",
+   "parts__noun",
+   "plants__noun",
+   "places__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 4 checked errors on 4 different words in this recording."
  },
  "sentence": {
   "text": "This Joshua tree and other plants in very dry places have few or no leaves.",

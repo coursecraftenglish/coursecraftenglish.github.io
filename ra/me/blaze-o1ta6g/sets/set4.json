@@ -5,7 +5,7 @@
  "date": "2026-11-20",
  "recording": "",
  "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "steam__noun",
@@ -15,11 +15,25 @@
   "engine__noun"
  ],
  "why": {
-  "steam__noun": "steam -> \"skipped\" x5",
-  "needed__verb": "needed -> \"is\" x4",
-  "places__noun": "dropped the -s (places -> place)",
-  "parts__noun": "dropped the -s (parts -> ice)",
-  "engine__noun": "engine -> \"skipped\" x4"
+  "steam__noun": "steam -> \"stream\" (x5, 7:35, checked)",
+  "needed__verb": "needed -> \"is\" (x4, 6:53, checked)",
+  "places__noun": "places -> \"place\" (10:30, checked)",
+  "parts__noun": "parts -> \"ice\" (16:01, checked)",
+  "engine__noun": "engine -> \"andrah\" (x5, 20:43, checked)",
+  "wheels__noun": "wheels -> \"wins\" (x3, 13:32, checked)",
+  "train__noun": "train -> \"tree\" (x6, 10:15, checked)",
+  "drips__verb": "drips -> \"could\" (x2, 18:52, checked)",
+  "boss__noun": "boss -> \"yes\" (x5, 19:55, checked)",
+  "brothers__noun": "brothers -> \"brother\" (2:10, checked)",
+  "boys__noun": "boys -> \"boy\" (10:59, checked)",
+  "grass__noun": "grass -> \"coy\" (0:00, checked)",
+  "work__verb": "work -> \"what\" (x3, 6:53, checked)",
+  "hard__difficult": "hard -> \"hot\" (x2, 6:03, checked)",
+  "coal__noun": "coal -> \"look\" (x3, 5:47, checked)",
+  "knew__verb": "knew: skipped (x2, 0:00, checked)",
+  "sisters__noun": "sisters -> \"sister\" (2:11, checked)",
+  "machines__noun": "machines -> \"mach\" (2:48, checked)",
+  "locomotive__noun": "locomotive -> \"lumber\" (x3, 3:30, checked)"
  },
  "queue": [
   "wheels__noun",
@@ -38,18 +52,22 @@
   "locomotive__noun"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
   "words": [
-   "brothers__noun",
-   "sisters__noun",
-   "machines__noun",
-   "wheels__noun"
-  ]
+   "saved__keep_safe",
+   "wanted__verb",
+   "rolled__verb",
+   "boiled__verb",
+   "smelled__verb",
+   "puffed__blow_smoke"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 11 checked errors on 11 different words in this recording."
  },
  "sentence": {
   "text": "Could he invent an oil cup that oiled the engine while the train was running?",

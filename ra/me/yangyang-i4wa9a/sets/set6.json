@@ -5,7 +5,7 @@
  "date": "2026-12-06",
  "recording": "",
  "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "amphibians__noun",
@@ -15,11 +15,26 @@
   "fins__noun"
  ],
  "why": {
-  "amphibians__noun": "dropped the -s (amphibians -> and)",
-  "animals__noun": "dropped the -s (animals -> antmugs)",
-  "birds__noun": "dropped the -s (birds -> but)",
-  "compare__verb": "compare -> \"compile\" x2; comes back in every lesson",
-  "fins__noun": "dropped the -s (fins -> things)"
+  "amphibians__noun": "amphibians -> \"and\" (x6, 5:07, checked)",
+  "animals__noun": "animals -> \"antmugs\" (x10, 2:38, checked)",
+  "birds__noun": "birds -> \"but\" (x6, 3:42, checked)",
+  "compare__verb": "compare -> \"compile\" (x2, 1:10, checked)",
+  "fins__noun": "fins -> \"things\" (x2, 6:38, checked)",
+  "gills__noun": "gills -> \"tails\" (x2, 6:42, checked)",
+  "things__noun": "things -> \"them\" (3:48, checked)",
+  "essential__adj": "essential -> \"such\" (8:16, checked)",
+  "wings__noun": "wings -> \"feet\" (3:41, checked)",
+  "nests__noun": "nests -> \"nest\" (x2, 3:49, checked)",
+  "feathers__noun": "feathers -> \"flas\" (x2, 3:27, checked)",
+  "groups__noun": "groups -> \"you\" (1:13, checked)",
+  "snakes__noun": "snakes -> \"raleigh\" (5:24, checked)",
+  "different__adj": "different -> \"amphibians\" (x2, 4:03, checked)",
+  "giraffes__noun": "giraffes -> \"raft\" (2:56, checked)",
+  "shells__noun": "shells -> \"hostelsick\" (0:00, checked)",
+  "reptiles__noun": "reptiles -> \"they\" (x4, 5:10, checked)",
+  "describe__verb": "describe -> \"i\" (0:00, checked)",
+  "animal__noun": "animal -> \"i\" (x2, 0:00, checked)",
+  "types__noun": "types -> \"cars\" (x2, 2:38, checked)"
  },
  "queue": [
   "gills__noun",
@@ -39,19 +54,19 @@
   "types__noun"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r20-n",
+  "row": 20,
+  "title": "The n sound",
+  "how": "Say the n, even at the end: now, next, plant, sun.",
+  "tip": "Tongue tip up behind your top teeth, hum through your nose: nnn.",
+  "audio": "../../_lib/sounds/r20-n.mp3",
+  "big": "n",
   "words": [
-   "groups__noun",
-   "porcupines__noun",
-   "giraffes__noun",
-   "wings__noun",
-   "things__noun"
-  ]
+   "amphibians__noun",
+   "fins__noun",
+   "ant__noun"
+  ],
+  "why": "Sound Map #20 (n = /n/): 4 checked errors on 3 different words in this recording."
  },
  "sentence": {
   "text": "Amphibians are animals that live on land and in water.",

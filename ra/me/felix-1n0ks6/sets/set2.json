@@ -5,7 +5,7 @@
  "date": "2026-11-13",
  "recording": "",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "rains__verb",
@@ -15,11 +15,19 @@
   "bigger__adj"
  ],
  "why": {
-  "rains__verb": "dropped the -s (rains -> which)",
-  "liked__verb": "liked -> \"and\"",
-  "rain__noun": "rain -> \"rings\"",
-  "stayed__verb": "stayed -> \"think\"",
-  "bigger__adj": "bigger -> \"because\""
+  "rains__verb": "rains -> \"which\" (0:11 part 1, checked)",
+  "liked__verb": "liked -> \"and\" (x2, 0:35 part 1, checked)",
+  "rain__noun": "rain -> \"rings\" (0:40 part 1, checked)",
+  "stayed__verb": "stayed -> \"think\" (0:08 part 2, checked)",
+  "bigger__adj": "bigger -> \"because\" (1:31 part 1, checked)",
+  "ants__noun": "ants -> \"ads\" (0:12 part 2, checked)",
+  "ran__verb": "ran: in the 2026-10-30 recording she/he said \"run\" at 3:06 (part 1) (checked)",
+  "lives__verb": "lives: in the 2026-10-30 recording she/he said \"leaves\" at 3:14 (part 1) (checked)",
+  "sun__noun": "sun: in the 2026-10-30 recording she/he said \"side\" at 1:28 (part 1) (checked)",
+  "playing__verb": "playing: in the 2026-10-30 recording she/he said \"play\" at 1:45 (part 1) (checked)",
+  "chickens__noun": "chickens: in the 2026-10-30 recording she/he said \"ticket\" at 0:00 (part 1) (checked)",
+  "peered__verb": "peered: in the 2026-10-30 recording she/he said \"peeled\" at 1:08 (part 1) (checked)",
+  "fence__noun": "fence: in the 2026-10-30 recording she/he said \"then\" at 1:15 (part 1) (checked)"
  },
  "queue": [
   "ants__noun",
@@ -32,19 +40,18 @@
   "fence__noun"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r74-unvoiced-th",
+  "row": 74,
+  "title": "th with no buzz",
+  "how": "In thin, think and things, the th is just air. Say th, not s, f or t.",
+  "tip": "Put your tongue between your teeth and blow, no voice: th.",
+  "audio": "../../_lib/sounds/r74-unvoiced-th.mp3",
+  "big": "th",
   "words": [
-   "ants__noun",
-   "years__noun",
-   "flowers__noun",
-   "boots__noun",
-   "sticks__noun"
-  ]
+   "thumb__noun",
+   "math__noun"
+  ],
+  "why": "Sound Map #74 (Unvoiced th (thin, think, with, bath)): 2 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "But my bird flew away when the little door of its cage was left open.",

@@ -5,7 +5,7 @@
  "date": "2026-11-08",
  "recording": "",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "duck__noun",
@@ -15,18 +15,35 @@
   "feeling__verb"
  ],
  "why": {
-  "duck__noun": "duck -> \"dog\" x3",
-  "ran__verb": "ran -> \"went\"",
-  "walking__verb": "walking -> \"working\"",
-  "howl__noun": "howl -> \"how\"",
-  "feeling__verb": "feeling -> \"feel\""
+  "duck__noun": "duck -> \"dog\" (x5, 5:01, checked)",
+  "ran__verb": "ran -> \"went\" (1:22, checked)",
+  "walking__verb": "walking -> \"working\" (0:02, checked)",
+  "howl__noun": "howl -> \"how\" (1:16, checked)",
+  "feeling__verb": "feeling -> \"feel\" (4:30, checked)",
+  "walked__verb": "walked -> \"walk\" (6:20, checked)",
+  "leaped__verb": "leaped -> \"leapt\" (1:12, checked)",
+  "rang__verb": "rang -> \"ran\" (8:58, checked)"
  },
  "queue": [
   "walked__verb",
   "leaped__verb",
   "rang__verb"
  ],
- "sound": null,
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "complained__verb",
+   "walked__verb",
+   "knocked__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 4 checked errors on 4 different words in this recording."
+ },
  "sentence": {
   "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
   "note": "Read it 3 times. Then record and listen to yourself.",

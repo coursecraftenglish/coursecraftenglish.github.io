@@ -15,11 +15,26 @@
   "safe__adj"
  ],
  "why": {
-  "vocabulary__noun": "vocabulary -> \"octopus\" x2; comes back in every lesson",
-  "classify__verb": "classify -> \"certified\" x2; comes back in every lesson",
-  "animals__noun": "animals -> \"from\" x2",
-  "stay__verb": "stay -> \"say\"",
-  "safe__adj": "safe -> \"take\""
+  "vocabulary__noun": "vocabulary -> \"octopus\" (x2, 0:21, checked)",
+  "classify__verb": "classify -> \"certified\" (x4, 1:26, checked)",
+  "animals__noun": "animals -> \"animal\" (x3, 2:51, checked)",
+  "stay__verb": "stay -> \"say\" (0:17, checked)",
+  "safe__adj": "safe -> \"take\" (0:19, checked)",
+  "big__adj": "big -> \"eight\" (0:00, checked)",
+  "mammal__noun": "mammal -> \"namo\" (x4, 0:23, checked)",
+  "body__noun": "body -> \"about\" (0:51, checked)",
+  "pictures__noun": "pictures -> \"character\" (1:27, checked)",
+  "live__verb": "live -> \"living\" (3:03, checked)",
+  "young__adj": "young -> \"six\" (0:29, checked)",
+  "helps__verb": "helps -> \"help\" (0:57, checked)",
+  "birds__noun": "birds -> \"bluebirds\" (x2, 2:49, checked)",
+  "lives__noun": "lives -> \"last\" (0:00, checked)",
+  "cycle__noun": "cycle -> \"circle\" (x2, 0:42, checked)",
+  "hatch__verb": "hatch -> \"had\" (0:44, checked)",
+  "eggs__noun": "eggs -> \"acts\" (0:45, checked)",
+  "larva__noun": "larva -> \"barrack\" (0:38, checked)",
+  "adaptation__noun": "adaptation -> \"abdiction\" (0:46, checked)",
+  "amphibian__noun": "amphibian -> \"we\" (2:05, checked)"
  },
  "queue": [
   "big__adj",
@@ -38,7 +53,20 @@
   "adaptation__noun",
   "amphibian__noun"
  ],
- "sound": null,
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "backbones__noun",
+   "animals__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 2 checked errors on 2 different words in this recording."
+ },
  "sentence": {
   "text": "Scientists classify animals into two main groups.",
   "note": "Read it 3 times. Then record and listen to yourself.",

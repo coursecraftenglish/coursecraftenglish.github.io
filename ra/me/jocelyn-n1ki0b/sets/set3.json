@@ -5,7 +5,7 @@
  "date": "2026-11-14",
  "recording": "",
  "lesson": "Flowers, Fruits, and Seeds, Chapter 2 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "parts__noun",
@@ -15,11 +15,22 @@
   "animals__noun"
  ],
  "why": {
-  "parts__noun": "dropped the -s (parts -> plants)",
-  "seeds__noun": "dropped the -s (seeds -> sit)",
-  "essential__adj": "essential -> \"tookical\" x2; comes back in every lesson",
-  "classify__verb": "classify -> \"last\" x2; comes back in every lesson",
-  "animals__noun": "dropped the -s (animals -> and)"
+  "parts__noun": "parts -> \"plants\" (x3, 5:37, checked)",
+  "seeds__noun": "seeds -> \"see\" (x17, 1:55, checked)",
+  "essential__adj": "essential -> \"center\" (x2, 8:41, checked)",
+  "classify__verb": "classify -> \"last\" (x2, 1:52, checked)",
+  "animals__noun": "animals -> \"and\" (7:38, checked)",
+  "fruits__noun": "fruits -> \"fruit\" (x2, 4:58, checked)",
+  "living__adj": "living -> \"many\" (3:39, checked)",
+  "flowers__noun": "flowers -> \"flower\" (x3, 1:27, checked)",
+  "grows__verb": "grows -> \"grow\" (4:42, checked)",
+  "summarize__verb": "summarize -> \"some\" (8:27, checked)",
+  "plant__noun": "plant -> \"plants\" (x4, 4:39, checked)",
+  "things__noun": "things -> \"seeds\" (3:39, checked)",
+  "food__noun": "food -> \"have\" (0:00, checked)",
+  "diagram__noun": "diagram -> \"grab\" (7:00, checked)",
+  "wind__noun": "wind -> \"when\" (7:56, checked)",
+  "warm__adj": "warm: skipped (0:00, checked)"
  },
  "queue": [
   "fruits__noun",
@@ -35,17 +46,18 @@
   "warm__adj"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r25-d",
+  "row": 25,
+  "title": "The d sound",
+  "how": "Say the d clearly, even at the end: food, day, cold, told.",
+  "tip": "Tap your tongue tip behind your top teeth with your voice on: d.",
+  "audio": "../../_lib/sounds/r25-d.mp3",
+  "big": "d",
   "words": [
-   "flowers__noun",
-   "fruits__noun",
-   "grows__verb"
-  ]
+   "seed__noun",
+   "do__verb"
+  ],
+  "why": "Sound Map #25 (d = /d/): 5 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "If they do not go back to eat the seeds, a new plant will grow there.",

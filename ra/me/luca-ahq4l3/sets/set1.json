@@ -5,7 +5,7 @@
  "date": "2026-10-30",
  "recording": "",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "duck__noun",
@@ -15,11 +15,25 @@
   "run__verb"
  ],
  "why": {
-  "duck__noun": "added an -s (duck -> the)",
-  "pig__noun": "pig -> \"skipped\" x6",
-  "cow__noun": "added an -s (cow -> co); NOT IN LIBRARY (make it)",
-  "farm__noun": "farm -> \"family\" x4",
-  "run__verb": "run -> \"wrong\" x3"
+  "duck__noun": "duck -> \"dog\" (x10, 1:32, checked)",
+  "pig__noun": "pig -> \"pain\" (x7, 3:35, checked)",
+  "cow__noun": "cow -> \"not\" (x9, 5:18, checked)",
+  "farm__noun": "farm -> \"family\" (x4, 2:05, checked)",
+  "run__verb": "run -> \"wrong\" (x3, 3:25, checked)",
+  "long__adj": "long -> \"and\" (x2, 1:00, checked)",
+  "animals__noun": "animals -> \"ans\" (x3, 0:39, checked)",
+  "back__adv": "back -> \"burn\" (x2, 0:00, checked)",
+  "ran__verb": "ran -> \"was\" (x2, 3:44, checked)",
+  "soon__adv": "soon -> \"one\" (x2, 2:54, checked)",
+  "own__adj": "own -> \"you\" (x2, 3:39, checked)",
+  "story__noun": "story -> \"starry\" (x3, 5:39, checked)",
+  "began__verb": "began -> \"begin\" (x2, 0:00, checked)",
+  "little__adj": "little -> \"deduca\" (x3, 0:08, checked)",
+  "dangerous__adj": "dangerous -> \"we'll\" (x2, 1:58, checked)",
+  "jumped__verb": "jumped -> \"go\" (x2, 0:00, checked)",
+  "took__verb": "took -> \"cook\" (1:03, checked)",
+  "used__verb": "used -> \"because\" (2:55, checked)",
+  "thought__verb": "thought -> \"brought\" (3:20, checked)"
  },
  "queue": [
   "long__adj",

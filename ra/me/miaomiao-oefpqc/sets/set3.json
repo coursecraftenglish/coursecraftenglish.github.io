@@ -5,21 +5,24 @@
  "date": "2026-11-12",
  "recording": "2026-11-12 Yoon and the Jade Bracelet (part 1)",
  "lesson": "Yoon and the Jade Bracelet (part 1), Reading 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "watched__verb",
-  "opened__verb",
   "friends__noun",
   "bracelet__noun",
-  "asked__verb"
+  "jump__verb",
+  "songs__noun"
  ],
  "why": {
-  "watched__verb": "on the practice list in Omar's notes",
-  "opened__verb": "opened -> \"open / of\"",
-  "friends__noun": "friends -> \"friend\" (4 times)",
-  "bracelet__noun": "bracelet -> \"bracet\"",
-  "asked__verb": "asked -> \"ask\" (2 times)"
+  "watched__verb": "watched -> \"want\" (x2, 0:25, checked)",
+  "friends__noun": "friends -> \"friend\" (x4, 8:15, checked)",
+  "bracelet__noun": "bracelet -> \"brad\" (x14, 3:04, checked)",
+  "jump__verb": "jump -> \"dumpy\" (x10, 0:24, checked)",
+  "songs__noun": "songs -> \"sing\" (0:37, checked)",
+  "laughed__verb": "laughed -> \"lost\" (12:17, checked)",
+  "answered__verb": "answered -> \"answer\" (6:31, checked)",
+  "pushed__verb": "pushed -> \"pus\" (12:15, checked)"
  },
  "queue": [
   "laughed__verb",
@@ -28,17 +31,21 @@
  ],
  "sound": {
   "id": "past-ed",
+  "row": 42,
   "title": "Say the -ed at the end",
   "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
   "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "laughed__verb",
-   "answered__verb",
-   "pushed__verb",
-   "asked__verb"
-  ]
+   "wanted__verb",
+   "watched__verb",
+   "longed__verb",
+   "jumped__verb",
+   "turned__verb",
+   "grabbed__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 12 checked errors on 8 different words in this recording."
  },
  "sentence": {
   "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",

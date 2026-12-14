@@ -5,7 +5,7 @@
  "date": "2026-12-01",
  "recording": "",
  "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "essential__adj",
@@ -15,11 +15,26 @@
   "insects__noun"
  ],
  "why": {
-  "essential__adj": "essential -> \"central\"; comes back in every lesson",
-  "things__noun": "dropped the -s (things -> everything)",
-  "parts__noun": "dropped the -s (parts -> part)",
-  "animals__noun": "dropped the -s (animals -> animal)",
-  "insects__noun": "dropped the -s (insects -> insect)"
+  "essential__adj": "essential -> \"central\" (1:55, checked)",
+  "things__noun": "things -> \"everything\" (3:58, checked)",
+  "parts__noun": "parts -> \"part\" (x2, 8:09, checked)",
+  "animals__noun": "animals -> \"animal\" (x5, 8:36, checked)",
+  "insects__noun": "insects -> \"insect\" (x5, 9:01, checked)",
+  "classify__verb": "classify -> \"to\" (0:56, checked)",
+  "fly__verb": "fly -> \"flat\" (x2, 3:14, checked)",
+  "giraffes__noun": "giraffes -> \"to\" (3:30, checked)",
+  "reptiles__noun": "reptiles -> \"tiles\" (x3, 4:56, checked)",
+  "ants__noun": "ants -> \"and\" (0:00, checked)",
+  "nests__noun": "nests -> \"nest\" (x2, 4:00, checked)",
+  "spiders__noun": "spiders -> \"spider\" (8:59, checked)",
+  "swim__verb": "swim -> \"when\" (x2, 3:12, checked)",
+  "amphibians__noun": "amphibians -> \"beings\" (x5, 5:03, checked)",
+  "gills__noun": "gills -> \"scales\" (x2, 7:56, checked)",
+  "water__noun": "water -> \"underwater\" (x3, 7:37, checked)",
+  "legs__noun": "legs -> \"lags\" (x2, 9:45, checked)",
+  "groups__noun": "groups -> \"is\" (1:18, checked)",
+  "carry__verb": "carry: skipped (0:00, checked)",
+  "lay__verb": "lay -> \"eight\" (0:00, checked)"
  },
  "queue": [
   "classify__verb",
@@ -40,18 +55,19 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "giraffes__noun",
    "nests__noun",
-   "ants__noun",
-   "spiders__noun",
-   "puppies__noun"
-  ]
+   "parts__noun",
+   "animals__noun",
+   "insects__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 4 checked errors on 4 different words in this recording."
  },
  "sentence": {
   "text": "Insects are animals that have three body parts and six legs.",

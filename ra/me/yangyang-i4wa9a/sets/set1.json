@@ -5,7 +5,7 @@
  "date": "2026-10-31",
  "recording": "",
  "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "nonliving__adj",
@@ -15,11 +15,16 @@
   "plant__noun"
  ],
  "why": {
-  "nonliving__adj": "nonliving -> \"living\" x10; comes back in every lesson; NOT IN LIBRARY (make it)",
-  "things__noun": "things -> \"cheat\" x4",
-  "living__adj": "living -> \"learnving\" x2; comes back in every lesson",
-  "observe__verb": "observe -> \"or\"; comes back in every lesson",
-  "plant__noun": "plant -> \"gds\" x2"
+  "nonliving__adj": "nonliving -> \"living\" (x15, 1:39, checked)",
+  "things__noun": "things -> \"sas\" (x7, 0:02, checked)",
+  "living__adj": "living -> \"it\" (x6, 7:50, checked)",
+  "observe__verb": "observe -> \"or\" (2:37, checked)",
+  "plant__noun": "plant -> \"gds\" (x5, 0:00, checked)",
+  "different__adj": "different -> \"listen\" (x2, 0:00, checked)",
+  "plants__noun": "plants -> \"and\" (x2, 0:00, checked)",
+  "survive__verb": "survive -> \"fuck\" (x2, 6:34, checked)",
+  "sort__verb": "sort -> \"short\" (3:04, checked)",
+  "classroom__noun": "classroom -> \"see\" (5:04, checked)"
  },
  "queue": [
   "different__adj",
@@ -28,7 +33,21 @@
   "sort__verb",
   "classroom__noun"
  ],
- "sound": null,
+ "sound": {
+  "id": "r31-r",
+  "row": 31,
+  "title": "The r sound",
+  "how": "Say a clear r, not w or l: run, ran, rain, grow.",
+  "tip": "Round your lips a little and pull your tongue back, not touching anything: rrr.",
+  "audio": "../../_lib/sounds/r31-r.mp3",
+  "big": "r",
+  "words": [
+   "where__adv",
+   "root__noun",
+   "are__verb"
+  ],
+  "why": "Sound Map #31 (r = /r/): 3 checked errors on 3 different words in this recording."
+ },
  "sentence": {
   "text": "Draw a picture with living and nonliving things in it.",
   "note": "Read it 3 times. Then record and listen to yourself.",

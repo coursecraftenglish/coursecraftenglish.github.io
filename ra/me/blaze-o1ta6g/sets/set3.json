@@ -5,7 +5,7 @@
  "date": "2026-11-12",
  "recording": "",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "seeds__noun",
@@ -15,11 +15,21 @@
   "boots__noun"
  ],
  "why": {
-  "seeds__noun": "dropped the -s (seeds -> seats)",
-  "days__noun": "dropped the -s (days -> someday)",
-  "played__verb": "played -> \"play\" x4",
-  "words__noun": "dropped the -s (words -> word)",
-  "boots__noun": "dropped the -s (boots -> boot)"
+  "seeds__noun": "seeds -> \"seats\" (x3, 0:00, checked)",
+  "days__noun": "days -> \"someday\" (8:05, checked)",
+  "played__verb": "played -> \"play\" (x4, 2:58, checked)",
+  "words__noun": "words -> \"word\" (9:14, checked)",
+  "boots__noun": "boots -> \"boot\" (0:50, checked)",
+  "letters__noun": "letters -> \"her\" (7:45, checked)",
+  "liked__verb": "liked -> \"like\" (x2, 0:15, checked)",
+  "remember__verb": "remember -> \"her\" (1:44, checked)",
+  "ate__verb": "ate -> \"eat\" (x2, 4:40, checked)",
+  "friend__noun": "friend -> \"home\" (6:33, checked)",
+  "trees__noun": "trees -> \"chris\" (3:20, checked)",
+  "hungry__adj": "hungry -> \"angry\" (3:25, checked)",
+  "older__adj": "older -> \"order\" (5:02, checked)",
+  "sit__verb": "sit -> \"sept\" (2:13, checked)",
+  "seemed__verb": "seemed -> \"seems\" (4:18, checked)"
  },
  "queue": [
   "letters__noun",
@@ -34,18 +44,19 @@
   "seemed__verb"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
   "words": [
-   "trees__noun",
-   "letters__noun",
-   "rains__verb",
-   "flowers__noun"
-  ]
+   "liked__verb",
+   "played__verb",
+   "seemed__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 11 checked errors on 8 different words in this recording."
  },
  "sentence": {
   "text": "After I ate a slice of watermelon, I ended up with seeds in my mouth.",

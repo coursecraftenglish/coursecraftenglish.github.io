@@ -5,7 +5,7 @@
  "date": "2026-12-12",
  "recording": "",
  "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
- "made": "2026-12-12",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "needs__noun",
@@ -15,11 +15,26 @@
   "think__verb"
  ],
  "why": {
-  "needs__noun": "dropped the -s (needs -> need x2); \"meet its needs\" comes back in every Chapter 3 lesson",
-  "noses__noun": "dropped the -s (noses -> nose x2)",
-  "kinds__noun": "dropped the -s (kinds -> kind x2)",
-  "gills__noun": "gills -> \"girls\", \"airs\"; lesson vocabulary word",
-  "think__verb": "th said like s (think -> \"sink\"); Think, Talk, and Write comes back in every lesson"
+  "needs__noun": "needs -> \"need\" (x5, 1:51, checked)",
+  "noses__noun": "noses -> \"nose\" (x2, 3:57, checked)",
+  "kinds__noun": "kinds -> \"kind\" (x2, 2:56, checked)",
+  "gills__noun": "gills -> \"airs\" (x2, 5:21, checked)",
+  "think__verb": "think -> \"sink\" (6:10, checked)",
+  "animals__noun": "animals -> \"most\" (x4, 0:04, checked)",
+  "parts__noun": "parts -> \"pa\" (x2, 6:20, checked)",
+  "investigate__verb": "investigate -> \"event\" (5:44, checked)",
+  "meet__need": "meet -> \"means\" (x4, 5:54, checked)",
+  "classify__verb": "classify -> \"classified\" (6:15, checked)",
+  "water__noun": "water -> \"what\" (1:32, checked)",
+  "insects__noun": "insects: in the 2026-12-01 recording she/he said \"insect\" at 9:01 (x5, checked)",
+  "giraffes__noun": "giraffes: in the 2026-12-01 recording she/he said \"to\" at 3:30 (checked)",
+  "reptiles__noun": "reptiles: in the 2026-12-01 recording she/he said \"tiles\" at 4:56 (x3, checked)",
+  "ants__noun": "ants: in the 2026-12-01 recording she/he said \"and\" at 0:00 (checked)",
+  "nests__noun": "nests: in the 2026-12-01 recording she/he said \"nest\" at 4:00 (x2, checked)",
+  "spiders__noun": "spiders: in the 2026-12-01 recording she/he said \"spider\" at 8:59 (checked)",
+  "swim__verb": "swim: in the 2026-12-01 recording she/he said \"when\" at 3:12 (x2, checked)",
+  "amphibians__noun": "amphibians: in the 2026-12-01 recording she/he said \"beings\" at 5:03 (x5, checked)",
+  "groups__noun": "groups: in the 2026-12-01 recording she/he said \"is\" at 1:18 (checked)"
  },
  "queue": [
   "animals__noun",
@@ -40,6 +55,7 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
@@ -47,11 +63,13 @@
   "big": "-s",
   "words": [
    "animals__noun",
-   "parts__noun",
-   "wings__noun",
-   "legs__noun",
-   "eyes__noun"
-  ]
+   "needs__noun",
+   "kinds__noun",
+   "noses__noun",
+   "sounds__noun",
+   "pets__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 10 checked errors on 6 different words in this recording."
  },
  "sentence": {
   "text": "Gills help fish breathe under water.",

@@ -14,7 +14,6 @@
  ],
  "queue": [
   "shells__noun",
-  "next__adj",
   "puppies__noun",
   "adaptation__noun",
   "themselves__pron",
@@ -26,18 +25,21 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "a/set1_sound.mp3",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
   "words": [
-   "trees__noun",
-   "helps__verb",
-   "parts__noun",
+   "searches__verb",
+   "acts__do",
    "tops__noun",
-   "homes__noun"
+   "homes__noun",
+   "parts__noun",
+   "puppies__noun"
   ],
-  "big": "-s"
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 8 different words in this recording."
  },
  "sentence": {
   "text": "The color or shape of an animal helps it hide.",
@@ -205,5 +207,22 @@
    ],
    "ok": -2.5
   }
- }
+ },
+ "why": {
+  "shapes__noun": "shapes -> \"saves\" (x3, 0:37, checked)",
+  "essential__adj": "essential -> \"a\" (x2, 4:33, checked)",
+  "question__noun": "question -> \"always\" (1:08, checked)",
+  "vocabulary__noun": "vocabulary -> \"webery\" (1:13, checked)",
+  "groups__noun": "groups -> \"throughop\" (3:13, checked)",
+  "shells__noun": "shells -> \"tails\" (x2, 3:49, checked)",
+  "puppies__noun": "puppies -> \"puppy\" (x5, 5:46, checked)",
+  "adaptation__noun": "adaptation -> \"abduction\" (x2, 1:30, checked)",
+  "themselves__pron": "themselves -> \"turtles\" (4:11, checked)",
+  "camouflage__noun": "camouflage -> \"half\" (x3, 2:01, checked)",
+  "liquid__noun": "liquid -> \"told\" (4:48, checked)",
+  "anteater__noun": "anteater -> \"anterhand\" (1:55, checked)",
+  "tarsier__noun": "tarsier -> \"tiger\" (1:47, checked)",
+  "ptarmigan__noun": "ptarmigan -> \"pratusium\" (x3, 2:26, checked)"
+ },
+ "made": "2026-12-13"
 }

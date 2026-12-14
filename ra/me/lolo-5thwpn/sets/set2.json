@@ -5,7 +5,7 @@
  "date": "2026-11-07",
  "recording": "",
  "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "parts__noun",
@@ -15,11 +15,22 @@
   "roots__noun"
  ],
  "why": {
-  "parts__noun": "dropped the -s (parts -> part)",
-  "words__noun": "dropped the -s (words -> wrote)",
-  "observe__verb": "observe -> \"arbiters\"; comes back in every lesson",
-  "infer__verb": "infer -> \"explain\"; comes back in every lesson",
-  "roots__noun": "dropped the -s (roots -> root)"
+  "parts__noun": "parts -> \"part\" (x2, 4:19, checked)",
+  "words__noun": "words -> \"wrote\" (4:24, checked)",
+  "observe__verb": "observe -> \"arbiters\" (4:55, checked)",
+  "infer__verb": "infer -> \"explain\" (0:48, checked)",
+  "roots__noun": "roots -> \"root\" (x3, 1:51, checked)",
+  "plants__noun": "plants -> \"facts\" (x8, 4:46, checked)",
+  "thick__adj": "thick -> \"sick\" (x2, 6:20, checked)",
+  "air__noun": "air -> \"ear\" (2:05, checked)",
+  "water__noun": "water -> \"salary\" (2:40, checked)",
+  "thin__adj": "thin -> \"seen\" (6:19, checked)",
+  "strawberry__noun": "strawberry -> \"stubbery\" (1:42, checked)",
+  "colored__adj": "colored -> \"salad\" (2:39, checked)",
+  "national__adj": "national -> \"nature\" (3:34, checked)",
+  "sort__verb": "sort: in the 2026-10-27 recording she/he said \"short\" at 1:02 (checked)",
+  "nutrients__noun": "nutrients -> \"trials\" (2:59, checked)",
+  "thing__noun": "thing: in the 2026-10-27 recording she/he said \"things\" at 1:17 (checked)"
  },
  "queue": [
   "plants__noun",
@@ -36,17 +47,19 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
+   "roots__noun",
+   "parts__noun",
    "plants__noun",
-   "kinds__noun",
-   "leaves__plant",
-   "stems__noun"
-  ]
+   "kinds__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 4 different words in this recording."
  },
  "sentence": {
   "text": "Some plants have roots close to the surface of the ground.",

@@ -5,7 +5,7 @@
  "date": "2026-12-02",
  "recording": "",
  "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "amphibians__noun",
@@ -15,11 +15,24 @@
   "fins__noun"
  ],
  "why": {
-  "amphibians__noun": "dropped the -s (amphibians -> and)",
-  "animals__noun": "dropped the -s (animals -> in most)",
-  "legs__noun": "legs -> \"backs\" x2",
-  "nests__noun": "dropped the -s (nests -> nest)",
-  "fins__noun": "fins -> \"things\""
+  "amphibians__noun": "amphibians -> \"and flavors\" (x4, 1:36.7, checked)",
+  "animals__noun": "animals -> \"in most\" (3:04.4, checked)",
+  "legs__noun": "legs -> \"backs\" (x2, 0:31.4, checked)",
+  "nests__noun": "nests -> \"nest\" (0:47.3, checked)",
+  "fins__noun": "fins -> \"things\" (3:16.6, checked)",
+  "coins__noun": "coins: in the 2026-11-28 recording she/he said \"choice\" at 3:23 (checked)",
+  "rain__noun": "rain: in the 2026-11-28 recording she/he said \"green\" at 0:00 (x2, checked)",
+  "forest__noun": "forest: in the 2026-11-28 recording she/he said \"rainforest\" at 0:56 (checked)",
+  "extra__adj": "extra: in the 2026-11-28 recording she/he said \"dry\" at 1:12 (checked)",
+  "roots__noun": "roots: in the 2026-11-28 recording she/he said \"leaves\" at 2:29 (checked)",
+  "lime__noun": "lime: in the 2026-11-28 recording she/he said \"lamb\" at 3:37 (checked)",
+  "soil__noun": "soil: in the 2026-11-28 recording she/he said \"soils\" at 2:44 (checked)",
+  "cut__verb": "cut: in the 2026-11-21 recording she/he said \"catch\" at 1:43 (checked)",
+  "giant__adj": "giant: in the 2026-11-21 recording she/he said \"in\" at 0:00 (checked)",
+  "seeds__noun": "seeds: in the 2026-11-21 recording she/he said \"seats\" at 0:13 (x2, checked)",
+  "fruits__noun": "fruits: in the 2026-11-13 recording she/he said \"fruit\" at 0:47 (x3, checked)",
+  "parts__noun": "parts: in the 2026-11-13 recording she/he said \"part\" at 0:09 (x3, checked)",
+  "words__noun": "words: in the 2026-11-07 recording she/he said \"wrote\" at 4:24 (checked)"
  },
  "queue": [
   "coins__noun",
@@ -36,21 +49,7 @@
   "parts__noun",
   "words__noun"
  ],
- "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "reptiles__noun",
-   "eggs__noun",
-   "insects__noun",
-   "birds__noun",
-   "types__noun"
-  ]
- },
+ "sound": null,
  "sentence": {
   "text": "Reptiles are animals that have dry skin covered with scales.",
   "note": "Read it 3 times. Then record and listen to yourself.",

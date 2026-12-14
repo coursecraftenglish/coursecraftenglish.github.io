@@ -5,7 +5,7 @@
  "date": "2026-11-28",
  "recording": "2026-11-28 Animal Groups",
  "lesson": "Animal Groups, Chapter 2 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "backbones__noun",
@@ -15,11 +15,14 @@
   "insect__noun"
  ],
  "why": {
-  "backbones__noun": "backbones -> \"bones / bad\" (5 times)",
-  "mammal__noun": "mammal -> \"men / online\"",
-  "amphibian__noun": "amphibian -> \"we\"",
-  "coverings__noun": "coverings -> \"towers / power\"",
-  "insect__noun": "insect -> \"inside\" (3 times)"
+  "backbones__noun": "backbones -> \"bad\" (x8, 3:24, checked)",
+  "mammal__noun": "mammal -> \"online\" (x5, 5:16, checked)",
+  "amphibian__noun": "amphibian -> \"unfavorable\" (x2, 4:42, checked)",
+  "coverings__noun": "coverings -> \"towers\" (x2, 6:00, checked)",
+  "insect__noun": "insect -> \"inside\" (x2, 2:48, checked)",
+  "classify__verb": "classify -> \"classified\" (x7, 2:17, checked)",
+  "mammals__noun": "mammals -> \"mammal\" (x2, 3:40, checked)",
+  "insects__noun": "insects -> \"inside\" (x3, 6:20, checked)"
  },
  "queue": [
   "classify__verb",
@@ -28,18 +31,21 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
+   "feeds__verb",
+   "acts__do",
    "groups__noun",
    "mammals__noun",
-   "needs__noun",
-   "insects__noun",
-   "kinds__noun"
-  ]
+   "animals__noun",
+   "butterflies__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 17 checked errors on 12 different words in this recording."
  },
  "sentence": {
   "text": "Scientists classify animals into two main groups.",

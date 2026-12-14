@@ -5,7 +5,7 @@
  "date": "2026-11-28",
  "recording": "",
  "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "coins__noun",
@@ -14,11 +14,24 @@
   "extra__adj"
  ],
  "why": {
-  "coins__noun": "dropped the -s (coins -> choice)",
-  "rain__noun": "rain -> \"green\" x2",
-  "buy__verb": "buy -> \"by\" x2",
-  "forest__noun": "forest -> \"rainforest\"",
-  "extra__adj": "extra -> \"dry\""
+  "coins__noun": "coins -> \"choice\" (3:23, checked)",
+  "rain__noun": "rain -> \"green\" (x2, 0:00, checked)",
+  "forest__noun": "forest -> \"rainforest\" (0:56, checked)",
+  "extra__adj": "extra -> \"dry\" (1:12, checked)",
+  "roots__noun": "roots -> \"leaves\" (2:29, checked)",
+  "lime__noun": "lime -> \"lamb\" (3:37, checked)",
+  "soil__noun": "soil -> \"soils\" (2:44, checked)",
+  "cut__verb": "cut: in the 2026-11-21 recording she/he said \"catch\" at 1:43 (checked)",
+  "giant__adj": "giant: in the 2026-11-21 recording she/he said \"in\" at 0:00 (checked)",
+  "seeds__noun": "seeds: in the 2026-11-21 recording she/he said \"seats\" at 0:13 (x2, checked)",
+  "fruits__noun": "fruits: in the 2026-11-13 recording she/he said \"fruit\" at 0:47 (x3, checked)",
+  "parts__noun": "parts: in the 2026-11-13 recording she/he said \"part\" at 0:09 (x3, checked)",
+  "words__noun": "words: in the 2026-11-07 recording she/he said \"wrote\" at 4:24 (checked)",
+  "observe__verb": "observe: in the 2026-11-07 recording she/he said \"arbiters\" at 4:55 (checked)",
+  "infer__verb": "infer: in the 2026-11-07 recording she/he said \"explain\" at 0:48 (checked)",
+  "plants__noun": "plants -> \"plant\" (x3, 0:08, checked)",
+  "thick__adj": "thick: in the 2026-11-07 recording she/he said \"sick\" at 6:20 (x2, checked)",
+  "air__noun": "air: in the 2026-11-07 recording she/he said \"ear\" at 2:05 (checked)"
  },
  "queue": [
   "roots__noun",
@@ -36,21 +49,7 @@
   "thick__adj",
   "air__noun"
  ],
- "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "plants__noun",
-   "falls__verb",
-   "leaves__plant",
-   "gardens__noun",
-   "places__noun"
-  ]
- },
+ "sound": null,
  "sentence": {
   "text": "Extra water falls off these leaves so that plants do not get too much water.",
   "note": "Read it 3 times. Then record and listen to yourself.",

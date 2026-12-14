@@ -5,7 +5,7 @@
  "date": "2026-11-21",
  "recording": "2026-11-21 Gary the Dreamer",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "sugar__noun",
@@ -15,11 +15,14 @@
   "bigger__adj"
  ],
  "why": {
-  "sugar__noun": "sugar -> \"shoulders\" (2 times)",
-  "practiced__verb": "practiced -> \"presented\"",
-  "pennies__noun": "pennies -> \"plus / do\"",
-  "collected__verb": "collected -> \"17\"",
-  "bigger__adj": "bigger -> \"either / bit\""
+  "sugar__noun": "sugar -> \"shoulders\" (x2, 1:45, checked)",
+  "practiced__verb": "practiced -> \"presented\" (4:59, checked)",
+  "pennies__noun": "pennies -> \"plus\" (x2, 6:48, checked)",
+  "collected__verb": "collected -> \"17\" (6:29, checked)",
+  "bigger__adj": "bigger -> \"bit\" (x2, 1:23, checked)",
+  "liked__verb": "liked -> \"like\" (x2, 0:12, checked)",
+  "played__verb": "played -> \"play\" (x3, 2:09, checked)",
+  "learned__verb": "learned -> \"learn\" (x2, 3:49, checked)"
  },
  "queue": [
   "liked__verb",
@@ -28,6 +31,7 @@
  ],
  "sound": {
   "id": "past-ed",
+  "row": 42,
   "title": "Say the -ed at the end",
   "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
   "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
@@ -36,10 +40,9 @@
   "words": [
    "liked__verb",
    "played__verb",
-   "learned__verb",
-   "collected__verb",
-   "practiced__verb"
-  ]
+   "learned__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 5 checked errors on 3 different words in this recording."
  },
  "sentence": {
   "text": "I liked dodge ball, kickball, and foursquare.",

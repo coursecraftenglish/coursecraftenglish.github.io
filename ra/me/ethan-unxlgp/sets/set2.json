@@ -5,7 +5,7 @@
  "date": "2026-11-05",
  "recording": "",
  "lesson": "Yoon and the Jade Bracelet, Reading 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "bracelet__noun",
@@ -15,11 +15,24 @@
   "older__adj"
  ],
  "why": {
-  "bracelet__noun": "bracelet -> \"bracket\" x12; NOT IN LIBRARY (make it)",
-  "rope__noun": "rope -> \"world\" x9; NOT IN LIBRARY (make it)",
-  "asked__verb": "asked -> \"said\" x5",
-  "jade__noun": "jade -> \"j\" x6; NOT IN LIBRARY (make it)",
-  "older__adj": "older -> \"good\" x3"
+  "bracelet__noun": "bracelet -> \"bracket\" (x21, 3:09, checked)",
+  "rope__noun": "rope -> \"world\" (x10, 0:47, checked)",
+  "asked__verb": "asked -> \"said\" (x5, 6:00, checked)",
+  "jade__noun": "jade -> \"j\" (x7, 0:02, checked)",
+  "older__adj": "older -> \"old\" (x6, 7:43, checked)",
+  "jump__verb": "jump -> \"trump\" (x4, 2:33, checked)",
+  "mother__noun": "mother -> \"mother's\" (x2, 3:00, checked)",
+  "wanted__verb": "wanted -> \"want\" (x3, 5:55, checked)",
+  "now__adv": "now -> \"though\" (7:01, checked)",
+  "teacher__noun": "teacher -> \"she\" (x6, 10:38, checked)",
+  "tried__verb": "tried -> \"try\" (1:47, checked)",
+  "says__verb": "says -> \"is\" (12:52, checked)",
+  "true__adj": "true -> \"sure\" (14:04, checked)",
+  "liked__verb": "liked -> \"like\" (2:29, checked)",
+  "today__noun": "today -> \"day\" (6:44, checked)",
+  "waited__verb": "waited -> \"went\" (9:14, checked)",
+  "whispered__verb": "whispered -> \"character\" (12:14, checked)",
+  "happen__verb": "happen -> \"have\" (13:54, checked)"
  },
  "queue": [
   "jump__verb",
@@ -37,19 +50,22 @@
   "happen__verb"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
   "words": [
-   "symbols__noun",
-   "says__verb",
-   "songs__noun",
-   "friends__noun",
-   "pictures__noun"
-  ]
+   "tried__verb",
+   "liked__verb",
+   "longed__verb",
+   "turned__verb",
+   "wanted__verb",
+   "gathered__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 8 checked errors on 6 different words in this recording."
  },
  "sentence": {
   "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",

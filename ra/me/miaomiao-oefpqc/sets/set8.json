@@ -5,7 +5,7 @@
  "date": "2026-11-29",
  "recording": "2026-11-29 All Aboard! Elijah McCoy's Steam Engine",
  "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "locomotive__noun",
@@ -15,11 +15,15 @@
   "coal__noun"
  ],
  "why": {
-  "locomotive__noun": "locomotive -> \"commuter / programme\"",
-  "machines__noun": "machines -> \"marcine\"",
-  "engineer__noun": "engineer -> \"junior / one\" (4 times)",
-  "boss__noun": "boss -> \"bus\" (3 times)",
-  "coal__noun": "coal -> \"fall / toll\""
+  "locomotive__noun": "locomotive -> \"commuter\" (x3, 2:17, checked)",
+  "machines__noun": "machines -> \"marcine\" (0:00, checked)",
+  "engineer__noun": "engineer -> \"underlayer\" (x3, 2:33, checked)",
+  "boss__noun": "boss -> \"bus\" (x5, 3:23, checked)",
+  "coal__noun": "coal -> \"fall\" (x4, 3:20, checked)",
+  "wheels__noun": "wheels -> \"well\" (x4, 3:30, checked)",
+  "boiler__noun": "boiler -> \"brain\" (x2, 5:03, checked)",
+  "brothers__noun": "brothers -> \"brother\" (1:11, checked)",
+  "sisters__noun": "sisters -> \"sister\" (1:14, checked)"
  },
  "queue": [
   "wheels__noun",
@@ -29,6 +33,7 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
@@ -38,9 +43,11 @@
    "days__noun",
    "brothers__noun",
    "sisters__noun",
-   "wheels__noun",
-   "boys__noun"
-  ]
+   "places__noun",
+   "boys__noun",
+   "parts__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 14 checked errors on 12 different words in this recording."
  },
  "sentence": {
   "text": "Feeding coal into the firebox was hot, hard work.",

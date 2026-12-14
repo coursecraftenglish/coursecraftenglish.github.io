@@ -5,7 +5,7 @@
  "date": "2026-11-07",
  "recording": "",
  "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "parts__noun",
@@ -14,10 +14,20 @@
   "plants__noun"
  ],
  "why": {
-  "parts__noun": "dropped the -s (parts -> part)",
-  "essential__adj": "essential -> \"isn't\" x3; comes back in every lesson",
-  "kinds__noun": "dropped the -s (kinds -> kind)",
-  "plants__noun": "dropped the -s (plants -> plant)"
+  "parts__noun": "parts -> \"hearts\" (x6, 0:25, checked)",
+  "essential__adj": "essential -> \"isn't\" (x3, 1:31, checked)",
+  "kinds__noun": "kinds -> \"kind\" (x3, 2:35, checked)",
+  "plants__noun": "plants -> \"plant\" (x11, 6:08, checked)",
+  "leaves__plant": "leaves -> \"these\" (x3, 1:39, checked)",
+  "describe__verb": "describe -> \"parts\" (x2, 5:44, checked)",
+  "compare__verb": "compare -> \"compared\" (6:20, checked)",
+  "roots__noun": "roots -> \"fruit\" (2:57, checked)",
+  "summarize__verb": "summarize -> \"some\" (5:27, checked)",
+  "seeds__noun": "seeds -> \"seat\" (x3, 8:41, checked)",
+  "stems__noun": "stems -> \"spons\" (x2, 0:55, checked)",
+  "thick__adj": "thick -> \"sing\" (x2, 12:46, checked)",
+  "writing__verb": "writing -> \"sand\" (6:32, checked)",
+  "meet__need": "meet -> \"ground\" (6:38, checked)"
  },
  "queue": [
   "leaves__plant",
@@ -33,17 +43,18 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "leaves__plant",
-   "roots__noun",
-   "seeds__noun",
-   "stems__noun"
-  ]
+   "kinds__noun",
+   "plants__noun",
+   "others__adj"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 5 different words in this recording."
  },
  "sentence": {
   "text": "How do plant parts help plants?",

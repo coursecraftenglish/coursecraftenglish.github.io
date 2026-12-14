@@ -5,7 +5,7 @@
  "date": "2026-10-27",
  "recording": "",
  "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "infer__verb",
@@ -14,13 +14,26 @@
   "nutrients__noun"
  ],
  "why": {
-  "infer__verb": "infer -> \"fur\"; comes back in every lesson",
-  "air__noun": "air -> \"ear\"",
-  "sort__verb": "sort -> \"short\"",
-  "nutrients__noun": "nutrients -> \"new\" x2; NOT IN LIBRARY (make it)"
+  "infer__verb": "infer -> \"fur\" (0:42, checked)",
+  "air__noun": "air -> \"ear\" (x3, 2:02, checked)",
+  "sort__verb": "sort -> \"short\" (1:02, checked)",
+  "nutrients__noun": "nutrients -> \"growth\" (x2, 2:38, checked)"
  },
  "queue": [],
- "sound": null,
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "things__noun",
+   "plants__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 3 checked errors on 2 different words in this recording."
+ },
  "sentence": {
   "text": "Plants need air, water, nutrients, sunlight, and space to live and grow.",
   "note": "Read it 3 times. Then record and listen to yourself.",

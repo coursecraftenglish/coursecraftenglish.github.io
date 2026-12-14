@@ -5,15 +5,29 @@
  "date": "2026-11-21",
  "recording": "",
  "lesson": "How Plants Grow and Change, Chapter 2 Lesson 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "cut__verb",
   "giant__adj"
  ],
  "why": {
-  "cut__verb": "cut -> \"catch\"",
-  "giant__adj": "giant -> \"in\""
+  "cut__verb": "cut -> \"catch\" (1:43, checked)",
+  "giant__adj": "giant -> \"in\" (0:00, checked)",
+  "seeds__noun": "seeds -> \"seats\" (x2, 0:13, checked)",
+  "fruits__noun": "fruits: in the 2026-11-13 recording she/he said \"fruit\" at 0:47 (x3, checked)",
+  "parts__noun": "parts: in the 2026-11-13 recording she/he said \"part\" at 0:09 (x3, checked)",
+  "words__noun": "words: in the 2026-11-07 recording she/he said \"wrote\" at 4:24 (checked)",
+  "observe__verb": "observe: in the 2026-11-07 recording she/he said \"arbiters\" at 4:55 (checked)",
+  "infer__verb": "infer: in the 2026-11-07 recording she/he said \"explain\" at 0:48 (checked)",
+  "roots__noun": "roots: in the 2026-11-07 recording she/he said \"root\" at 1:51 (x3, checked)",
+  "plants__noun": "plants: in the 2026-11-13 recording she/he said \"ct\" at 0:40 (checked)",
+  "thick__adj": "thick: in the 2026-11-07 recording she/he said \"sick\" at 6:20 (x2, checked)",
+  "air__noun": "air: in the 2026-11-07 recording she/he said \"ear\" at 2:05 (checked)",
+  "water__noun": "water: in the 2026-11-07 recording she/he said \"salary\" at 2:40 (checked)",
+  "thin__adj": "thin: in the 2026-11-07 recording she/he said \"seen\" at 6:19 (checked)",
+  "strawberry__noun": "strawberry: in the 2026-11-07 recording she/he said \"stubbery\" at 1:42 (checked)",
+  "colored__adj": "colored: in the 2026-11-07 recording she/he said \"salad\" at 2:39 (checked)"
  },
  "queue": [
   "seeds__noun",
@@ -31,21 +45,7 @@
   "strawberry__noun",
   "colored__adj"
  ],
- "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "seeds__noun",
-   "plants__noun",
-   "grows__verb",
-   "becomes__verb",
-   "shows__verb"
-  ]
- },
+ "sound": null,
  "sentence": {
   "text": "The new plant will make more seeds and the life cycle goes on.",
   "note": "Read it 3 times. Then record and listen to yourself.",

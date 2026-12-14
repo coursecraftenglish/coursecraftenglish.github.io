@@ -5,7 +5,7 @@
  "date": "2026-10-29",
  "recording": "",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "long__adj",
@@ -15,11 +15,11 @@
   "leaped__verb"
  ],
  "why": {
-  "long__adj": "long -> \"la\"",
-  "duck__noun": "duck -> \"dog\" x2",
-  "money__noun": "money -> \"bunny\"",
-  "howl__noun": "howl -> \"ow\"",
-  "leaped__verb": "leaped -> \"lifted\""
+  "long__adj": "long -> \"la\" (1:41, checked)",
+  "duck__noun": "duck -> \"dog\" (x2, 1:05, checked)",
+  "money__noun": "money -> \"bunny\" (0:26, checked)",
+  "howl__noun": "howl -> \"ow\" (2:05, checked)",
+  "leaped__verb": "leaped -> \"lifted\" (1:54, checked)"
  },
  "queue": [],
  "sound": null,

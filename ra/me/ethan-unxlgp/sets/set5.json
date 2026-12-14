@@ -5,7 +5,7 @@
  "date": "2026-11-27",
  "recording": "",
  "lesson": "A Mountain of History, Reading 5",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "tells__verb",
@@ -15,11 +15,23 @@
   "life__noun"
  ],
  "why": {
-  "tells__verb": "dropped the -s (tells -> tell)",
-  "used__verb": "used -> \"use\" x2",
-  "mountain__noun": "mountain -> \"histy\" x2",
-  "feet__measure": "feet -> \"another\"",
-  "life__noun": "life -> \"long\""
+  "tells__verb": "tells -> \"tell\" (1:08 part 1, checked)",
+  "used__verb": "used -> \"use\" (x2, 4:47 part 1, checked)",
+  "mountain__noun": "mountain -> \"histy\" (x2, 0:00 part 1, checked)",
+  "feet__measure": "feet -> \"another\" (0:01 part 2, checked)",
+  "life__noun": "life -> \"long\" (0:00 part 2, checked)",
+  "visit__verb": "visit -> \"is\" (1:19 part 1, checked)",
+  "black__adj": "black -> \"best\" (1:49 part 1, checked)",
+  "named__adj": "named -> \"name\" (2:42 part 1, checked)",
+  "led__verb": "led -> \"again\" (0:00 part 1, checked)",
+  "ended__verb": "ended -> \"and\" (3:25 part 1, checked)",
+  "creating__verb": "creating -> \"raiding\" (4:20 part 1, checked)",
+  "eleven__num": "eleven -> \"never\" (0:00 part 2, checked)",
+  "wide__adj": "wide -> \"cy\" (0:02 part 2, checked)",
+  "history__noun": "history -> \"histories\" (0:26 part 2, checked)",
+  "presidents__noun": "presidents -> \"prevents\" (x3, 2:16 part 1, checked)",
+  "carving__verb": "carving -> \"carling\" (0:00 part 1, checked)",
+  "dynamite__noun": "dynamite -> \"diamite\" (4:50 part 1, checked)"
  },
  "queue": [
   "visit__verb",
@@ -36,17 +48,20 @@
   "dynamite__noun"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
   "words": [
-   "presidents__noun",
-   "heads__noun",
-   "parks__noun"
-  ]
+   "named__adj",
+   "saved__keep_safe",
+   "designed__verb",
+   "lived__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 4 checked errors on 4 different words in this recording."
  },
  "sentence": {
   "text": "The heads of four United States presidents have been carved into its side.",

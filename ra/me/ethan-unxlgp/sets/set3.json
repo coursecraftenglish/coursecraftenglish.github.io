@@ -5,7 +5,7 @@
  "date": "2026-11-07",
  "recording": "",
  "lesson": "Plants Make New Plants, Chapter 1 Lesson 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "seeds__noun",
@@ -14,10 +14,21 @@
   "uses__verb"
  ],
  "why": {
-  "seeds__noun": "dropped the -s (seeds -> see)",
-  "parts__noun": "dropped the -s (parts -> skipped)",
-  "wet__adj": "wet -> \"west\" x2",
-  "uses__verb": "dropped the -s (uses -> used)"
+  "seeds__noun": "seeds -> \"seed\" (x26, 2:08 part 1, checked)",
+  "parts__noun": "parts: skipped (0:00 part 2, checked)",
+  "wet__adj": "wet -> \"rest\" (x2, 0:38 part 1, checked)",
+  "uses__verb": "uses -> \"used\" (4:08 part 1, checked)",
+  "use__verb": "use -> \"you\" (0:26 part 1, checked)",
+  "hard__difficult": "hard -> \"harsh\" (x2, 0:15 part 2, checked)",
+  "food__noun": "food -> \"through\" (0:47 part 2, checked)",
+  "light__noun": "light -> \"like\" (1:14 part 2, checked)",
+  "fruit__noun": "fruit -> \"flu\" (x2, 2:38 part 1, checked)",
+  "feel__verb": "feel -> \"still\" (0:10 part 1, checked)",
+  "stick__noun": "stick -> \"si\" (0:00 part 1, checked)",
+  "ride__verb": "ride -> \"right\" (4:35 part 1, checked)",
+  "ripe__adj": "ripe -> \"ripped\" (3:28 part 1, checked)",
+  "adult__noun": "adult -> \"apple\" (x2, 1:45 part 2, checked)",
+  "plant__noun": "plant -> \"plan\" (x5, 1:38 part 1, checked)"
  },
  "queue": [
   "use__verb",
@@ -33,18 +44,19 @@
   "plant__noun"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r25-d",
+  "row": 25,
+  "title": "The d sound",
+  "how": "Say the d clearly, even at the end: food, day, cold, told.",
+  "tip": "Tap your tongue tip behind your top teeth with your voice on: d.",
+  "audio": "../../_lib/sounds/r25-d.mp3",
+  "big": "d",
   "words": [
-   "plants__noun",
-   "fruits__noun",
-   "birds__noun",
-   "shapes__noun"
-  ]
+   "ride__verb",
+   "seeds__noun",
+   "hard__difficult"
+  ],
+  "why": "Sound Map #25 (d = /d/): 19 checked errors on 3 different words in this recording."
  },
  "sentence": {
   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",

@@ -5,7 +5,7 @@
  "date": "2026-12-08",
  "recording": "",
  "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "air__noun",
@@ -13,9 +13,22 @@
   "fins__noun"
  ],
  "why": {
-  "air__noun": "air -> \"ear\" x2",
-  "legs__noun": "legs -> \"lags\"",
-  "fins__noun": "fins -> \"things\""
+  "air__noun": "air -> \"ear\" (x3, 0:29, checked)",
+  "legs__noun": "legs -> \"lags\" (1:25, checked)",
+  "fins__noun": "fins -> \"things\" (1:27, checked)",
+  "amphibians__noun": "amphibians: in the 2026-12-02 recording she/he said \"and flavors\" at 1:36.7 (x4, checked)",
+  "animals__noun": "animals -> \"animal\" (x2, 0:21, checked)",
+  "nests__noun": "nests: in the 2026-12-02 recording she/he said \"nest\" at 0:47.3 (checked)",
+  "coins__noun": "coins: in the 2026-11-28 recording she/he said \"choice\" at 3:23 (checked)",
+  "rain__noun": "rain: in the 2026-11-28 recording she/he said \"green\" at 0:00 (x2, checked)",
+  "forest__noun": "forest: in the 2026-11-28 recording she/he said \"rainforest\" at 0:56 (checked)",
+  "extra__adj": "extra: in the 2026-11-28 recording she/he said \"dry\" at 1:12 (checked)",
+  "roots__noun": "roots: in the 2026-11-28 recording she/he said \"leaves\" at 2:29 (checked)",
+  "lime__noun": "lime: in the 2026-11-28 recording she/he said \"lamb\" at 3:37 (checked)",
+  "soil__noun": "soil: in the 2026-11-28 recording she/he said \"soils\" at 2:44 (checked)",
+  "cut__verb": "cut: in the 2026-11-21 recording she/he said \"catch\" at 1:43 (checked)",
+  "giant__adj": "giant: in the 2026-11-21 recording she/he said \"in\" at 0:00 (checked)",
+  "seeds__noun": "seeds: in the 2026-11-21 recording she/he said \"seats\" at 0:13 (x2, checked)"
  },
  "queue": [
   "amphibians__noun",
@@ -33,19 +46,18 @@
   "seeds__noun"
  ],
  "sound": {
-  "id": "final-s",
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
+  "id": "r37-short-e",
+  "row": 37,
+  "title": "Short e, like in egg",
+  "how": "The letter e often says a short /e/ sound: get, tell, legs, next.",
+  "tip": "Smile a little, mouth half open: e, egg.",
+  "audio": "../../_lib/sounds/r37-short-e.mp3",
+  "big": "e",
   "words": [
-   "animals__noun",
-   "parts__noun",
-   "eyes__noun",
-   "noses__noun",
-   "things__noun"
-  ]
+   "legs__noun",
+   "lesson__noun"
+  ],
+  "why": "Sound Map #37 (e = /e/ (short e)): 2 checked errors on 2 different words in this recording."
  },
  "sentence": {
   "text": "Animals have body parts to help them get what they need to live.",

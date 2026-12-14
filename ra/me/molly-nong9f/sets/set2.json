@@ -5,7 +5,7 @@
  "date": "2026-11-15",
  "recording": "",
  "lesson": "Yoon and the Jade Bracelet, Reading 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "wanted__verb",
@@ -15,11 +15,26 @@
   "looking__verb"
  ],
  "why": {
-  "wanted__verb": "wanted -> \"want\" x3",
-  "jump__verb": "jump -> \"drum\" x3",
-  "pictures__noun": "pictures -> \"picture\"",
-  "things__noun": "things -> \"skipped\"",
-  "looking__verb": "looking -> \"look\""
+  "wanted__verb": "wanted -> \"want\" (x3, 0:33, checked)",
+  "jump__verb": "jump -> \"drum\" (x6, 5:28, checked)",
+  "pictures__noun": "pictures -> \"picture\" (2:02, checked)",
+  "things__noun": "things: skipped (0:00, checked)",
+  "looking__verb": "looking -> \"look\" (12:41, checked)",
+  "own__adj": "own -> \"old\" (7:35, checked)",
+  "ran__verb": "ran -> \"went\" (x2, 10:54, checked)",
+  "watched__verb": "watched -> \"watch\" (1:38, checked)",
+  "school__learning": "school -> \"schoolyard\" (10:22, checked)",
+  "says__verb": "says -> \"say\" (14:18, checked)",
+  "liked__verb": "liked -> \"like\" (2:06, checked)",
+  "share__verb": "share: skipped (0:00, checked)",
+  "given__verb": "given -> \"gave\" (7:36, checked)",
+  "hiding__verb": "hiding -> \"handy\" (9:37, checked)",
+  "rope__noun": "rope -> \"jumprope\" (x4, 5:48, checked)",
+  "tugging__verb": "tugging -> \"struggled\" (9:58, checked)",
+  "wrapped__verb": "wrapped -> \"wrapping\" (1:07, checked)",
+  "shining__verb": "shining -> \"shiny\" (3:37, checked)",
+  "sang__verb": "sang -> \"sambed\" (6:18, checked)",
+  "trickster__noun": "trickster -> \"trisker\" (12:01, checked)"
  },
  "queue": [
   "own__adj",
@@ -40,18 +55,19 @@
  ],
  "sound": {
   "id": "past-ed",
+  "row": 42,
   "title": "Say the -ed at the end",
   "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
   "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "wrapped__verb",
+   "wanted__verb",
    "watched__verb",
    "liked__verb",
-   "twisted__verb",
-   "gathered__verb"
-  ]
+   "twisted__verb"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 6 checked errors on 4 different words in this recording."
  },
  "sentence": {
   "text": "I liked the book, but my heart still longed for a jump rope.",

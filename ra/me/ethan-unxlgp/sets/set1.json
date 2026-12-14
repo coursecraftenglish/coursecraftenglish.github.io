@@ -5,7 +5,7 @@
  "date": "2026-10-29",
  "recording": "",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "duck__noun",
@@ -15,11 +15,25 @@
   "used__verb"
  ],
  "why": {
-  "duck__noun": "duck -> \"dog\" x8",
-  "pig__noun": "pig -> \"big\" x3",
-  "farm__noun": "farm -> \"front\" x3",
-  "days__noun": "days -> \"minutes\"",
-  "used__verb": "used -> \"us\""
+  "duck__noun": "duck -> \"dog\" (x10, 0:37, checked)",
+  "pig__noun": "pig -> \"big\" (x6, 2:22, checked)",
+  "farm__noun": "farm -> \"front\" (x3, 5:40, checked)",
+  "days__noun": "days -> \"minutes\" (0:00, checked)",
+  "used__verb": "used -> \"us\" (3:59, checked)",
+  "show__verb": "show -> \"should\" (4:30, checked)",
+  "thought__verb": "thought -> \"a\" (0:00, checked)",
+  "way__noun": "way: skipped (0:00, checked)",
+  "legs__noun": "legs -> \"nest\" (6:17, checked)",
+  "animals__noun": "animals -> \"family\" (x3, 7:03, checked)",
+  "ran__verb": "ran -> \"meant\" (1:40, checked)",
+  "run__verb": "run -> \"rum\" (4:34, checked)",
+  "sun__noun": "sun -> \"song\" (0:40, checked)",
+  "jumped__verb": "jumped -> \"jump\" (5:10, checked)",
+  "howl__noun": "howl -> \"how\" (1:28, checked)",
+  "walked__verb": "walked -> \"walk\" (5:38, checked)",
+  "tail__noun": "tail -> \"puppy\" (6:16, checked)",
+  "grass__noun": "grass -> \"glass\" (9:20, checked)",
+  "leaped__verb": "leaped -> \"leaved\" (1:26, checked)"
  },
  "queue": [
   "show__verb",
@@ -37,7 +51,21 @@
   "grass__noun",
   "leaped__verb"
  ],
- "sound": null,
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "jumped__verb",
+   "walked__verb",
+   "educated__adj"
+  ],
+  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 3 checked errors on 3 different words in this recording."
+ },
  "sentence": {
   "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
   "note": "Read it 3 times. Then record and listen to yourself.",

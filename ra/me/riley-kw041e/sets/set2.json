@@ -5,7 +5,7 @@
  "date": "2026-11-01",
  "recording": "",
  "lesson": "Big Red Lollipop, Reading 2",
- "made": "2026-12-11",
+ "made": "2026-12-13",
  "show": 5,
  "words": [
   "says__verb",
@@ -14,10 +14,22 @@
   "runs__verb"
  ],
  "why": {
-  "says__verb": "dropped the -s (says -> said)",
-  "lollipop__noun": "lollipop -> \"logo\" x7",
-  "screams__verb": "dropped the -s (screams -> twins)",
-  "runs__verb": "dropped the -s (runs -> ran)"
+  "says__verb": "says -> \"was\" (x6, 5:23, checked)",
+  "lollipop__noun": "lollipop -> \"logo\" (x7, 2:55, checked)",
+  "screams__verb": "screams -> \"twins\" (x4, 0:16, checked)",
+  "runs__verb": "runs -> \"ran\" (x4, 4:47, checked)",
+  "things__noun": "things -> \"it\" (3:07, checked)",
+  "hands__noun": "hands -> \"hand\" (x2, 5:27, checked)",
+  "games__noun": "games -> \"game\" (x2, 2:24, checked)",
+  "gives__verb": "gives -> \"for\" (2:43, checked)",
+  "chocolates__noun": "chocolates -> \"chocolate\" (2:46, checked)",
+  "brings__verb": "brings -> \"bring\" (6:06, checked)",
+  "chairs__noun": "chairs -> \"remote\" (2:27, checked)",
+  "hear__verb": "hear -> \"heard\" (x2, 4:27, checked)",
+  "toys__noun": "toys -> \"hung\" (x2, 7:24, checked)",
+  "eats__verb": "eats -> \"is\" (x2, 0:00, checked)",
+  "way__noun": "way -> \"went\" (2:57, checked)",
+  "night__noun": "night -> \"right\" (3:33, checked)"
  },
  "queue": [
   "things__noun",
@@ -35,18 +47,21 @@
  ],
  "sound": {
   "id": "final-s",
+  "row": 11,
   "title": "Keep the s at the end",
   "how": "When a word ends in s, say the s! trees, helps, parts.",
   "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
+   "parties__noun",
    "games__noun",
-   "chairs__noun",
-   "gives__verb",
-   "chocolates__noun",
-   "eats__verb"
-  ]
+   "hands__noun",
+   "brings__verb",
+   "runs__verb",
+   "friends__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 6 checked errors on 6 different words in this recording."
  },
  "sentence": {
   "text": "Inside there are chocolates and candies, a whistle, a ruby ring, and a big red lollipop!",
