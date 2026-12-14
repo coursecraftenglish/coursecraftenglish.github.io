@@ -52,5 +52,97 @@
   "source_site": "wherebegan-e64cc0",
   "voice": "Remy"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "f",
+    "say": "f",
+    "ph": [
+     "F"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "irst",
+    "say": "erst",
+    "ph": [
+     "ER",
+     "S",
+     "T"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "F",
+   "ER1",
+   "S",
+   "T"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.234,
+    "join": {
+     "whisper": "First.",
+     "parakeet": "For first",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.09,
+      "gop": 0.123,
+      "gop_alt": [
+       "F",
+       "TH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "From",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.62,
+      "gop": 0.014,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "First.",
+      "parakeet": "First.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

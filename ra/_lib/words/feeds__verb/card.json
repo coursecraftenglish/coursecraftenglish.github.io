@@ -29,5 +29,95 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "feed",
+    "say": "feed",
+    "ph": [
+     "F",
+     "IY",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "z",
+    "ph": [
+     "Z"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end! Here it buzzes: zzz.",
+  "pron": [
+   "F",
+   "IY1",
+   "D",
+   "Z"
+  ],
+  "audio": {
+   "method": "word",
+   "take": "word",
+   "voice": "Mark",
+   "base_clip": "feed__verb",
+   "tts_text": null,
+   "per_part": [
+    "word",
+    "word"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "word": {
+    "score": 0.83,
+    "join": {
+     "whisper": "Feed!",
+     "parakeet": "Feed",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.62,
+      "gop": 0.198,
+      "gop_alt": [
+       "F",
+       "V"
+      ],
+      "whisper": "Feed.",
+      "parakeet": "Feed.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.31,
+      "gop": -0.478,
+      "gop_alt": [
+       "Z",
+       "S"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 1.0,
+       "dur": 0.31,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ }
 }

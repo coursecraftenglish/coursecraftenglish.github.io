@@ -29,5 +29,143 @@
   "source_site": "worldupclose-cf9cba",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ex",
+    "say": "ek",
+    "ph": [
+     "EH",
+     "K"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "treme",
+    "say": "STREEM",
+    "ph": [
+     "S",
+     "T",
+     "R",
+     "IY",
+     "M"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "x says two sounds: ks.",
+  "pron": [
+   "EH0",
+   "K",
+   "S",
+   "T",
+   "R",
+   "IY1",
+   "M"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": [
+    "Ek.",
+    "Streem."
+   ],
+   "per_part": [
+    "slow",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.052,
+    "join": {
+     "whisper": "Extreme.",
+     "parakeet": "Extreme",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.16,
+      "gop": -0.853,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "It's a good idea.",
+      "parakeet": "It",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.82,
+      "gop": -0.291,
+      "gop_alt": [
+       "M",
+       "N"
+      ],
+      "whisper": "String.",
+      "parakeet": "Extreme",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.293,
+    "join": {
+     "whisper": "\"Eck, stream.\"",
+     "parakeet": "Eck Stream",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.35,
+      "gop": -1.778,
+      "gop_alt": [
+       "K",
+       "T"
+      ],
+      "whisper": "[X]",
+      "parakeet": "Heck.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.69,
+      "gop": -0.029,
+      "gop_alt": [
+       "IY",
+       "EY"
+      ],
+      "whisper": "Stream.",
+      "parakeet": "Stream",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

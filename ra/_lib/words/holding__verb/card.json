@@ -32,5 +32,134 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "hold",
+    "say": "HOHLD",
+    "ph": [
+     "HH",
+     "OW",
+     "L",
+     "D"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ing",
+    "say": "ing",
+    "ph": [
+     "IH",
+     "NG"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "HH",
+   "OW1",
+   "L",
+   "D",
+   "IH0",
+   "NG"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": [
+    "Hohld.",
+    "Ing."
+   ],
+   "per_part": [
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.455,
+    "join": {
+     "whisper": "Hold it.",
+     "parakeet": "Holding",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.42,
+      "gop": -0.381,
+      "gop_alt": [
+       "OW",
+       "UW"
+      ],
+      "whisper": "Hold it.",
+      "parakeet": "Hold it.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.34,
+      "gop": 0.228,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "thing.",
+      "parakeet": "thing",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.913,
+    "join": {
+     "whisper": "Hold, ink.",
+     "parakeet": "Hold. Ing.",
+     "heard_word": true,
+     "stars": 1
+    },
+    "parts": [
+     {
+      "dur": 0.72,
+      "gop": -0.161,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Hold.",
+      "parakeet": "Hold.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.43,
+      "gop": 0.014,
+      "gop_alt": [
+       "IH",
+       "EH"
+      ],
+      "whisper": "ing",
+      "parakeet": "Ing.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

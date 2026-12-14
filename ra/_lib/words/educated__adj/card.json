@@ -1,0 +1,238 @@
+{
+ "key": "educated__adj",
+ "word": "educated",
+ "exact_form": "educated",
+ "headword": "educated",
+ "part_of_speech": "adjective",
+ "definition": "has learned a lot at school",
+ "example": "The educated dog can read books.",
+ "sense_note": "Meaning: has learned a lot at school",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 0
+ },
+ "rank": null,
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana (Higgsfield, credits), made 2026-12-13 for the Reading Practice Pages",
+  "checked": "checked 2026-12-13 (full view: right object, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "ElevenLabs v4 Turbo, Remy, made 2026-12-13",
+  "voice": "Remy"
+ },
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "ed",
+    "say": "EJ",
+    "ph": [
+     "EH",
+     "JH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "u",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "part2.mp3"
+   },
+   {
+    "t": "ca",
+    "say": "kay",
+    "ph": [
+     "K",
+     "EY"
+    ],
+    "clip": "part3.mp3"
+   },
+   {
+    "t": "ted",
+    "say": "tid",
+    "ph": [
+     "T",
+     "IH",
+     "D"
+    ],
+    "clip": "part4.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: EJ · uh · kay · tid.",
+  "pron": [
+   "EH1",
+   "JH",
+   "AH0",
+   "K",
+   "EY2",
+   "T",
+   "IH0",
+   "D"
+  ],
+  "audio": {
+   "method": "tts",
+   "take": "tts",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": [
+    "Ej.",
+    "Uh.",
+    "Kay.",
+    "Tid."
+   ],
+   "per_part": [
+    "slow",
+    "tts",
+    "tts",
+    "tts"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.229,
+    "join": {
+     "whisper": "educated.",
+     "parakeet": "Educated.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.28,
+      "gop": 0.017,
+      "gop_alt": [
+       "JH",
+       "CH"
+      ],
+      "whisper": "edgy.",
+      "parakeet": "Education",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.1,
+      "gop": -0.717,
+      "gop_alt": [
+       "AH",
+       "IH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "The",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.33,
+      "gop": 0.149,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Okay.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.37,
+      "gop": -1.101,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "We did.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.303,
+    "join": {
+     "whisper": "Age. Okay, did.",
+     "parakeet": "Age. Uh K Tid.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.47,
+      "gop": -0.655,
+      "gop_alt": [
+       "EH",
+       "EY"
+      ],
+      "whisper": "Age.",
+      "parakeet": "Age",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.45,
+      "gop": 58823525.973,
+      "gop_alt": null,
+      "whisper": "Ugh.",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.41,
+      "gop": -1.019,
+      "gop_alt": [
+       "EY",
+       "IY"
+      ],
+      "whisper": "K.",
+      "parakeet": "",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.4,
+      "gop": -0.179,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "TID!",
+      "parakeet": "Tid.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
+}
