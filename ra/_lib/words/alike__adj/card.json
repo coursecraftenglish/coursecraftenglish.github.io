@@ -30,5 +30,168 @@
   "source_site": "animalgroups-c5e465",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "a",
+    "say": "uh",
+    "ph": [
+     "AH"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "like",
+    "say": "LIEK",
+    "ph": [
+     "L",
+     "AY",
+     "K"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": 1,
+  "tip": "",
+  "pron": [
+   "AH0",
+   "L",
+   "AY1",
+   "K"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.222,
+    "join": {
+     "whisper": "I like.",
+     "parakeet": "Alike.",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.09,
+      "gop": -0.495,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.54,
+      "gop": -0.317,
+      "gop_alt": [
+       "L",
+       "N"
+      ],
+      "whisper": "I like.",
+      "parakeet": "Alike.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.35,
+    "join": {
+     "whisper": "Ugh, Leak.",
+     "parakeet": "Ugh, Lieck.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.54,
+      "gop": 99999994.829,
+      "gop_alt": null,
+      "whisper": "Ugh.",
+      "parakeet": "Ugh.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.75,
+      "gop": -1.614,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Leak.",
+      "parakeet": "Liek.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "mixed": {
+    "score": 0.101,
+    "join": {
+     "whisper": "A Leak.",
+     "parakeet": "Oh Liek.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.09,
+      "gop": -0.495,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Uh",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": false
+     },
+     {
+      "dur": 0.75,
+      "gop": -1.614,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Leak.",
+      "parakeet": "Liek.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

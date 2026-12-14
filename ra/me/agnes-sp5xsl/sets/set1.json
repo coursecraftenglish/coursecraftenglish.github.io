@@ -5,91 +5,68 @@
  "date": "2026-11-27",
  "recording": "",
  "lesson": "Animal Groups, Chapter 2 Lesson 1",
- "made": "2026-12-13",
+ "made": "2026-12-14",
  "show": 5,
  "words": [
-  "vocabulary__noun",
-  "classify__verb",
-  "animals__noun",
-  "stay__verb",
-  "safe__adj"
- ],
- "why": {
-  "vocabulary__noun": "vocabulary -> \"octopus\" (x2, 0:21, checked)",
-  "classify__verb": "classify -> \"certified\" (x4, 1:26, checked)",
-  "animals__noun": "animals -> \"animal\" (x3, 2:51, checked)",
-  "stay__verb": "stay -> \"say\" (0:17, checked)",
-  "safe__adj": "safe -> \"take\" (0:19, checked)",
-  "big__adj": "big -> \"eight\" (0:00, checked)",
-  "mammal__noun": "mammal -> \"namo\" (x4, 0:23, checked)",
-  "body__noun": "body -> \"about\" (0:51, checked)",
-  "pictures__noun": "pictures -> \"character\" (1:27, checked)",
-  "live__verb": "live -> \"living\" (3:03, checked)",
-  "young__adj": "young -> \"six\" (0:29, checked)",
-  "helps__verb": "helps -> \"help\" (0:57, checked)",
-  "birds__noun": "birds -> \"bluebirds\" (x2, 2:49, checked)",
-  "lives__noun": "lives -> \"last\" (0:00, checked)",
-  "cycle__noun": "cycle -> \"circle\" (x2, 0:42, checked)",
-  "hatch__verb": "hatch -> \"had\" (0:44, checked)",
-  "eggs__noun": "eggs -> \"acts\" (0:45, checked)",
-  "larva__noun": "larva -> \"barrack\" (0:38, checked)",
-  "adaptation__noun": "adaptation -> \"abdiction\" (0:46, checked)",
-  "amphibian__noun": "amphibian -> \"we\" (2:05, checked)"
- },
- "queue": [
-  "big__adj",
-  "mammal__noun",
-  "body__noun",
-  "pictures__noun",
-  "live__verb",
-  "young__adj",
-  "helps__verb",
-  "birds__noun",
-  "lives__noun",
   "cycle__noun",
-  "hatch__verb",
-  "eggs__noun",
   "larva__noun",
   "adaptation__noun",
-  "amphibian__noun"
+  "pictures__noun",
+  "helps__verb"
  ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "backbones__noun",
-   "animals__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 2 checked errors on 2 different words in this recording."
+ "why": {
+  "cycle__noun": "cycle -> \"circle\" (x3: 0:13, 0:28, 0:42; checked on re-listen)",
+  "larva__noun": "larva -> \"Barrack\" (0:38; checked on re-listen)",
+  "adaptation__noun": "adaptation -> \"abdation, appetition\" (0:47; checked on re-listen)",
+  "pictures__noun": "pictures -> \"character\" (1:24; checked on re-listen)",
+  "helps__verb": "help(s) -> \"have\" (x2: \"gills help them breathe\" 3:03, \"fins help them swim\" 3:05; checked on re-listen)",
+  "lives__noun": "lives -> \"lift\" (0:31)",
+  "live__verb": "live -> \"living\" (2:59)",
+  "hatch__verb": "hatch -> \"hide\" (2:56)",
+  "alike__adj": "alike -> \"aligned\" (1:43)",
+  "backbones__noun": "backbones -> \"backbone\" (x2: 2:22, 2:25)",
+  "mammal__noun": "mammal -> \"namo\" (0:21)"
  },
+ "queue": [
+  "lives__noun",
+  "live__verb",
+  "hatch__verb",
+  "alike__adj",
+  "backbones__noun",
+  "mammal__noun"
+ ],
+ "sound": null,
  "sentence": {
-  "text": "Scientists classify animals into two main groups.",
+  "text": "Their gills help them breathe. Their fins help them swim.",
   "note": "Read it 3 times. Then record and listen to yourself.",
   "audio": "a/set1.mp3",
   "source": "narration animalgroups-c5e465",
   "check": {
    "words": [
-    "Scientists",
-    "classify",
-    "animals",
-    "into",
-    "two",
-    "main",
-    "groups."
+    "Their",
+    "gills",
+    "help",
+    "them",
+    "breathe.",
+    "Their",
+    "fins",
+    "help",
+    "them",
+    "swim."
    ],
    "ids": [
-    23782,
-    36509,
-    4695,
-    656,
-    734,
-    1388,
-    2628,
+    5334,
+    308,
+    2171,
+    1037,
+    606,
+    18044,
+    13,
+    5334,
+    42080,
+    1037,
+    606,
+    9422,
     13
    ],
    "wm": [
@@ -97,9 +74,7 @@
      0
     ],
     [
-     1
-    ],
-    [
+     1,
      2
     ],
     [
@@ -109,173 +84,42 @@
      4
     ],
     [
-     5
+     5,
+     6
     ],
     [
-     6,
      7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10
+    ],
+    [
+     11,
+     12
     ]
    ],
    "rv": [
     {
-     "i": 0,
-     "ids": [
-      5176,
-      36509,
-      4695,
-      656,
-      734,
-      1388,
-      2628,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
      "i": 1,
      "ids": [
-      23782,
-      15704,
-      4695,
-      656,
-      734,
-      1388,
-      2628,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      23782,
-      923,
-      4695,
-      656,
-      734,
-      1388,
-      2628,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      23782,
-      10090,
-      4695,
-      656,
-      734,
-      1388,
-      2628,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      23782,
-      269,
-      824,
-      4695,
-      656,
-      734,
-      1388,
-      2628,
+      5334,
+      308,
+      2040,
+      1037,
+      606,
+      18044,
+      13,
+      5334,
+      42080,
+      1037,
+      606,
+      9422,
       13
      ],
      "wm": [
@@ -293,27 +137,42 @@
        4
       ],
       [
-       5
-      ],
-      [
+       5,
        6
       ],
       [
-       7,
+       7
+      ],
+      [
        8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
       ]
      ]
     },
     {
      "i": 2,
      "ids": [
-      23782,
-      36509,
-      422,
-      656,
-      734,
-      1388,
-      2628,
+      5334,
+      308,
+      2171,
+      423,
+      606,
+      18044,
+      13,
+      5334,
+      42080,
+      1037,
+      606,
+      9422,
       13
      ],
      "wm": [
@@ -321,9 +180,7 @@
        0
       ],
       [
-       1
-      ],
-      [
+       1,
        2
       ],
       [
@@ -333,11 +190,77 @@
        4
       ],
       [
-       5
+       5,
+       6
       ],
       [
-       6,
        7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      5334,
+      308,
+      2171,
+      1037,
+      606,
+      18044,
+      13,
+      5334,
+      42080,
+      423,
+      606,
+      9422,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
       ]
      ]
     }
@@ -346,7 +269,7 @@
   }
  },
  "analysis": {
-  "accuracy": 73.5,
-  "wcpm": 73
+  "accuracy": 95.5,
+  "wcpm": 94
  }
 }

@@ -10,11 +10,11 @@
   "little": 219,
   "pictures": 3385,
   "clips": 3124,
-  "say": 1078,
+  "say": 1079,
   "uploaded": 3514,
   "content": 3060,
   "distinct_words": 3065,
-  "parts": 596
+  "parts": 597
  },
  "upload": {
   "uploaded_entries": 3149,
@@ -1655,7 +1655,7 @@
    "ex": "The twins look alike.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465",
     "animalsgrow-0be8f3"
@@ -1664,7 +1664,11 @@
    "clip_check": {
     "heard": "I like.",
     "fit": -1.89
-   }
+   },
+   "parts": "a·like",
+   "parts_say": "uh·LIEK",
+   "parts_audio": "cut",
+   "parts_flags": 1
   },
   {
    "key": "alive__adj",
