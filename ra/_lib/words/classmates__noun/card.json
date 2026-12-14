@@ -29,5 +29,143 @@
   "source_site": "allkindsanimals-8bc3e1",
   "voice": "Mark"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "clas",
+    "say": "KLAS",
+    "ph": [
+     "K",
+     "L",
+     "AE",
+     "S"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "smates",
+    "say": "smayts",
+    "ph": [
+     "S",
+     "M",
+     "EY",
+     "T",
+     "S"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "K",
+   "L",
+   "AE1",
+   "S",
+   "M",
+   "EY2",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.36,
+    "join": {
+     "whisper": "Class estimates.",
+     "parakeet": "Class Messmates",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.43,
+      "gop": -0.195,
+      "gop_alt": [
+       "K",
+       "P"
+      ],
+      "whisper": "Class",
+      "parakeet": "Class",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.75,
+      "gop": -0.166,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Asmaids.",
+      "parakeet": "As mates.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.249,
+    "join": {
+     "whisper": "Class, smites.",
+     "parakeet": "Class Smites",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.58,
+      "gop": -0.696,
+      "gop_alt": [
+       "AE",
+       "AH"
+      ],
+      "whisper": "Class.",
+      "parakeet": "Class",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.77,
+      "gop": -0.206,
+      "gop_alt": [
+       "S",
+       "TH"
+      ],
+      "whisper": "Smites.",
+      "parakeet": "Smites",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

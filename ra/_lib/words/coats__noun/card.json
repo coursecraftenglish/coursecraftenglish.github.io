@@ -29,5 +29,95 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "coat",
+    "say": "coat",
+    "ph": [
+     "K",
+     "OW",
+     "T"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "Keep the s at the end: sss!",
+  "pron": [
+   "K",
+   "OW1",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.76,
+    "join": {
+     "whisper": "Coase.",
+     "parakeet": "Coast.",
+     "heard_word": false,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": 0.04,
+      "gop_alt": [
+       "T",
+       "P"
+      ],
+      "whisper": "Co.",
+      "parakeet": "Coke",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.29,
+      "gop": -999999950.85,
+      "gop_alt": [
+       "S",
+       "F"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "",
+      "hiss": {
+       "hi_ratio": 0.99,
+       "dur": 0.29,
+       "ok": true
+      },
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

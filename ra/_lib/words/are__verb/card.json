@@ -33,5 +33,65 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "are",
+    "say": "ar",
+    "ph": [
+     "AA",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "AA1",
+   "R"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Remy",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut"
+   ],
+   "rate": 0.85
+  },
+  "check": {
+   "cut": {
+    "score": 0.6,
+    "join": {
+     "whisper": "R.",
+     "parakeet": "R",
+     "heard_word": false,
+     "stars": 2
+    },
+    "parts": [
+     {
+      "dur": 0.43,
+      "gop": -1.392,
+      "gop_alt": [
+       "AA",
+       "AE"
+      ],
+      "whisper": "R.",
+      "parakeet": "R",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
  }
 }

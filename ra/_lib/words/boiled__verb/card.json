@@ -29,5 +29,97 @@
   "source_site": "allaboard-190c13",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "b",
+    "say": "b",
+    "ph": [
+     "B"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "oiled",
+    "say": "oyld",
+    "ph": [
+     "OY",
+     "L",
+     "D"
+    ],
+    "clip": "part2.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "B",
+   "OY1",
+   "L",
+   "D"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "unknown",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.322,
+    "join": {
+     "whisper": "BOYLL",
+     "parakeet": "Boiled",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.27,
+      "gop": -0.393,
+      "gop_alt": [
+       "B",
+       "D"
+      ],
+      "whisper": "(music)",
+      "parakeet": "But",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.79,
+      "gop": -0.319,
+      "gop_alt": [
+       "D",
+       "B"
+      ],
+      "whisper": "Oil.",
+      "parakeet": "Boiled.",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   0
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

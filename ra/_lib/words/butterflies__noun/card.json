@@ -42,5 +42,177 @@
   "source_site": "animalsgrow-0be8f3",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "but",
+    "say": "BUT",
+    "ph": [
+     "B",
+     "AH",
+     "T"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "ter",
+    "say": "ter",
+    "ph": [
+     "T",
+     "ER"
+    ],
+    "clip": "slow.mp3"
+   },
+   {
+    "t": "flies",
+    "say": "fliez",
+    "ph": [
+     "F",
+     "L",
+     "AY",
+     "Z"
+    ],
+    "clip": "part3.mp3"
+   }
+  ],
+  "stress": 0,
+  "tip": "Clap the parts: BUT · ter · fliez.",
+  "pron": [
+   "B",
+   "AH1",
+   "T",
+   "ER0",
+   "F",
+   "L",
+   "AY2",
+   "Z"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Omar V2",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow",
+    "cut"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": 0.351,
+    "join": {
+     "whisper": "Butterflies.",
+     "parakeet": "Butterflies",
+     "heard_word": true,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.29,
+      "gop": -0.266,
+      "gop_alt": [
+       "AH",
+       "UH"
+      ],
+      "whisper": "Butter.",
+      "parakeet": "Butter",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.17,
+      "gop": -2.065,
+      "gop_alt": [
+       "T",
+       "D"
+      ],
+      "whisper": "[BLANK_AUDIO]",
+      "parakeet": "Butterfly.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.7,
+      "gop": -0.026,
+      "gop_alt": [
+       "L",
+       "W"
+      ],
+      "whisper": "applies.",
+      "parakeet": "or flies.",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   },
+   "tts": {
+    "score": 0.15,
+    "join": {
+     "whisper": "But, ta'a, please.",
+     "parakeet": "But tear fleas.",
+     "heard_word": false,
+     "stars": 0
+    },
+    "parts": [
+     {
+      "dur": 0.67,
+      "gop": -0.803,
+      "gop_alt": [
+       "AH",
+       "EH"
+      ],
+      "whisper": "But",
+      "parakeet": "But",
+      "whisper_ok": true,
+      "parakeet_ok": true,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.54,
+      "gop": -0.838,
+      "gop_alt": [
+       "T",
+       "CH"
+      ],
+      "whisper": "Tia.",
+      "parakeet": "Tear.",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.85,
+      "gop": -999999821.833,
+      "gop_alt": [
+       "AY",
+       "EY"
+      ],
+      "whisper": "Please!",
+      "parakeet": "Fleas",
+      "whisper_ok": false,
+      "parakeet_ok": true,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
+ }
 }

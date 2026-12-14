@@ -32,5 +32,95 @@
  "say": {
   "file": "say.json",
   "source": "Say it calibration (Remy + Mark refs), 2026-12-12"
+ },
+ "parts": {
+  "version": 1,
+  "chunks": [
+   {
+    "t": "cr",
+    "say": "kr",
+    "ph": [
+     "K",
+     "R"
+    ],
+    "clip": "part1.mp3"
+   },
+   {
+    "t": "y",
+    "say": "eye",
+    "ph": [
+     "AY"
+    ],
+    "clip": "slow.mp3"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "K",
+   "R",
+   "AY1"
+  ],
+  "audio": {
+   "method": "cut",
+   "take": "cut",
+   "voice": "Mark",
+   "base_clip": null,
+   "tts_text": null,
+   "per_part": [
+    "cut",
+    "slow"
+   ],
+   "rate": 1.0
+  },
+  "check": {
+   "cut": {
+    "score": -0.003,
+    "join": {
+     "whisper": "Cry.",
+     "parakeet": "Cry.",
+     "heard_word": true,
+     "stars": 3
+    },
+    "parts": [
+     {
+      "dur": 0.27,
+      "gop": -0.512,
+      "gop_alt": [
+       "K",
+       "G"
+      ],
+      "whisper": "CR",
+      "parakeet": "Cruz",
+      "whisper_ok": true,
+      "parakeet_ok": false,
+      "dur_ok": true
+     },
+     {
+      "dur": 0.42,
+      "gop": -999999986.893,
+      "gop_alt": [
+       "AY",
+       "AA"
+      ],
+      "whisper": "Bye.",
+      "parakeet": "Cry",
+      "whisper_ok": false,
+      "parakeet_ok": false,
+      "dur_ok": true
+     }
+    ]
+   }
+  },
+  "flags": [],
+  "built": "2026-12-11",
+  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+ },
+ "fallback": {
+  "parts": [
+   1
+  ],
+  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
+  "file": "slow.mp3"
  }
 }
