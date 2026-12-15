@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-15-deltona-going-batty",
+ "title": "Lesson 7 · Deltona Is Going Batty",
+ "book": "Wonders G3 Anthology (pgs. 120-123)",
+ "date": "2026-12-15",
+ "recording": "",
+ "lesson": "Deltona Is Going Batty, Wonders G3 Lesson 7",
+ "made": "2026-12-15",
+ "show": 5,
+ "words": [
+  "worked__verb",
+  "liked__verb",
+  "wanted__verb",
+  "many__adj",
+  "because__conj"
+ ],
+ "why": {
+  "worked__verb": "worked -> \"work\" (0:14, checked)",
+  "liked__verb": "liked -> \"like\" (0:40, checked)",
+  "wanted__verb": "wanted -> \"want\" (1:41, checked)",
+  "many__adj": "many -> \"any\" (3:22, checked)",
+  "because__conj": "because -> \"but\" (3:21, checked)",
+  "talked__verb": "talked -> \"talk\" (1:33, checked)",
+  "comes__verb": "comes -> \"come\" (0:10, checked)",
+  "get__verb": "get -> \"fed\" (1:52, checked)",
+  "house__noun": "house -> \"help\" (x3, 2:12, checked)",
+  "people__noun": "people -> \"hope\" (x2, 1:58, checked)"
+ },
+ "queue": [
+  "talked__verb",
+  "comes__verb",
+  "get__verb",
+  "house__noun",
+  "people__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "sounds__noun",
+   "bugs__insect",
+   "takes__need_time"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 8 checked errors on 6 different words in this recording (sounds, bugs, officials, takes, departments, services)."
+ },
+ "sentence": {
+  "text": "Bats can live in bat houses.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "narration deltona-c5f010",
+  "check": {
+   "words": [
+    "Bats",
+    "can",
+    "live",
+    "in",
+    "bat",
+    "houses."
+   ],
+   "ids": [
+    347,
+    1381,
+    460,
+    2107,
+    287,
+    7365,
+    7777,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      347,
+      4595,
+      460,
+      2107,
+      287,
+      7365,
+      7777,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 0,
+     "ids": [
+      347,
+      3775,
+      460,
+      2107,
+      287,
+      7365,
+      7777,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      347,
+      1381,
+      460,
+      2107,
+      287,
+      2089,
+      7777,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "i": 4,
+     "ids": [
+      347,
+      1381,
+      460,
+      2107,
+      287,
+      6131,
+      7777,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 82.3,
+  "wcpm": 88
+ }
+}
