@@ -1,0 +1,368 @@
+{
+ "id": "2026-12-15-places-to-live",
+ "title": "Chapter 3 Lesson 1 · Places to Live",
+ "book": "A Closer Look G2 (pgs. 88-90)",
+ "date": "2026-12-15",
+ "recording": "2026-12-15 Places to Live.mp4",
+ "lesson": "Places to Live, A Closer Look G2 Chapter 3 Lesson 1",
+ "made": "2026-12-15",
+ "show": 5,
+ "words": [
+  "live__verb",
+  "where__adv",
+  "wonder__verb",
+  "plants__noun",
+  "chart__noun"
+ ],
+ "why": {
+  "live__verb": "live -> \"leave\" (x3: 0:18, 1:14, 1:41; checked)",
+  "where__adv": "where -> \"or\" (1:36, checked)",
+  "wonder__verb": "wonder -> \"wander\" (0:04, checked, weaker evidence; \"Look and Wonder\" is in every lesson)",
+  "plants__noun": "plants -> \"plant/plans\" (1:37, checked, weaker evidence)",
+  "chart__noun": "chart -> \"charge/tart\" (1:28, checked, weaker evidence)",
+  "can_t__verb": "can't -> \"can\" (Dec 14 shared reading, video 3 0:14, checked)",
+  "eggs__noun": "eggs -> \"axe\" (Dec 14 shared reading, video 3 0:42, checked)",
+  "it_s__contr": "it's -> \"is\" (Dec 14 shared reading, video 2 0:58, checked)",
+  "all__det": "all -> \"ah\" (Dec 14 shared reading, video 3 0:19 + video 2 0:24, checked)",
+  "lives__noun": "lives -> \"lifes\" (Dec 14 shared reading, video 4 0:05, checked)"
+ },
+ "queue": [
+  "can_t__verb",
+  "eggs__noun",
+  "it_s__contr",
+  "all__det",
+  "lives__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "places__noun",
+   "animals__noun"
+  ],
+  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): checked errors on 2 different words in this recording (places -> \"place\" 0:00, strong; animals -> \"animal\" 2:10). Ties with #5 final t (habitat -> \"habit\", chart -> \"charge\"); endings go first."
+ },
+ "sentence": {
+  "text": "A habitat is a place where plants and animals live.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1.mp3",
+  "source": "narration placestolive-e96309, cut 56.70-59.95 s",
+  "check": {
+   "words": [
+    "A",
+    "habitat",
+    "is",
+    "a",
+    "place",
+    "where",
+    "plants",
+    "and",
+    "animals",
+    "live."
+   ],
+   "ids": [
+    317,
+    20018,
+    318,
+    257,
+    1295,
+    810,
+    6134,
+    290,
+    4695,
+    2107,
+    13
+   ],
+   "wm": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "rv": [
+    {
+     "i": 1,
+     "ids": [
+      317,
+      7947,
+      318,
+      257,
+      1295,
+      810,
+      6134,
+      290,
+      4695,
+      2107,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 5,
+     "ids": [
+      317,
+      20018,
+      318,
+      257,
+      1295,
+      393,
+      6134,
+      290,
+      4695,
+      2107,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 6,
+     "ids": [
+      317,
+      20018,
+      318,
+      257,
+      1295,
+      810,
+      4618,
+      290,
+      4695,
+      2107,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 8,
+     "ids": [
+      317,
+      20018,
+      318,
+      257,
+      1295,
+      810,
+      6134,
+      290,
+      5044,
+      2107,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 9,
+     "ids": [
+      317,
+      20018,
+      318,
+      257,
+      1295,
+      810,
+      6134,
+      290,
+      4695,
+      2666,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 91.0,
+  "wcpm": 54
+ }
+}

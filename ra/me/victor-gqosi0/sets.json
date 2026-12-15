@@ -1,0 +1,14 @@
+{
+ "student": "Victor",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-12-15-places-to-live",
+   "title": "Chapter 3 Lesson 1 · Places to Live",
+   "book": "A Closer Look G2 (pgs. 88-90)",
+   "date": "2026-12-15",
+   "file": "sets/set1.json"
+  }
+ ]
+}
