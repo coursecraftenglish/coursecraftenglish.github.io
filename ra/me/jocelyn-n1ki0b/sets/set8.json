@@ -1,0 +1,389 @@
+{
+ "id": "2026-12-15-how-animals-eat",
+ "title": "Chapter 3 Lesson 3 · How Animals Eat Food",
+ "book": "A Closer Look G1 (pgs. 102-107)",
+ "date": "2026-12-15",
+ "recording": "",
+ "lesson": "How Animals Eat Food, Chapter 3 Lesson 3",
+ "made": "2026-12-15",
+ "show": 5,
+ "words": [
+  "kinds__noun",
+  "eat__verb",
+  "help__verb",
+  "essential__adj",
+  "lesson__noun"
+ ],
+ "why": {
+  "kinds__noun": "kinds -> \"kind\" (x3, 0:07, checked)",
+  "eat__verb": "eat -> \"eats\" (x2, 2:48, checked)",
+  "help__verb": "help -> \"have\" (x3, 3:25, checked)",
+  "essential__adj": "essential -> \"central\" (x2, 1:42, checked)",
+  "lesson__noun": "lesson -> \"lessons\" (0:00, checked)",
+  "gets__verb": "gets -> \"that\" (4:31, checked)",
+  "food__noun": "food -> \"would\" (x2, 0:04, checked)",
+  "animals__noun": "animals -> \"most\" (x4, 0:04, checked)",
+  "parts__noun": "parts -> \"pa\" (x2, 6:20, checked)",
+  "investigate__verb": "investigate -> \"event\" (5:44, checked)",
+  "meet__need": "meet -> \"means\" (x4, 5:54, checked)",
+  "classify__verb": "classify -> \"classified\" (6:15, checked)",
+  "water__noun": "water -> \"what\" (1:32, checked)",
+  "insects__noun": "insects: in the 2026-12-01 recording she/he said \"insect\" at 9:01 (x5, checked)",
+  "giraffes__noun": "giraffes: in the 2026-12-01 recording she/he said \"to\" at 3:30 (checked)",
+  "reptiles__noun": "reptiles: in the 2026-12-01 recording she/he said \"tiles\" at 4:56 (x3, checked)",
+  "ants__noun": "ants: in the 2026-12-01 recording she/he said \"and\" at 0:00 (checked)",
+  "nests__noun": "nests: in the 2026-12-01 recording she/he said \"nest\" at 4:00 (x2, checked)",
+  "spiders__noun": "spiders: in the 2026-12-01 recording she/he said \"spider\" at 8:59 (checked)",
+  "swim__verb": "swim: in the 2026-12-01 recording she/he said \"when\" at 3:12 (x2, checked)"
+ },
+ "queue": [
+  "gets__verb",
+  "food__noun",
+  "animals__noun",
+  "parts__noun",
+  "investigate__verb",
+  "meet__need",
+  "classify__verb",
+  "water__noun",
+  "insects__noun",
+  "giraffes__noun",
+  "reptiles__noun",
+  "ants__noun",
+  "nests__noun",
+  "spiders__noun",
+  "swim__verb"
+ ],
+ "sound": {
+  "id": "r74-unvoiced-th",
+  "row": 74,
+  "title": "th with no buzz",
+  "how": "In thin, think and things, the th is just air. Say th, not s, f or t.",
+  "tip": "Put your tongue between your teeth and blow, no voice: th.",
+  "audio": "../../_lib/sounds/r74-unvoiced-th.mp3",
+  "big": "th",
+  "words": [
+   "things__noun",
+   "think__verb"
+  ],
+  "why": "Sound Map #74 (Unvoiced th (thin, think, with, bath)): 4 checked errors on 2 different words in this recording (teeth -> \"teas\", \"tees\", \"te\"; things -> \"sings\"), plus think -> \"simp\" (4:16). Final -s was the sound of the last 2 sets, so this set takes the next pattern of this reading. teeth is not in the word library yet."
+ },
+ "sentence": {
+  "text": "Carnivores have sharp teeth to rip and tear meat.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set8.mp3",
+  "source": "narration animalseat-62a03a",
+  "check": {
+   "words": [
+    "Carnivores",
+    "have",
+    "sharp",
+    "teeth",
+    "to",
+    "rip",
+    "and",
+    "tear",
+    "meat."
+   ],
+   "ids": [
+    19659,
+    452,
+    2850,
+    423,
+    7786,
+    9941,
+    284,
+    18344,
+    290,
+    11626,
+    6174,
+    13
+   ],
+   "wm": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "rv": [
+    {
+     "i": 0,
+     "ids": [
+      1766,
+      690,
+      423,
+      7786,
+      9941,
+      284,
+      18344,
+      290,
+      11626,
+      6174,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "i": 3,
+     "ids": [
+      19659,
+      452,
+      2850,
+      423,
+      7786,
+      573,
+      292,
+      284,
+      18344,
+      290,
+      11626,
+      6174,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "i": 5,
+     "ids": [
+      19659,
+      452,
+      2850,
+      423,
+      7786,
+      9941,
+      284,
+      2266,
+      290,
+      11626,
+      6174,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 7,
+     "ids": [
+      19659,
+      452,
+      2850,
+      423,
+      7786,
+      9941,
+      284,
+      18344,
+      290,
+      7894,
+      6174,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "i": 8,
+     "ids": [
+      19659,
+      452,
+      2850,
+      423,
+      7786,
+      9941,
+      284,
+      18344,
+      290,
+      11626,
+      502,
+      5643,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11,
+       12
+      ]
+     ]
+    }
+   ],
+   "ok": -2.5
+  }
+ },
+ "analysis": {
+  "accuracy": 67.9,
+  "wcpm": 40
+ }
+}
