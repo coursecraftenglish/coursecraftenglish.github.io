@@ -1,0 +1,14 @@
+{
+ "student": "Duoduo",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-12-15-deltona-going-batty",
+   "title": "Lesson 7 · Deltona Is Going Batty",
+   "book": "Wonders G3 Anthology (pgs. 120-123)",
+   "date": "2026-12-15",
+   "file": "sets/set1.json"
+  }
+ ]
+}
