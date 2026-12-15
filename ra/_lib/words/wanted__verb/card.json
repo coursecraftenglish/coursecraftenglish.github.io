@@ -40,132 +40,96 @@
  },
  "say": null,
  "parts": {
-  "version": 1,
+  "version": 2,
   "chunks": [
    {
-    "t": "wan",
-    "say": "WAWN",
+    "t": "want",
+    "say": "wont",
     "ph": [
      "W",
-     "AO",
-     "N"
+     "AA",
+     "N",
+     "T"
     ],
-    "clip": "part1.mp3"
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "word"
    },
    {
-    "t": "ted",
-    "say": "tid",
+    "t": "ed",
+    "say": "id",
     "ph": [
-     "T",
      "IH",
      "D"
     ],
-    "clip": "part2.mp3"
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "rime"
    }
   ],
   "stress": 0,
   "tip": "",
   "pron": [
    "W",
-   "AO1",
+   "AA",
    "N",
    "T",
-   "IH0",
+   "IH",
    "D"
   ],
   "audio": {
-   "method": "mixed",
-   "take": "mixed",
-   "voice": "Mark",
-   "base_clip": null,
-   "tts_text": [
-    "Wawn.",
-    "Tid."
-   ],
-   "per_part": [
-    "cut",
-    "tts"
-   ],
-   "rate": 1.0
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
   },
   "check": {
-   "cut": {
-    "score": 0.539,
-    "join": {
-     "whisper": "Wanted.",
-     "parakeet": "Wanted.",
-     "heard_word": true,
-     "stars": 3
+   "want": {
+    "heard": {
+     "parakeet": "want",
+     "zipformer": "want",
+     "ctc": "one",
+     "whisper": "want"
     },
-    "parts": [
-     {
-      "dur": 0.36,
-      "gop": 0.073,
-      "gop_alt": [
-       "N",
-       "M"
-      ],
-      "whisper": "One.",
-      "parakeet": "One",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.37,
-      "gop": 0.085,
-      "gop_alt": [
-       "D",
-       "B"
-      ],
-      "whisper": "That's it.",
-      "parakeet": "That's it.",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     }
-    ]
+    "match": [
+     "parakeet",
+     "zipformer",
+     "whisper"
+    ],
+    "dur": 0.629
    },
-   "tts": {
-    "score": 0.68,
-    "join": {
-     "whisper": "1. TID.",
-     "parakeet": "Wan. Tid.",
-     "heard_word": false,
-     "stars": 2
+   "ed": {
+    "heard": {
+     "parakeet": "id",
+     "zipformer": "it",
+     "ctc": "eight",
+     "whisper": "id"
     },
-    "parts": [
-     {
-      "dur": 0.55,
-      "gop": -0.281,
-      "gop_alt": [
-       "N",
-       "L"
-      ],
-      "whisper": "One.",
-      "parakeet": "One",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.4,
-      "gop": -0.908,
-      "gop_alt": [
-       "IH",
-       "EH"
-      ],
-      "whisper": "TID!",
-      "parakeet": "Tid",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     }
-    ]
+    "match": [
+     "parakeet",
+     "whisper"
+    ],
+    "exact": [
+     "parakeet",
+     "whisper"
+    ],
+    "whole": [],
+    "dur": 0.44
    }
   },
-  "flags": [],
-  "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+  "join": {
+   "ok": false,
+   "heard": {
+    "parakeet": "want",
+    "zipformer": "want it",
+    "ctc": "want it",
+    "whisper": "want it"
+   },
+   "match": []
+  },
+  "flags": [
+   "parts glued together were not heard as the word: listen once"
+  ],
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
  }
 }

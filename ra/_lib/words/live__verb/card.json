@@ -71,7 +71,7 @@
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
  },
  "parts": {
-  "version": 1,
+  "version": 2,
   "chunks": [
    {
     "t": "l",
@@ -79,89 +79,102 @@
     "ph": [
      "L"
     ],
-    "clip": "slow.mp3"
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "cons"
    },
    {
     "t": "ive",
-    "say": "iev",
+    "say": "iv",
     "ph": [
-     "AY",
+     "IH",
      "V"
     ],
-    "clip": "slow.mp3"
+    "clip": null,
+    "v": 0,
+    "src": "rime"
    }
   ],
   "stress": null,
-  "tip": "",
+  "tip": "Here i says /i/ as in sit: l-iv.",
   "pron": [
    "L",
-   "AY1",
+   "IH",
    "V"
   ],
   "audio": {
-   "method": "cut",
-   "take": "cut",
-   "voice": "Remy",
-   "base_clip": null,
-   "tts_text": null,
-   "per_part": [
-    "slow",
-    "slow"
-   ],
-   "rate": 0.85
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
   },
   "check": {
-   "cut": {
-    "score": -0.25,
-    "join": {
-     "whisper": "Live.",
-     "parakeet": "Live",
-     "heard_word": true,
-     "stars": 3
+   "l": {
+    "heard": {
+     "parakeet": "look",
+     "zipformer": "what",
+     "ctc": "",
+     "whisper": "music"
     },
-    "parts": [
-     {
-      "dur": 0.3,
-      "gop": -1.167,
-      "gop_alt": [
-       "L",
-       "W"
-      ],
-      "whisper": "[Music]",
-      "parakeet": "What",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.35,
-      "gop": -1.483,
-      "gop_alt": [
-       "V",
-       "DH"
-      ],
-      "whisper": "Live.",
-      "parakeet": "Liv",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     }
-    ]
+    "whole": [],
+    "dur": 0.1,
+    "cross": {
+     "ok": true,
+     "tests": [
+      {
+       "word": "lid",
+       "ok": true,
+       "heard": {
+        "parakeet": "",
+        "zipformer": "hyd",
+        "ctc": "lid",
+        "whisper": "lid"
+       }
+      },
+      {
+       "word": "liked",
+       "ok": true,
+       "heard": {
+        "parakeet": "liked",
+        "zipformer": "liked",
+        "ctc": "liked",
+        "whisper": "like"
+       }
+      }
+     ]
+    }
+   },
+   "ive": {
+    "heard": {
+     "parakeet": "hiv",
+     "zipformer": "each i v",
+     "ctc": "hi iv",
+     "whisper": "each iv"
+    },
+    "match": [
+     "parakeet",
+     "ctc",
+     "whisper"
+    ],
+    "exact": [],
+    "whole": [],
+    "dur": 0.67,
+    "failed": "vowel-first rime: glued parts not heard as the word"
    }
   },
+  "join": {
+   "ok": false,
+   "heard": {
+    "parakeet": "leech iv",
+    "zipformer": "leech ivy",
+    "ctc": "leach i v",
+    "whisper": "leach iv"
+   },
+   "match": []
+  },
   "flags": [
-   "part 1 \"l\": no listener agrees (Whisper '[Music]', Parakeet 'What', closest other sound L->W)",
-   "part 2 \"ive\": no listener agrees (Whisper 'Live.', Parakeet 'Liv', closest other sound V->DH)"
+   "parts glued together were not heard as the word: listen once"
   ],
-  "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py",
-  "fallback": {
-   "parts": [
-    0,
-    1
-   ],
-   "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
-   "file": "slow.mp3"
-  }
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
  }
 }

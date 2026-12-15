@@ -31,7 +31,7 @@
  },
  "say": null,
  "parts": {
-  "version": 1,
+  "version": 2,
   "chunks": [
    {
     "t": "bug",
@@ -41,7 +41,9 @@
      "AH",
      "G"
     ],
-    "clip": "part1.mp3"
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "word"
    },
    {
     "t": "s",
@@ -49,75 +51,59 @@
     "ph": [
      "Z"
     ],
-    "clip": "part2.mp3"
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "snd"
    }
   ],
   "stress": null,
   "tip": "Keep the s at the end! Here it buzzes: zzz.",
   "pron": [
    "B",
-   "AH1",
+   "AH",
    "G",
    "Z"
   ],
   "audio": {
-   "method": "cut",
-   "take": "cut",
-   "voice": "unknown",
-   "base_clip": null,
-   "tts_text": null,
-   "per_part": [
-    "cut",
-    "cut"
-   ],
-   "rate": 0.85
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
   },
   "check": {
-   "cut": {
-    "score": 0.847,
-    "join": {
-     "whisper": "Bugs.",
-     "parakeet": "Bugs",
-     "heard_word": true,
-     "stars": 0
+   "bug": {
+    "heard": {
+     "parakeet": "bug",
+     "zipformer": "bug",
+     "ctc": "bug",
+     "whisper": "bug"
     },
-    "parts": [
-     {
-      "dur": 0.24,
-      "gop": -0.891,
-      "gop_alt": [
-       "AH",
-       "AA"
-      ],
-      "whisper": "Bug.",
-      "parakeet": "But",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.29,
-      "gop": 0.188,
-      "gop_alt": [
-       "Z",
-       "DH"
-      ],
-      "whisper": "[BLANK_AUDIO]",
-      "parakeet": "",
-      "hiss": {
-       "hi_ratio": 0.99,
-       "dur": 0.28,
-       "ok": true
-      },
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     }
-    ]
+    "match": [
+     "parakeet",
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "dur": 0.546
+   },
+   "s": {
+    "source": "workbook verified /s/ /z/ (rule 26)",
+    "dur": 0.342
    }
   },
-  "flags": [],
-  "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+  "join": {
+   "ok": false,
+   "heard": {
+    "parakeet": "bug z",
+    "zipformer": "bug z",
+    "ctc": "bug",
+    "whisper": "bug"
+   },
+   "match": []
+  },
+  "flags": [
+   "parts glued together were not heard as the word: listen once"
+  ],
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
  }
 }

@@ -43,5 +43,83 @@
   "source_site": "animalsgrow-0be8f3",
   "voice": "Omar V2"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 2,
+  "chunks": [
+   {
+    "t": "take",
+    "say": "take",
+    "ph": [
+     "T",
+     "EY",
+     "K"
+    ],
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "word"
+   },
+   {
+    "t": "s",
+    "say": "s",
+    "ph": [
+     "S"
+    ],
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "snd"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "T",
+   "EY",
+   "K",
+   "S"
+  ],
+  "audio": {
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
+  },
+  "check": {
+   "take": {
+    "heard": {
+     "parakeet": "take",
+     "zipformer": "take",
+     "ctc": "take",
+     "whisper": "take"
+    },
+    "match": [
+     "parakeet",
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "dur": 0.53
+   },
+   "s": {
+    "source": "workbook verified /s/ /z/ (rule 26)",
+    "dur": 0.411
+   }
+  },
+  "join": {
+   "ok": false,
+   "heard": {
+    "parakeet": "take",
+    "zipformer": "take",
+    "ctc": "eight",
+    "whisper": "take s"
+   },
+   "match": [
+    "whisper"
+   ]
+  },
+  "flags": [
+   "parts glued together were not heard as the word: listen once"
+  ],
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
+ }
 }

@@ -44,5 +44,99 @@
   "file": "say.json",
   "source": "ra/stayingalive-672099-v2/say.json (Dec 10 2026 calibration: Whisper tiny.en, Remy+Mark refs)",
   "note": "competitor list includes Staying Alive lesson words; rebuild it per lesson if needed"
+ },
+ "parts": {
+  "version": 2,
+  "chunks": [
+   {
+    "t": "man",
+    "say": "men",
+    "ph": [
+     "M",
+     "EH",
+     "N"
+    ],
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "word"
+   },
+   {
+    "t": "y",
+    "say": "ee",
+    "ph": [
+     "IY"
+    ],
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "rime"
+   }
+  ],
+  "stress": 0,
+  "tip": "",
+  "pron": [
+   "M",
+   "EH",
+   "N",
+   "IY"
+  ],
+  "audio": {
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
+  },
+  "check": {
+   "man": {
+    "heard": {
+     "parakeet": "men",
+     "zipformer": "men",
+     "ctc": "men",
+     "whisper": "men"
+    },
+    "match": [
+     "parakeet",
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "dur": 0.594
+   },
+   "y": {
+    "heard": {
+     "parakeet": "e",
+     "zipformer": "e",
+     "ctc": "e",
+     "whisper": "e"
+    },
+    "match": [
+     "parakeet",
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "exact": [
+     "parakeet",
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "whole": [],
+    "dur": 0.64
+   }
+  },
+  "join": {
+   "ok": false,
+   "heard": {
+    "parakeet": "men e",
+    "zipformer": "men e",
+    "ctc": "men e",
+    "whisper": "men e"
+   },
+   "match": []
+  },
+  "flags": [
+   "parts glued together were not heard as the word: listen once"
+  ],
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
  }
 }

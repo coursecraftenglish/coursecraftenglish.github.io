@@ -38,7 +38,7 @@
  },
  "say": null,
  "parts": {
-  "version": 1,
+  "version": 2,
   "chunks": [
    {
     "t": "l",
@@ -46,7 +46,9 @@
     "ph": [
      "L"
     ],
-    "clip": "part1.mp3"
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "cons"
    },
    {
     "t": "iked",
@@ -56,144 +58,97 @@
      "K",
      "T"
     ],
-    "clip": "part2.mp3"
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "rime"
    }
   ],
   "stress": null,
   "tip": "",
   "pron": [
    "L",
-   "AY1",
+   "AY",
    "K",
    "T"
   ],
   "audio": {
-   "method": "mixed",
-   "take": "mixed",
-   "voice": "unknown",
-   "base_clip": null,
-   "tts_text": null,
-   "per_part": [
-    "tts",
-    "cut"
-   ],
-   "rate": 1.0
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
   },
   "check": {
-   "cut": {
-    "score": 0.4,
-    "join": {
-     "whisper": "Liked.",
-     "parakeet": "liked",
-     "heard_word": true,
-     "stars": 3
+   "l": {
+    "heard": {
+     "parakeet": "look",
+     "zipformer": "what",
+     "ctc": "",
+     "whisper": "music"
     },
-    "parts": [
-     {
-      "dur": 0.31,
-      "gop": 0.375,
-      "gop_alt": [
-       "L",
-       "N"
-      ],
-      "whisper": "[Music]",
-      "parakeet": "Yeah.",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.54,
-      "gop": -0.608,
-      "gop_alt": [
-       "T",
-       "K"
-      ],
-      "whisper": "liked.",
-      "parakeet": "Liked.",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     }
-    ]
+    "whole": [],
+    "dur": 0.1,
+    "cross": {
+     "ok": true,
+     "tests": [
+      {
+       "word": "lid",
+       "ok": true,
+       "heard": {
+        "parakeet": "",
+        "zipformer": "hyd",
+        "ctc": "lid",
+        "whisper": "lid"
+       }
+      },
+      {
+       "word": "liked",
+       "ok": true,
+       "heard": {
+        "parakeet": "liked",
+        "zipformer": "liked",
+        "ctc": "liked",
+        "whisper": "like"
+       }
+      }
+     ]
+    }
    },
-   "tts": {
-    "score": 0.15,
-    "join": {
-     "whisper": "L. YET.",
-     "parakeet": "L yecht.",
-     "heard_word": false,
-     "stars": 0
+   "iked": {
+    "heard": {
+     "parakeet": "eiched",
+     "zipformer": "iked",
+     "ctc": "iked",
+     "whisper": "i ked"
     },
-    "parts": [
-     {
-      "dur": 0.34,
-      "gop": -0.932,
-      "gop_alt": [
-       "L",
-       "N"
-      ],
-      "whisper": "L.",
-      "parakeet": "L.",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.56,
-      "gop": -0.625,
-      "gop_alt": [
-       "AY",
-       "AA"
-      ],
-      "whisper": "YEKT",
-      "parakeet": "Yecht.",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     }
-    ]
-   },
-   "mixed": {
-    "score": 0.65,
-    "join": {
-     "whisper": "L. Like.",
-     "parakeet": "L liked.",
-     "heard_word": true,
-     "stars": 3
-    },
-    "parts": [
-     {
-      "dur": 0.34,
-      "gop": -0.932,
-      "gop_alt": [
-       "L",
-       "N"
-      ],
-      "whisper": "L.",
-      "parakeet": "L.",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.54,
-      "gop": -0.608,
-      "gop_alt": [
-       "T",
-       "K"
-      ],
-      "whisper": "liked.",
-      "parakeet": "Liked.",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     }
-    ]
+    "match": [
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "exact": [
+     "zipformer",
+     "ctc",
+     "whisper"
+    ],
+    "whole": [],
+    "dur": 0.53
    }
   },
+  "join": {
+   "ok": true,
+   "heard": {
+    "parakeet": "liked",
+    "zipformer": "liked",
+    "ctc": "liked",
+    "whisper": "like"
+   },
+   "match": [
+    "parakeet",
+    "zipformer",
+    "ctc"
+   ]
+  },
   "flags": [],
-  "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py"
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
  }
 }

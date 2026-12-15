@@ -51,7 +51,7 @@
  },
  "say": null,
  "parts": {
-  "version": 1,
+  "version": 2,
   "chunks": [
    {
     "t": "w",
@@ -59,7 +59,9 @@
     "ph": [
      "W"
     ],
-    "clip": "slow.mp3"
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "cons"
    },
    {
     "t": "orked",
@@ -69,114 +71,88 @@
      "K",
      "T"
     ],
-    "clip": "part2.mp3"
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "rime"
    }
   ],
   "stress": null,
   "tip": "",
   "pron": [
    "W",
-   "ER1",
+   "ER",
    "K",
    "T"
   ],
   "audio": {
-   "method": "cut",
-   "take": "cut",
-   "voice": "Mark",
-   "base_clip": null,
-   "tts_text": null,
-   "per_part": [
-    "slow",
-    "cut"
-   ],
-   "rate": 1.0
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
   },
   "check": {
-   "cut": {
-    "score": 0.308,
-    "join": {
-     "whisper": "worked.",
-     "parakeet": "worked.",
-     "heard_word": true,
-     "stars": 0
+   "w": {
+    "heard": {
+     "parakeet": "no",
+     "zipformer": "what",
+     "ctc": "",
+     "whisper": "what"
     },
-    "parts": [
-     {
-      "dur": 0.24,
-      "gop": -1.802,
-      "gop_alt": [
-       "W",
-       "L"
-      ],
-      "whisper": "Work.",
-      "parakeet": "War",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.41,
-      "gop": -0.168,
-      "gop_alt": [
-       "T",
-       "P"
-      ],
-      "whisper": "worked.",
-      "parakeet": "worked.",
-      "whisper_ok": true,
-      "parakeet_ok": true,
-      "dur_ok": true
-     }
-    ]
+    "whole": [],
+    "dur": 0.14,
+    "cross": {
+     "ok": true,
+     "tests": [
+      {
+       "word": "worked",
+       "ok": true,
+       "heard": {
+        "parakeet": "worked",
+        "zipformer": "worked",
+        "ctc": "worked",
+        "whisper": "worked"
+       }
+      }
+     ]
+    }
    },
-   "tts": {
-    "score": -0.07,
-    "join": {
-     "whisper": "Well, erked.",
-     "parakeet": "Wove irked.",
-     "heard_word": false,
-     "stars": 0
+   "orked": {
+    "heard": {
+     "parakeet": "irked",
+     "zipformer": "irked",
+     "ctc": "irked",
+     "whisper": "erked"
     },
-    "parts": [
-     {
-      "dur": 0.32,
-      "gop": -0.702,
-      "gop_alt": [
-       "W",
-       "R"
-      ],
-      "whisper": "Whoa.",
-      "parakeet": "Whoa.",
-      "whisper_ok": false,
-      "parakeet_ok": false,
-      "dur_ok": true
-     },
-     {
-      "dur": 0.53,
-      "gop": -0.579,
-      "gop_alt": [
-       "T",
-       "K"
-      ],
-      "whisper": "Erked.",
-      "parakeet": "Irked.",
-      "whisper_ok": false,
-      "parakeet_ok": true,
-      "dur_ok": true
-     }
-    ]
+    "match": [
+     "parakeet",
+     "zipformer",
+     "ctc"
+    ],
+    "exact": [
+     "parakeet",
+     "zipformer",
+     "ctc"
+    ],
+    "whole": [],
+    "dur": 0.52
    }
   },
+  "join": {
+   "ok": true,
+   "heard": {
+    "parakeet": "worked",
+    "zipformer": "worked",
+    "ctc": "worked",
+    "whisper": "worked"
+   },
+   "match": [
+    "parakeet",
+    "zipformer",
+    "ctc",
+    "whisper"
+   ]
+  },
   "flags": [],
-  "built": "2026-12-11",
-  "tool": "ReadAlong Library/_build/parts/build_parts.py"
- },
- "fallback": {
-  "parts": [
-   0
-  ],
-  "why": "no candidate for these parts was accepted by two listeners (Whisper, Parakeet, pocketsphinx), so they play the whole word slowly instead",
-  "file": "slow.mp3"
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
  }
 }

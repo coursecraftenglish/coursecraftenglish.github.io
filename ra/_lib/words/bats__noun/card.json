@@ -42,5 +42,105 @@
   "source_site": "deltona-c5f010",
   "voice": "unknown"
  },
- "say": null
+ "say": null,
+ "parts": {
+  "version": 2,
+  "chunks": [
+   {
+    "t": "b",
+    "say": "b",
+    "ph": [
+     "B"
+    ],
+    "clip": "rp1.mp3",
+    "v": 1,
+    "src": "cons"
+   },
+   {
+    "t": "ats",
+    "say": "ats",
+    "ph": [
+     "AE",
+     "T",
+     "S"
+    ],
+    "clip": "rp2.mp3",
+    "v": 1,
+    "src": "rime"
+   }
+  ],
+  "stress": null,
+  "tip": "",
+  "pron": [
+   "B",
+   "AE",
+   "T",
+   "S"
+  ],
+  "audio": {
+   "method": "real-parts",
+   "voice": "Remy (rimes, b, l, w); real-word parts keep their library clip; s/z = workbook sound clips",
+   "rule": "Omar Dec 15, 2026: each part plays its own real sound; unverified part = not clickable; never the whole word"
+  },
+  "check": {
+   "b": {
+    "heard": {
+     "parakeet": "yeah",
+     "zipformer": "but",
+     "ctc": "",
+     "whisper": "sound"
+    },
+    "whole": [],
+    "dur": 0.11,
+    "cross": {
+     "ok": true,
+     "tests": [
+      {
+       "word": "bid",
+       "ok": true,
+       "heard": {
+        "parakeet": "bid",
+        "zipformer": "bid",
+        "ctc": "good",
+        "whisper": "bid"
+       }
+      }
+     ]
+    }
+   },
+   "ats": {
+    "heard": {
+     "parakeet": "rats",
+     "zipformer": "cats",
+     "ctc": "thats",
+     "whisper": "that's"
+    },
+    "match": [
+     "parakeet",
+     "zipformer",
+     "whisper"
+    ],
+    "exact": [],
+    "whole": [],
+    "dur": 0.515
+   }
+  },
+  "join": {
+   "ok": true,
+   "heard": {
+    "parakeet": "bats",
+    "zipformer": "bats",
+    "ctc": "bats",
+    "whisper": "that's"
+   },
+   "match": [
+    "parakeet",
+    "zipformer",
+    "ctc"
+   ]
+  },
+  "flags": [],
+  "built": "2026-12-15",
+  "tool": "ReadAlong Library/_build/parts/build_real_parts.py"
+ }
 }
