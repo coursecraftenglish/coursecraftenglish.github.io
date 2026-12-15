@@ -8,46 +8,13 @@
  "made": "2026-12-15",
  "show": 5,
  "words": [
-  "worked__verb",
-  "liked__verb",
-  "wanted__verb",
-  "many__adj",
-  "because__conj"
+  "bats__noun"
  ],
  "why": {
-  "worked__verb": "worked -> \"work\" (0:14, checked)",
-  "liked__verb": "liked -> \"like\" (0:40, checked)",
-  "wanted__verb": "wanted -> \"want\" (1:41, checked)",
-  "many__adj": "many -> \"any\" (3:22, checked)",
-  "because__conj": "because -> \"but\" (3:21, checked)",
-  "talked__verb": "talked -> \"talk\" (1:33, checked)",
-  "comes__verb": "comes -> \"come\" (0:10, checked)",
-  "get__verb": "get -> \"fed\" (1:52, checked)",
-  "house__noun": "house -> \"help\" (x3, 2:12, checked)",
-  "people__noun": "people -> \"hope\" (x2, 1:58, checked)"
+  "bats__noun": "bats -> \"best\" (0:27, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "talked__verb",
-  "comes__verb",
-  "get__verb",
-  "house__noun",
-  "people__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "sounds__noun",
-   "bugs__insect",
-   "takes__need_time"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 8 checked errors on 6 different words in this recording (sounds, bugs, officials, takes, departments, services)."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Bats can live in bat houses.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -237,10 +204,79 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   77.75,
+   80.25
+  ],
+  "evidence_heard": "back can live in bad houses"
  },
  "analysis": {
   "accuracy": 82.3,
   "wcpm": 88
- }
+ },
+ "evidence": {
+  "bats__noun": "a/set1_ev_bats.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "bats"
+  ],
+  "dropped_candidates": [
+   "agreed",
+   "ask",
+   "bat",
+   "batty",
+   "because",
+   "bug",
+   "bugs",
+   "celebrated",
+   "city",
+   "comes",
+   "community",
+   "cost",
+   "day",
+   "deltona's",
+   "departments",
+   "elected",
+   "get",
+   "government",
+   "help",
+   "house",
+   "involved",
+   "liked",
+   "man",
+   "many",
+   "officials",
+   "people",
+   "plan",
+   "provide",
+   "running",
+   "services",
+   "solve",
+   "sounds",
+   "successful",
+   "takes",
+   "talked",
+   "things",
+   "vote",
+   "voters",
+   "wanted",
+   "willing",
+   "worked"
+  ],
+  "old_words": [
+   "worked__verb",
+   "liked__verb",
+   "wanted__verb",
+   "many__adj",
+   "because__conj"
+  ],
+  "check_page": "check-set1.html"
+ },
+ "nosay": [
+  "bats__noun"
+ ]
 }

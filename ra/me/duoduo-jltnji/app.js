@@ -1,6 +1,10 @@
 /* Personal practice pages (Teacher Omar). One personal link = the child's HOME (list of practice sets, newest first).
    Each set = one analysed recording (sets/<id>.json), opened at #set=<id>. Word cards come from the shared library (ra/_lib/words/<key>/),
    incl. WORD PARTS (card.json "parts": chunks, sound spellings, stress, tip, part clips).
+   Dec 15, 2026 (Omar): a part plays ONLY its own verified sound (parts.version>=2 and chunk v:1). A part without a
+   verified sound is shown but NOT clickable and "Play all parts" skips it. The whole word is NEVER played for a part
+   (the old slow-word fallback is gone). Every practice word has an "In my reading" clip cut from the child's own
+   recording (set json "evidence"), and the sentence can have the child's attempt (sentence.evidence).
    Say it = the read-along / phonics-site engine (Whisper tiny.en on the phone; no audio ever leaves the phone).
    Stars live only in this phone's localStorage: per set, and a word with ★★★ in any set counts as mastered everywhere. */
 (async function(){
@@ -37,7 +41,8 @@ const best=k=>bestIn(SID,k);
 /* ---------- library cards ---------- */
 const CARD={},SAYS={};
 function card(k){if(!CARD[k])CARD[k]=fetch(LIB+k+'/card.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete CARD[k];throw e});return CARD[k]}
-function sayItem(k){if(!SAYS[k])SAYS[k]=fetch(LIB+k+'/say.json').then(r=>r.ok?r.json():null).catch(()=>null);return SAYS[k]}
+function sayItem(k){if(D&&D.nosay&&D.nosay.indexOf(k)>=0)return Promise.resolve(null);   // no Say it calibration yet: don't fetch (no 404)
+  if(!SAYS[k])SAYS[k]=fetch(LIB+k+'/say.json').then(r=>r.ok?r.json():null).catch(()=>null);return SAYS[k]}
 const pic=k=>LIB+k+'/picture.jpg', clip=k=>LIB+k+'/clip.mp3';
 const label=k=>k.split('__')[0].replace(/_/g,' ');
 const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
@@ -82,20 +87,29 @@ function wbtn(k){const b=document.createElement('button');b.type='button';b.clas
   const im=b.querySelector('img');im.onerror=()=>{im.style.visibility='hidden'};
   b.onclick=()=>openCard(k);return b}
 function current(){return D.words.concat(D.queue||[]).filter((k,i,a)=>a.indexOf(k)===i&&!mastered(k)).slice(0,D.show||5)}
+function evSrc(k){return D&&D.evidence&&D.evidence[k]?D.evidence[k]:null}
+function wcell(k){const d=document.createElement('div');d.className='wcell';d.appendChild(wbtn(k));const ev=evSrc(k);
+  if(ev){const e=document.createElement('button');e.type='button';e.className='evb';e.dataset.k=k;e.innerHTML='In my reading <span aria-hidden="true">▶</span>';
+    e.setAttribute('aria-label','Hear '+label(k)+' in my reading');e.onclick=ev2=>{ev2.stopPropagation();playEv(e,ev)};d.appendChild(e)}
+  return d}
+function playEv(btn,src){document.querySelectorAll('.evb.on').forEach(b=>b.classList.remove('on'));btn.classList.add('on');play(src,1,()=>btn.classList.remove('on'))}
 function drawWords(){const g=$('wgrid');g.innerHTML='';const c=current();
+  if(!D.words.length&&!(D.queue||[]).length){g.innerHTML='<p class="help great">'+(D.great||'Great reading! 🎉 No words to practice from this reading. Read the sentence below.')+'</p>';$('secWords').querySelector('.help:not(.great)').hidden=true;return}
+  $('secWords').querySelector('.help').hidden=false;
   if(!c.length){g.innerHTML='<p class="help">Wow! You mastered every word. 🎉 Teacher Omar will add new ones soon.</p>';return}
-  c.forEach(k=>g.appendChild(wbtn(k)))}
+  c.forEach(k=>g.appendChild(wcell(k)))}
 function drawSound(){const s=D.sound;$('secSound').hidden=!s;let n=0;['secWords','secSound','secSent','secWall'].forEach(id=>{const e=$(id);if(e&&!e.hidden){const b=e.querySelector('.num');if(b)b.textContent=++n}});if(!s)return;$('sttl').textContent=s.title;$('show').textContent=s.how;$('stip').textContent=s.tip;$('sbig').textContent=s.big||'-s';
-  const g=$('sgrid');g.innerHTML='';s.words.forEach(k=>g.appendChild(wbtn(k)))}
+  const g=$('sgrid');g.innerHTML='';s.words.forEach(k=>g.appendChild(wcell(k)))}
 function drawMine(){const p=setProgress(SID,D);$('mystars').innerHTML='<b>★ '+p.got+' / '+p.max+'</b> stars in this set';drawWall($('wall'),$('wallnote'))}
 function redraw(){if(!D)return;drawWords();drawSound();drawMine()}
-function drawSetPage(){redraw();S=D.sentence;$('snote').textContent=S.note;drawSent(null);msg2('');sme.hidden=true;sentRec=null}
+function drawSetPage(){redraw();S=D.sentence;$('snote').textContent=S.note;drawSent(null);msg2('');sme.hidden=true;sentRec=null;
+  const se=$('sev');if(se){se.hidden=!S.evidence;se.onclick=()=>{if(S.evidence)playEv(se,S.evidence)}}}
 $('back').onclick=$('back2').onclick=e=>{e.preventDefault();location.hash='';if(location.hash)location.hash='';showHome()};
 
 /* ---------- audio ---------- */
 const au=$('au');
 let meSrc=null,seq=null;
-function stopAll(){if(seq){seq.cancel();seq=null}try{au.pause()}catch(e){}if(meSrc){try{meSrc.stop()}catch(e){}meSrc=null}}
+function stopAll(){document.querySelectorAll('.evb.on').forEach(b=>b.classList.remove('on'));if(seq){seq.cancel();seq=null}try{au.pause()}catch(e){}if(meSrc){try{meSrc.stop()}catch(e){}meSrc=null}}
 function play(src,rate,onend){stopAll();au.src=src;au.playbackRate=rate||1;try{au.preservesPitch=true;au.webkitPreservesPitch=true}catch(e){}
   au.onended=onend||null;au.onerror=onend||null;
   const p=au.play();if(p&&p.catch)p.catch(()=>{if(onend)onend()})}
@@ -105,26 +119,30 @@ let toastT=null;function toast(t,ms){let el=document.querySelector('.toast');if(
 /* ---------- word card + WORD PARTS ---------- */
 const sheet=$('sheet');let sel=null,selParts=null;
 const chunksEl=$('chunks'),ctip=$('ctip');
-function partsOf(c,k){   // card.json parts -> [{t,say,clip,a,b}] (a,b = letter span); fallback: the word as one part
-  const w=(c&&(c.exact_form||c.word))||label(k);
-  if(c&&c.parts&&c.parts.chunks&&c.parts.chunks.length){let a=0;return {list:c.parts.chunks.map(x=>{const o={t:x.t,say:x.say,clip:LIB+k+'/'+x.clip,a,b:a+x.t.length};a+=x.t.length;return o}),stress:c.parts.stress,tip:c.parts.tip||''}}
-  return {list:[{t:w,say:'',clip:clip(k),a:0,b:w.length}],stress:null,tip:''}}
+const WHOLE=/^(clip|slow)\.mp3$/i;   // whole-word files: never a part sound
+function partsOf(c,k){   // card.json parts -> [{t,say,clip,a,b,ok}] (a,b = letter span). No parts -> null (no row, never the whole word)
+  if(c&&c.parts&&c.parts.chunks&&c.parts.chunks.length>1){const v2=(c.parts.version||1)>=2;let a=0;
+    return {list:c.parts.chunks.map(x=>{const ok=v2&&x.v===1&&!!x.clip&&!WHOLE.test(x.clip);
+      const o={t:x.t,say:x.say,clip:ok?LIB+k+'/'+x.clip:null,ok,a,b:a+x.t.length};a+=x.t.length;return o}),stress:c.parts.stress,tip:c.parts.tip||''}}
+  return null}
 function drawChunks(p,red){chunksEl.innerHTML='';if(!p){chunksEl.hidden=true;return}chunksEl.hidden=false;
   const row=document.createElement('div');row.className='crow';
   p.list.forEach((x,i)=>{if(i){const d=document.createElement('span');d.className='cdot';d.textContent='·';d.setAttribute('aria-hidden','true');row.appendChild(d)}
-    const b=document.createElement('button');b.type='button';b.className='chunk'+(p.stress===i?' str':'')+(red?(red[i]?' bad':' ok'):'');b.dataset.i=i;
+    const b=document.createElement(x.ok?'button':'span');if(x.ok)b.type='button';b.className='chunk'+(x.ok?'':' off')+(p.stress===i?' str':'')+(red?(red[i]?' bad':' ok'):'');b.dataset.i=i;
     b.innerHTML='<span class="ct"></span><span class="cs"></span>';b.querySelector('.ct').textContent=x.t;b.querySelector('.cs').textContent=x.say;
-    b.setAttribute('aria-label','Part '+(i+1)+': '+x.t+(x.say?', say '+x.say:'')+(p.stress===i?', the strong part':''));
-    b.onclick=()=>playPart(i);row.appendChild(b)});
+    b.setAttribute('aria-label','Part '+(i+1)+': '+x.t+(x.say?', say '+x.say:'')+(p.stress===i?', the strong part':'')+(x.ok?'':', no sound for this part yet'));
+    if(x.ok)b.onclick=()=>playPart(i);else{b.setAttribute('aria-disabled','true');b.title='No sound for this part yet'}row.appendChild(b)});
   chunksEl.appendChild(row);
-  if(p.list.length>1){const all=document.createElement('button');all.type='button';all.className='btn allp';all.id='allp';all.textContent='▶ Play all parts';all.onclick=playAll;chunksEl.appendChild(all)}
+  if(p.list.filter(x=>x.ok).length>=1){const all=document.createElement('button');all.type='button';all.className='btn allp';all.id='allp';all.textContent='▶ Play all parts';all.onclick=playAll;chunksEl.appendChild(all)}
+  if(p.list.some(x=>!x.ok)){const n=document.createElement('p');n.className='coff';n.textContent='A dashed part has no sound yet.';chunksEl.appendChild(n)}
   ctip.textContent=p.tip?('💡 '+p.tip):'';ctip.hidden=!p.tip}
 function lightOnly(i){chunksEl.querySelectorAll('.chunk').forEach(b=>b.classList.toggle('lit',+b.dataset.i===i||i==='all'))}
-function playPart(i){if(!selParts)return;stopAll();lightOnly(i);play(selParts.list[i].clip,1,()=>lightOnly(-1))}
+function playPart(i){if(!selParts||!selParts.list[i].ok)return;stopAll();lightOnly(i);play(selParts.list[i].clip,1,()=>lightOnly(-1))}
 function playAll(){if(!selParts)return;stopAll();const L=selParts.list;let i=0,dead=false,t=null;
   const me={cancel(){dead=true;clearTimeout(t);lightOnly(-1)}};
   function next(){if(dead)return;
-    if(i<L.length){const j=i++;let g=[j];while(i<L.length&&L[i].clip===L[j].clip)g.push(i++);if(g.length>1)chunksEl.querySelectorAll('.chunk').forEach(b=>b.classList.toggle('lit',g.indexOf(+b.dataset.i)>=0));else lightOnly(j);au.src=L[j].clip;au.playbackRate=1;au.onended=au.onerror=()=>{if(dead)return;lightOnly(-1);t=setTimeout(next,320)};au.play().catch(()=>{t=setTimeout(next,320)})}
+    while(i<L.length&&!L[i].ok)i++;   // parts without a verified sound are skipped (never the whole word)
+    if(i<L.length){const j=i++;lightOnly(j);au.src=L[j].clip;au.playbackRate=1;au.onended=au.onerror=()=>{if(dead)return;lightOnly(-1);t=setTimeout(next,320)};au.play().catch(()=>{t=setTimeout(next,320)})}
     else if(i===L.length){i++;lightOnly('all');au.src=clip(sel);au.onended=au.onerror=()=>{if(!dead){lightOnly(-1);seq=null}};au.play().catch(()=>{lightOnly(-1)})}}
   seq=me;try{au.pause()}catch(e){}next()}
 async function openCard(k){sel=k;selParts=null;resetSay();
