@@ -8,67 +8,15 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "essential__adj",
-  "things__noun",
-  "parts__noun",
-  "animals__noun",
-  "insects__noun"
+  "salamanders__noun",
+  "art__noun"
  ],
  "why": {
-  "essential__adj": "essential -> \"central\" (1:55, checked)",
-  "things__noun": "things -> \"everything\" (3:58, checked)",
-  "parts__noun": "parts -> \"part\" (x2, 8:09, checked)",
-  "animals__noun": "animals -> \"animal\" (x5, 8:36, checked)",
-  "insects__noun": "insects -> \"insect\" (x5, 9:01, checked)",
-  "classify__verb": "classify -> \"to\" (0:56, checked)",
-  "fly__verb": "fly -> \"flat\" (x2, 3:14, checked)",
-  "giraffes__noun": "giraffes -> \"to\" (3:30, checked)",
-  "reptiles__noun": "reptiles -> \"tiles\" (x3, 4:56, checked)",
-  "ants__noun": "ants -> \"and\" (0:00, checked)",
-  "nests__noun": "nests -> \"nest\" (x2, 4:00, checked)",
-  "spiders__noun": "spiders -> \"spider\" (8:59, checked)",
-  "swim__verb": "swim -> \"when\" (x2, 3:12, checked)",
-  "amphibians__noun": "amphibians -> \"beings\" (x5, 5:03, checked)",
-  "gills__noun": "gills -> \"scales\" (x2, 7:56, checked)",
-  "water__noun": "water -> \"underwater\" (x3, 7:37, checked)",
-  "legs__noun": "legs -> \"lags\" (x2, 9:45, checked)",
-  "groups__noun": "groups -> \"is\" (1:18, checked)",
-  "carry__verb": "carry: skipped (0:00, checked)",
-  "lay__verb": "lay -> \"eight\" (0:00, checked)"
+  "salamanders__noun": "salamanders -> \"manners\" (6:38, proven: 2 recognisers + clip re-check)",
+  "art__noun": "art -> \"at\" (9:57, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "classify__verb",
-  "fly__verb",
-  "giraffes__noun",
-  "reptiles__noun",
-  "ants__noun",
-  "nests__noun",
-  "spiders__noun",
-  "swim__verb",
-  "amphibians__noun",
-  "gills__noun",
-  "water__noun",
-  "legs__noun",
-  "groups__noun",
-  "carry__verb",
-  "lay__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "nests__noun",
-   "parts__noun",
-   "animals__noun",
-   "insects__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 4 checked errors on 4 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Insects are animals that have three body parts and six legs.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -463,10 +411,167 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set6_ev_sentence.mp3",
+  "evidence_span": [
+   521.95,
+   530.53
+  ],
+  "evidence_heard": "insect our animal they have three body part and six leg"
  },
  "analysis": {
   "accuracy": 71.2,
   "wcpm": 30
- }
+ },
+ "evidence": {
+  "salamanders__noun": "a/set6_s1.mp3",
+  "art__noun": "a/set6_s2.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "salamanders",
+   "art"
+  ],
+  "dropped_candidates": [
+   "adults",
+   "alligator",
+   "alligators",
+   "amphibian",
+   "amphibians",
+   "animals",
+   "ant",
+   "ants",
+   "bats",
+   "beaks",
+   "bird",
+   "birds",
+   "butterflies",
+   "carry",
+   "classify",
+   "classmates",
+   "contrast",
+   "covered",
+   "cut",
+   "damp",
+   "describe",
+   "diagram",
+   "different",
+   "draw",
+   "dry",
+   "eggs",
+   "essential",
+   "explore",
+   "fins",
+   "fish",
+   "fly",
+   "gills",
+   "giraffes",
+   "group",
+   "groups",
+   "guess",
+   "hand",
+   "insect",
+   "insects",
+   "kinds",
+   "lab",
+   "land",
+   "lay",
+   "learn",
+   "legs",
+   "lens",
+   "lesson",
+   "magazines",
+   "mammal",
+   "mammals",
+   "need",
+   "nests",
+   "partner",
+   "parts",
+   "porcupines",
+   "puppies",
+   "read",
+   "reptile",
+   "reptiles",
+   "salamander",
+   "scissors",
+   "skin",
+   "sort",
+   "spider",
+   "spiders",
+   "swim",
+   "things",
+   "think",
+   "travel",
+   "turtle",
+   "vocabulary",
+   "walk",
+   "water",
+   "wings",
+   "wonder",
+   "write"
+  ],
+  "old_words": [
+   "essential__adj",
+   "things__noun",
+   "parts__noun",
+   "animals__noun",
+   "insects__noun"
+  ],
+  "check_page": "check-set6.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "salamanders__noun",
+  "art__noun"
+ ],
+ "sentences": [
+  {
+   "label": "salamanders",
+   "text": "Salamanders and frogs are amphibians.",
+   "words": [
+    "Salamanders",
+    "and",
+    "frogs",
+    "are",
+    "amphibians."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set6_m1.mp3",
+   "evidence": "a/set6_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "salamanders__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "art",
+   "text": "Art Link.",
+   "words": [
+    "Art",
+    "Link."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set6_m2.mp3",
+   "evidence": "a/set6_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "art__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

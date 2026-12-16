@@ -6,53 +6,25 @@
  "recording": "",
  "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
  "made": "2026-12-13",
- "show": 5,
+ "show": 7,
  "words": [
-  "needs__noun",
-  "noses__noun",
-  "kinds__noun",
+  "lens__noun",
+  "help__verb",
   "gills__noun",
-  "think__verb"
+  "health__noun",
+  "math__noun",
+  "pets__noun"
  ],
  "why": {
-  "needs__noun": "needs -> \"need\" (x5, 1:51, checked)",
-  "noses__noun": "noses -> \"nose\" (x2, 3:57, checked)",
-  "kinds__noun": "kinds -> \"kind\" (x2, 2:56, checked)",
-  "gills__noun": "gills -> \"airs\" (x2, 5:21, checked)",
-  "think__verb": "think -> \"sink\" (6:10, checked)",
-  "animals__noun": "animals -> \"most\" (x4, 0:04, checked)",
-  "parts__noun": "parts -> \"pa\" (x2, 6:20, checked)",
-  "investigate__verb": "investigate -> \"event\" (5:44, checked)",
-  "meet__need": "meet -> \"means\" (x4, 5:54, checked)",
-  "classify__verb": "classify -> \"classified\" (6:15, checked)",
-  "water__noun": "water -> \"what\" (1:32, checked)",
-  "insects__noun": "insects: in the 2026-12-01 recording she/he said \"insect\" at 9:01 (x5, checked)",
-  "giraffes__noun": "giraffes: in the 2026-12-01 recording she/he said \"to\" at 3:30 (checked)",
-  "reptiles__noun": "reptiles: in the 2026-12-01 recording she/he said \"tiles\" at 4:56 (x3, checked)",
-  "ants__noun": "ants: in the 2026-12-01 recording she/he said \"and\" at 0:00 (checked)",
-  "nests__noun": "nests: in the 2026-12-01 recording she/he said \"nest\" at 4:00 (x2, checked)",
-  "spiders__noun": "spiders: in the 2026-12-01 recording she/he said \"spider\" at 8:59 (checked)",
-  "swim__verb": "swim: in the 2026-12-01 recording she/he said \"when\" at 3:12 (x2, checked)",
-  "amphibians__noun": "amphibians: in the 2026-12-01 recording she/he said \"beings\" at 5:03 (x5, checked)",
-  "groups__noun": "groups: in the 2026-12-01 recording she/he said \"is\" at 1:18 (checked)"
+  "lens__noun": "lens -> \"now\" (0:51, proven: 2 recognisers + clip re-check)",
+  "gills__noun": "gills -> \"airs\" (5:21, proven: 2 recognisers + clip re-check)",
+  "taken__photo": "taken -> \"take\" (2:06, proven: 2 recognisers + clip re-check)",
+  "help__verb": "help -> \"keep\" (3:46, proven: 2 recognisers + clip re-check)",
+  "health__noun": "health -> \"how\" (6:38, proven: 2 recognisers + clip re-check)",
+  "math__noun": "math -> \"mass\" (8:01, proven: 2 recognisers + clip re-check)",
+  "pets__noun": "pets -> \"pat\" (8:55, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "animals__noun",
-  "parts__noun",
-  "investigate__verb",
-  "meet__need",
-  "classify__verb",
-  "water__noun",
-  "insects__noun",
-  "giraffes__noun",
-  "reptiles__noun",
-  "ants__noun",
-  "nests__noun",
-  "spiders__noun",
-  "swim__verb",
-  "amphibians__noun",
-  "groups__noun"
- ],
+ "queue": [],
  "sound": {
   "id": "final-s",
   "row": 11,
@@ -62,14 +34,10 @@
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "animals__noun",
-   "needs__noun",
-   "kinds__noun",
-   "noses__noun",
-   "sounds__noun",
-   "pets__noun"
+   "lens__noun",
+   "health__noun"
   ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 10 checked errors on 6 different words in this recording."
+  "why": "pattern dropped-sound+dropped-sound+consonant on 2 proven words: lens, health"
  },
  "sentence": {
   "text": "Gills help fish breathe under water.",
@@ -256,10 +224,489 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set7_ev_sentence.mp3",
+  "evidence_span": [
+   321.15,
+   327.09
+  ],
+  "evidence_heard": "airs how fish breade under underwater"
  },
  "analysis": {
   "accuracy": 76.9,
   "wcpm": 42
- }
+ },
+ "evidence": {
+  "lens__noun": "a/set7_s1.mp3",
+  "help__verb": "a/set7_s3.mp3",
+  "gills__noun": "a/set7_s4.mp3",
+  "health__noun": "a/set7_s5.mp3",
+  "math__noun": "a/set7_s6.mp3",
+  "pets__noun": "a/set7_s7.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "lens",
+   "gills",
+   "taken",
+   "help",
+   "health",
+   "math",
+   "pets"
+  ],
+  "dropped_candidates": [
+   "amphibians",
+   "animals",
+   "ants",
+   "bar",
+   "bear",
+   "body",
+   "breathe",
+   "cares",
+   "cat",
+   "class's",
+   "classify",
+   "claws",
+   "communicate",
+   "crickets",
+   "dog",
+   "eats",
+   "essential",
+   "ever",
+   "fact",
+   "fast",
+   "favorite",
+   "food",
+   "giraffes",
+   "graph",
+   "groups",
+   "hand",
+   "inquiry",
+   "insects",
+   "investigate",
+   "kinds",
+   "lab",
+   "learn",
+   "leaving",
+   "lesson",
+   "link",
+   "live",
+   "living",
+   "lungs",
+   "meet",
+   "meeting",
+   "model",
+   "mountain",
+   "need",
+   "needs",
+   "nests",
+   "noses",
+   "organize",
+   "parts",
+   "photo",
+   "plant",
+   "put",
+   "raccoons",
+   "read",
+   "reptiles",
+   "science",
+   "sharp",
+   "shelter",
+   "sounds",
+   "spiders",
+   "story",
+   "swim",
+   "talk",
+   "tell",
+   "things",
+   "think",
+   "tom",
+   "vocabulary",
+   "water",
+   "wings",
+   "write",
+   "writing",
+   "zebras"
+  ],
+  "old_words": [
+   "needs__noun",
+   "noses__noun",
+   "kinds__noun",
+   "gills__noun",
+   "think__verb"
+  ],
+  "check_page": "check-set7.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "lens__noun"
+ ],
+ "sentences": [
+  {
+   "label": "lens",
+   "text": "Look at the crickets with a hand lens.",
+   "words": [
+    "Look",
+    "at",
+    "the",
+    "crickets",
+    "with",
+    "a",
+    "hand",
+    "lens."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set7_m1.mp3",
+   "evidence": "a/set7_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lens__noun"
+   ]
+  },
+  {
+   "label": "taken",
+   "text": "Have you ever taken care of an animal?",
+   "words": [
+    "Have",
+    "you",
+    "ever",
+    "taken",
+    "care",
+    "of",
+    "an",
+    "animal?"
+   ],
+   "hl": [
+    [
+     3,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set7_m2.mp3",
+   "evidence": "a/set7_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  },
+  {
+   "label": "help",
+   "text": "Animals have body parts to help them get what they need to live.",
+   "words": [
+    "Animals",
+    "have",
+    "body",
+    "parts",
+    "to",
+    "help",
+    "them",
+    "get",
+    "what",
+    "they",
+    "need",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set7_m3.mp3",
+   "evidence": "a/set7_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "help__verb"
+   ]
+  },
+  {
+   "label": "gills",
+   "text": "Gills help fish breathe under water.",
+   "words": [
+    "Gills",
+    "help",
+    "fish",
+    "breathe",
+    "under",
+    "water."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set7_m4.mp3",
+   "evidence": "a/set7_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "gills__noun"
+   ],
+   "check": {
+    "words": [
+     "Gills",
+     "help",
+     "fish",
+     "breathe",
+     "under",
+     "water."
+    ],
+    "ids": [
+     402,
+     2171,
+     1037,
+     5916,
+     18044,
+     739,
+     1660,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "rv": [
+     {
+      "i": 0,
+      "ids": [
+       37112,
+       1037,
+       5916,
+       18044,
+       739,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 0,
+      "ids": [
+       4813,
+       1037,
+       5916,
+       18044,
+       739,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       402,
+       2171,
+       703,
+       5916,
+       18044,
+       739,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       402,
+       2171,
+       1037,
+       5916,
+       9059,
+       739,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     }
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "health",
+   "text": "Health Link.",
+   "words": [
+    "Health",
+    "Link."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set7_m5.mp3",
+   "evidence": "a/set7_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "health__noun"
+   ]
+  },
+  {
+   "label": "math",
+   "text": "Math in Science.",
+   "words": [
+    "Math",
+    "in",
+    "Science."
+   ],
+   "hl": [
+    [
+     0,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set7_m6.mp3",
+   "evidence": "a/set7_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "math__noun"
+   ]
+  },
+  {
+   "label": "pets",
+   "text": "Make a bar graph to show which four pets your class likes best.",
+   "words": [
+    "Make",
+    "a",
+    "bar",
+    "graph",
+    "to",
+    "show",
+    "which",
+    "four",
+    "pets",
+    "your",
+    "class",
+    "likes",
+    "best."
+   ],
+   "hl": [
+    [
+     8,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set7_m7.mp3",
+   "evidence": "a/set7_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "pets__noun"
+   ]
+  }
+ ]
 }
