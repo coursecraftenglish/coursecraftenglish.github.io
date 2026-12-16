@@ -8,41 +8,12 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "feet__noun",
-  "cow__noun",
-  "really__adv",
-  "took__verb",
-  "ran__verb"
+  "fence__noun"
  ],
  "why": {
-  "feet__noun": "feet -> \"seat\" (0:30, checked)",
-  "cow__noun": "cow -> \"calm\" (x3, 1:40, checked)",
-  "really__adv": "really -> \"already\" (2:25, checked)",
-  "took__verb": "took -> \"tow\" (2:50, checked)",
-  "ran__verb": "ran -> \"from\" (3:17, checked)",
-  "lives__verb": "lives -> \"lift\" (3:19, checked)",
-  "walking__verb": "walking -> \"working\" (0:00, checked)",
-  "money__noun": "money -> \"many\" (0:38, checked)",
-  "stood__verb": "stood -> \"the\" (2:48, checked)",
-  "breath__noun": "breath -> \"and\" (2:59, checked)",
-  "howl__noun": "howl -> \"house\" (3:07, checked)",
-  "peered__verb": "peered -> \"cared\" (1:19, checked)",
-  "fence__noun": "fence -> \"face\" (1:29, checked)",
-  "tricks__noun": "tricks -> \"truck\" (2:12, checked)",
-  "leaped__verb": "leaped -> \"laugh\" (3:02, checked)"
+  "fence__noun": "fence -> \"face\" (1:29, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "lives__verb",
-  "walking__verb",
-  "money__noun",
-  "stood__verb",
-  "breath__noun",
-  "howl__noun",
-  "peered__verb",
-  "fence__noun",
-  "tricks__noun",
-  "leaped__verb"
- ],
+ "queue": [],
  "sound": null,
  "sentence": {
   "text": "\"I'm so hungry that my eyes are playing tricks on me,\" he said to himself.",
@@ -580,10 +551,115 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   122.67,
+   143.71
+  ],
+  "evidence_heard": "i'm so hungry that my eyes a playin truck on me she said to himself"
  },
  "analysis": {
   "accuracy": 69.7,
   "wcpm": 28
- }
+ },
+ "evidence": {
+  "fence__noun": "a/set1_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "i'll",
+   "fence"
+  ],
+  "dropped_candidates": [
+   "ached",
+   "awful",
+   "breath",
+   "budge",
+   "complained",
+   "concentrate",
+   "cow",
+   "deep",
+   "duck",
+   "emergencies",
+   "farm",
+   "feet",
+   "find",
+   "howl",
+   "hungry",
+   "leaped",
+   "lives",
+   "money",
+   "peered",
+   "playing",
+   "quiet",
+   "rabbits",
+   "ran",
+   "read",
+   "reading",
+   "really",
+   "stood",
+   "tall",
+   "there's",
+   "took",
+   "town",
+   "tricks",
+   "walking",
+   "wandered",
+   "wolf"
+  ],
+  "old_words": [
+   "feet__noun",
+   "cow__noun",
+   "really__adv",
+   "took__verb",
+   "ran__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "fence",
+   "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
+   "words": [
+    "As",
+    "he",
+    "peered",
+    "over",
+    "the",
+    "farm",
+    "fence,",
+    "he",
+    "saw",
+    "a",
+    "pig,",
+    "a",
+    "duck,",
+    "and",
+    "a",
+    "cow",
+    "reading",
+    "in",
+    "the",
+    "sun."
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "fence__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

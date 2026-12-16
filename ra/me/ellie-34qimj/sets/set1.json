@@ -7,12 +7,8 @@
  "lesson": "Wolf!, Reading 1",
  "made": "2026-12-13",
  "show": 5,
- "words": [
-  "duck__noun"
- ],
- "why": {
-  "duck__noun": "duck -> \"ducks\" (0:36, checked)"
- },
+ "words": [],
+ "why": {},
  "queue": [],
  "sound": null,
  "sentence": {
@@ -218,10 +214,34 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   30.91,
+   40.29
+  ],
+  "evidence_heard": "chickens and rabbit ran for their lives but the ducks the pig and the cow didn' budge"
  },
  "analysis": {
   "accuracy": 96.5,
   "wcpm": 104
- }
+ },
+ "evidence": {},
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [],
+  "dropped_candidates": [
+   "animals",
+   "duck",
+   "tall"
+  ],
+  "old_words": [
+   "duck__noun"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below.",
+ "sentences": []
 }

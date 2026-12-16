@@ -8,47 +8,20 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "bracelet__noun",
   "rope__noun",
   "asked__verb",
-  "jade__noun",
-  "older__adj"
+  "sharing__verb",
+  "older__adj",
+  "heavy__adj"
  ],
  "why": {
-  "bracelet__noun": "bracelet -> \"bracket\" (x21, 3:09, checked)",
-  "rope__noun": "rope -> \"world\" (x10, 0:47, checked)",
-  "asked__verb": "asked -> \"said\" (x5, 6:00, checked)",
-  "jade__noun": "jade -> \"j\" (x7, 0:02, checked)",
-  "older__adj": "older -> \"old\" (x6, 7:43, checked)",
-  "jump__verb": "jump -> \"trump\" (x4, 2:33, checked)",
-  "mother__noun": "mother -> \"mother's\" (x2, 3:00, checked)",
-  "wanted__verb": "wanted -> \"want\" (x3, 5:55, checked)",
-  "now__adv": "now -> \"though\" (7:01, checked)",
-  "teacher__noun": "teacher -> \"she\" (x6, 10:38, checked)",
-  "tried__verb": "tried -> \"try\" (1:47, checked)",
-  "says__verb": "says -> \"is\" (12:52, checked)",
-  "true__adj": "true -> \"sure\" (14:04, checked)",
-  "liked__verb": "liked -> \"like\" (2:29, checked)",
-  "today__noun": "today -> \"day\" (6:44, checked)",
-  "waited__verb": "waited -> \"went\" (9:14, checked)",
-  "whispered__verb": "whispered -> \"character\" (12:14, checked)",
-  "happen__verb": "happen -> \"have\" (13:54, checked)"
+  "rope__noun": "rope -> \"row\" (5:15, proven: 2 recognisers + clip re-check)",
+  "older__adj": "older -> \"old\" (7:43, proven: 2 recognisers + clip re-check)",
+  "asked__verb": "asked -> \"said\" (6:00, proven: 2 recognisers + clip re-check)",
+  "sharing__verb": "sharing -> \"sherry\" (7:36, proven: 2 recognisers + clip re-check)",
+  "heavy__adj": "heavy -> \"heavier\" (9:37, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "jump__verb",
-  "mother__noun",
-  "wanted__verb",
-  "now__adv",
-  "teacher__noun",
-  "tried__verb",
-  "says__verb",
-  "true__adj",
-  "liked__verb",
-  "today__noun",
-  "waited__verb",
-  "whispered__verb",
-  "happen__verb"
- ],
+ "queue": [],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -58,14 +31,10 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "tried__verb",
-   "liked__verb",
-   "longed__verb",
-   "turned__verb",
-   "wanted__verb",
-   "gathered__verb"
+   "rope__noun",
+   "older__adj"
   ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 8 checked errors on 6 different words in this recording."
+  "why": "pattern dropped-sound on 4 proven words: yoon, rope, older, worried"
  },
  "sentence": {
   "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",
@@ -558,10 +527,341 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   738.11,
+   744.53
+  ],
+  "evidence_heard": "so tell me about the sech of this basket she ask the older girl"
  },
  "analysis": {
   "accuracy": 80.8,
   "wcpm": 76
- }
+ },
+ "evidence": {
+  "rope__noun": "a/set2_s1.mp3",
+  "asked__verb": "a/set2_s2.mp3",
+  "sharing__verb": "a/set2_s3.mp3",
+  "older__adj": "a/set2_s4.mp3",
+  "heavy__adj": "a/set2_s5.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "yoon",
+   "rope",
+   "older",
+   "asked",
+   "sharing",
+   "heavy",
+   "worried"
+  ],
+  "dropped_candidates": [
+   "add",
+   "aha",
+   "another",
+   "arm",
+   "awhile",
+   "bed",
+   "belongs",
+   "birthday",
+   "book",
+   "bracelet",
+   "cat",
+   "check",
+   "class",
+   "classroom",
+   "color",
+   "daughter",
+   "ear",
+   "end",
+   "etched",
+   "eyes",
+   "fit",
+   "fool",
+   "found",
+   "freckle",
+   "friends",
+   "gasped",
+   "gathered",
+   "gem",
+   "girl",
+   "girl's",
+   "green",
+   "grew",
+   "hand",
+   "happen",
+   "held",
+   "helen",
+   "hoping",
+   "inside",
+   "instead",
+   "jade",
+   "jump",
+   "korean",
+   "later",
+   "laughed",
+   "liked",
+   "longed",
+   "meant",
+   "mine",
+   "morning",
+   "mother",
+   "now",
+   "oh",
+   "own",
+   "part",
+   "past",
+   "perfectly",
+   "pest",
+   "ponytail",
+   "present",
+   "pushed",
+   "ran",
+   "rang",
+   "reached",
+   "repeated",
+   "sang",
+   "sat",
+   "says",
+   "school",
+   "sent",
+   "shining",
+   "show",
+   "shrugged",
+   "silly",
+   "singing",
+   "slid",
+   "slipped",
+   "slower",
+   "smiled",
+   "smiling",
+   "smooth",
+   "songs",
+   "story",
+   "storybook",
+   "symbol",
+   "symbols",
+   "teacher",
+   "teacher's",
+   "teary",
+   "thin",
+   "today",
+   "tricked",
+   "trickster",
+   "tried",
+   "true",
+   "tugging",
+   "turn",
+   "turned",
+   "waited",
+   "wanted",
+   "watched",
+   "wearing",
+   "whispered",
+   "wisdom",
+   "wise",
+   "wish",
+   "wishes",
+   "worry",
+   "wrapped",
+   "wrong",
+   "yard"
+  ],
+  "old_words": [
+   "bracelet__noun",
+   "rope__noun",
+   "asked__verb",
+   "jade__noun",
+   "older__adj"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "heavy__adj"
+ ],
+ "sentences": [
+  {
+   "label": "rope",
+   "text": "I was hoping for a very special present—a jump rope.",
+   "words": [
+    "I",
+    "was",
+    "hoping",
+    "for",
+    "a",
+    "very",
+    "special",
+    "present—",
+    "a",
+    "jump",
+    "rope."
+   ],
+   "hl": [
+    [
+     10,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "rope__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "asked",
+   "text": "“Well ... then how can we be friends?” the older girl asked.",
+   "words": [
+    "“Well ...",
+    "then",
+    "how",
+    "can",
+    "we",
+    "be",
+    "friends?”",
+    "the",
+    "older",
+    "girl",
+    "asked."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "asked__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "sharing",
+   "text": "But sharing it did not seem right.",
+   "words": [
+    "But",
+    "sharing",
+    "it",
+    "did",
+    "not",
+    "seem",
+    "right."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sharing__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "older",
+   "text": "Quickly the older girl grabbed the bracelet from me and twisted it onto her own wrist.",
+   "words": [
+    "Quickly",
+    "the",
+    "older",
+    "girl",
+    "grabbed",
+    "the",
+    "bracelet",
+    "from",
+    "me",
+    "and",
+    "twisted",
+    "it",
+    "onto",
+    "her",
+    "own",
+    "wrist."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "older__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "heavy",
+   "text": "All morning my heart was heavy with worry.",
+   "words": [
+    "All",
+    "morning",
+    "my",
+    "heart",
+    "was",
+    "heavy",
+    "with",
+    "worry."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "heavy__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "worried",
+   "text": "I worried I would never get my bracelet back.",
+   "words": [
+    "I",
+    "worried",
+    "I",
+    "would",
+    "never",
+    "get",
+    "my",
+    "bracelet",
+    "back."
+   ],
+   "hl": [
+    [
+     1,
+     6,
+     7
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

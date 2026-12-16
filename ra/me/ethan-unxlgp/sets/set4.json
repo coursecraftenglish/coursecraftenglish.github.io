@@ -8,65 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
+  "roots__noun",
   "plants__noun",
-  "parts__noun",
-  "places__noun",
-  "classify__verb",
-  "flowers__noun"
+  "stay__verb"
  ],
  "why": {
-  "plants__noun": "plants -> \"parents\" (x13, 1:36, checked)",
-  "parts__noun": "parts -> \"part\" (2:34, checked)",
-  "places__noun": "places -> \"place\" (x2, 0:00, checked)",
-  "classify__verb": "classify -> \"classic\" (4:05, checked)",
-  "flowers__noun": "flowers -> \"flower\" (2:14, checked)",
-  "seeds__noun": "seeds -> \"sea\" (x2, 2:51, checked)",
-  "thick__adj": "thick -> \"six\" (x2, 3:19, checked)",
-  "way__noun": "way -> \"weak\" (1:45, checked)",
-  "plant__noun": "plant -> \"france\" (2:33, checked)",
-  "food__noun": "food -> \"look\" (2:46, checked)",
-  "stay__verb": "stay -> \"say\" (3:37, checked)",
-  "wet__adj": "wet -> \"with\" (0:48, checked)",
-  "leaves__plant": "leaves -> \"names\" (x2, 3:27, checked)",
-  "paper__noun": "paper -> \"tape\" (x2, 0:16, checked)",
-  "act__do": "act -> \"at\" (x2, 1:49, checked)",
-  "little__adj": "little -> \"like\" (2:03, checked)",
-  "forest__noun": "forest -> \"ways\" (3:33, checked)",
-  "grows__verb": "grows -> \"goes\" (0:30, checked)",
-  "roots__noun": "roots -> \"rules\" (x3, 1:03, checked)"
+  "roots__noun": "roots -> \"rules\" (1:03, proven: 2 recognisers + clip re-check)",
+  "plants__noun": "plants -> \"parents\" (1:36, proven: 2 recognisers + clip re-check)",
+  "stay__verb": "stay -> \"say\" (3:37, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "seeds__noun",
-  "thick__adj",
-  "way__noun",
-  "plant__noun",
-  "food__noun",
-  "stay__verb",
-  "wet__adj",
-  "leaves__plant",
-  "paper__noun",
-  "act__do",
-  "little__adj",
-  "forest__noun",
-  "grows__verb",
-  "roots__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "flowers__noun",
-   "parts__noun",
-   "plants__noun",
-   "places__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 4 checked errors on 4 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "This Joshua tree and other plants in very dry places have few or no leaves.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -573,10 +525,176 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set4_ev_sentence.mp3",
+  "evidence_span": [
+   185.85,
+   194.51
+  ],
+  "evidence_heard": "this jar tree and other plant is very glad places have two or no leaves"
  },
  "analysis": {
   "accuracy": 69.9,
   "wcpm": 50
- }
+ },
+ "evidence": {
+  "roots__noun": "a/set4_s1.mp3",
+  "plants__noun": "a/set4_s2.mp3",
+  "stay__verb": "a/set4_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "roots",
+   "plants",
+   "stay"
+  ],
+  "dropped_candidates": [
+   "act",
+   "animals",
+   "bag",
+   "banana",
+   "bean",
+   "board",
+   "bulletin",
+   "change",
+   "classify",
+   "conclusions",
+   "damp",
+   "dark",
+   "different",
+   "dogs",
+   "down",
+   "draw",
+   "dry",
+   "during",
+   "flowers",
+   "food",
+   "forest",
+   "grow",
+   "grows",
+   "happened",
+   "investigate",
+   "joshua",
+   "leaves",
+   "light",
+   "little",
+   "paper",
+   "parent",
+   "parents",
+   "part",
+   "parts",
+   "passed",
+   "places",
+   "plant",
+   "put",
+   "seeds",
+   "stays",
+   "stems",
+   "store",
+   "survive",
+   "tape",
+   "thick",
+   "towel",
+   "trait",
+   "tree",
+   "water",
+   "way",
+   "wet"
+  ],
+  "old_words": [
+   "plants__noun",
+   "parts__noun",
+   "places__noun",
+   "classify__verb",
+   "flowers__noun"
+  ],
+  "check_page": "check-set4.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "roots",
+   "text": "What happens to the roots if left in the dark?",
+   "words": [
+    "What",
+    "happens",
+    "to",
+    "the",
+    "roots",
+    "if",
+    "left",
+    "in",
+    "the",
+    "dark?"
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set4_m1.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "roots__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "plants",
+   "text": "Plants do the same thing.",
+   "words": [
+    "Plants",
+    "do",
+    "the",
+    "same",
+    "thing."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "stay",
+   "text": "Plants can change to stay safe too.",
+   "words": [
+    "Plants",
+    "can",
+    "change",
+    "to",
+    "stay",
+    "safe",
+    "too."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "stay__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

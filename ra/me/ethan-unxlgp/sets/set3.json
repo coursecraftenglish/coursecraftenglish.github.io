@@ -8,41 +8,18 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
+  "plant__noun",
+  "light__noun",
   "seeds__noun",
-  "parts__noun",
-  "wet__adj",
-  "uses__verb"
+  "seed__noun"
  ],
  "why": {
-  "seeds__noun": "seeds -> \"seed\" (x26, 2:08 part 1, checked)",
-  "parts__noun": "parts: skipped (0:00 part 2, checked)",
-  "wet__adj": "wet -> \"rest\" (x2, 0:38 part 1, checked)",
-  "uses__verb": "uses -> \"used\" (4:08 part 1, checked)",
-  "use__verb": "use -> \"you\" (0:26 part 1, checked)",
-  "hard__difficult": "hard -> \"harsh\" (x2, 0:15 part 2, checked)",
-  "food__noun": "food -> \"through\" (0:47 part 2, checked)",
-  "light__noun": "light -> \"like\" (1:14 part 2, checked)",
-  "fruit__noun": "fruit -> \"flu\" (x2, 2:38 part 1, checked)",
-  "feel__verb": "feel -> \"still\" (0:10 part 1, checked)",
-  "stick__noun": "stick -> \"si\" (0:00 part 1, checked)",
-  "ride__verb": "ride -> \"right\" (4:35 part 1, checked)",
-  "ripe__adj": "ripe -> \"ripped\" (3:28 part 1, checked)",
-  "adult__noun": "adult -> \"apple\" (x2, 1:45 part 2, checked)",
-  "plant__noun": "plant -> \"plan\" (x5, 1:38 part 1, checked)"
+  "seed__noun": "seed -> \"sea\" (7:50, proven: 2 recognisers + clip re-check)",
+  "seeds__noun": "seeds -> \"seas\" (6:31, proven: 2 recognisers + clip re-check)",
+  "plant__noun": "plant -> \"plans\" (6:17, proven: 2 recognisers + clip re-check)",
+  "light__noun": "light -> \"like\" (6:23, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "use__verb",
-  "hard__difficult",
-  "food__noun",
-  "light__noun",
-  "fruit__noun",
-  "feel__verb",
-  "stick__noun",
-  "ride__verb",
-  "ripe__adj",
-  "adult__noun",
-  "plant__noun"
- ],
+ "queue": [],
  "sound": {
   "id": "r25-d",
   "row": 25,
@@ -52,11 +29,10 @@
   "audio": "../../_lib/sounds/r25-d.mp3",
   "big": "d",
   "words": [
-   "ride__verb",
-   "seeds__noun",
-   "hard__difficult"
+   "seed__noun",
+   "seeds__noun"
   ],
-  "why": "Sound Map #25 (d = /d/): 19 checked errors on 3 different words in this recording."
+  "why": "pattern dropped-sound on 2 proven words: seed, seeds"
  },
  "sentence": {
   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
@@ -487,10 +463,252 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   122.73,
+   128.99
+  ],
+  "evidence_heard": "bottomless is a sticky powder inside the flowur that help makes seed"
  },
  "analysis": {
   "accuracy": 77.6,
   "wcpm": 60
- }
+ },
+ "evidence": {
+  "plant__noun": "a/set3_s1.mp3",
+  "light__noun": "a/set3_s2.mp3",
+  "seeds__noun": "a/set3_s3.mp3",
+  "seed__noun": "a/set3_s4.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "seed",
+   "seeds",
+   "plant",
+   "light",
+   "cones"
+  ],
+  "dropped_candidates": [
+   "adult",
+   "anise",
+   "bean",
+   "bees",
+   "birds",
+   "cantaloupe",
+   "coat",
+   "coats",
+   "diagram",
+   "drawings",
+   "dry",
+   "essential",
+   "feel",
+   "fingernail",
+   "flower",
+   "food",
+   "fruit",
+   "fruits",
+   "grows",
+   "hand",
+   "hard",
+   "hummingbirds",
+   "inside",
+   "lab",
+   "learn",
+   "lens",
+   "lima",
+   "makes",
+   "move",
+   "moved",
+   "nectar",
+   "need",
+   "new",
+   "observe",
+   "part",
+   "parts",
+   "peanuts",
+   "place",
+   "plants",
+   "pollen",
+   "predict",
+   "protects",
+   "question",
+   "read",
+   "redwood",
+   "ride",
+   "ripe",
+   "same",
+   "seedling",
+   "shaped",
+   "shapes",
+   "sizes",
+   "sprouts",
+   "stick",
+   "tiny",
+   "together",
+   "use",
+   "uses",
+   "warm",
+   "wet",
+   "wind"
+  ],
+  "old_words": [
+   "seeds__noun",
+   "parts__noun",
+   "wet__adj",
+   "uses__verb"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "plant",
+   "text": "The plant life cycle begins with a seed.",
+   "words": [
+    "The",
+    "plant",
+    "life",
+    "cycle",
+    "begins",
+    "with",
+    "a",
+    "seed."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plant__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "light",
+   "text": "Seeds need a warm place, light, water, and food in order to grow.",
+   "words": [
+    "Seeds",
+    "need",
+    "a",
+    "warm",
+    "place,",
+    "light,",
+    "water,",
+    "and",
+    "food",
+    "in",
+    "order",
+    "to",
+    "grow."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "light__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "seeds",
+   "text": "Adult pine trees make seeds in cones instead of flowers.",
+   "words": [
+    "Adult",
+    "pine",
+    "trees",
+    "make",
+    "seeds",
+    "in",
+    "cones",
+    "instead",
+    "of",
+    "flowers."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "seed",
+   "text": "What will a pine seed grow into?",
+   "words": [
+    "What",
+    "will",
+    "a",
+    "pine",
+    "seed",
+    "grow",
+    "into?"
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seed__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "cones",
+   "text": "Redwood trees take more than two years to make cones.",
+   "words": [
+    "Redwood",
+    "trees",
+    "take",
+    "more",
+    "than",
+    "two",
+    "years",
+    "to",
+    "make",
+    "cones."
+   ],
+   "hl": [
+    [
+     9,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

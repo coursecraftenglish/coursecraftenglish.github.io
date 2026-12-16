@@ -11,12 +11,9 @@
   "boiler__noun"
  ],
  "why": {
-  "boiler__noun": "boiler -> \"bowler\" (0:37, checked)",
-  "duck__noun": "duck: in the 2026-10-30 recording she/he said \"ducks\" at 0:36 (checked)"
+  "boiler__noun": "boiler -> \"bowler\" (0:37, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "duck__noun"
- ],
+ "queue": [],
  "sound": null,
  "sentence": {
   "text": "The fire boiled the water.",
@@ -89,10 +86,69 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   13.51,
+   14.89
+  ],
+  "evidence_heard": "the firebox boiled the water"
  },
  "analysis": {
   "accuracy": 90.7,
   "wcpm": 61
- }
+ },
+ "evidence": {
+  "boiler__noun": "a/set2_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "boiler",
+   "wasn't"
+  ],
+  "dropped_candidates": [
+   "boiled",
+   "boiling",
+   "duck",
+   "tricky"
+  ],
+  "old_words": [
+   "boiler__noun"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "boiler",
+   "text": "If the fire got too hot, the boiler might explode.",
+   "words": [
+    "If",
+    "the",
+    "fire",
+    "got",
+    "too",
+    "hot,",
+    "the",
+    "boiler",
+    "might",
+    "explode."
+   ],
+   "hl": [
+    [
+     7,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "boiler__noun"
+   ]
+  }
+ ]
 }
