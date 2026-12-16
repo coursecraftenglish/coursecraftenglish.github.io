@@ -8,47 +8,20 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "amphibians__noun",
-  "animals__noun",
-  "legs__noun",
-  "nests__noun",
-  "fins__noun"
+  "hair__noun",
+  "birds__noun",
+  "alligators__noun",
+  "eggs__noun",
+  "scales__noun"
  ],
  "why": {
-  "amphibians__noun": "amphibians -> \"and flavors\" (x4, 1:36.7, checked)",
-  "animals__noun": "animals -> \"in most\" (3:04.4, checked)",
-  "legs__noun": "legs -> \"backs\" (x2, 0:31.4, checked)",
-  "nests__noun": "nests -> \"nest\" (0:47.3, checked)",
-  "fins__noun": "fins -> \"things\" (3:16.6, checked)",
-  "coins__noun": "coins: in the 2026-11-28 recording she/he said \"choice\" at 3:23 (checked)",
-  "rain__noun": "rain: in the 2026-11-28 recording she/he said \"green\" at 0:00 (x2, checked)",
-  "forest__noun": "forest: in the 2026-11-28 recording she/he said \"rainforest\" at 0:56 (checked)",
-  "extra__adj": "extra: in the 2026-11-28 recording she/he said \"dry\" at 1:12 (checked)",
-  "roots__noun": "roots: in the 2026-11-28 recording she/he said \"leaves\" at 2:29 (checked)",
-  "lime__noun": "lime: in the 2026-11-28 recording she/he said \"lamb\" at 3:37 (checked)",
-  "soil__noun": "soil: in the 2026-11-28 recording she/he said \"soils\" at 2:44 (checked)",
-  "cut__verb": "cut: in the 2026-11-21 recording she/he said \"catch\" at 1:43 (checked)",
-  "giant__adj": "giant: in the 2026-11-21 recording she/he said \"in\" at 0:00 (checked)",
-  "seeds__noun": "seeds: in the 2026-11-21 recording she/he said \"seats\" at 0:13 (x2, checked)",
-  "fruits__noun": "fruits: in the 2026-11-13 recording she/he said \"fruit\" at 0:47 (x3, checked)",
-  "parts__noun": "parts: in the 2026-11-13 recording she/he said \"part\" at 0:09 (x3, checked)",
-  "words__noun": "words: in the 2026-11-07 recording she/he said \"wrote\" at 4:24 (checked)"
+  "hair__noun": "hair -> \"here\" (0:12, proven: 2 recognisers + clip re-check)",
+  "birds__noun": "birds -> \"but\" (0:21, proven: 2 recognisers + clip re-check)",
+  "eggs__noun": "eggs -> \"x\" (2:09, proven: 2 recognisers + clip re-check)",
+  "scales__noun": "scales -> \"skills\" (3:13, proven: 2 recognisers + clip re-check)",
+  "alligators__noun": "alligators -> \"avigators\" (1:28, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "coins__noun",
-  "rain__noun",
-  "forest__noun",
-  "extra__adj",
-  "roots__noun",
-  "lime__noun",
-  "soil__noun",
-  "cut__verb",
-  "giant__adj",
-  "seeds__noun",
-  "fruits__noun",
-  "parts__noun",
-  "words__noun"
- ],
+ "queue": [],
  "sound": null,
  "sentence": {
   "text": "Reptiles are animals that have dry skin covered with scales.",
@@ -272,10 +245,213 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set6_ev_sentence.mp3",
+  "evidence_span": [
+   61.55,
+   69.73
+  ],
+  "evidence_heard": "redcas are animals that have dry skin coloed with skills"
  },
  "analysis": {
   "accuracy": 90.4,
   "wcpm": 42
- }
+ },
+ "evidence": {
+  "hair__noun": "a/set6_s1.mp3",
+  "birds__noun": "a/set6_s2.mp3",
+  "alligators__noun": "a/set6_s3.mp3",
+  "eggs__noun": "a/set6_s4.mp3",
+  "scales__noun": "a/set6_s5.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "hair",
+   "birds",
+   "eggs",
+   "scales",
+   "alligators"
+  ],
+  "dropped_candidates": [
+   "adults",
+   "amphibians",
+   "animals",
+   "beaks",
+   "breathe",
+   "coins",
+   "covered",
+   "cut",
+   "damp",
+   "eat",
+   "extra",
+   "fins",
+   "food",
+   "forest",
+   "fruits",
+   "giant",
+   "gills",
+   "help",
+   "insects",
+   "kinds",
+   "land",
+   "lay",
+   "legs",
+   "lime",
+   "live",
+   "mammals",
+   "move",
+   "nests",
+   "parts",
+   "rain",
+   "reptiles",
+   "roots",
+   "seeds",
+   "shells",
+   "soil",
+   "usually",
+   "water",
+   "words"
+  ],
+  "old_words": [
+   "amphibians__noun",
+   "animals__noun",
+   "legs__noun",
+   "nests__noun",
+   "fins__noun"
+  ],
+  "check_page": "check-set6.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "hair__noun",
+  "alligators__noun",
+  "scales__noun"
+ ],
+ "sentences": [
+  {
+   "label": "hair",
+   "text": "Mammals are animals with hair or fur.",
+   "words": [
+    "Mammals",
+    "are",
+    "animals",
+    "with",
+    "hair",
+    "or",
+    "fur."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set6_m1.mp3",
+   "evidence": "a/set6_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hair__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "birds",
+   "text": "Birds are animals that have feathers.",
+   "words": [
+    "Birds",
+    "are",
+    "animals",
+    "that",
+    "have",
+    "feathers."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set6_m2.mp3",
+   "evidence": "a/set6_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birds__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "alligators",
+   "text": "Snakes, turtles, and alligators are reptiles.",
+   "words": [
+    "Snakes,",
+    "turtles,",
+    "and",
+    "alligators",
+    "are",
+    "reptiles."
+   ],
+   "hl": [],
+   "audio": "a/set6_m3.mp3",
+   "evidence": "a/set6_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "alligators__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "eggs",
+   "text": "Amphibians usually hatch from eggs in water.",
+   "words": [
+    "Amphibians",
+    "usually",
+    "hatch",
+    "from",
+    "eggs",
+    "in",
+    "water."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set6_m4.mp3",
+   "evidence": "a/set6_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "eggs__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "scales",
+   "text": "Most fish have scales.",
+   "words": [
+    "Most",
+    "fish",
+    "have",
+    "scales."
+   ],
+   "hl": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set6_m5.mp3",
+   "evidence": "a/set6_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "scales__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

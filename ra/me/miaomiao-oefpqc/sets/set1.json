@@ -6,47 +6,25 @@
  "recording": "2026-11-05 Wolf!",
  "lesson": "Wolf!, Reading 1",
  "made": "2026-12-13",
- "show": 5,
+ "show": 6,
  "words": [
-  "duck__noun",
-  "cow__noun",
   "quiet__adj",
-  "began__verb",
-  "walking__verb"
+  "little__adj",
+  "fence__noun",
+  "wolf__noun",
+  "letter__noun",
+  "duck__noun"
  ],
  "why": {
-  "duck__noun": "duck -> \"dog\" (x10, 1:43, checked)",
-  "cow__noun": "cow -> \"tow\" (x8, 0:41, checked)",
-  "quiet__adj": "quiet -> \"twice\" (0:05, checked)",
-  "began__verb": "began -> \"be\" (x2, 4:43, checked)",
-  "walking__verb": "walking -> \"watching\" (0:00, checked)",
-  "thought__verb": "thought -> \"said\" (x2, 3:33, checked)",
-  "public__adj": "public -> \"private\" (4:06, checked)",
-  "picnic__noun": "picnic -> \"night\" (x2, 7:13, checked)",
-  "called__verb": "called -> \"told\" (4:51, checked)",
-  "kept__verb": "kept -> \"tipped\" (0:21, checked)"
+  "wolf__noun": "wolf -> \"will\" (6:39, proven: 2 recognisers + clip re-check)",
+  "quiet__adj": "quiet -> \"twice\" (0:05, proven: 2 recognisers + clip re-check)",
+  "little__adj": "little -> \"later\" (0:06, proven: 2 recognisers + clip re-check)",
+  "fence__noun": "fence -> \"france\" (0:37, proven: 2 recognisers + clip re-check)",
+  "duck__noun": "duck -> \"dog\" (6:32, proven: 2 recognisers + clip re-check)",
+  "letter__noun": "letter -> \"later\" (5:42, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "thought__verb",
-  "public__adj",
-  "picnic__noun",
-  "called__verb",
-  "kept__verb"
- ],
- "sound": {
-  "id": "r04-hard-c",
-  "row": 4,
-  "title": "c says /k/",
-  "how": "In cat, cold and cut, the c says /k/, not /t/.",
-  "tip": "Keep your tongue tip down. Lift the BACK of your tongue, then let a puff of air out: k.",
-  "audio": "../../_lib/sounds/r04-hard-c.mp3",
-  "big": "c",
-  "words": [
-   "called__verb",
-   "cow__noun"
-  ],
-  "why": "Sound Map #4 (c = /k/ (hard c: cab, cat)): 3 checked errors on 3 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -466,10 +444,433 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   221.95,
+   230.69
+  ],
+  "evidence_heard": "have that a long way to do said the dot if even burdened to look up"
  },
  "analysis": {
   "accuracy": 73,
   "wcpm": 68
- }
+ },
+ "evidence": {
+  "quiet__adj": "a/set1_s1.mp3",
+  "little__adj": "a/set1_s1.mp3",
+  "fence__noun": "a/set1_s2.mp3",
+  "letter__noun": "a/set1_s5.mp3",
+  "duck__noun": "a/set1_s6.mp3",
+  "wolf__noun": "a/set1_s7.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "wolf",
+   "quiet",
+   "little",
+   "fence",
+   "duck",
+   "repeated",
+   "storybook",
+   "letter",
+   "wonderful"
+  ],
+  "dropped_candidates": [
+   "ached",
+   "added",
+   "admire",
+   "afternoon",
+   "animals",
+   "back",
+   "become",
+   "began",
+   "big",
+   "book",
+   "books",
+   "bookshop",
+   "bothering",
+   "budge",
+   "called",
+   "can't",
+   "chickens",
+   "children",
+   "class",
+   "comfortable",
+   "complained",
+   "concentrate",
+   "confidence",
+   "couldn't",
+   "counted",
+   "cow",
+   "dangerous",
+   "day",
+   "days",
+   "ding",
+   "dong",
+   "dusty",
+   "educated",
+   "effort",
+   "emergencies",
+   "farm",
+   "feeling",
+   "find",
+   "found",
+   "friends",
+   "gate",
+   "genie",
+   "give",
+   "giving",
+   "grass",
+   "growled",
+   "hardworking",
+   "he's",
+   "hood",
+   "howl",
+   "i'll",
+   "ignore",
+   "ignored",
+   "impressed",
+   "interrupted",
+   "kept",
+   "knocked",
+   "leaped",
+   "legs",
+   "lives",
+   "long",
+   "lots",
+   "offered",
+   "old",
+   "passion",
+   "picnic",
+   "pig",
+   "pigs",
+   "pirate",
+   "practiced",
+   "public",
+   "push",
+   "quite",
+   "rabbits",
+   "racket",
+   "ran",
+   "rang",
+   "read",
+   "reading",
+   "red",
+   "run",
+   "satisfied",
+   "school",
+   "show",
+   "stories",
+   "storytellers",
+   "strange",
+   "stretched",
+   "style",
+   "suddenly",
+   "sun",
+   "swashbuckling",
+   "tail",
+   "tall",
+   "there's",
+   "think",
+   "thought",
+   "tired",
+   "today",
+   "tomorrow",
+   "travel",
+   "treated",
+   "tricks",
+   "try",
+   "tucked",
+   "village",
+   "walked",
+   "walking",
+   "we're",
+   "what's",
+   "without",
+   "work",
+   "you've"
+  ],
+  "old_words": [
+   "duck__noun",
+   "cow__noun",
+   "quiet__adj",
+   "began__verb",
+   "walking__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "wolf__noun"
+ ],
+ "sentences": [
+  {
+   "label": "quiet · little",
+   "text": "After walking for many days, a wolf wandered into a quiet little town.",
+   "words": [
+    "After",
+    "walking",
+    "for",
+    "many",
+    "days,",
+    "a",
+    "wolf",
+    "wandered",
+    "into",
+    "a",
+    "quiet",
+    "little",
+    "town."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "quiet__adj",
+    "little__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "fence",
+   "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
+   "words": [
+    "As",
+    "he",
+    "peered",
+    "over",
+    "the",
+    "farm",
+    "fence,",
+    "he",
+    "saw",
+    "a",
+    "pig,",
+    "a",
+    "duck,",
+    "and",
+    "a",
+    "cow",
+    "reading",
+    "in",
+    "the",
+    "sun."
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "fence__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "repeated",
+   "text": "\"Educated animals... educated animals!\" the wolf repeated to himself.",
+   "words": [
+    "\"Educated",
+    "animals...",
+    "educated",
+    "animals!\"",
+    "the",
+    "wolf",
+    "repeated",
+    "to",
+    "himself."
+   ],
+   "hl": [
+    [
+     6,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "storybook",
+   "text": "He counted the little money he had left, went to the bookshop, and bought a splendid new storybook.",
+   "words": [
+    "He",
+    "counted",
+    "the",
+    "little",
+    "money",
+    "he",
+    "had",
+    "left,",
+    "went",
+    "to",
+    "the",
+    "bookshop,",
+    "and",
+    "bought",
+    "a",
+    "splendid",
+    "new",
+    "storybook."
+   ],
+   "hl": [
+    [
+     17,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "letter",
+   "text": "He was going to read it day and night, every letter and every line.",
+   "words": [
+    "He",
+    "was",
+    "going",
+    "to",
+    "read",
+    "it",
+    "day",
+    "and",
+    "night,",
+    "every",
+    "letter",
+    "and",
+    "every",
+    "line."
+   ],
+   "hl": [
+    [
+     10,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "letter__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "duck",
+   "text": "Each time he finished a story, the pig, the duck, and the cow asked if he would please read them another.",
+   "words": [
+    "Each",
+    "time",
+    "he",
+    "finished",
+    "a",
+    "story,",
+    "the",
+    "pig,",
+    "the",
+    "duck,",
+    "and",
+    "the",
+    "cow",
+    "asked",
+    "if",
+    "he",
+    "would",
+    "please",
+    "read",
+    "them",
+    "another."
+   ],
+   "hl": [
+    [
+     9,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "duck__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "wolf",
+   "text": "So the wolf read on, story after story.",
+   "words": [
+    "So",
+    "the",
+    "wolf",
+    "read",
+    "on,",
+    "story",
+    "after",
+    "story."
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m7.mp3",
+   "evidence": "a/set1_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "wolf__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "wonderful",
+   "text": "He was happy to have such wonderful friends.",
+   "words": [
+    "He",
+    "was",
+    "happy",
+    "to",
+    "have",
+    "such",
+    "wonderful",
+    "friends."
+   ],
+   "hl": [
+    [
+     6,
+     6,
+     7
+    ]
+   ],
+   "audio": "a/set1_m8.mp3",
+   "evidence": "a/set1_s8.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

@@ -8,41 +8,15 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "grow__verb",
-  "like__prep",
-  "give__verb",
-  "change__verb",
-  "sometimes__adv"
+  "living__adj",
+  "plants__noun"
  ],
  "why": {
-  "grow__verb": "grow -> \"draw\" (0:32, checked)",
-  "like__prep": "like -> \"light\" (0:33, checked)",
-  "give__verb": "give -> \"have\" (1:32, checked)",
-  "change__verb": "change -> \"tense\" (x2, 0:04, checked)",
-  "sometimes__adv": "sometimes -> \"something\" (0:04, checked)",
-  "living__adj": "living -> \"l\" (x4, 0:35, checked)",
-  "make__verb": "make -> \"made\" (x2, 1:02, checked)",
-  "called__verb": "called -> \"at\" (1:35, checked)"
+  "living__adj": "living -> \"leaving\" (2:22, proven: 2 recognisers + clip re-check)",
+  "plants__noun": "plants -> \"planned\" (2:40, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "living__adj",
-  "make__verb",
-  "called__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "humans__noun",
-   "plants__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 6 checked errors on 2 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Like all living things, plants need air, water, and space to live and grow.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -420,10 +394,125 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   165.01,
+   178.11
+  ],
+  "evidence_heard": "light all l lying plant need ears water and space to give and draw"
  },
  "analysis": {
   "accuracy": 69,
   "wcpm": 52
- }
+ },
+ "evidence": {
+  "living__adj": "a/set2_s1.mp3",
+  "plants__noun": "a/set2_s2.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "living",
+   "plants"
+  ],
+  "dropped_candidates": [
+   "air",
+   "animals",
+   "bits",
+   "breathe",
+   "called",
+   "change",
+   "gas",
+   "give",
+   "grow",
+   "humans",
+   "like",
+   "live",
+   "make",
+   "minerals",
+   "need",
+   "oxygen",
+   "rock",
+   "soil",
+   "sometimes",
+   "things",
+   "watch"
+  ],
+  "old_words": [
+   "grow__verb",
+   "like__prep",
+   "give__verb",
+   "change__verb",
+   "sometimes__adv"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "living",
+   "text": "Sometimes it is easy to tell when something is living.",
+   "words": [
+    "Sometimes",
+    "it",
+    "is",
+    "easy",
+    "to",
+    "tell",
+    "when",
+    "something",
+    "is",
+    "living."
+   ],
+   "hl": [
+    [
+     9,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "living__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "plants",
+   "text": "You have to watch plants over time to see them change and grow.",
+   "words": [
+    "You",
+    "have",
+    "to",
+    "watch",
+    "plants",
+    "over",
+    "time",
+    "to",
+    "see",
+    "them",
+    "change",
+    "and",
+    "grow."
+   ],
+   "hl": [
+    [
+     4,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

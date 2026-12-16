@@ -8,45 +8,20 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "watched__verb",
-  "friends__noun",
-  "bracelet__noun",
   "jump__verb",
-  "songs__noun"
+  "ran__verb",
+  "jade__noun",
+  "lunchtime__noun",
+  "bracelet__noun"
  ],
  "why": {
-  "watched__verb": "watched -> \"want\" (x2, 0:25, checked)",
-  "friends__noun": "friends -> \"friend\" (x4, 8:15, checked)",
-  "bracelet__noun": "bracelet -> \"brad\" (x14, 3:04, checked)",
-  "jump__verb": "jump -> \"dumpy\" (x10, 0:24, checked)",
-  "songs__noun": "songs -> \"sing\" (0:37, checked)",
-  "laughed__verb": "laughed -> \"lost\" (12:17, checked)",
-  "answered__verb": "answered -> \"answer\" (6:31, checked)",
-  "pushed__verb": "pushed -> \"pus\" (12:15, checked)"
+  "jade__noun": "jade -> \"date\" (4:37, proven: 2 recognisers + clip re-check)",
+  "bracelet__noun": "bracelet -> \"braced\" (8:29, proven: 2 recognisers + clip re-check)",
+  "jump__verb": "jump -> \"dumpy\" (0:24, proven: 2 recognisers + clip re-check)",
+  "lunchtime__noun": "lunchtime -> \"time\" (5:45, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "laughed__verb",
-  "answered__verb",
-  "pushed__verb"
- ],
- "sound": {
-  "id": "past-ed",
-  "row": 42,
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
-  "words": [
-   "wanted__verb",
-   "watched__verb",
-   "longed__verb",
-   "jumped__verb",
-   "turned__verb",
-   "grabbed__verb"
-  ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 12 checked errors on 8 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -344,5 +319,448 @@
  "analysis": {
   "accuracy": 72,
   "wcpm": 53
- }
+ },
+ "evidence": {
+  "jump__verb": "a/set3_s1.mp3",
+  "ran__verb": "a/set3_s2.mp3",
+  "bracelet__noun": "a/set3_s3.mp3",
+  "jade__noun": "a/set3_s4.mp3",
+  "lunchtime__noun": "a/set3_s6.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "yoon",
+   "jade",
+   "bracelet",
+   "jump",
+   "school",
+   "ran",
+   "heavens",
+   "lunchtime",
+   "end",
+   "sent"
+  ],
+  "dropped_candidates": [
+   "america",
+   "another",
+   "answered",
+   "away",
+   "awhile",
+   "back",
+   "bell",
+   "belongs",
+   "birthday",
+   "bothering",
+   "box",
+   "boy",
+   "bring",
+   "called",
+   "cat",
+   "check",
+   "children",
+   "class",
+   "classroom",
+   "color",
+   "colorful",
+   "cool",
+   "country",
+   "daughter",
+   "desk",
+   "disappointment",
+   "etched",
+   "excitedly",
+   "far",
+   "flat",
+   "freckle",
+   "friends",
+   "gasped",
+   "gathered",
+   "gave",
+   "gem",
+   "girl",
+   "girls",
+   "give",
+   "given",
+   "giving",
+   "good",
+   "grabbed",
+   "grew",
+   "hands",
+   "happiness",
+   "head",
+   "held",
+   "hiding",
+   "invited",
+   "jumped",
+   "jumping",
+   "korea",
+   "korean",
+   "laid",
+   "laughed",
+   "left",
+   "let",
+   "little",
+   "longed",
+   "lose",
+   "luck",
+   "lunch",
+   "meant",
+   "mine",
+   "morning",
+   "mother",
+   "mother's",
+   "new",
+   "older",
+   "pale",
+   "past",
+   "pictures",
+   "plus",
+   "ponytail",
+   "precious",
+   "pushed",
+   "quickly",
+   "reached",
+   "reading",
+   "rolled",
+   "rope",
+   "ropes",
+   "rushing",
+   "sang",
+   "sat",
+   "settled",
+   "shame",
+   "share",
+   "sharing",
+   "shining",
+   "show",
+   "showed",
+   "shrugged",
+   "silly",
+   "sing",
+   "singing",
+   "sleeve",
+   "slipped",
+   "smiling",
+   "smoothness",
+   "songs",
+   "soon",
+   "speak",
+   "spell",
+   "storybook",
+   "symbols",
+   "teary",
+   "thank",
+   "thin",
+   "things",
+   "tied",
+   "tiger",
+   "tired",
+   "tomorrow",
+   "tongue",
+   "tricked",
+   "trickster",
+   "tried",
+   "truth",
+   "tugging",
+   "turned",
+   "waited",
+   "wanted",
+   "watched",
+   "wear",
+   "wearing",
+   "wisdom",
+   "worry",
+   "wrapped",
+   "wrist",
+   "yard",
+   "yesterday",
+   "yet"
+  ],
+  "old_words": [
+   "watched__verb",
+   "friends__noun",
+   "bracelet__noun",
+   "jump__verb",
+   "songs__noun"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "lunchtime__noun"
+ ],
+ "sentences": [
+  {
+   "label": "jump",
+   "text": "I was hoping for a very special present a jump rope.",
+   "words": [
+    "I",
+    "was",
+    "hoping",
+    "for",
+    "a",
+    "very",
+    "special",
+    "present",
+    "a",
+    "jump",
+    "rope."
+   ],
+   "hl": [
+    [
+     9,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "jump__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "ran",
+   "text": "I clapped my hands and ran to her.",
+   "words": [
+    "I",
+    "clapped",
+    "my",
+    "hands",
+    "and",
+    "ran",
+    "to",
+    "her."
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ran__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "bracelet",
+   "text": "Inside was a pale green bracelet.",
+   "words": [
+    "Inside",
+    "was",
+    "a",
+    "pale",
+    "green",
+    "bracelet."
+   ],
+   "hl": [
+    [
+     5,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bracelet__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "jade",
+   "text": "Then she told me the story of jade.",
+   "words": [
+    "Then",
+    "she",
+    "told",
+    "me",
+    "the",
+    "story",
+    "of",
+    "jade."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "jade__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "heavens",
+   "text": "\"Jade is a stone from the earth, but it is called the gem of the heavens.",
+   "words": [
+    "\"Jade",
+    "is",
+    "a",
+    "stone",
+    "from",
+    "the",
+    "earth,",
+    "but",
+    "it",
+    "is",
+    "called",
+    "the",
+    "gem",
+    "of",
+    "the",
+    "heavens."
+   ],
+   "hl": [
+    [
+     15,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "lunchtime",
+   "text": "At lunchtime the next day at school, I sat at the end of the table.",
+   "words": [
+    "At",
+    "lunchtime",
+    "the",
+    "next",
+    "day",
+    "at",
+    "school,",
+    "I",
+    "sat",
+    "at",
+    "the",
+    "end",
+    "of",
+    "the",
+    "table."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lunchtime__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "end",
+   "text": "Then she gave me the other end to turn, turn.",
+   "words": [
+    "Then",
+    "she",
+    "gave",
+    "me",
+    "the",
+    "other",
+    "end",
+    "to",
+    "turn,",
+    "turn."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m7.mp3",
+   "evidence": "a/set3_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "school",
+   "text": "When I got home from school, I went straight to my room.",
+   "words": [
+    "When",
+    "I",
+    "got",
+    "home",
+    "from",
+    "school,",
+    "I",
+    "went",
+    "straight",
+    "to",
+    "my",
+    "room."
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set3_m8.mp3",
+   "evidence": "a/set3_s8.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "sent",
+   "text": "I told my teacher about the older girl, and she sent for her.",
+   "words": [
+    "I",
+    "told",
+    "my",
+    "teacher",
+    "about",
+    "the",
+    "older",
+    "girl,",
+    "and",
+    "she",
+    "sent",
+    "for",
+    "her."
+   ],
+   "hl": [
+    [
+     10,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set3_m9.mp3",
+   "evidence": "a/set3_s9.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }
