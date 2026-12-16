@@ -8,32 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "infer__verb",
-  "air__noun",
-  "sort__verb",
-  "nutrients__noun"
+  "living__adj",
+  "compare__verb",
+  "need__verb"
  ],
  "why": {
-  "infer__verb": "infer -> \"fur\" (0:42, checked)",
-  "air__noun": "air -> \"ear\" (x3, 2:02, checked)",
-  "sort__verb": "sort -> \"short\" (1:02, checked)",
-  "nutrients__noun": "nutrients -> \"growth\" (x2, 2:38, checked)"
+  "living__adj": "living -> \"leaving\" (0:02, proven: 2 recognisers + clip re-check)",
+  "compare__verb": "compare -> \"come\" (0:07, proven: 2 recognisers + clip re-check)",
+  "need__verb": "need -> \"made\" (1:27, proven: 2 recognisers + clip re-check)"
  },
  "queue": [],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "things__noun",
-   "plants__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 3 checked errors on 2 different words in this recording."
- },
+ "sound": null,
  "sentence": {
   "text": "Plants need air, water, nutrients, sunlight, and space to live and grow.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -509,10 +494,134 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   139.65,
+   155.99
+  ],
+  "evidence_heard": "plant need ear her new slight and spce to live and to"
  },
  "analysis": {
   "accuracy": 82.9,
   "wcpm": 44
- }
+ },
+ "evidence": {
+  "living__adj": "a/set1_s1.mp3",
+  "compare__verb": "a/set1_s2.mp3",
+  "need__verb": "a/set1_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "living",
+   "compare",
+   "need"
+  ],
+  "dropped_candidates": [
+   "air",
+   "food",
+   "help",
+   "infer",
+   "live",
+   "nutrients",
+   "objects",
+   "observe",
+   "plants",
+   "rock",
+   "sort",
+   "space",
+   "sunlight",
+   "survive",
+   "thing",
+   "things",
+   "water"
+  ],
+  "old_words": [
+   "infer__verb",
+   "air__noun",
+   "sort__verb",
+   "nutrients__noun"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "living",
+   "text": "What is living and nonliving?",
+   "words": [
+    "What",
+    "is",
+    "living",
+    "and",
+    "nonliving?"
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "living__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "compare",
+   "text": "Compare.",
+   "words": [
+    "Compare."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "compare__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "need",
+   "text": "Living things need food, water, and air to live.",
+   "words": [
+    "Living",
+    "things",
+    "need",
+    "food,",
+    "water,",
+    "and",
+    "air",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "need__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

@@ -7,44 +7,9 @@
  "lesson": "Big Red Lollipop, Reading 2",
  "made": "2026-12-13",
  "show": 5,
- "words": [
-  "screams__verb",
-  "toys__noun",
-  "chairs__noun",
-  "again__adv",
-  "bring__verb"
- ],
- "why": {
-  "screams__verb": "screams -> \"green\" (x3, 0:21, checked)",
-  "toys__noun": "toys -> \"horse\" (0:18, checked)",
-  "chairs__noun": "chairs -> \"chest\" (2:01, checked)",
-  "again__adv": "again -> \"ever\" (1:09, checked)",
-  "bring__verb": "bring -> \"the\" (0:00, checked)",
-  "hedgehog__noun": "hedgehog: in the 2026-10-29 recording she/he said \"hedchock\" at 0:19 (x21, checked)",
-  "asked__verb": "asked: in the 2026-10-29 recording she/he said \"said\" at 0:25 (x3, checked)",
-  "friend__noun": "friend: in the 2026-10-29 recording she/he said \"and\" at 0:24 (x2, checked)",
-  "snake__noun": "snake: in the 2026-10-29 recording she/he said \"snakes\" at 1:46 (x7, checked)",
-  "saved__keep_safe": "saved: in the 2026-10-29 recording she/he said \"save\" at 5:02 (checked)",
-  "taking__verb": "taking: in the 2026-10-29 recording she/he said \"talking\" at 5:38 (checked)",
-  "stick__noun": "stick: in the 2026-10-29 recording she/he said \"snake\" at 4:59 (x2, checked)",
-  "peered__verb": "peered: in the 2026-10-29 recording she/he said \"peer\" at 1:16 (checked)",
-  "squirrel__noun": "squirrel: in the 2026-10-29 recording she/he said \"scrolling\" at 3:19 (x5, checked)",
-  "rabbit__noun": "rabbit: in the 2026-10-29 recording she/he said \"baby\" at 3:23 (checked)",
-  "tie__verb": "tie: in the 2026-10-29 recording she/he said \"how\" at 4:26 (checked)"
- },
- "queue": [
-  "hedgehog__noun",
-  "asked__verb",
-  "friend__noun",
-  "snake__noun",
-  "saved__keep_safe",
-  "taking__verb",
-  "stick__noun",
-  "peered__verb",
-  "squirrel__noun",
-  "rabbit__noun",
-  "tie__verb"
- ],
+ "words": [],
+ "why": {},
+ "queue": [],
  "sound": null,
  "sentence": {
   "text": "There's going to be games and toys, cake and ice cream!",
@@ -409,10 +374,79 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   16.37,
+   20.23
+  ],
+  "evidence_heard": "there' going to be games and horse take and icequet cream"
  },
  "analysis": {
   "accuracy": 79.2,
   "wcpm": 86
- }
+ },
+ "evidence": {},
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "ami"
+  ],
+  "dropped_candidates": [
+   "again",
+   "ask",
+   "asked",
+   "baby",
+   "born",
+   "bring",
+   "cake",
+   "chairs",
+   "during",
+   "fair",
+   "falls",
+   "friend",
+   "games",
+   "hedgehog",
+   "i'm",
+   "i've",
+   "ice",
+   "invited",
+   "lollipop",
+   "musical",
+   "party",
+   "peered",
+   "plead",
+   "rabbit",
+   "run",
+   "sally",
+   "sana",
+   "saved",
+   "screams",
+   "she's",
+   "snake",
+   "sound",
+   "squirrel",
+   "stick",
+   "taking",
+   "there's",
+   "thinks",
+   "tie",
+   "toys",
+   "wanna",
+   "wouldn't",
+   "you'll"
+  ],
+  "old_words": [
+   "screams__verb",
+   "toys__noun",
+   "chairs__noun",
+   "again__adv",
+   "bring__verb"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [],
+ "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below."
 }

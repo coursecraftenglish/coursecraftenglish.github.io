@@ -8,59 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "parts__noun",
-  "words__noun",
-  "observe__verb",
-  "infer__verb",
-  "roots__noun"
+  "air__noun"
  ],
  "why": {
-  "parts__noun": "parts -> \"part\" (x2, 4:19, checked)",
-  "words__noun": "words -> \"wrote\" (4:24, checked)",
-  "observe__verb": "observe -> \"arbiters\" (4:55, checked)",
-  "infer__verb": "infer -> \"explain\" (0:48, checked)",
-  "roots__noun": "roots -> \"root\" (x3, 1:51, checked)",
-  "plants__noun": "plants -> \"facts\" (x8, 4:46, checked)",
-  "thick__adj": "thick -> \"sick\" (x2, 6:20, checked)",
-  "air__noun": "air -> \"ear\" (2:05, checked)",
-  "water__noun": "water -> \"salary\" (2:40, checked)",
-  "thin__adj": "thin -> \"seen\" (6:19, checked)",
-  "strawberry__noun": "strawberry -> \"stubbery\" (1:42, checked)",
-  "colored__adj": "colored -> \"salad\" (2:39, checked)",
-  "national__adj": "national -> \"nature\" (3:34, checked)",
-  "sort__verb": "sort: in the 2026-10-27 recording she/he said \"short\" at 1:02 (checked)",
-  "nutrients__noun": "nutrients -> \"trials\" (2:59, checked)",
-  "thing__noun": "thing: in the 2026-10-27 recording she/he said \"things\" at 1:17 (checked)"
+  "air__noun": "air -> \"ear\" (2:05, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "plants__noun",
-  "thick__adj",
-  "air__noun",
-  "water__noun",
-  "thin__adj",
-  "strawberry__noun",
-  "colored__adj",
-  "national__adj",
-  "sort__verb",
-  "nutrients__noun",
-  "thing__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "roots__noun",
-   "parts__noun",
-   "plants__noun",
-   "kinds__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 4 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Some plants have roots close to the surface of the ground.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -453,10 +407,117 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   182.47,
+   192.27
+  ],
+  "evidence_heard": "some plant have root clothes to the throfix of the ground"
  },
  "analysis": {
   "accuracy": 81.3,
   "wcpm": 45
- }
+ },
+ "evidence": {
+  "air__noun": "a/set2_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "air"
+  ],
+  "dropped_candidates": [
+   "california's",
+   "celery",
+   "close",
+   "colored",
+   "communicate",
+   "compare",
+   "data",
+   "describe",
+   "different",
+   "draw",
+   "feet",
+   "find",
+   "floors",
+   "gently",
+   "infer",
+   "keep",
+   "kinds",
+   "lab",
+   "label",
+   "leaves",
+   "lens",
+   "lesson",
+   "meet",
+   "move",
+   "national",
+   "nutrients",
+   "observe",
+   "parts",
+   "plant",
+   "plant's",
+   "plants",
+   "put",
+   "quick",
+   "record",
+   "remember",
+   "roots",
+   "sequoia",
+   "sherman",
+   "sort",
+   "stems",
+   "strawberry",
+   "surface",
+   "tall",
+   "thick",
+   "thin",
+   "thing",
+   "tree",
+   "water",
+   "words",
+   "write"
+  ],
+  "old_words": [
+   "parts__noun",
+   "words__noun",
+   "observe__verb",
+   "infer__verb",
+   "roots__noun"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "air",
+   "text": "Leaves use sunlight and air to make food.",
+   "words": [
+    "Leaves",
+    "use",
+    "sunlight",
+    "and",
+    "air",
+    "to",
+    "make",
+    "food."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "air__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

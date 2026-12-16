@@ -8,61 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "tells__verb",
-  "used__verb",
-  "mountain__noun",
-  "feet__measure",
-  "life__noun"
+  "visit__verb",
+  "ended__verb",
+  "history__noun"
  ],
  "why": {
-  "tells__verb": "tells -> \"tell\" (1:08 part 1, checked)",
-  "used__verb": "used -> \"use\" (x2, 4:47 part 1, checked)",
-  "mountain__noun": "mountain -> \"histy\" (x2, 0:00 part 1, checked)",
-  "feet__measure": "feet -> \"another\" (0:01 part 2, checked)",
-  "life__noun": "life -> \"long\" (0:00 part 2, checked)",
-  "visit__verb": "visit -> \"is\" (1:19 part 1, checked)",
-  "black__adj": "black -> \"best\" (1:49 part 1, checked)",
-  "named__adj": "named -> \"name\" (2:42 part 1, checked)",
-  "led__verb": "led -> \"again\" (0:00 part 1, checked)",
-  "ended__verb": "ended -> \"and\" (3:25 part 1, checked)",
-  "creating__verb": "creating -> \"raiding\" (4:20 part 1, checked)",
-  "eleven__num": "eleven -> \"never\" (0:00 part 2, checked)",
-  "wide__adj": "wide -> \"cy\" (0:02 part 2, checked)",
-  "history__noun": "history -> \"histories\" (0:26 part 2, checked)",
-  "presidents__noun": "presidents -> \"prevents\" (x3, 2:16 part 1, checked)",
-  "carving__verb": "carving -> \"carling\" (0:00 part 1, checked)",
-  "dynamite__noun": "dynamite -> \"diamite\" (4:50 part 1, checked)"
+  "history__noun": "history -> \"histories\" (5:45, proven: 2 recognisers + clip re-check)",
+  "visit__verb": "visit -> \"is\" (1:19, proven: 2 recognisers + clip re-check)",
+  "ended__verb": "ended -> \"and\" (3:25, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "visit__verb",
-  "black__adj",
-  "named__adj",
-  "led__verb",
-  "ended__verb",
-  "creating__verb",
-  "eleven__num",
-  "wide__adj",
-  "history__noun",
-  "presidents__noun",
-  "carving__verb",
-  "dynamite__noun"
- ],
- "sound": {
-  "id": "past-ed",
-  "row": 42,
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
-  "words": [
-   "named__adj",
-   "saved__keep_safe",
-   "designed__verb",
-   "lived__verb"
-  ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 4 checked errors on 4 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "The heads of four United States presidents have been carved into its side.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -511,10 +467,185 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set5_ev_sentence.mp3",
+  "evidence_span": [
+   129.09,
+   141.83
+  ],
+  "evidence_heard": "the head of our unity distance prevents have been carv you it side"
  },
  "analysis": {
   "accuracy": 79.5,
   "wcpm": 50
- }
+ },
+ "evidence": {
+  "visit__verb": "a/set5_s1.mp3",
+  "ended__verb": "a/set5_s2.mp3",
+  "history__noun": "a/set5_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "history",
+   "visit",
+   "ended",
+   "artist's"
+  ],
+  "dropped_candidates": [
+   "ago",
+   "artist",
+   "away",
+   "best",
+   "big",
+   "black",
+   "blast",
+   "carving",
+   "chose",
+   "civil",
+   "country's",
+   "creating",
+   "dakota",
+   "dakota's",
+   "designed",
+   "dynamite",
+   "eighty",
+   "eleven",
+   "feet",
+   "guide",
+   "heads",
+   "helped",
+   "hills",
+   "important",
+   "jefferson",
+   "job",
+   "land",
+   "landmark",
+   "landmarks",
+   "led",
+   "life",
+   "lived",
+   "models",
+   "monument",
+   "mount",
+   "mountain",
+   "mouths",
+   "named",
+   "nation",
+   "national",
+   "native",
+   "parks",
+   "people",
+   "presidents",
+   "roosevelt",
+   "rushmore",
+   "saved",
+   "south",
+   "states",
+   "tells",
+   "theodore",
+   "thomas",
+   "treasure",
+   "united",
+   "used",
+   "war",
+   "washington",
+   "wide"
+  ],
+  "old_words": [
+   "tells__verb",
+   "used__verb",
+   "mountain__noun",
+   "feet__measure",
+   "life__noun"
+  ],
+  "check_page": "check-set5.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "visit",
+   "text": "People from all over visit South Dakota's Mount Rushmore National Memorial.",
+   "words": [
+    "People",
+    "from",
+    "all",
+    "over",
+    "visit",
+    "South",
+    "Dakota's",
+    "Mount",
+    "Rushmore",
+    "National",
+    "Memorial."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set5_m1.mp3",
+   "evidence": "a/set5_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "visit__verb"
+   ]
+  },
+  {
+   "label": "ended",
+   "text": "Abraham Lincoln ended slavery.",
+   "words": [
+    "Abraham",
+    "Lincoln",
+    "ended",
+    "slavery."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set5_m2.mp3",
+   "evidence": "a/set5_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ended__verb"
+   ]
+  },
+  {
+   "label": "history",
+   "text": "It is important to learn about Native Americans and their history.",
+   "words": [
+    "It",
+    "is",
+    "important",
+    "to",
+    "learn",
+    "about",
+    "Native",
+    "Americans",
+    "and",
+    "their",
+    "history."
+   ],
+   "hl": [
+    [
+     10,
+     6,
+     7
+    ]
+   ],
+   "audio": "a/set5_m3.mp3",
+   "evidence": "a/set5_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "history__noun"
+   ]
+  }
+ ]
 }

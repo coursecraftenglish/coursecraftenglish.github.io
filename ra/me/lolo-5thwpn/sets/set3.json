@@ -8,41 +8,12 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "seeds__noun",
-  "fruits__noun"
+  "seeds__noun"
  ],
  "why": {
-  "seeds__noun": "seeds -> \"seed\" (x12, 0:23, checked)",
-  "fruits__noun": "fruits -> \"fruit\" (x3, 0:47, checked)",
-  "parts__noun": "parts -> \"part\" (x3, 0:09, checked)",
-  "words__noun": "words: in the 2026-11-07 recording she/he said \"wrote\" at 4:24 (checked)",
-  "observe__verb": "observe: in the 2026-11-07 recording she/he said \"arbiters\" at 4:55 (checked)",
-  "infer__verb": "infer: in the 2026-11-07 recording she/he said \"explain\" at 0:48 (checked)",
-  "roots__noun": "roots: in the 2026-11-07 recording she/he said \"root\" at 1:51 (x3, checked)",
-  "plants__noun": "plants -> \"ct\" (0:40, checked)",
-  "thick__adj": "thick: in the 2026-11-07 recording she/he said \"sick\" at 6:20 (x2, checked)",
-  "air__noun": "air: in the 2026-11-07 recording she/he said \"ear\" at 2:05 (checked)",
-  "water__noun": "water: in the 2026-11-07 recording she/he said \"salary\" at 2:40 (checked)",
-  "thin__adj": "thin: in the 2026-11-07 recording she/he said \"seen\" at 6:19 (checked)",
-  "strawberry__noun": "strawberry: in the 2026-11-07 recording she/he said \"stubbery\" at 1:42 (checked)",
-  "colored__adj": "colored: in the 2026-11-07 recording she/he said \"salad\" at 2:39 (checked)",
-  "national__adj": "national: in the 2026-11-07 recording she/he said \"nature\" at 3:34 (checked)"
+  "seeds__noun": "seeds -> \"see\" (1:26, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "parts__noun",
-  "words__noun",
-  "observe__verb",
-  "infer__verb",
-  "roots__noun",
-  "plants__noun",
-  "thick__adj",
-  "air__noun",
-  "water__noun",
-  "thin__adj",
-  "strawberry__noun",
-  "colored__adj",
-  "national__adj"
- ],
+ "queue": [],
  "sound": null,
  "sentence": {
   "text": "Seeds have parts to help them grow.",
@@ -318,10 +289,92 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   80.11,
+   85.49
+  ],
+  "evidence_heard": "seed help part to help them grow"
  },
  "analysis": {
   "accuracy": 84.6,
   "wcpm": 64
- }
+ },
+ "evidence": {
+  "seeds__noun": "a/set3_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "seeds"
+  ],
+  "dropped_candidates": [
+   "air",
+   "colored",
+   "fruits",
+   "infer",
+   "national",
+   "need",
+   "observe",
+   "parts",
+   "place",
+   "plants",
+   "protected",
+   "roots",
+   "shapes",
+   "sizes",
+   "strawberry",
+   "thick",
+   "thin",
+   "warm",
+   "water",
+   "wind",
+   "words"
+  ],
+  "old_words": [
+   "seeds__noun",
+   "fruits__noun"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "seeds",
+   "text": "Seeds do not always grow in the same place as the plant they came from.",
+   "words": [
+    "Seeds",
+    "do",
+    "not",
+    "always",
+    "grow",
+    "in",
+    "the",
+    "same",
+    "place",
+    "as",
+    "the",
+    "plant",
+    "they",
+    "came",
+    "from."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

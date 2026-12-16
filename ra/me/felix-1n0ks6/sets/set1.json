@@ -7,40 +7,10 @@
  "lesson": "Wolf!, Reading 1",
  "made": "2026-12-13",
  "show": 5,
- "words": [
-  "ran__verb",
-  "lives__verb",
-  "sun__noun",
-  "playing__verb",
-  "chickens__noun"
- ],
- "why": {
-  "ran__verb": "ran -> \"run\" (3:06 part 1, checked)",
-  "lives__verb": "lives -> \"leaves\" (3:14 part 1, checked)",
-  "sun__noun": "sun -> \"side\" (1:28 part 1, checked)",
-  "playing__verb": "playing -> \"play\" (1:45 part 1, checked)",
-  "chickens__noun": "chickens -> \"ticket\" (0:00 part 1, checked)",
-  "peered__verb": "peered -> \"peeled\" (1:08 part 1, checked)",
-  "fence__noun": "fence -> \"then\" (1:15 part 1, checked)"
- },
- "queue": [
-  "peered__verb",
-  "fence__noun"
- ],
- "sound": {
-  "id": "r69-ng",
-  "row": 69,
-  "title": "ng, like in sing",
-  "how": "n and g together make one sound at the back: long, things, wings, bring.",
-  "tip": "Lift the back of your tongue and hum through your nose, no g pop: ng.",
-  "audio": "../../_lib/sounds/r69-ng.mp3",
-  "big": "ng",
-  "words": [
-   "playing__verb",
-   "trying__verb"
-  ],
-  "why": "Sound Map #69 (ng (ang, ing, ong, ung)): 2 checked errors on 2 different words in this recording."
- },
+ "words": [],
+ "why": {},
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "This is a farm for educated animals.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -323,10 +293,74 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   284.04,
+   290.62
+  ],
+  "evidence_heard": "this is a form for educated animal"
  },
  "analysis": {
   "accuracy": 83.6,
   "wcpm": 40
- }
+ },
+ "evidence": {},
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "i'll"
+  ],
+  "dropped_candidates": [
+   "ached",
+   "animals",
+   "anyone",
+   "breath",
+   "budge",
+   "can't",
+   "chickens",
+   "cow",
+   "dangerous",
+   "deep",
+   "educated",
+   "emergencies",
+   "farm",
+   "fence",
+   "food",
+   "hardworking",
+   "howl",
+   "leaped",
+   "learn",
+   "lives",
+   "long",
+   "money",
+   "never",
+   "peered",
+   "pig",
+   "playing",
+   "ran",
+   "somewhere",
+   "strange",
+   "sun",
+   "tall",
+   "there's",
+   "treated",
+   "trying",
+   "used",
+   "we're",
+   "wolf"
+  ],
+  "old_words": [
+   "ran__verb",
+   "lives__verb",
+   "sun__noun",
+   "playing__verb",
+   "chickens__noun"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [],
+ "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below."
 }

@@ -8,51 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "rains__verb",
-  "liked__verb",
-  "rain__noun",
-  "stayed__verb",
-  "bigger__adj"
+  "thumb__noun"
  ],
  "why": {
-  "rains__verb": "rains -> \"which\" (0:11 part 1, checked)",
-  "liked__verb": "liked -> \"and\" (x2, 0:35 part 1, checked)",
-  "rain__noun": "rain -> \"rings\" (0:40 part 1, checked)",
-  "stayed__verb": "stayed -> \"think\" (0:08 part 2, checked)",
-  "bigger__adj": "bigger -> \"because\" (1:31 part 1, checked)",
-  "ants__noun": "ants -> \"ads\" (0:12 part 2, checked)",
-  "ran__verb": "ran: in the 2026-10-30 recording she/he said \"run\" at 3:06 (part 1) (checked)",
-  "lives__verb": "lives: in the 2026-10-30 recording she/he said \"leaves\" at 3:14 (part 1) (checked)",
-  "sun__noun": "sun: in the 2026-10-30 recording she/he said \"side\" at 1:28 (part 1) (checked)",
-  "playing__verb": "playing: in the 2026-10-30 recording she/he said \"play\" at 1:45 (part 1) (checked)",
-  "chickens__noun": "chickens: in the 2026-10-30 recording she/he said \"ticket\" at 0:00 (part 1) (checked)",
-  "peered__verb": "peered: in the 2026-10-30 recording she/he said \"peeled\" at 1:08 (part 1) (checked)",
-  "fence__noun": "fence: in the 2026-10-30 recording she/he said \"then\" at 1:15 (part 1) (checked)"
+  "thumb__noun": "thumb -> \"some\" (1:40, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "ants__noun",
-  "ran__verb",
-  "lives__verb",
-  "sun__noun",
-  "playing__verb",
-  "chickens__noun",
-  "peered__verb",
-  "fence__noun"
- ],
- "sound": {
-  "id": "r74-unvoiced-th",
-  "row": 74,
-  "title": "th with no buzz",
-  "how": "In thin, think and things, the th is just air. Say th, not s, f or t.",
-  "tip": "Put your tongue between your teeth and blow, no voice: th.",
-  "audio": "../../_lib/sounds/r74-unvoiced-th.mp3",
-  "big": "th",
-  "words": [
-   "thumb__noun",
-   "math__noun"
-  ],
-  "why": "Sound Map #74 (Unvoiced th (thin, think, with, bath)): 2 checked errors on 2 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "But my bird flew away when the little door of its cage was left open.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -559,10 +521,102 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   103.43,
+   116.57
+  ],
+  "evidence_heard": "but my bird flew away when the little door of this case was not open"
  },
  "analysis": {
   "accuracy": 80.1,
   "wcpm": 36
- }
+ },
+ "evidence": {
+  "thumb__noun": "a/set2_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "thumb"
+  ],
+  "dropped_candidates": [
+   "ants",
+   "arrive",
+   "bigger",
+   "blackie",
+   "bloom",
+   "cage",
+   "canary",
+   "carrot",
+   "chickens",
+   "couch",
+   "dog's",
+   "fence",
+   "grade",
+   "left",
+   "liked",
+   "lives",
+   "math",
+   "month",
+   "mouth",
+   "nowhere",
+   "open",
+   "peered",
+   "playing",
+   "rain",
+   "rains",
+   "ran",
+   "scared",
+   "small",
+   "sorry",
+   "stayed",
+   "sun",
+   "third"
+  ],
+  "old_words": [
+   "rains__verb",
+   "liked__verb",
+   "rain__noun",
+   "stayed__verb",
+   "bigger__adj"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "thumb",
+   "text": "I had a canary just bigger than a big person's thumb.",
+   "words": [
+    "I",
+    "had",
+    "a",
+    "canary",
+    "just",
+    "bigger",
+    "than",
+    "a",
+    "big",
+    "person's",
+    "thumb."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "thumb__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
