@@ -8,63 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "presidents__noun",
-  "faces__noun",
-  "visitors__noun",
-  "workers__noun",
-  "symbols__noun"
+  "help__verb"
  ],
  "why": {
-  "presidents__noun": "presidents -> \"president\" (x5, 3:31, checked)",
-  "faces__noun": "faces -> \"face\" (x4, 2:50, checked)",
-  "visitors__noun": "visitors -> \"let\" (x3, 4:18, checked)",
-  "workers__noun": "workers -> \"water\" (x2, 2:53, checked)",
-  "symbols__noun": "symbols -> \"simple\" (x2, 1:20, checked)",
-  "monument__noun": "monument -> \"mountain\" (x5, 0:26, checked)",
-  "noses__noun": "noses -> \"nose\" (3:41, checked)",
-  "millions__num": "millions -> \"many\" (0:28, checked)",
-  "heads__noun": "heads -> \"head\" (0:44, checked)",
-  "parks__noun": "parks -> \"part\" (1:58, checked)",
-  "gives__verb": "gives -> \"the\" (4:33, checked)",
-  "landmarks__noun": "landmarks -> \"landmark\" (0:04, checked)",
-  "qualities__noun": "qualities -> \"quality\" (1:27, checked)",
-  "traces__noun": "traces -> \"praise\" (4:23, checked)",
-  "clues__noun": "clues -> \"flu\" (4:33, checked)",
-  "teaches__verb": "teaches -> \"teacher\" (4:36, checked)",
-  "facts__noun": "facts -> \"fact\" (x2, 4:46, checked)",
-  "visit__verb": "visit -> \"live\" (x3, 4:48, checked)",
-  "american__adj": "american -> \"america\" (x4, 3:50, checked)"
+  "help__verb": "help -> \"harp\" (0:04, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "monument__noun",
-  "noses__noun",
-  "millions__num",
-  "heads__noun",
-  "parks__noun",
-  "gives__verb",
-  "landmarks__noun",
-  "qualities__noun",
-  "traces__noun",
-  "clues__noun",
-  "teaches__verb",
-  "facts__noun",
-  "visit__verb",
-  "american__adj"
- ],
- "sound": {
-  "id": "r44-l",
-  "row": 44,
-  "title": "The l sound",
-  "how": "Say a clear l, not r or n: live, long, legs, plant.",
-  "tip": "Tongue tip up behind your top teeth, let the sound flow around it: lll.",
-  "audio": "../../_lib/sounds/r44-l.mp3",
-  "big": "l",
-  "words": [
-   "floor__noun",
-   "black__adj"
-  ],
-  "why": "Sound Map #44 (l = /l/ (light L) and l-blends (pl, sl, cl, bl, fl)): 2 checked errors on 2 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "For this reason, the monument includes a Native American Heritage Village.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -469,10 +419,162 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set9_ev_sentence.mp3",
+  "evidence_span": [
+   250.03,
+   258.47
+  ],
+  "evidence_heard": "for this reason the monuments include a native america her they"
  },
  "analysis": {
   "accuracy": 64.2,
   "wcpm": 51
- }
+ },
+ "evidence": {
+  "help__verb": "a/set9_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "help"
+  ],
+  "dropped_candidates": [
+   "abraham",
+   "ago",
+   "american",
+   "americans",
+   "answer",
+   "artist",
+   "ask",
+   "big",
+   "birth",
+   "black",
+   "carefully",
+   "carve",
+   "carved",
+   "carving",
+   "clues",
+   "cost",
+   "country",
+   "country's",
+   "creating",
+   "dakota",
+   "designed",
+   "discover",
+   "dollars",
+   "dynamite",
+   "eighty",
+   "ended",
+   "essential",
+   "faces",
+   "facts",
+   "feet",
+   "find",
+   "floor",
+   "george",
+   "gives",
+   "grow",
+   "guide",
+   "heads",
+   "heritage",
+   "hills",
+   "history",
+   "includes",
+   "jefferson",
+   "job",
+   "kept",
+   "landmarks",
+   "led",
+   "life",
+   "lincoln",
+   "long",
+   "memorial",
+   "millions",
+   "models",
+   "monument",
+   "mount",
+   "mountain",
+   "nation",
+   "national",
+   "native",
+   "noses",
+   "park",
+   "parks",
+   "presidents",
+   "qualities",
+   "question",
+   "questions",
+   "rangers",
+   "read",
+   "reminds",
+   "reread",
+   "rock",
+   "roosevelt",
+   "rushmore",
+   "saved",
+   "sculpture",
+   "sixty",
+   "slavery",
+   "south",
+   "studio",
+   "symbol",
+   "symbols",
+   "talk",
+   "tall",
+   "teaches",
+   "theodore",
+   "think",
+   "tools",
+   "traces",
+   "village",
+   "visit",
+   "visitors",
+   "war",
+   "washington",
+   "wide",
+   "worked",
+   "workers"
+  ],
+  "old_words": [
+   "presidents__noun",
+   "faces__noun",
+   "visitors__noun",
+   "workers__noun",
+   "symbols__noun"
+  ],
+  "check_page": "check-set9.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "help",
+   "text": "How do landmarks help us understand our country's story?",
+   "words": [
+    "How",
+    "do",
+    "landmarks",
+    "help",
+    "us",
+    "understand",
+    "our",
+    "country's",
+    "story?"
+   ],
+   "hl": [
+    [
+     3,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set9_m1.mp3",
+   "evidence": "a/set9_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "help__verb"
+   ]
+  }
+ ]
 }

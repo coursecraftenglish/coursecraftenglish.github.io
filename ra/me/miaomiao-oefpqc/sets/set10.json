@@ -6,43 +6,19 @@
  "recording": "2026-12-10 Staying Alive (pgs. 68-75)",
  "lesson": "Staying Alive, Chapter 2 Lesson 3",
  "made": "2026-12-13",
- "show": 5,
+ "show": 8,
  "words": [
   "shapes__noun",
-  "essential__adj",
-  "colored__adj",
-  "leaves__plant",
-  "groups__noun"
+  "dig__verb",
+  "against__prep",
+  "dormouse__noun",
+  "fish__noun",
+  "jaws__noun",
+  "legs__noun",
+  "show__verb"
  ],
- "queue": [
-  "shells__noun",
-  "puppies__noun",
-  "adaptation__noun",
-  "themselves__pron",
-  "camouflage__noun",
-  "liquid__noun",
-  "anteater__noun",
-  "tarsier__noun",
-  "ptarmigan__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "searches__verb",
-   "acts__do",
-   "tops__noun",
-   "homes__noun",
-   "parts__noun",
-   "puppies__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 8 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "The color or shape of an animal helps it hide.",
   "page": 71,
@@ -208,26 +184,425 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set10_ev_sentence.mp3",
+  "evidence_span": [
+   129.33,
+   135.59
+  ],
+  "evidence_heard": "the tala or safes of an animals help at hide"
  },
  "analysis": {
   "accuracy": 69.9,
   "wcpm": 66
  },
  "why": {
-  "shapes__noun": "shapes -> \"saves\" (x3, 0:37, checked)",
-  "essential__adj": "essential -> \"a\" (x2, 4:33, checked)",
-  "colored__adj": "colored -> \"colour\" (1:01, checked)",
-  "leaves__plant": "leaves -> \"live\" (1:43, checked)",
-  "groups__noun": "groups -> \"throughop\" (3:13, checked)",
-  "shells__noun": "shells -> \"tails\" (x2, 3:49, checked)",
-  "puppies__noun": "puppies -> \"puppy\" (x5, 5:46, checked)",
-  "adaptation__noun": "adaptation -> \"abduction\" (x2, 1:30, checked)",
-  "themselves__pron": "themselves -> \"turtles\" (4:11, checked)",
-  "camouflage__noun": "camouflage -> \"half\" (x3, 2:01, checked)",
-  "liquid__noun": "liquid -> \"told\" (4:48, checked)",
-  "anteater__noun": "anteater -> \"anterhand\" (1:55, checked)",
-  "tarsier__noun": "tarsier -> \"tiger\" (1:47, checked)",
-  "ptarmigan__noun": "ptarmigan -> \"pratusium\" (x3, 2:26, checked)"
- }
+  "shapes__noun": "shapes -> \"saves\" (0:37, proven: 2 recognisers + clip re-check)",
+  "dig__verb": "dig -> \"day\" (1:52, proven: 2 recognisers + clip re-check)",
+  "against__prep": "against -> \"then\" (2:51, proven: 2 recognisers + clip re-check)",
+  "dormouse__noun": "dormouse -> \"thumbers\" (3:26, proven: 2 recognisers + clip re-check)",
+  "fish__noun": "fish -> \"face\" (4:30, proven: 2 recognisers + clip re-check)",
+  "jaws__noun": "jaws -> \"those\" (5:02, proven: 2 recognisers + clip re-check)",
+  "legs__noun": "legs -> \"light\" (5:09, proven: 2 recognisers + clip re-check)",
+  "show__verb": "show -> \"so\" (6:17, proven: 2 recognisers + clip re-check)"
+ },
+ "evidence": {
+  "shapes__noun": "a/set10_s1.mp3",
+  "dig__verb": "a/set10_s2.mp3",
+  "against__prep": "a/set10_s3.mp3",
+  "dormouse__noun": "a/set10_s4.mp3",
+  "fish__noun": "a/set10_s5.mp3",
+  "jaws__noun": "a/set10_s6.mp3",
+  "legs__noun": "a/set10_s7.mp3",
+  "show__verb": "a/set10_s8.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "shapes",
+   "dig",
+   "against",
+   "dormouse",
+   "fish",
+   "jaws",
+   "legs",
+   "show"
+  ],
+  "dropped_candidates": [
+   "above",
+   "act",
+   "acts",
+   "adaptation",
+   "adaptations",
+   "alive",
+   "angler",
+   "animal",
+   "animals",
+   "anteater",
+   "ants",
+   "begin",
+   "bigger",
+   "bird's",
+   "black",
+   "blend",
+   "body",
+   "brown",
+   "camouflage",
+   "carry",
+   "chameleon",
+   "cold",
+   "color",
+   "colored",
+   "cranes",
+   "cut",
+   "describe",
+   "dog",
+   "draw",
+   "eats",
+   "effect",
+   "environment",
+   "environments",
+   "essential",
+   "fall",
+   "family",
+   "faster",
+   "feathers",
+   "fraction",
+   "fractions",
+   "frogs",
+   "fur",
+   "getting",
+   "giraffes",
+   "give",
+   "group",
+   "groups",
+   "health",
+   "help",
+   "helpful",
+   "helps",
+   "homes",
+   "hop",
+   "hummingbird",
+   "infer",
+   "insects",
+   "investigate",
+   "keep",
+   "keeps",
+   "lab",
+   "large",
+   "learn",
+   "leaves",
+   "leopard",
+   "link",
+   "liquid",
+   "live",
+   "necks",
+   "others",
+   "paper",
+   "parts",
+   "pattern",
+   "patterned",
+   "picks",
+   "pictures",
+   "polar",
+   "protect",
+   "ptarmigan",
+   "puppies",
+   "question",
+   "quick",
+   "reach",
+   "read",
+   "remember",
+   "rocks",
+   "sandhill",
+   "searches",
+   "shape",
+   "share",
+   "sheet",
+   "shells",
+   "skunks",
+   "sleep",
+   "smelling",
+   "smells",
+   "snout",
+   "solid",
+   "spray",
+   "stay",
+   "staying",
+   "surroundings",
+   "swimming",
+   "talk",
+   "tarsier",
+   "themselves",
+   "think",
+   "third",
+   "time",
+   "tops",
+   "traits",
+   "trees",
+   "turn",
+   "underground",
+   "use",
+   "vocabulary",
+   "ways",
+   "white",
+   "write"
+  ],
+  "old_words": [
+   "shapes__noun",
+   "essential__adj",
+   "colored__adj",
+   "leaves__plant",
+   "groups__noun"
+  ],
+  "check_page": "check-set10.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "shapes",
+   "text": "Time your partner while he or she picks up the shapes.",
+   "words": [
+    "Time",
+    "your",
+    "partner",
+    "while",
+    "he",
+    "or",
+    "she",
+    "picks",
+    "up",
+    "the",
+    "shapes."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set10_m1.mp3",
+   "evidence": "a/set10_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "shapes__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "dig",
+   "text": "A tarsier has big eyes to see at night and long fingers to dig for food.",
+   "words": [
+    "A",
+    "tarsier",
+    "has",
+    "big",
+    "eyes",
+    "to",
+    "see",
+    "at",
+    "night",
+    "and",
+    "long",
+    "fingers",
+    "to",
+    "dig",
+    "for",
+    "food."
+   ],
+   "hl": [
+    [
+     13,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set10_m2.mp3",
+   "evidence": "a/set10_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dig__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "against",
+   "text": "The pattern of a snow leopard is hard to see against the rocks.",
+   "words": [
+    "The",
+    "pattern",
+    "of",
+    "a",
+    "snow",
+    "leopard",
+    "is",
+    "hard",
+    "to",
+    "see",
+    "against",
+    "the",
+    "rocks."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set10_m3.mp3",
+   "evidence": "a/set10_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "against__prep"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "dormouse",
+   "text": "Some animals, such as this dormouse, sleep during the cold winter.",
+   "words": [
+    "Some",
+    "animals,",
+    "such",
+    "as",
+    "this",
+    "dormouse,",
+    "sleep",
+    "during",
+    "the",
+    "cold",
+    "winter."
+   ],
+   "hl": [],
+   "audio": "a/set10_m4.mp3",
+   "evidence": "a/set10_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dormouse__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "fish",
+   "text": "Why is it helpful for fish to stay in a group?",
+   "words": [
+    "Why",
+    "is",
+    "it",
+    "helpful",
+    "for",
+    "fish",
+    "to",
+    "stay",
+    "in",
+    "a",
+    "group?"
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set10_m5.mp3",
+   "evidence": "a/set10_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "fish__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "jaws",
+   "text": "Ants have powerful jaws that help them bite and carry food.",
+   "words": [
+    "Ants",
+    "have",
+    "powerful",
+    "jaws",
+    "that",
+    "help",
+    "them",
+    "bite",
+    "and",
+    "carry",
+    "food."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set10_m6.mp3",
+   "evidence": "a/set10_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "jaws__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "legs",
+   "text": "Frogs have strong legs that help them swim and hop.",
+   "words": [
+    "Frogs",
+    "have",
+    "strong",
+    "legs",
+    "that",
+    "help",
+    "them",
+    "swim",
+    "and",
+    "hop."
+   ],
+   "hl": [
+    [
+     3,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set10_m7.mp3",
+   "evidence": "a/set10_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "legs__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "show",
+   "text": "Write a fraction to show your answer.",
+   "words": [
+    "Write",
+    "a",
+    "fraction",
+    "to",
+    "show",
+    "your",
+    "answer."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set10_m8.mp3",
+   "evidence": "a/set10_s8.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "show__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

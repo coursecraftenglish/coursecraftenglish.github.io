@@ -8,42 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "traits__noun",
-  "different__adj",
-  "survive__verb",
-  "change__verb",
-  "plant__noun"
+  "plants__noun"
  ],
  "why": {
-  "traits__noun": "traits -> \"trade\" (x2, 2:45, checked)",
-  "different__adj": "different -> \"the\" (x3, 3:36, checked)",
-  "survive__verb": "survive -> \"s\" (3:31, checked)",
-  "change__verb": "change -> \"tend\" (x2, 4:21, checked)",
-  "plant__noun": "plant -> \"plants\" (x5, 2:58, checked)",
-  "make__verb": "make -> \"made\" (3:47, checked)",
-  "grow__verb": "grow -> \"store\" (x6, 0:52, checked)"
+  "plants__noun": "plants -> \"plan\" (3:58, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "make__verb",
-  "grow__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "roots__noun",
-   "seeds__noun",
-   "ways__noun",
-   "plants__noun",
-   "homes__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 20 checked errors on 9 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "This Joshua tree and other plants in very dry places have few or no leaves.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -343,10 +314,134 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set5_ev_sentence.mp3",
+  "evidence_span": [
+   243.15,
+   247.29
+  ],
+  "evidence_heard": "this joshua two and other plants in very dry club have few observe two leaves"
  },
  "analysis": {
   "accuracy": 61.5,
   "wcpm": 36
- }
+ },
+ "evidence": {
+  "plants__noun": "a/set5_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "plants"
+  ],
+  "dropped_candidates": [
+   "act",
+   "animals",
+   "bag",
+   "banana",
+   "bean",
+   "board",
+   "bulletin",
+   "called",
+   "change",
+   "classify",
+   "conclusions",
+   "damp",
+   "dark",
+   "different",
+   "dogs",
+   "down",
+   "dry",
+   "during",
+   "flowers",
+   "forest",
+   "grow",
+   "grows",
+   "homes",
+   "investigate",
+   "joshua",
+   "kittens",
+   "large",
+   "leaves",
+   "light",
+   "live",
+   "lives",
+   "make",
+   "need",
+   "observe",
+   "offspring",
+   "parent",
+   "parents",
+   "part",
+   "parts",
+   "passed",
+   "petals",
+   "places",
+   "plant",
+   "puppies",
+   "put",
+   "roots",
+   "safe",
+   "same",
+   "seeds",
+   "shape",
+   "stay",
+   "stays",
+   "stems",
+   "store",
+   "survive",
+   "tape",
+   "thick",
+   "thing",
+   "think",
+   "towel",
+   "trait",
+   "traits",
+   "tree",
+   "turn",
+   "water",
+   "ways",
+   "weather",
+   "wet"
+  ],
+  "old_words": [
+   "traits__noun",
+   "different__adj",
+   "survive__verb",
+   "change__verb",
+   "plant__noun"
+  ],
+  "check_page": "check-set5.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "plants",
+   "text": "Other plants have few or no leaves.",
+   "words": [
+    "Other",
+    "plants",
+    "have",
+    "few",
+    "or",
+    "no",
+    "leaves."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set5_m1.mp3",
+   "evidence": "a/set5_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

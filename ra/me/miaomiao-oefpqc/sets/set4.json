@@ -8,44 +8,15 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "cycle__noun",
-  "life__noun",
-  "carry__verb",
   "move__verb",
-  "ride__verb"
+  "uses__verb"
  ],
  "why": {
-  "cycle__noun": "cycle: skipped (x2, 3:47, checked)",
-  "life__noun": "life -> \"ev\" (x3, 4:04, checked)",
-  "carry__verb": "carry -> \"had\" (2:31, checked)",
-  "move__verb": "move -> \"have\" (x2, 1:52, checked)",
-  "ride__verb": "ride -> \"arrived\" (2:40, checked)",
-  "observe__verb": "observe -> \"owes\" (2:47, checked)",
-  "hard__difficult": "hard -> \"heart\" (3:13, checked)",
-  "make__verb": "make -> \"made\" (x2, 2:05, checked)"
+  "move__verb": "move -> \"have\" (1:52, proven: 2 recognisers + clip re-check)",
+  "uses__verb": "uses -> \"used\" (2:18, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "observe__verb",
-  "hard__difficult",
-  "make__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "seeds__noun",
-   "plants__noun",
-   "kinds__noun",
-   "fruits__noun",
-   "flowers__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 21 checked errors on 7 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -477,10 +448,646 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set4_ev_sentence.mp3",
+  "evidence_span": [
+   88.65,
+   97.81
+  ],
+  "evidence_heard": "pung is a steady power inside the flowers that help make seeds"
  },
  "analysis": {
   "accuracy": 67.2,
   "wcpm": 50
- }
+ },
+ "evidence": {
+  "move__verb": "a/set4_s2.mp3",
+  "uses__verb": "a/set4_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "powder",
+   "move",
+   "uses"
+  ],
+  "dropped_candidates": [
+   "adult",
+   "animals",
+   "anise",
+   "bean",
+   "becomes",
+   "bees",
+   "begins",
+   "birds",
+   "cantaloupe",
+   "carry",
+   "coats",
+   "communicate",
+   "compare",
+   "cones",
+   "cycle",
+   "cycles",
+   "dark",
+   "diagram",
+   "dies",
+   "different",
+   "drawings",
+   "dry",
+   "drying",
+   "fall",
+   "feel",
+   "fingernail",
+   "flower",
+   "flowers",
+   "follow",
+   "food",
+   "fruits",
+   "fur",
+   "give",
+   "ground",
+   "grow",
+   "grows",
+   "hand",
+   "hard",
+   "helps",
+   "inside",
+   "instead",
+   "kind",
+   "kinds",
+   "learn",
+   "lens",
+   "life",
+   "light",
+   "lima",
+   "live",
+   "lives",
+   "make",
+   "makes",
+   "months",
+   "moved",
+   "new",
+   "observe",
+   "parent",
+   "parts",
+   "pine",
+   "places",
+   "plant",
+   "plants",
+   "pod",
+   "pollen",
+   "protect",
+   "read",
+   "redwood",
+   "ride",
+   "same",
+   "seed",
+   "seedling",
+   "seeds",
+   "shaped",
+   "shapes",
+   "shell",
+   "shells",
+   "shows",
+   "sprouts",
+   "star",
+   "stick",
+   "sticky",
+   "thin",
+   "thing",
+   "think",
+   "through",
+   "together",
+   "tree",
+   "trees",
+   "water",
+   "weeks",
+   "wet",
+   "whole",
+   "wind",
+   "years",
+   "young"
+  ],
+  "old_words": [
+   "cycle__noun",
+   "life__noun",
+   "carry__verb",
+   "move__verb",
+   "ride__verb"
+  ],
+  "check_page": "check-set4.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "powder",
+   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
+   "words": [
+    "Pollen",
+    "is",
+    "a",
+    "sticky",
+    "powder",
+    "inside",
+    "the",
+    "flower",
+    "that",
+    "helps",
+    "make",
+    "seeds."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set4.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "check": {
+    "words": [
+     "Pollen",
+     "is",
+     "a",
+     "sticky",
+     "powder",
+     "inside",
+     "the",
+     "flower",
+     "that",
+     "helps",
+     "make",
+     "seeds."
+    ],
+    "ids": [
+     12868,
+     268,
+     318,
+     257,
+     23408,
+     11913,
+     2641,
+     262,
+     15061,
+     326,
+     5419,
+     787,
+     11904,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11
+     ],
+     [
+      12,
+      13
+     ]
+    ],
+    "rv": [
+     {
+      "i": 0,
+      "ids": [
+       26902,
+       318,
+       257,
+       23408,
+       11913,
+       2641,
+       262,
+       15061,
+       326,
+       5419,
+       787,
+       11904,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11,
+        12
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       12868,
+       268,
+       318,
+       257,
+       1181,
+       11913,
+       2641,
+       262,
+       15061,
+       326,
+       5419,
+       787,
+       11904,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       12868,
+       268,
+       318,
+       257,
+       11831,
+       11913,
+       2641,
+       262,
+       15061,
+       326,
+       5419,
+       787,
+       11904,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "i": 4,
+      "ids": [
+       12868,
+       268,
+       318,
+       257,
+       23408,
+       1176,
+       2641,
+       262,
+       15061,
+       326,
+       5419,
+       787,
+       11904,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "i": 9,
+      "ids": [
+       12868,
+       268,
+       318,
+       257,
+       23408,
+       11913,
+       2641,
+       262,
+       15061,
+       326,
+       1037,
+       787,
+       11904,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "i": 10,
+      "ids": [
+       12868,
+       268,
+       318,
+       257,
+       23408,
+       11913,
+       2641,
+       262,
+       15061,
+       326,
+       5419,
+       925,
+       11904,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12,
+        13
+       ]
+      ]
+     }
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "move",
+   "text": "Wind and water can move pollen too.",
+   "words": [
+    "Wind",
+    "and",
+    "water",
+    "can",
+    "move",
+    "pollen",
+    "too."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "move__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "uses",
+   "text": "Seeds also have food inside that the new plant uses to grow.",
+   "words": [
+    "Seeds",
+    "also",
+    "have",
+    "food",
+    "inside",
+    "that",
+    "the",
+    "new",
+    "plant",
+    "uses",
+    "to",
+    "grow."
+   ],
+   "hl": [],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "uses__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

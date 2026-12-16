@@ -8,45 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "backbones__noun",
-  "mammal__noun",
-  "amphibian__noun",
-  "coverings__noun",
-  "insect__noun"
+  "bluebird__noun"
  ],
  "why": {
-  "backbones__noun": "backbones -> \"bad\" (x8, 3:24, checked)",
-  "mammal__noun": "mammal -> \"online\" (x5, 5:16, checked)",
-  "amphibian__noun": "amphibian -> \"unfavorable\" (x2, 4:42, checked)",
-  "coverings__noun": "coverings -> \"towers\" (x2, 6:00, checked)",
-  "insect__noun": "insect -> \"inside\" (x2, 2:48, checked)",
-  "classify__verb": "classify -> \"classified\" (x7, 2:17, checked)",
-  "mammals__noun": "mammals -> \"mammal\" (x2, 3:40, checked)",
-  "insects__noun": "insects -> \"inside\" (x3, 6:20, checked)"
+  "bluebird__noun": "bluebird -> \"blue\" (4:01, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "classify__verb",
-  "mammals__noun",
-  "insects__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "feeds__verb",
-   "acts__do",
-   "groups__noun",
-   "mammals__noun",
-   "animals__noun",
-   "butterflies__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 17 checked errors on 12 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Scientists classify animals into two main groups.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -173,10 +141,183 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set7_ev_sentence.mp3",
+  "evidence_span": [
+   194.49,
+   202.03
+  ],
+  "evidence_heard": "science of animal into two my group"
  },
  "analysis": {
   "accuracy": 57.2,
   "wcpm": 39
- }
+ },
+ "evidence": {
+  "bluebird__noun": "a/set7_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "bluebird"
+  ],
+  "dropped_candidates": [
+   "acts",
+   "adaptation",
+   "alike",
+   "alive",
+   "alligator",
+   "alligators",
+   "amphibian",
+   "amphibians",
+   "animal",
+   "animals",
+   "antennae",
+   "backbones",
+   "beak",
+   "beetle",
+   "begin",
+   "big",
+   "birds",
+   "body",
+   "breathe",
+   "butterflies",
+   "change",
+   "classify",
+   "climb",
+   "collage",
+   "compare",
+   "covering",
+   "coverings",
+   "cycle",
+   "cycles",
+   "dies",
+   "different",
+   "eggs",
+   "enemies",
+   "essential",
+   "explore",
+   "feathers",
+   "feeds",
+   "feel",
+   "female",
+   "fins",
+   "fish",
+   "fur",
+   "gills",
+   "group",
+   "groups",
+   "grow",
+   "grows",
+   "hair",
+   "hard",
+   "hatch",
+   "help",
+   "helps",
+   "idea",
+   "insect",
+   "insects",
+   "jellyfish",
+   "keep",
+   "kinds",
+   "lab",
+   "land",
+   "larva",
+   "legs",
+   "life",
+   "link",
+   "lion",
+   "lions",
+   "live",
+   "lives",
+   "lungs",
+   "main",
+   "makes",
+   "mammal",
+   "mammals",
+   "meet",
+   "milk",
+   "model",
+   "moist",
+   "need",
+   "needs",
+   "outer",
+   "partner's",
+   "parts",
+   "pictures",
+   "places",
+   "protect",
+   "put",
+   "question",
+   "quick",
+   "reptile",
+   "rough",
+   "safe",
+   "salamander",
+   "salmon",
+   "scientists",
+   "shell",
+   "shelter",
+   "show",
+   "skin",
+   "smell",
+   "smooth",
+   "snakes",
+   "social",
+   "stage",
+   "studies",
+   "talk",
+   "taste",
+   "thing",
+   "think",
+   "thousands",
+   "through",
+   "uses",
+   "vocabulary",
+   "water",
+   "wings",
+   "without",
+   "wonder",
+   "write",
+   "young"
+  ],
+  "old_words": [
+   "backbones__noun",
+   "mammal__noun",
+   "amphibian__noun",
+   "coverings__noun",
+   "insect__noun"
+  ],
+  "check_page": "check-set7.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "bluebird__noun"
+ ],
+ "sentences": [
+  {
+   "label": "bluebird",
+   "text": "This is a bluebird.",
+   "words": [
+    "This",
+    "is",
+    "a",
+    "bluebird."
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set7_m1.mp3",
+   "evidence": "a/set7_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bluebird__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
