@@ -7,66 +7,10 @@
  "lesson": "How Animals Eat Food, Chapter 3 Lesson 3",
  "made": "2026-12-15",
  "show": 5,
- "words": [
-  "kinds__noun",
-  "eat__verb",
-  "help__verb",
-  "essential__adj",
-  "lesson__noun"
- ],
- "why": {
-  "kinds__noun": "kinds -> \"kind\" (x3, 0:07, checked)",
-  "eat__verb": "eat -> \"eats\" (x2, 2:48, checked)",
-  "help__verb": "help -> \"have\" (x3, 3:25, checked)",
-  "essential__adj": "essential -> \"central\" (x2, 1:42, checked)",
-  "lesson__noun": "lesson -> \"lessons\" (0:00, checked)",
-  "gets__verb": "gets -> \"that\" (4:31, checked)",
-  "food__noun": "food -> \"would\" (x2, 0:04, checked)",
-  "animals__noun": "animals -> \"most\" (x4, 0:04, checked)",
-  "parts__noun": "parts -> \"pa\" (x2, 6:20, checked)",
-  "investigate__verb": "investigate -> \"event\" (5:44, checked)",
-  "meet__need": "meet -> \"means\" (x4, 5:54, checked)",
-  "classify__verb": "classify -> \"classified\" (6:15, checked)",
-  "water__noun": "water -> \"what\" (1:32, checked)",
-  "insects__noun": "insects: in the 2026-12-01 recording she/he said \"insect\" at 9:01 (x5, checked)",
-  "giraffes__noun": "giraffes: in the 2026-12-01 recording she/he said \"to\" at 3:30 (checked)",
-  "reptiles__noun": "reptiles: in the 2026-12-01 recording she/he said \"tiles\" at 4:56 (x3, checked)",
-  "ants__noun": "ants: in the 2026-12-01 recording she/he said \"and\" at 0:00 (checked)",
-  "nests__noun": "nests: in the 2026-12-01 recording she/he said \"nest\" at 4:00 (x2, checked)",
-  "spiders__noun": "spiders: in the 2026-12-01 recording she/he said \"spider\" at 8:59 (checked)",
-  "swim__verb": "swim: in the 2026-12-01 recording she/he said \"when\" at 3:12 (x2, checked)"
- },
- "queue": [
-  "gets__verb",
-  "food__noun",
-  "animals__noun",
-  "parts__noun",
-  "investigate__verb",
-  "meet__need",
-  "classify__verb",
-  "water__noun",
-  "insects__noun",
-  "giraffes__noun",
-  "reptiles__noun",
-  "ants__noun",
-  "nests__noun",
-  "spiders__noun",
-  "swim__verb"
- ],
- "sound": {
-  "id": "r74-unvoiced-th",
-  "row": 74,
-  "title": "th with no buzz",
-  "how": "In thin, think and things, the th is just air. Say th, not s, f or t.",
-  "tip": "Put your tongue between your teeth and blow, no voice: th.",
-  "audio": "../../_lib/sounds/r74-unvoiced-th.mp3",
-  "big": "th",
-  "words": [
-   "things__noun",
-   "think__verb"
-  ],
-  "why": "Sound Map #74 (Unvoiced th (thin, think, with, bath)): 4 checked errors on 2 different words in this recording (teeth -> \"teas\", \"tees\", \"te\"; things -> \"sings\"), plus think -> \"simp\" (4:16). Final -s was the sound of the last 2 sets, so this set takes the next pattern of this reading. teeth is not in the word library yet."
- },
+ "words": [],
+ "why": {},
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Carnivores have sharp teeth to rip and tear meat.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -380,10 +324,144 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set8_ev_sentence.mp3",
+  "evidence_span": [
+   220.87,
+   228.65
+  ],
+  "evidence_heard": "cowars have sharp teet to red and tail meads"
  },
  "analysis": {
   "accuracy": 67.9,
   "wcpm": 40
- }
+ },
+ "evidence": {},
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "foods",
+   "mirror"
+  ],
+  "dropped_candidates": [
+   "activity",
+   "animal",
+   "animals",
+   "ants",
+   "carnivore",
+   "carnivores",
+   "classify",
+   "claws",
+   "data",
+   "different",
+   "dried",
+   "eat",
+   "eating",
+   "eats",
+   "essential",
+   "flat",
+   "food",
+   "gets",
+   "giraffes",
+   "goat",
+   "grind",
+   "health",
+   "help",
+   "herbivore",
+   "horses",
+   "inquiry",
+   "insects",
+   "investigate",
+   "kinds",
+   "lab",
+   "lesson",
+   "live",
+   "meat",
+   "meet",
+   "nests",
+   "parts",
+   "plants",
+   "popcorn",
+   "predict",
+   "quick",
+   "rabbit",
+   "read",
+   "record",
+   "reptiles",
+   "rip",
+   "spiders",
+   "swim",
+   "tear",
+   "teeth",
+   "things",
+   "think",
+   "use",
+   "used",
+   "water",
+   "write"
+  ],
+  "old_words": [
+   "kinds__noun",
+   "eat__verb",
+   "help__verb",
+   "essential__adj",
+   "lesson__noun"
+  ],
+  "check_page": "check-set8.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "mirror",
+   "text": "Use a mirror to see which teeth you use.",
+   "words": [
+    "Use",
+    "a",
+    "mirror",
+    "to",
+    "see",
+    "which",
+    "teeth",
+    "you",
+    "use."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set8_m1.mp3",
+   "evidence": "a/set8_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  },
+  {
+   "label": "foods",
+   "text": "Compare what foods your classmates like to eat.",
+   "words": [
+    "Compare",
+    "what",
+    "foods",
+    "your",
+    "classmates",
+    "like",
+    "to",
+    "eat."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set8_m2.mp3",
+   "evidence": "a/set8_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  }
+ ]
 }
