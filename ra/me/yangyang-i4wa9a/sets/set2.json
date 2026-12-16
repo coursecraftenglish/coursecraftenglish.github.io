@@ -9,62 +9,16 @@
  "show": 5,
  "words": [
   "roots__noun",
-  "question__noun",
-  "essential__adj",
-  "compare__verb",
-  "seeds__noun"
+  "thick__adj",
+  "tree__noun"
  ],
  "why": {
-  "roots__noun": "roots -> \"which\" (x3, 4:44 part 1, checked)",
-  "question__noun": "question -> \"yeah\" (x2, 14:14 part 1, checked)",
-  "essential__adj": "essential -> \"general\" (0:25 part 2, checked)",
-  "compare__verb": "compare -> \"compile\" (7:00 part 1, checked)",
-  "seeds__noun": "seeds -> \"see\" (x4, 9:17 part 1, checked)",
-  "classify__verb": "classify -> \"class\" (1:05 part 3, checked)",
-  "observe__verb": "observe -> \"abot\" (0:59 part 1, checked)",
-  "infer__verb": "infer -> \"infra\" (1:34 part 1, checked)",
-  "describe__verb": "describe -> \"thiscrab\" (x2, 8:43 part 1, checked)",
-  "thick__adj": "thick -> \"sick\" (x2, 1:11 part 2, checked)",
-  "tree__noun": "tree -> \"street\" (x3, 0:20 part 1, checked)",
-  "different__adj": "different -> \"grow\" (2:03 part 2, checked)",
-  "plants__noun": "plants -> \"pots\" (x8, 2:35 part 1, checked)",
-  "important__adj": "important -> \"for\" (6:22 part 1, checked)",
-  "writing__verb": "writing -> \"ragging\" (7:17 part 1, checked)",
-  "named__adj": "named -> \"tname\" (7:40 part 1, checked)",
-  "fall__noun": "fall -> \"far\" (0:21 part 1, checked)",
-  "sunlight__noun": "sunlight -> \"light\" (4:27 part 1, checked)"
+  "tree__noun": "tree -> \"tray\" (17:12, proven: 2 recognisers + clip re-check)",
+  "roots__noun": "roots -> \"right\" (6:03, proven: 2 recognisers + clip re-check)",
+  "thick__adj": "thick -> \"sick\" (16:59, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "classify__verb",
-  "observe__verb",
-  "infer__verb",
-  "describe__verb",
-  "thick__adj",
-  "tree__noun",
-  "different__adj",
-  "plants__noun",
-  "important__adj",
-  "writing__verb",
-  "named__adj",
-  "fall__noun",
-  "sunlight__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "plants__noun",
-   "seeds__noun",
-   "parts__noun",
-   "types__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 6 checked errors on 5 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Draw a picture of the plant and its parts.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -399,10 +353,196 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   78.83,
+   84.77
+  ],
+  "evidence_heard": "draw a picture of the flat and its part"
  },
  "analysis": {
   "accuracy": 80.1,
   "wcpm": 36
- }
+ },
+ "evidence": {
+  "roots__noun": "a/set2_s1.mp3",
+  "thick__adj": "a/set2_s2.mp3",
+  "tree__noun": "a/set2_s2.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "wonder",
+   "tree",
+   "roots",
+   "thick"
+  ],
+  "dropped_candidates": [
+   "art",
+   "ate",
+   "beans",
+   "bryce",
+   "california's",
+   "canyon",
+   "celery",
+   "classify",
+   "classmates",
+   "collage",
+   "colored",
+   "colorful",
+   "compare",
+   "crayons",
+   "describe",
+   "different",
+   "eat",
+   "essential",
+   "explore",
+   "fall",
+   "find",
+   "flowers",
+   "food",
+   "glory",
+   "graph",
+   "grass",
+   "help",
+   "holds",
+   "important",
+   "infer",
+   "inquiry",
+   "kernels",
+   "lab",
+   "learn",
+   "leaves",
+   "lengths",
+   "lens",
+   "lesson",
+   "lettuce",
+   "link",
+   "math",
+   "measure",
+   "meet",
+   "michael",
+   "michael's",
+   "named",
+   "need",
+   "number",
+   "nutrients",
+   "observe",
+   "paper",
+   "parts",
+   "peas",
+   "photo",
+   "picture",
+   "plant",
+   "plants",
+   "put",
+   "question",
+   "quick",
+   "read",
+   "record",
+   "science",
+   "seed",
+   "seeds",
+   "sentence",
+   "sherman",
+   "space",
+   "stem",
+   "stems",
+   "strawberry",
+   "summarize",
+   "sunflower",
+   "sunlight",
+   "talk",
+   "tall",
+   "thin",
+   "think",
+   "together",
+   "trees",
+   "trunk",
+   "types",
+   "use",
+   "utah",
+   "vocabulary",
+   "words",
+   "write",
+   "writing"
+  ],
+  "old_words": [
+   "roots__noun",
+   "question__noun",
+   "essential__adj",
+   "compare__verb",
+   "seeds__noun"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "roots",
+   "text": "Roots close to the surface of the ground.",
+   "words": [
+    "Roots",
+    "close",
+    "to",
+    "the",
+    "surface",
+    "of",
+    "the",
+    "ground."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "roots__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "thick · tree",
+   "text": "The thick stem of a tree is called a trunk.",
+   "words": [
+    "The",
+    "thick",
+    "stem",
+    "of",
+    "a",
+    "tree",
+    "is",
+    "called",
+    "a",
+    "trunk."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     5,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "thick__adj",
+    "tree__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

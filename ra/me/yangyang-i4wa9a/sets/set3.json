@@ -9,49 +9,20 @@
  "show": 5,
  "words": [
   "seeds__noun",
-  "parts__noun",
-  "fruits__noun",
-  "essential__adj",
-  "compare__verb"
+  "lesson__noun",
+  "compare__verb",
+  "living__adj",
+  "think__verb"
  ],
  "why": {
-  "seeds__noun": "seeds -> \"things\" (x23, 0:16, checked)",
-  "parts__noun": "parts -> \"hearts\" (x4, 3:09, checked)",
-  "fruits__noun": "fruits -> \"boost\" (x4, 4:07, checked)",
-  "essential__adj": "essential -> \"central\" (2:51, checked)",
-  "compare__verb": "compare -> \"compiler\" (2:27, checked)",
-  "plant__noun": "plant -> \"hand\" (0:37, checked)",
-  "fruit__noun": "fruit -> \"food\" (x2, 3:58, checked)",
-  "wind__noun": "wind -> \"thing\" (7:22, checked)",
-  "carry__verb": "carry -> \"c\" (0:00, checked)",
-  "arctic__noun": "arctic -> \"architects\" (0:53, checked)",
-  "icy__adj": "icy -> \"c\" (0:00, checked)",
-  "roots__noun": "roots: in the 2026-11-08 recording she/he said \"which\" at 4:44 (part 1) (x3, checked)"
+  "lesson__noun": "lesson -> \"listen\" (0:18, proven: 2 recognisers + clip re-check)",
+  "seeds__noun": "seeds -> \"things\" (0:16, proven: 2 recognisers + clip re-check)",
+  "compare__verb": "compare -> \"compiler\" (2:27, proven: 2 recognisers + clip re-check)",
+  "living__adj": "living -> \"love\" (3:07, proven: 2 recognisers + clip re-check)",
+  "think__verb": "think -> \"things\" (7:53, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "plant__noun",
-  "fruit__noun",
-  "wind__noun",
-  "carry__verb",
-  "arctic__noun",
-  "icy__adj",
-  "roots__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "seeds__noun",
-   "plants__noun",
-   "flowers__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 3 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "How are flowers, fruits, and seeds important to plants?",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -412,10 +383,591 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   14.17,
+   18.75
+  ],
+  "evidence_heard": "how are flower fruits and things important to plant"
  },
  "analysis": {
   "accuracy": 72.9,
   "wcpm": 39
- }
+ },
+ "evidence": {
+  "seeds__noun": "a/set3_s1.mp3",
+  "lesson__noun": "a/set3_s2.mp3",
+  "compare__verb": "a/set3_s3.mp3",
+  "living__adj": "a/set3_s4.mp3",
+  "think__verb": "a/set3_s5.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "lesson",
+   "seeds",
+   "compare",
+   "living",
+   "think"
+  ],
+  "dropped_candidates": [
+   "animals",
+   "arctic",
+   "art",
+   "bean",
+   "bury",
+   "carry",
+   "chapter",
+   "chart",
+   "classify",
+   "cold",
+   "collage",
+   "covering",
+   "desert",
+   "diagram",
+   "draw",
+   "eat",
+   "essential",
+   "fewest",
+   "fill",
+   "flowers",
+   "fruit",
+   "fruits",
+   "glue",
+   "groups",
+   "grow",
+   "grows",
+   "hand",
+   "icy",
+   "important",
+   "inside",
+   "juicy",
+   "lab",
+   "label",
+   "learn",
+   "lens",
+   "lima",
+   "link",
+   "makes",
+   "maple",
+   "move",
+   "near",
+   "observe",
+   "open",
+   "outer",
+   "page",
+   "parts",
+   "peach",
+   "peaches",
+   "place",
+   "plant",
+   "plant's",
+   "plants",
+   "protected",
+   "question",
+   "quick",
+   "read",
+   "record",
+   "roots",
+   "seed",
+   "seedling",
+   "sort",
+   "squirrels",
+   "summarize",
+   "trees",
+   "vocabulary",
+   "wind",
+   "wonder"
+  ],
+  "old_words": [
+   "seeds__noun",
+   "parts__noun",
+   "fruits__noun",
+   "essential__adj",
+   "compare__verb"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "seeds",
+   "text": "How are flowers, fruits, and seeds important to plants?",
+   "words": [
+    "How",
+    "are",
+    "flowers,",
+    "fruits,",
+    "and",
+    "seeds",
+    "important",
+    "to",
+    "plants?"
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set3.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun"
+   ],
+   "check": {
+    "words": [
+     "How",
+     "are",
+     "flowers,",
+     "fruits,",
+     "and",
+     "seeds",
+     "important",
+     "to",
+     "plants?"
+    ],
+    "ids": [
+     1374,
+     389,
+     12734,
+     11,
+     15921,
+     11,
+     290,
+     11904,
+     1593,
+     284,
+     6134,
+     30
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10,
+      11
+     ]
+    ],
+    "rv": [
+     {
+      "i": 1,
+      "ids": [
+       1374,
+       307,
+       12734,
+       11,
+       15921,
+       11,
+       290,
+       11904,
+       1593,
+       284,
+       6134,
+       30
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       1374,
+       257,
+       12734,
+       11,
+       15921,
+       11,
+       290,
+       11904,
+       1593,
+       284,
+       6134,
+       30
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       1374,
+       389,
+       15061,
+       11,
+       15921,
+       11,
+       290,
+       11904,
+       1593,
+       284,
+       6134,
+       30
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       1374,
+       389,
+       15061,
+       11,
+       15921,
+       11,
+       290,
+       11904,
+       1593,
+       284,
+       6134,
+       30
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       1374,
+       389,
+       12734,
+       11,
+       5750,
+       11,
+       290,
+       11904,
+       1593,
+       284,
+       6134,
+       30
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       1374,
+       389,
+       12734,
+       11,
+       2057,
+       11,
+       290,
+       11904,
+       1593,
+       284,
+       6134,
+       30
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     }
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "lesson",
+   "text": "Lesson 2.",
+   "words": [
+    "Lesson",
+    "2."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lesson__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "compare",
+   "text": "Compare.",
+   "words": [
+    "Compare."
+   ],
+   "hl": [
+    [
+     0,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "compare__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "living",
+   "text": "Living things are made of parts.",
+   "words": [
+    "Living",
+    "things",
+    "are",
+    "made",
+    "of",
+    "parts."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "living__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "think",
+   "text": "Think, Talk, and Write.",
+   "words": [
+    "Think,",
+    "Talk,",
+    "and",
+    "Write."
+   ],
+   "hl": [
+    [
+     0,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "think__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

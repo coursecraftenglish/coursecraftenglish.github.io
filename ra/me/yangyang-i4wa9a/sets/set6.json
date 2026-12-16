@@ -8,66 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "amphibians__noun",
-  "animals__noun",
-  "birds__noun",
-  "compare__verb",
-  "fins__noun"
+  "birds__noun"
  ],
  "why": {
-  "amphibians__noun": "amphibians -> \"and\" (x6, 5:07, checked)",
-  "animals__noun": "animals -> \"antmugs\" (x10, 2:38, checked)",
-  "birds__noun": "birds -> \"but\" (x6, 3:42, checked)",
-  "compare__verb": "compare -> \"compile\" (x2, 1:10, checked)",
-  "fins__noun": "fins -> \"things\" (x2, 6:38, checked)",
-  "gills__noun": "gills -> \"tails\" (x2, 6:42, checked)",
-  "things__noun": "things -> \"them\" (3:48, checked)",
-  "essential__adj": "essential -> \"such\" (8:16, checked)",
-  "wings__noun": "wings -> \"feet\" (3:41, checked)",
-  "nests__noun": "nests -> \"nest\" (x2, 3:49, checked)",
-  "feathers__noun": "feathers -> \"flas\" (x2, 3:27, checked)",
-  "groups__noun": "groups -> \"you\" (1:13, checked)",
-  "snakes__noun": "snakes -> \"raleigh\" (5:24, checked)",
-  "different__adj": "different -> \"amphibians\" (x2, 4:03, checked)",
-  "giraffes__noun": "giraffes -> \"raft\" (2:56, checked)",
-  "shells__noun": "shells -> \"hostelsick\" (0:00, checked)",
-  "reptiles__noun": "reptiles -> \"they\" (x4, 5:10, checked)",
-  "describe__verb": "describe -> \"i\" (0:00, checked)",
-  "animal__noun": "animal -> \"i\" (x2, 0:00, checked)",
-  "types__noun": "types -> \"cars\" (x2, 2:38, checked)"
+  "birds__noun": "birds -> \"but\" (6:43, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "gills__noun",
-  "things__noun",
-  "essential__adj",
-  "wings__noun",
-  "nests__noun",
-  "feathers__noun",
-  "groups__noun",
-  "snakes__noun",
-  "different__adj",
-  "giraffes__noun",
-  "shells__noun",
-  "reptiles__noun",
-  "describe__verb",
-  "animal__noun",
-  "types__noun"
- ],
- "sound": {
-  "id": "r20-n",
-  "row": 20,
-  "title": "The n sound",
-  "how": "Say the n, even at the end: now, next, plant, sun.",
-  "tip": "Tongue tip up behind your top teeth, hum through your nose: nnn.",
-  "audio": "../../_lib/sounds/r20-n.mp3",
-  "big": "n",
-  "words": [
-   "amphibians__noun",
-   "fins__noun",
-   "ant__noun"
-  ],
-  "why": "Sound Map #20 (n = /n/): 4 checked errors on 3 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Amphibians are animals that live on land and in water.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -445,10 +392,168 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set6_ev_sentence.mp3",
+  "evidence_span": [
+   515.55,
+   522.53
+  ],
+  "evidence_heard": "ambabies babine animal that live on alone and in water"
  },
  "analysis": {
   "accuracy": 60.4,
   "wcpm": 29
- }
+ },
+ "evidence": {
+  "birds__noun": "a/set6_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "birds"
+  ],
+  "dropped_candidates": [
+   "adults",
+   "alligator",
+   "alligators",
+   "amphibian",
+   "amphibians",
+   "animal",
+   "animals",
+   "ant",
+   "ants",
+   "art",
+   "bats",
+   "bird",
+   "birth",
+   "breathe",
+   "bright",
+   "colorful",
+   "compare",
+   "contrast",
+   "describe",
+   "diagram",
+   "different",
+   "dry",
+   "ducks",
+   "eat",
+   "eggs",
+   "essential",
+   "explore",
+   "feathers",
+   "fins",
+   "fish",
+   "fly",
+   "frog",
+   "frogs",
+   "fur",
+   "gills",
+   "giraffes",
+   "groups",
+   "guess",
+   "hair",
+   "hatch",
+   "hop",
+   "insect",
+   "insects",
+   "keep",
+   "kinds",
+   "lab",
+   "land",
+   "lay",
+   "learn",
+   "lens",
+   "lesson",
+   "link",
+   "live",
+   "magazines",
+   "male",
+   "mammal",
+   "mammals",
+   "need",
+   "nests",
+   "partner",
+   "parts",
+   "peacocks",
+   "pictures",
+   "porcupines",
+   "question",
+   "quick",
+   "read",
+   "reptile",
+   "reptiles",
+   "safe",
+   "salamander",
+   "salamanders",
+   "scales",
+   "scissors",
+   "shells",
+   "smooth",
+   "snakes",
+   "sort",
+   "spider",
+   "spiders",
+   "swim",
+   "talk",
+   "things",
+   "think",
+   "together",
+   "turtle",
+   "turtles",
+   "types",
+   "under",
+   "vocabulary",
+   "water",
+   "wings",
+   "wonder",
+   "write"
+  ],
+  "old_words": [
+   "amphibians__noun",
+   "animals__noun",
+   "birds__noun",
+   "compare__verb",
+   "fins__noun"
+  ],
+  "check_page": "check-set6.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "birds",
+   "text": "Birds also have beaks to help them eat food and carry things to their nests.",
+   "words": [
+    "Birds",
+    "also",
+    "have",
+    "beaks",
+    "to",
+    "help",
+    "them",
+    "eat",
+    "food",
+    "and",
+    "carry",
+    "things",
+    "to",
+    "their",
+    "nests."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set6_m1.mp3",
+   "evidence": "a/set6_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birds__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

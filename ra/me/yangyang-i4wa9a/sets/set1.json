@@ -8,46 +8,15 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "nonliving__adj",
   "things__noun",
-  "living__adj",
-  "observe__verb",
   "plant__noun"
  ],
  "why": {
-  "nonliving__adj": "nonliving -> \"living\" (x15, 1:39, checked)",
-  "things__noun": "things -> \"sas\" (x7, 0:02, checked)",
-  "living__adj": "living -> \"it\" (x6, 7:50, checked)",
-  "observe__verb": "observe -> \"or\" (2:37, checked)",
-  "plant__noun": "plant -> \"gds\" (x5, 0:00, checked)",
-  "different__adj": "different -> \"listen\" (x2, 0:00, checked)",
-  "plants__noun": "plants -> \"and\" (x2, 0:00, checked)",
-  "survive__verb": "survive -> \"fuck\" (x2, 6:34, checked)",
-  "sort__verb": "sort -> \"short\" (3:04, checked)",
-  "classroom__noun": "classroom -> \"see\" (5:04, checked)"
+  "things__noun": "things -> \"says\" (1:39, proven: 2 recognisers + clip re-check)",
+  "plant__noun": "plant -> \"flat\" (2:10, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "different__adj",
-  "plants__noun",
-  "survive__verb",
-  "sort__verb",
-  "classroom__noun"
- ],
- "sound": {
-  "id": "r31-r",
-  "row": 31,
-  "title": "The r sound",
-  "how": "Say a clear r, not w or l: run, ran, rain, grow.",
-  "tip": "Round your lips a little and pull your tongue back, not touching anything: rrr.",
-  "audio": "../../_lib/sounds/r31-r.mp3",
-  "big": "r",
-  "words": [
-   "where__adv",
-   "root__noun",
-   "are__verb"
-  ],
-  "why": "Sound Map #31 (r = /r/): 3 checked errors on 3 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Draw a picture with living and nonliving things in it.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -425,10 +394,175 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   477.91,
+   483.13
+  ],
+  "evidence_heard": "cruel a picture is leather and nonlevel things in picture"
  },
  "analysis": {
   "accuracy": 71.4,
   "wcpm": 39
- }
+ },
+ "evidence": {
+  "things__noun": "a/set1_s1.mp3",
+  "plant__noun": "a/set1_s2.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "things",
+   "plant",
+   "bin"
+  ],
+  "dropped_candidates": [
+   "air",
+   "animals",
+   "are",
+   "art",
+   "cactus",
+   "car",
+   "change",
+   "chapter",
+   "classify",
+   "classroom",
+   "clear",
+   "different",
+   "draw",
+   "explore",
+   "find",
+   "food",
+   "grow",
+   "grows",
+   "help",
+   "hold",
+   "idea",
+   "inside",
+   "keeps",
+   "lab",
+   "learn",
+   "lesson",
+   "link",
+   "living",
+   "lot",
+   "main",
+   "need",
+   "needs",
+   "nonliving",
+   "nutrient",
+   "nutrients",
+   "observe",
+   "page",
+   "photo",
+   "plants",
+   "quick",
+   "read",
+   "rice",
+   "root",
+   "sort",
+   "sunflowers",
+   "sunlight",
+   "survive",
+   "thing",
+   "think",
+   "use",
+   "water",
+   "where",
+   "year"
+  ],
+  "old_words": [
+   "nonliving__adj",
+   "things__noun",
+   "living__adj",
+   "observe__verb",
+   "plant__noun"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "things",
+   "text": "What living and nonliving things do you see here?",
+   "words": [
+    "What",
+    "living",
+    "and",
+    "nonliving",
+    "things",
+    "do",
+    "you",
+    "see",
+    "here?"
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "things__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "plant",
+   "text": "Look at a rock and a plant.",
+   "words": [
+    "Look",
+    "at",
+    "a",
+    "rock",
+    "and",
+    "a",
+    "plant."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plant__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "bin",
+   "text": "Put the rock in a bin.",
+   "words": [
+    "Put",
+    "the",
+    "rock",
+    "in",
+    "a",
+    "bin."
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

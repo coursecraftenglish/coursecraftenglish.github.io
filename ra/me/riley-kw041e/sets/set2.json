@@ -8,43 +8,16 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "says__verb",
+  "ruby__noun",
   "lollipop__noun",
-  "screams__verb",
-  "runs__verb"
- ],
- "why": {
-  "says__verb": "says -> \"was\" (x6, 5:23, checked)",
-  "lollipop__noun": "lollipop -> \"logo\" (x7, 2:55, checked)",
-  "screams__verb": "screams -> \"twins\" (x4, 0:16, checked)",
-  "runs__verb": "runs -> \"ran\" (x4, 4:47, checked)",
-  "things__noun": "things -> \"it\" (3:07, checked)",
-  "hands__noun": "hands -> \"hand\" (x2, 5:27, checked)",
-  "games__noun": "games -> \"game\" (x2, 2:24, checked)",
-  "gives__verb": "gives -> \"for\" (2:43, checked)",
-  "chocolates__noun": "chocolates -> \"chocolate\" (2:46, checked)",
-  "brings__verb": "brings -> \"bring\" (6:06, checked)",
-  "chairs__noun": "chairs -> \"remote\" (2:27, checked)",
-  "hear__verb": "hear -> \"heard\" (x2, 4:27, checked)",
-  "toys__noun": "toys -> \"hung\" (x2, 7:24, checked)",
-  "eats__verb": "eats -> \"is\" (x2, 0:00, checked)",
-  "way__noun": "way -> \"went\" (2:57, checked)",
-  "night__noun": "night -> \"right\" (3:33, checked)"
- },
- "queue": [
-  "things__noun",
-  "hands__noun",
-  "games__noun",
-  "gives__verb",
-  "chocolates__noun",
-  "brings__verb",
-  "chairs__noun",
-  "hear__verb",
-  "toys__noun",
-  "eats__verb",
-  "way__noun",
   "night__noun"
  ],
+ "why": {
+  "lollipop__noun": "lollipop -> \"lily\" (3:24, proven: 2 recognisers + clip re-check)",
+  "ruby__noun": "ruby -> \"red\" (3:18, proven: 2 recognisers + clip re-check)",
+  "night__noun": "night -> \"right\" (3:33, proven: 2 recognisers + clip re-check)"
+ },
+ "queue": [],
  "sound": {
   "id": "final-s",
   "row": 11,
@@ -54,14 +27,10 @@
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "parties__noun",
-   "games__noun",
-   "hands__noun",
-   "brings__verb",
-   "runs__verb",
-   "friends__noun"
+   "i_m__contr",
+   "night__noun"
   ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 6 checked errors on 6 different words in this recording."
+  "why": "pattern consonant on 2 proven words: i'm, night"
  },
  "sentence": {
   "text": "Inside there are chocolates and candies, a whistle, a ruby ring, and a big red lollipop!",
@@ -706,10 +675,285 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   165.61,
+   173.13
+  ],
+  "evidence_heard": "said it was chocolate and feather i whisper a red grey and a big red logo"
  },
  "analysis": {
   "accuracy": 62.2,
   "wcpm": 52
- }
+ },
+ "evidence": {
+  "ruby__noun": "a/set2_s1.mp3",
+  "lollipop__noun": "a/set2_s2.mp3",
+  "night__noun": "a/set2_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "lollipop",
+   "i'm",
+   "there's",
+   "ruby",
+   "night"
+  ],
+  "dropped_candidates": [
+   "across",
+   "already",
+   "ami",
+   "aside",
+   "ate",
+   "bags",
+   "bedtime",
+   "beg",
+   "begging",
+   "big",
+   "birthday",
+   "boots",
+   "born",
+   "bring",
+   "brings",
+   "brought",
+   "cake",
+   "call",
+   "can't",
+   "candies",
+   "car",
+   "chairs",
+   "chocolates",
+   "choice",
+   "closet",
+   "coats",
+   "cream",
+   "cries",
+   "cry",
+   "crying",
+   "dining",
+   "doesn't",
+   "don't",
+   "door",
+   "during",
+   "eats",
+   "else",
+   "fair",
+   "falls",
+   "fine",
+   "fool",
+   "fridge",
+   "friend's",
+   "friends",
+   "front",
+   "games",
+   "girls",
+   "gives",
+   "going",
+   "greedy",
+   "green",
+   "hands",
+   "hard",
+   "hear",
+   "help",
+   "herself",
+   "hides",
+   "hips",
+   "i've",
+   "ice",
+   "inside",
+   "invitation",
+   "invitations",
+   "invite",
+   "invited",
+   "it's",
+   "kitchen",
+   "known",
+   "last",
+   "laugh",
+   "listen",
+   "little",
+   "living",
+   "mine",
+   "mom",
+   "musical",
+   "parties",
+   "party",
+   "plead",
+   "puts",
+   "quick",
+   "rat",
+   "really",
+   "red",
+   "ring",
+   "room",
+   "rubina",
+   "run",
+   "runs",
+   "sally",
+   "sally's",
+   "sana",
+   "save",
+   "says",
+   "scoots",
+   "screams",
+   "sees",
+   "shame",
+   "sharing",
+   "she's",
+   "shelf",
+   "shoulder",
+   "shove",
+   "sister",
+   "sofa",
+   "something",
+   "sound",
+   "stick",
+   "stuck",
+   "tap",
+   "taste",
+   "thanks",
+   "that's",
+   "they'll",
+   "thing",
+   "things",
+   "thinks",
+   "through",
+   "throw",
+   "toys",
+   "triangle",
+   "trying",
+   "turn",
+   "wanna",
+   "want",
+   "watch",
+   "waving",
+   "way",
+   "we're",
+   "weird",
+   "what's",
+   "whistle",
+   "win",
+   "won't",
+   "wouldn't",
+   "yelling",
+   "you'll"
+  ],
+  "old_words": [
+   "says__verb",
+   "lollipop__noun",
+   "screams__verb",
+   "runs__verb"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "ruby",
+   "text": "By bedtime, her candies are all gone, her whistle is broken, and the ruby in her ring is missing.",
+   "words": [
+    "By",
+    "bedtime,",
+    "her",
+    "candies",
+    "are",
+    "all",
+    "gone,",
+    "her",
+    "whistle",
+    "is",
+    "broken,",
+    "and",
+    "the",
+    "ruby",
+    "in",
+    "her",
+    "ring",
+    "is",
+    "missing."
+   ],
+   "hl": [
+    [
+     13,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ruby__noun"
+   ]
+  },
+  {
+   "label": "lollipop",
+   "text": "I put my big red lollipop on the top shelf of the fridge to have in the morning.",
+   "words": [
+    "I",
+    "put",
+    "my",
+    "big",
+    "red",
+    "lollipop",
+    "on",
+    "the",
+    "top",
+    "shelf",
+    "of",
+    "the",
+    "fridge",
+    "to",
+    "have",
+    "in",
+    "the",
+    "morning."
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lollipop__noun"
+   ]
+  },
+  {
+   "label": "night",
+   "text": "All night I dream about how good it will taste.",
+   "words": [
+    "All",
+    "night",
+    "I",
+    "dream",
+    "about",
+    "how",
+    "good",
+    "it",
+    "will",
+    "taste."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "night__noun"
+   ]
+  }
+ ]
 }

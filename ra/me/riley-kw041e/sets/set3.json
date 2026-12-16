@@ -8,69 +8,15 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "things__noun",
-  "rangers__noun",
   "needed__verb",
-  "bugs__insect",
-  "rhinos__noun"
+  "drank__verb"
  ],
  "why": {
-  "things__noun": "things -> \"since\" (x3, 3:51, checked)",
-  "rangers__noun": "rangers -> \"girls\" (x3, 3:07, checked)",
-  "needed__verb": "needed -> \"needs\" (x5, 2:48, checked)",
-  "bugs__insect": "bugs -> \"baby\" (x3, 7:58, checked)",
-  "rhinos__noun": "rhinos -> \"reno\" (x2, 5:39, checked)",
-  "baths__noun": "baths -> \"bath\" (x2, 8:31, checked)",
-  "called__verb": "called -> \"can\" (x2, 0:38, checked)",
-  "knew__verb": "knew -> \"new\" (x2, 1:07, checked)",
-  "wanted__verb": "wanted -> \"want\" (x3, 3:43, checked)",
-  "shrubs__noun": "shrubs -> \"boy\" (6:05, checked)",
-  "twigs__noun": "twigs -> \"bohem\" (6:07, checked)",
-  "calf__noun": "calf -> \"off\" (x3, 7:16, checked)",
-  "stays__verb": "stays -> \"starved\" (7:19, checked)",
-  "watches__verb": "watches -> \"watch\" (7:26, checked)",
-  "rhinoceros__noun": "rhinoceros -> \"runner\" (9:41, checked)",
-  "became__verb": "became -> \"become\" (x2, 1:45, checked)",
-  "animal__noun": "animal -> \"haruelo\" (2:53, checked)",
-  "worked__verb": "worked -> \"were\" (3:09, checked)",
-  "big__adj": "big -> \"papp\" (0:00, checked)",
-  "really__adv": "really -> \"very\" (5:41, checked)"
+  "drank__verb": "drank -> \"drink\" (4:03, proven: 2 recognisers + clip re-check)",
+  "needed__verb": "needed -> \"needs\" (2:48, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "baths__noun",
-  "called__verb",
-  "knew__verb",
-  "wanted__verb",
-  "shrubs__noun",
-  "twigs__noun",
-  "calf__noun",
-  "stays__verb",
-  "watches__verb",
-  "rhinoceros__noun",
-  "became__verb",
-  "animal__noun",
-  "worked__verb",
-  "big__adj",
-  "really__adv"
- ],
- "sound": {
-  "id": "past-ed",
-  "row": 42,
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
-  "words": [
-   "lived__verb",
-   "needed__verb",
-   "worked__verb",
-   "searched__verb",
-   "wanted__verb",
-   "loved__verb"
-  ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 12 checked errors on 9 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "When a rhino rolls in the mud, it is called wallowing.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -503,10 +449,206 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   515.09,
+   520.31
+  ],
+  "evidence_heard": "where a vinyl roll in the ma it is called swish"
  },
  "analysis": {
   "accuracy": 73.7,
   "wcpm": 48
- }
+ },
+ "evidence": {
+  "needed__verb": "a/set3_s1.mp3",
+  "drank__verb": "a/set3_s2.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "drank",
+   "needed"
+  ],
+  "dropped_candidates": [
+   "animal",
+   "animals",
+   "arrived",
+   "ate",
+   "away",
+   "baths",
+   "became",
+   "begged",
+   "best",
+   "between",
+   "big",
+   "biting",
+   "blind",
+   "body",
+   "brought",
+   "bugs",
+   "calf",
+   "called",
+   "climb",
+   "conservancy",
+   "danger",
+   "dries",
+   "ears",
+   "eat",
+   "everyone",
+   "free",
+   "friend",
+   "full",
+   "fun",
+   "gallon",
+   "girl",
+   "grown",
+   "helped",
+   "hook",
+   "hungry",
+   "instead",
+   "kenya",
+   "knew",
+   "learned",
+   "leaves",
+   "licked",
+   "lip",
+   "lived",
+   "lola",
+   "lot",
+   "loved",
+   "meal",
+   "months",
+   "mother's",
+   "mud",
+   "often",
+   "once",
+   "people",
+   "pet",
+   "pick",
+   "place",
+   "posed",
+   "protect",
+   "protects",
+   "puppies",
+   "puppy",
+   "rangers",
+   "real",
+   "really",
+   "rhino",
+   "rhinoceros",
+   "rhinos",
+   "roam",
+   "rolls",
+   "run",
+   "safe",
+   "searched",
+   "shaped",
+   "shrubs",
+   "shy",
+   "skin",
+   "smell",
+   "smelled",
+   "spent",
+   "started",
+   "stayed",
+   "stays",
+   "sticks",
+   "strong",
+   "sun",
+   "sunscreen",
+   "sure",
+   "things",
+   "tried",
+   "twigs",
+   "upper",
+   "used",
+   "usually",
+   "walking",
+   "wallow",
+   "wallowing",
+   "wandered",
+   "wanted",
+   "watches",
+   "wild",
+   "wildlife",
+   "wore",
+   "worked",
+   "wrap"
+  ],
+  "old_words": [
+   "things__noun",
+   "rangers__noun",
+   "needed__verb",
+   "bugs__insect",
+   "rhinos__noun"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "needed",
+   "text": "Lola needed food and could become a meal for a lion or another hungry animal.",
+   "words": [
+    "Lola",
+    "needed",
+    "food",
+    "and",
+    "could",
+    "become",
+    "a",
+    "meal",
+    "for",
+    "a",
+    "lion",
+    "or",
+    "another",
+    "hungry",
+    "animal."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "needed__verb"
+   ]
+  },
+  {
+   "label": "drank",
+   "text": "Lola drank a bottle five times a day.",
+   "words": [
+    "Lola",
+    "drank",
+    "a",
+    "bottle",
+    "five",
+    "times",
+    "a",
+    "day."
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "drank__verb"
+   ]
+  }
+ ]
 }

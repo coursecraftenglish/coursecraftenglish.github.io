@@ -8,61 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "plants__noun",
-  "rain__noun",
-  "forest__noun",
-  "live__verb",
-  "leaves__plant"
+  "water__noun"
  ],
  "why": {
-  "plants__noun": "plants -> \"plant\" (x14, 1:05, checked)",
-  "rain__noun": "rain -> \"when\" (x5, 5:05, checked)",
-  "forest__noun": "forest -> \"rainforest\" (x5, 2:15, checked)",
-  "live__verb": "live -> \"from\" (x7, 2:12, checked)",
-  "leaves__plant": "leaves -> \"leave\" (x2, 4:18, checked)",
-  "observe__verb": "observe -> \"reserve\" (0:00, checked)",
-  "happens__verb": "happens -> \"and\" (0:00, checked)",
-  "studies__verb": "studies -> \"distancing\" (7:25, checked)",
-  "flowers__noun": "flowers -> \"the\" (0:00, checked)",
-  "falls__verb": "falls -> \"thought\" (3:33, checked)",
-  "melts__verb": "melts -> \"placed\" (0:00, checked)",
-  "survive__verb": "survive -> \"large\" (x3, 4:30, checked)",
-  "water__noun": "water -> \"what\" (x2, 0:49, checked)",
-  "plant__noun": "plant -> \"i\" (x2, 0:35, checked)",
-  "day__noun": "day -> \"this\" (0:00, checked)",
-  "use__verb": "use -> \"these\" (10:10, checked)",
-  "tell__verb": "tell -> \"help\" (10:11, checked)",
-  "wet__adj": "wet -> \"what\" (1:35, checked)"
+  "water__noun": "water -> \"what\" (0:49, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "observe__verb",
-  "happens__verb",
-  "studies__verb",
-  "flowers__noun",
-  "falls__verb",
-  "melts__verb",
-  "survive__verb",
-  "water__noun",
-  "plant__noun",
-  "day__noun",
-  "use__verb",
-  "tell__verb",
-  "wet__adj"
- ],
- "sound": {
-  "id": "r31-r",
-  "row": 31,
-  "title": "The r sound",
-  "how": "Say a clear r, not w or l: run, ran, rain, grow.",
-  "tip": "Round your lips a little and pull your tongue back, not touching anything: rrr.",
-  "audio": "../../_lib/sounds/r31-r.mp3",
-  "big": "r",
-  "words": [
-   "where__adv",
-   "grow__verb"
-  ],
-  "why": "Sound Map #31 (r = /r/): 4 checked errors on 2 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Other plants live in the rain forest.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -341,10 +293,144 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set5_ev_sentence.mp3",
+  "evidence_span": [
+   197.35,
+   200.77
+  ],
+  "evidence_heard": "a plant live in the rain rainforest"
  },
  "analysis": {
   "accuracy": 65.9,
   "wcpm": 29
- }
+ },
+ "evidence": {
+  "water__noun": "a/set5_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "water"
+  ],
+  "dropped_candidates": [
+   "anywhere",
+   "arctic",
+   "arizona",
+   "buy",
+   "cents",
+   "classify",
+   "coins",
+   "cold",
+   "count",
+   "day",
+   "desert",
+   "deserts",
+   "draw",
+   "dry",
+   "earth",
+   "explore",
+   "extra",
+   "falls",
+   "flowers",
+   "forest",
+   "freezer",
+   "fruit",
+   "garden",
+   "grow",
+   "happens",
+   "help",
+   "hot",
+   "icy",
+   "inquiry",
+   "jasmine",
+   "know",
+   "lab",
+   "labeled",
+   "learn",
+   "leaves",
+   "lesson",
+   "lime",
+   "live",
+   "math",
+   "melts",
+   "north",
+   "observe",
+   "parts",
+   "place",
+   "places",
+   "plant",
+   "plant's",
+   "plants",
+   "pointy",
+   "pole",
+   "predict",
+   "put",
+   "quick",
+   "rain",
+   "read",
+   "record",
+   "safe",
+   "sale",
+   "science",
+   "shape",
+   "small",
+   "snow",
+   "social",
+   "spiny",
+   "store",
+   "studies",
+   "sunny",
+   "surface",
+   "survive",
+   "tell",
+   "thick",
+   "think",
+   "use",
+   "wet",
+   "where",
+   "wind",
+   "worth",
+   "write",
+   "writing"
+  ],
+  "old_words": [
+   "plants__noun",
+   "rain__noun",
+   "forest__noun",
+   "live__verb",
+   "leaves__plant"
+  ],
+  "check_page": "check-set5.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "water",
+   "text": "Water only one of the plants.",
+   "words": [
+    "Water",
+    "only",
+    "one",
+    "of",
+    "the",
+    "plants."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set5_m1.mp3",
+   "evidence": "a/set5_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "water__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
