@@ -1,9 +1,11 @@
 /* Personal practice pages (Teacher Omar). One personal link = the child's HOME (list of practice sets, newest first).
    Each set = one analysed recording (sets/<id>.json), opened at #set=<id>. Word cards come from the shared library (ra/_lib/words/<key>/),
    incl. WORD PARTS (card.json "parts": chunks, sound spellings, stress, tip, part clips).
-   Dec 15, 2026 (Omar): a part plays ONLY its own verified sound (parts.version>=2 and chunk v:1). A part without a
-   verified sound is shown but NOT clickable and "Play all parts" skips it. The whole word is NEVER played for a part
-   (the old slow-word fallback is gone). Every practice word has an "In my reading" clip cut from the child's own
+   Dec 15, 2026 (Omar, v6): each practice word also gets its BOOK SENTENCE (D.sentences: text, words, hl = red target letters,
+   audio = model from the narration or the narrator's TTS, evidence = the child's own whole-sentence clip; the Words-section
+   "In my reading" plays that same whole-sentence clip). Word parts: the word-parts breakdown is shown ONLY when EVERY part has its own verified sound
+   (parts.version>=2 and every chunk v:1). If ANY part is unverified there is NO breakdown: the card shows the whole word
+   as one sound (clip.mp3) + the slow turtle whole word. A part button never plays the whole word; no unclickable parts. Every practice word has an "In my reading" clip cut from the child's own
    recording (set json "evidence"), and the sentence can have the child's attempt (sentence.evidence).
    Say it = the read-along / phonics-site engine (Whisper tiny.en on the phone; no audio ever leaves the phone).
    Stars live only in this phone's localStorage: per set, and a word with ★★★ in any set counts as mastered everywhere. */
@@ -102,7 +104,14 @@ function drawSound(){const s=D.sound;$('secSound').hidden=!s;let n=0;['secWords'
   const g=$('sgrid');g.innerHTML='';s.words.forEach(k=>g.appendChild(wcell(k)))}
 function drawMine(){const p=setProgress(SID,D);$('mystars').innerHTML='<b>★ '+p.got+' / '+p.max+'</b> stars in this set';drawWall($('wall'),$('wallnote'))}
 function redraw(){if(!D)return;drawWords();drawSound();drawMine()}
-function drawSetPage(){redraw();S=D.sentence;$('snote').textContent=S.note;drawSent(null);msg2('');sme.hidden=true;sentRec=null;
+let SL=[];   // Dec 15 (Omar): one sentence per practice word (the book sentence, target part in red, model audio, the child's own clip) + the smooth-reading sentence
+function drawSetPage(){redraw();SL=(D.sentences||[]).slice();if(D.sentence&&!SL.some(x=>x.text===D.sentence.text))SL.push(D.sentence);
+  const tb=$('stabs');tb.innerHTML='';tb.hidden=SL.length<2;
+  const h=$('secSent').querySelector('h2 .ttl');if(h)h.textContent=SL.length>1?'Read the sentences':'Read it smoothly';
+  SL.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.className='stab';b.textContent=(i+1)+(x.label?' · '+x.label:'');b.onclick=()=>pickSent(i);tb.appendChild(b)});
+  pickSent(0)}
+function pickSent(i){if(rec)rec.stop();stopAll();S=SL[i];document.querySelectorAll('#stabs .stab').forEach((b,j)=>b.classList.toggle('on',j===i));
+  $('snote').textContent=S.note||'';drawSent(null);msg2('');sme.hidden=true;sentRec=null;$('shear').hidden=!S.audio;
   const se=$('sev');if(se){se.hidden=!S.evidence;se.onclick=()=>{if(S.evidence)playEv(se,S.evidence)}}}
 $('back').onclick=$('back2').onclick=e=>{e.preventDefault();location.hash='';if(location.hash)location.hash='';showHome()};
 
@@ -120,25 +129,33 @@ let toastT=null;function toast(t,ms){let el=document.querySelector('.toast');if(
 const sheet=$('sheet');let sel=null,selParts=null;
 const chunksEl=$('chunks'),ctip=$('ctip');
 const WHOLE=/^(clip|slow)\.mp3$/i;   // whole-word files: never a part sound
-function partsOf(c,k){   // card.json parts -> [{t,say,clip,a,b,ok}] (a,b = letter span). No parts -> null (no row, never the whole word)
+function partsOf(c,k){   // Omar Dec 15 (final): show the breakdown ONLY when EVERY part has a real verified sound.
+  // If any part is not verified: no breakdown at all, just the whole word as one sound + the slow (turtle) whole word.
+  const w=(c&&c.word)||label(k),whole={whole:true,list:[{t:w,say:'',clip:clip(k),ok:true,a:0,b:w.length}],stress:null,tip:''};
   if(c&&c.parts&&c.parts.chunks&&c.parts.chunks.length>1){const v2=(c.parts.version||1)>=2;let a=0;
-    return {list:c.parts.chunks.map(x=>{const ok=v2&&x.v===1&&!!x.clip&&!WHOLE.test(x.clip);
-      const o={t:x.t,say:x.say,clip:ok?LIB+k+'/'+x.clip:null,ok,a,b:a+x.t.length};a+=x.t.length;return o}),stress:c.parts.stress,tip:c.parts.tip||''}}
-  return null}
+    const list=c.parts.chunks.map(x=>{const ok=v2&&x.v===1&&!!x.clip&&!WHOLE.test(x.clip);
+      const o={t:x.t,say:x.say,clip:ok?LIB+k+'/'+x.clip:null,ok,a,b:a+x.t.length};a+=x.t.length;return o});
+    if(list.every(x=>x.ok))return {list,stress:c.parts.stress,tip:c.parts.tip||''}}
+  return whole}
 function drawChunks(p,red){chunksEl.innerHTML='';if(!p){chunksEl.hidden=true;return}chunksEl.hidden=false;
   const row=document.createElement('div');row.className='crow';
+  if(p.whole){const x=p.list[0];
+    const b=document.createElement('button');b.type='button';b.className='chunk whole'+(red?(red[0]?' bad':' ok'):'');b.dataset.i=0;
+    b.innerHTML='<span class="ct"></span><span class="cs">🔊 whole word</span>';b.querySelector('.ct').textContent=x.t;b.setAttribute('aria-label','Hear the whole word: '+x.t);b.onclick=()=>playPart(0);row.appendChild(b);
+    const t=document.createElement('button');t.type='button';t.className='chunk turtle';t.id='turtle';t.innerHTML='<span class="ct">🐢</span><span class="cs">slow</span>';t.setAttribute('aria-label','Hear the whole word slowly');
+    t.onclick=()=>{if(!sel)return;stopAll();t.classList.add('lit');play(clip(sel),0.7,()=>t.classList.remove('lit'))};row.appendChild(t);
+    chunksEl.appendChild(row);ctip.textContent='';ctip.hidden=true;return}
   p.list.forEach((x,i)=>{if(i){const d=document.createElement('span');d.className='cdot';d.textContent='·';d.setAttribute('aria-hidden','true');row.appendChild(d)}
-    const b=document.createElement(x.ok?'button':'span');if(x.ok)b.type='button';b.className='chunk'+(x.ok?'':' off')+(p.stress===i?' str':'')+(red?(red[i]?' bad':' ok'):'');b.dataset.i=i;
+    const b=document.createElement('button');b.type='button';b.className='chunk'+(p.stress===i?' str':'')+(red?(red[i]?' bad':' ok'):'');b.dataset.i=i;
     b.innerHTML='<span class="ct"></span><span class="cs"></span>';b.querySelector('.ct').textContent=x.t;b.querySelector('.cs').textContent=x.say;
-    b.setAttribute('aria-label','Part '+(i+1)+': '+x.t+(x.say?', say '+x.say:'')+(p.stress===i?', the strong part':'')+(x.ok?'':', no sound for this part yet'));
-    if(x.ok)b.onclick=()=>playPart(i);else{b.setAttribute('aria-disabled','true');b.title='No sound for this part yet'}row.appendChild(b)});
+    b.setAttribute('aria-label','Part '+(i+1)+': '+x.t+(x.say?', say '+x.say:'')+(p.stress===i?', the strong part':''));
+    b.onclick=()=>playPart(i);row.appendChild(b)});
   chunksEl.appendChild(row);
-  if(p.list.filter(x=>x.ok).length>=1){const all=document.createElement('button');all.type='button';all.className='btn allp';all.id='allp';all.textContent='▶ Play all parts';all.onclick=playAll;chunksEl.appendChild(all)}
-  if(p.list.some(x=>!x.ok)){const n=document.createElement('p');n.className='coff';n.textContent='A dashed part has no sound yet.';chunksEl.appendChild(n)}
+  const all=document.createElement('button');all.type='button';all.className='btn allp';all.id='allp';all.textContent='▶ Play all parts';all.onclick=playAll;chunksEl.appendChild(all);
   ctip.textContent=p.tip?('💡 '+p.tip):'';ctip.hidden=!p.tip}
 function lightOnly(i){chunksEl.querySelectorAll('.chunk').forEach(b=>b.classList.toggle('lit',+b.dataset.i===i||i==='all'))}
 function playPart(i){if(!selParts||!selParts.list[i].ok)return;stopAll();lightOnly(i);play(selParts.list[i].clip,1,()=>lightOnly(-1))}
-function playAll(){if(!selParts)return;stopAll();const L=selParts.list;let i=0,dead=false,t=null;
+function playAll(){if(!selParts||selParts.whole)return;stopAll();const L=selParts.list;let i=0,dead=false,t=null;
   const me={cancel(){dead=true;clearTimeout(t);lightOnly(-1)}};
   function next(){if(dead)return;
     while(i<L.length&&!L[i].ok)i++;   // parts without a verified sound are skipped (never the whole word)
@@ -337,10 +354,12 @@ $('splay').onclick=()=>{if(D&&D.sound)play(D.sound.audio,1)};
 
 /* ---------- sentence ---------- */
 let S=null;const srec=$('srec'),sme=$('sme'),smsg2=$('smsg2');let sentRec=null,sentStarting=false;
-function drawSent(red){const el=$('stext');el.innerHTML='';
-  S.check.words.forEach((w,i)=>{if(i)el.appendChild(document.createTextNode(' '));const s=document.createElement('span');s.className='wd'+(red==null?'':red[i]?' bad':' ok');s.textContent=w;el.appendChild(s)})}
+function drawSent(red){const el=$('stext');el.innerHTML='';const ws=S.check&&S.check.words?S.check.words:S.words;const hl=S.hl||[];
+  ws.forEach((w,i)=>{if(i)el.appendChild(document.createTextNode(' '));const s=document.createElement('span');s.className='wd'+(red==null?'':red[i]?' bad':' ok');
+    const H=hl.filter(h=>h[0]===i).sort((a,b)=>a[1]-b[1]);if(!H.length)s.textContent=w;else{let p=0;H.forEach(h=>{if(h[1]>p)s.appendChild(document.createTextNode(w.slice(p,h[1])));const t=document.createElement('span');t.className='tg';t.textContent=w.slice(h[1],h[2]);s.appendChild(t);p=h[2]});if(p<w.length)s.appendChild(document.createTextNode(w.slice(p)))}
+    el.appendChild(s)})}
 function msg2(t,good){smsg2.textContent=t||'';smsg2.className='smsg'+(good?' good':'')}
-$('shear').onclick=()=>play(S.audio,1);
+$('shear').onclick=()=>{if(S.audio)play(S.audio,1)};
 sme.onclick=()=>playBuf(sentRec);
 srec.onclick=function(){
   if(rec){rec.stop();return}
@@ -358,7 +377,7 @@ srec.onclick=function(){
       if(!heard){msg2('I didn’t hear you. Tap 🎤 Record and read it out loud.');return}
       const st=S_(sid);st.sent.n=(st.sent.n||0)+1;st.sent.t=Date.now();save();
       ready.then(r=>{
-        if(r instanceof Error||scorerOff()||!window.MT.ready()){msg2('Great reading! Tap ▶ Hear yourself, then 🔊 Hear it, and compare.',true);return}
+        if(r instanceof Error||scorerOff()||!window.MT.ready()||!(S.check&&S.check.ids)){msg2('Great reading! Tap ▶ Hear yourself, then 🔊 Hear it, and compare.',true);return}
         msg2('Listening…');srec.disabled=true;
         return window.MT.to16k(buf).then(x=>window.MT.scoreSent(x,S.check)).then(res=>{srec.disabled=false;
           const red=res.words.map(v=>v<S.check.ok);window.__ppSent={words:res.words,red};drawSent(red);
