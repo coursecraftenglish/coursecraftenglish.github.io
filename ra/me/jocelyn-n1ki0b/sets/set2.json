@@ -8,54 +8,15 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "parts__noun",
   "essential__adj",
-  "kinds__noun",
-  "plants__noun"
+  "spread__verb"
  ],
  "why": {
-  "parts__noun": "parts -> \"hearts\" (x6, 0:25, checked)",
-  "essential__adj": "essential -> \"isn't\" (x3, 1:31, checked)",
-  "kinds__noun": "kinds -> \"kind\" (x3, 2:35, checked)",
-  "plants__noun": "plants -> \"plant\" (x11, 6:08, checked)",
-  "leaves__plant": "leaves -> \"these\" (x3, 1:39, checked)",
-  "describe__verb": "describe -> \"parts\" (x2, 5:44, checked)",
-  "compare__verb": "compare -> \"compared\" (6:20, checked)",
-  "roots__noun": "roots -> \"fruit\" (2:57, checked)",
-  "summarize__verb": "summarize -> \"some\" (5:27, checked)",
-  "seeds__noun": "seeds -> \"seat\" (x3, 8:41, checked)",
-  "stems__noun": "stems -> \"spons\" (x2, 0:55, checked)",
-  "thick__adj": "thick -> \"sing\" (x2, 12:46, checked)",
-  "writing__verb": "writing -> \"sand\" (6:32, checked)",
-  "meet__need": "meet -> \"ground\" (6:38, checked)"
+  "essential__adj": "essential -> \"isn't\" (1:31, proven: 2 recognisers + clip re-check)",
+  "spread__verb": "spread -> \"spares\" (13:04, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "leaves__plant",
-  "describe__verb",
-  "compare__verb",
-  "roots__noun",
-  "summarize__verb",
-  "seeds__noun",
-  "stems__noun",
-  "thick__adj",
-  "writing__verb",
-  "meet__need"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "kinds__noun",
-   "plants__noun",
-   "others__adj"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 5 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "How do plant parts help plants?",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -301,10 +262,187 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   93.27,
+   97.61
+  ],
+  "evidence_heard": "how do plants part how plant"
  },
  "analysis": {
   "accuracy": 75.2,
   "wcpm": 35
- }
+ },
+ "evidence": {
+  "essential__adj": "a/set2_s1.mp3",
+  "spread__verb": "a/set2_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "essential",
+   "celery",
+   "spread"
+  ],
+  "dropped_candidates": [
+   "beans",
+   "bryce",
+   "building",
+   "california's",
+   "called",
+   "canyon",
+   "communicate",
+   "compare",
+   "corn",
+   "crayons",
+   "data",
+   "describe",
+   "diagram",
+   "different",
+   "draw",
+   "explore",
+   "general",
+   "gently",
+   "glory",
+   "graph",
+   "help",
+   "helps",
+   "kernels",
+   "kinds",
+   "lab",
+   "leaves",
+   "lengths",
+   "lens",
+   "lesson",
+   "lily",
+   "math",
+   "meet",
+   "michael",
+   "morning",
+   "need",
+   "nutrients",
+   "observe",
+   "others",
+   "parts",
+   "peas",
+   "photo",
+   "picture",
+   "plant",
+   "plants",
+   "pull",
+   "read",
+   "record",
+   "remember",
+   "roots",
+   "science",
+   "seed",
+   "seeds",
+   "sequoia",
+   "sherman",
+   "sizes",
+   "soil",
+   "sorted",
+   "stem",
+   "stems",
+   "summarize",
+   "sunflower",
+   "sunlight",
+   "tall",
+   "tallest",
+   "thick",
+   "thin",
+   "think",
+   "together",
+   "tree",
+   "use",
+   "utah",
+   "valley",
+   "vocabulary",
+   "water",
+   "write",
+   "writing"
+  ],
+  "old_words": [
+   "parts__noun",
+   "essential__adj",
+   "kinds__noun",
+   "plants__noun"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "spread__verb"
+ ],
+ "sentences": [
+  {
+   "label": "essential",
+   "text": "Essential Question.",
+   "words": [
+    "Essential",
+    "Question."
+   ],
+   "hl": [],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "essential__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "celery",
+   "text": "Put celery in colored water.",
+   "words": [
+    "Put",
+    "celery",
+    "in",
+    "colored",
+    "water."
+   ],
+   "hl": [
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "spread",
+   "text": "Other plants, like grass, spread out along the ground.",
+   "words": [
+    "Other",
+    "plants,",
+    "like",
+    "grass,",
+    "spread",
+    "out",
+    "along",
+    "the",
+    "ground."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "spread__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

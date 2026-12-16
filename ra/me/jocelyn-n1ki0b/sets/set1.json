@@ -8,51 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "nonliving__adj",
-  "essential__adj",
-  "parts__noun",
-  "classify__verb"
+  "observe__verb"
  ],
  "why": {
-  "nonliving__adj": "nonliving -> \"living\" (x15, 0:19, checked)",
-  "essential__adj": "essential -> \"pair\" (x2, 4:36, checked)",
-  "parts__noun": "parts -> \"part\" (x3, 0:29, checked)",
-  "classify__verb": "classify -> \"cases\" (4:01, checked)",
-  "living__adj": "living -> \"navy\" (x8, 8:50, checked)",
-  "survive__verb": "survive -> \"serve\" (x3, 5:48, checked)",
-  "plants__noun": "plants -> \"and\" (x3, 7:40, checked)",
-  "thing__noun": "thing -> \"since\" (x3, 0:46, checked)",
-  "things__noun": "things -> \"since\" (x8, 0:21, checked)",
-  "helps__verb": "helps -> \"help\" (6:48, checked)",
-  "keeps__verb": "keeps -> \"keep\" (2:03, checked)",
-  "sort__verb": "sort -> \"shorts\" (4:07, checked)"
+  "observe__verb": "observe -> \"serve\" (3:39, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "living__adj",
-  "survive__verb",
-  "plants__noun",
-  "thing__noun",
-  "things__noun",
-  "helps__verb",
-  "keeps__verb",
-  "sort__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "parts__noun",
-   "keeps__verb",
-   "plants__noun",
-   "needs__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 4 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Draw a picture with living and nonliving things in it.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -430,10 +392,107 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   538.31,
+   545.69
+  ],
+  "evidence_heard": "draw a picture with been andn living thing in it"
  },
  "analysis": {
   "accuracy": 75.9,
   "wcpm": 37
- }
+ },
+ "evidence": {
+  "observe__verb": "a/set1_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "observe"
+  ],
+  "dropped_candidates": [
+   "air",
+   "art",
+   "bin",
+   "cactus",
+   "car",
+   "change",
+   "classify",
+   "compare",
+   "different",
+   "enough",
+   "essential",
+   "explore",
+   "find",
+   "food",
+   "grow",
+   "grows",
+   "help",
+   "helps",
+   "infer",
+   "keeps",
+   "lab",
+   "label",
+   "lesson",
+   "living",
+   "main",
+   "need",
+   "needs",
+   "nonliving",
+   "nutrient",
+   "nutrients",
+   "objects",
+   "own",
+   "page",
+   "part",
+   "parts",
+   "plant",
+   "plants",
+   "read",
+   "root",
+   "sort",
+   "sunflowers",
+   "sunlight",
+   "survive",
+   "talk",
+   "thing",
+   "things",
+   "think",
+   "write"
+  ],
+  "old_words": [
+   "nonliving__adj",
+   "essential__adj",
+   "parts__noun",
+   "classify__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "observe",
+   "text": "Observe.",
+   "words": [
+    "Observe."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "observe__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

@@ -8,57 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "parts__noun",
   "seeds__noun",
-  "essential__adj",
-  "classify__verb",
-  "animals__noun"
+  "seedling__noun",
+  "always__adv"
  ],
  "why": {
-  "parts__noun": "parts -> \"plants\" (x3, 5:37, checked)",
-  "seeds__noun": "seeds -> \"see\" (x17, 1:55, checked)",
-  "essential__adj": "essential -> \"center\" (x2, 8:41, checked)",
-  "classify__verb": "classify -> \"last\" (x2, 1:52, checked)",
-  "animals__noun": "animals -> \"and\" (7:38, checked)",
-  "fruits__noun": "fruits -> \"fruit\" (x2, 4:58, checked)",
-  "living__adj": "living -> \"many\" (3:39, checked)",
-  "flowers__noun": "flowers -> \"flower\" (x3, 1:27, checked)",
-  "grows__verb": "grows -> \"grow\" (4:42, checked)",
-  "summarize__verb": "summarize -> \"some\" (8:27, checked)",
-  "plant__noun": "plant -> \"plants\" (x4, 4:39, checked)",
-  "things__noun": "things -> \"seeds\" (3:39, checked)",
-  "food__noun": "food -> \"have\" (0:00, checked)",
-  "diagram__noun": "diagram -> \"grab\" (7:00, checked)",
-  "wind__noun": "wind -> \"when\" (7:56, checked)",
-  "warm__adj": "warm: skipped (0:00, checked)"
+  "seeds__noun": "seeds -> \"see\" (6:01, proven: 2 recognisers + clip re-check)",
+  "seedling__noun": "seedling -> \"season\" (0:51, proven: 2 recognisers + clip re-check)",
+  "always__adv": "always -> \"away\" (7:18, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "fruits__noun",
-  "living__adj",
-  "flowers__noun",
-  "grows__verb",
-  "summarize__verb",
-  "plant__noun",
-  "things__noun",
-  "food__noun",
-  "diagram__noun",
-  "wind__noun",
-  "warm__adj"
- ],
- "sound": {
-  "id": "r25-d",
-  "row": 25,
-  "title": "The d sound",
-  "how": "Say the d clearly, even at the end: food, day, cold, told.",
-  "tip": "Tap your tongue tip behind your top teeth with your voice on: d.",
-  "audio": "../../_lib/sounds/r25-d.mp3",
-  "big": "d",
-  "words": [
-   "seed__noun",
-   "do__verb"
-  ],
-  "why": "Sound Map #25 (d = /d/): 5 checked errors on 2 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "If they do not go back to eat the seeds, a new plant will grow there.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -608,10 +568,195 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   494.03,
+   503.73
+  ],
+  "evidence_heard": "if they do not go back to eat the seed our new plants will grow there"
  },
  "analysis": {
   "accuracy": 70.4,
   "wcpm": 38
- }
+ },
+ "evidence": {
+  "seedling__noun": "a/set3_s1.mp3",
+  "seeds__noun": "a/set3_s2.mp3",
+  "always__adv": "a/set3_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "seeds",
+   "seedling",
+   "always"
+  ],
+  "dropped_candidates": [
+   "animals",
+   "arctic",
+   "art",
+   "bean",
+   "bury",
+   "chart",
+   "classify",
+   "collage",
+   "data",
+   "desert",
+   "diagram",
+   "do",
+   "draw",
+   "dry",
+   "eat",
+   "essential",
+   "explore",
+   "fewest",
+   "fill",
+   "flower",
+   "flowers",
+   "food",
+   "fruit",
+   "fruits",
+   "grows",
+   "icy",
+   "important",
+   "keeps",
+   "lab",
+   "learn",
+   "lens",
+   "lesson",
+   "lima",
+   "link",
+   "live",
+   "living",
+   "makes",
+   "move",
+   "north",
+   "open",
+   "outer",
+   "page",
+   "part",
+   "parts",
+   "peach",
+   "peaches",
+   "place",
+   "places",
+   "plant",
+   "plant's",
+   "plants",
+   "pole",
+   "protects",
+   "read",
+   "record",
+   "seed",
+   "sizes",
+   "sort",
+   "sorted",
+   "squirrels",
+   "summarize",
+   "things",
+   "think",
+   "tiny",
+   "together",
+   "trees",
+   "warm",
+   "wind",
+   "write"
+  ],
+  "old_words": [
+   "parts__noun",
+   "seeds__noun",
+   "essential__adj",
+   "classify__verb",
+   "animals__noun"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "seedling",
+   "text": "Seedling.",
+   "words": [
+    "Seedling."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seedling__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "seeds",
+   "text": "Seeds have parts to help them grow.",
+   "words": [
+    "Seeds",
+    "have",
+    "parts",
+    "to",
+    "help",
+    "them",
+    "grow."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "always",
+   "text": "Seeds do not always grow in the same place as the plant they came from.",
+   "words": [
+    "Seeds",
+    "do",
+    "not",
+    "always",
+    "grow",
+    "in",
+    "the",
+    "same",
+    "place",
+    "as",
+    "the",
+    "plant",
+    "they",
+    "came",
+    "from."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "always__adv"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
