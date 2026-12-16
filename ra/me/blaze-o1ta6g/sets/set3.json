@@ -8,41 +8,20 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "seeds__noun",
-  "days__noun",
-  "played__verb",
-  "words__noun",
-  "boots__noun"
+  "dirt__noun",
+  "seemed__verb",
+  "ate__verb",
+  "sort__verb",
+  "classroom__noun"
  ],
  "why": {
-  "seeds__noun": "seeds -> \"seats\" (x3, 0:00, checked)",
-  "days__noun": "days -> \"someday\" (8:05, checked)",
-  "played__verb": "played -> \"play\" (x4, 2:58, checked)",
-  "words__noun": "words -> \"word\" (9:14, checked)",
-  "boots__noun": "boots -> \"boot\" (0:50, checked)",
-  "letters__noun": "letters -> \"her\" (7:45, checked)",
-  "liked__verb": "liked -> \"like\" (x2, 0:15, checked)",
-  "remember__verb": "remember -> \"her\" (1:44, checked)",
-  "ate__verb": "ate -> \"eat\" (x2, 4:40, checked)",
-  "friend__noun": "friend -> \"home\" (6:33, checked)",
-  "trees__noun": "trees -> \"chris\" (3:20, checked)",
-  "hungry__adj": "hungry -> \"angry\" (3:25, checked)",
-  "older__adj": "older -> \"order\" (5:02, checked)",
-  "sit__verb": "sit -> \"sept\" (2:13, checked)",
-  "seemed__verb": "seemed -> \"seems\" (4:18, checked)"
+  "ate__verb": "ate -> \"eat\" (4:40, proven: 2 recognisers + clip re-check)",
+  "dirt__noun": "dirt -> \"third\" (4:05, proven: 2 recognisers + clip re-check)",
+  "seemed__verb": "seemed -> \"seems\" (4:18, proven: 2 recognisers + clip re-check)",
+  "sort__verb": "sort -> \"short\" (5:25, proven: 2 recognisers + clip re-check)",
+  "classroom__noun": "classroom -> \"class\" (6:20, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "letters__noun",
-  "liked__verb",
-  "remember__verb",
-  "ate__verb",
-  "friend__noun",
-  "trees__noun",
-  "hungry__adj",
-  "older__adj",
-  "sit__verb",
-  "seemed__verb"
- ],
+ "queue": [],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -52,11 +31,10 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "liked__verb",
-   "played__verb",
-   "seemed__verb"
+   "seemed__verb",
+   "sort__verb"
   ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 11 checked errors on 8 different words in this recording."
+  "why": "pattern consonant on 3 proven words: seemed, sort, scary"
  },
  "sentence": {
   "text": "After I ate a slice of watermelon, I ended up with seeds in my mouth.",
@@ -592,10 +570,897 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   278.97,
+   292.03
+  ],
+  "evidence_heard": "after i eat a slice of mill i and always it seeds in my mouth"
  },
  "analysis": {
   "accuracy": 74.4,
   "wcpm": 36
- }
+ },
+ "evidence": {
+  "dirt__noun": "a/set3_s1.mp3",
+  "seemed__verb": "a/set3_s2.mp3",
+  "ate__verb": "a/set3_s3.mp3",
+  "sort__verb": "a/set3_s4.mp3",
+  "classroom__noun": "a/set3_s5.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "chair",
+   "ate",
+   "dirt",
+   "seemed",
+   "sort",
+   "classroom",
+   "scary",
+   "dreamed"
+  ],
+  "dropped_candidates": [
+   "alphabet",
+   "ammo",
+   "answer",
+   "anytime",
+   "apple",
+   "army",
+   "backyard",
+   "beans",
+   "bees",
+   "big",
+   "bigger",
+   "blasted",
+   "bloom",
+   "boots",
+   "busy",
+   "butter",
+   "cage",
+   "canary",
+   "cat's",
+   "colors",
+   "couldn't",
+   "counted",
+   "darrell",
+   "days",
+   "dinner",
+   "dirty",
+   "dog's",
+   "ended",
+   "energy",
+   "favorite",
+   "first",
+   "flew",
+   "flowers",
+   "friend",
+   "fruit",
+   "gary",
+   "giant",
+   "grade",
+   "hide",
+   "hungry",
+   "inside",
+   "jam",
+   "jos",
+   "learned",
+   "lemon",
+   "letters",
+   "liked",
+   "lived",
+   "month",
+   "mornings",
+   "mouth",
+   "name",
+   "oatmeal",
+   "older",
+   "oranges",
+   "parents",
+   "pebbles",
+   "person's",
+   "pinto",
+   "place",
+   "played",
+   "plum",
+   "pronounce",
+   "rains",
+   "recess",
+   "remember",
+   "sammie",
+   "sandwich",
+   "seeds",
+   "shaker",
+   "sit",
+   "slide",
+   "spit",
+   "sprinkled",
+   "sticky",
+   "still",
+   "swings",
+   "tag",
+   "thumb",
+   "toys",
+   "trees",
+   "war",
+   "watching",
+   "watermelon",
+   "wiggled",
+   "words",
+   "wow",
+   "writing"
+  ],
+  "old_words": [
+   "seeds__noun",
+   "days__noun",
+   "played__verb",
+   "words__noun",
+   "boots__noun"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "dirt__noun"
+ ],
+ "sentences": [
+  {
+   "label": "dirt",
+   "text": "I played with them in the dirt.",
+   "words": [
+    "I",
+    "played",
+    "with",
+    "them",
+    "in",
+    "the",
+    "dirt."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dirt__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "seemed",
+   "text": "It seemed like a giant pepper shaker had sprinkled me with dust!",
+   "words": [
+    "It",
+    "seemed",
+    "like",
+    "a",
+    "giant",
+    "pepper",
+    "shaker",
+    "had",
+    "sprinkled",
+    "me",
+    "with",
+    "dust!"
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seemed__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "ate",
+   "text": "After I ate a slice of watermelon, I ended up with seeds in my mouth.",
+   "words": [
+    "After",
+    "I",
+    "ate",
+    "a",
+    "slice",
+    "of",
+    "watermelon,",
+    "I",
+    "ended",
+    "up",
+    "with",
+    "seeds",
+    "in",
+    "my",
+    "mouth."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ate__verb"
+   ],
+   "check": {
+    "words": [
+     "After",
+     "I",
+     "ate",
+     "a",
+     "slice",
+     "of",
+     "watermelon,",
+     "I",
+     "ended",
+     "up",
+     "with",
+     "seeds",
+     "in",
+     "my",
+     "mouth."
+    ],
+    "ids": [
+     2293,
+     314,
+     15063,
+     257,
+     16416,
+     286,
+     1660,
+     45690,
+     11,
+     314,
+     4444,
+     510,
+     351,
+     11904,
+     287,
+     616,
+     5422,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7,
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11
+     ],
+     [
+      12
+     ],
+     [
+      13
+     ],
+     [
+      14
+     ],
+     [
+      15
+     ],
+     [
+      16,
+      17
+     ]
+    ],
+    "rv": [
+     {
+      "i": 1,
+      "ids": [
+       2293,
+       290,
+       15063,
+       257,
+       16416,
+       286,
+       1660,
+       45690,
+       11,
+       314,
+       4444,
+       510,
+       351,
+       11904,
+       287,
+       616,
+       5422,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12
+       ],
+       [
+        13
+       ],
+       [
+        14
+       ],
+       [
+        15
+       ],
+       [
+        16,
+        17
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       2293,
+       12656,
+       15063,
+       257,
+       16416,
+       286,
+       1660,
+       45690,
+       11,
+       314,
+       4444,
+       510,
+       351,
+       11904,
+       287,
+       616,
+       5422,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12
+       ],
+       [
+        13
+       ],
+       [
+        14
+       ],
+       [
+        15
+       ],
+       [
+        16,
+        17
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       2293,
+       351,
+       15063,
+       257,
+       16416,
+       286,
+       1660,
+       45690,
+       11,
+       314,
+       4444,
+       510,
+       351,
+       11904,
+       287,
+       616,
+       5422,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12
+       ],
+       [
+        13
+       ],
+       [
+        14
+       ],
+       [
+        15
+       ],
+       [
+        16,
+        17
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       2293,
+       290,
+       15063,
+       257,
+       16416,
+       286,
+       1660,
+       45690,
+       11,
+       314,
+       4444,
+       510,
+       351,
+       11904,
+       287,
+       616,
+       5422,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12
+       ],
+       [
+        13
+       ],
+       [
+        14
+       ],
+       [
+        15
+       ],
+       [
+        16,
+        17
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       2293,
+       314,
+       2739,
+       257,
+       16416,
+       286,
+       1660,
+       45690,
+       11,
+       314,
+       4444,
+       510,
+       351,
+       11904,
+       287,
+       616,
+       5422,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12
+       ],
+       [
+        13
+       ],
+       [
+        14
+       ],
+       [
+        15
+       ],
+       [
+        16,
+        17
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       2293,
+       314,
+       4483,
+       257,
+       16416,
+       286,
+       1660,
+       45690,
+       11,
+       314,
+       4444,
+       510,
+       351,
+       11904,
+       287,
+       616,
+       5422,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12
+       ],
+       [
+        13
+       ],
+       [
+        14
+       ],
+       [
+        15
+       ],
+       [
+        16,
+        17
+       ]
+      ]
+     }
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "sort",
+   "text": "It was sort of like a fun war.",
+   "words": [
+    "It",
+    "was",
+    "sort",
+    "of",
+    "like",
+    "a",
+    "fun",
+    "war."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sort__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "classroom",
+   "text": "My brother said he could hear me from the next classroom.",
+   "words": [
+    "My",
+    "brother",
+    "said",
+    "he",
+    "could",
+    "hear",
+    "me",
+    "from",
+    "the",
+    "next",
+    "classroom."
+   ],
+   "hl": [
+    [
+     10,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "classroom__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "scary",
+   "text": "It was scary but fun going high and jumping out.",
+   "words": [
+    "It",
+    "was",
+    "scary",
+    "but",
+    "fun",
+    "going",
+    "high",
+    "and",
+    "jumping",
+    "out."
+   ],
+   "hl": [
+    [
+     2,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "chair",
+   "text": "I wiggled a lot in my chair.",
+   "words": [
+    "I",
+    "wiggled",
+    "a",
+    "lot",
+    "in",
+    "my",
+    "chair."
+   ],
+   "hl": [
+    [
+     6,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set3_m7.mp3",
+   "evidence": "a/set3_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "dreamed",
+   "text": "I dreamed a lot.",
+   "words": [
+    "I",
+    "dreamed",
+    "a",
+    "lot."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m8.mp3",
+   "evidence": "a/set3_s8.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

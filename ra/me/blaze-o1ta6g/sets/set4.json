@@ -6,69 +6,25 @@
  "recording": "",
  "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
  "made": "2026-12-13",
- "show": 5,
+ "show": 6,
  "words": [
+  "crackling__verb",
+  "design__verb",
   "steam__noun",
-  "needed__verb",
-  "places__noun",
-  "parts__noun",
-  "engine__noun"
+  "hot__adj",
+  "laughed__verb",
+  "another__det"
  ],
  "why": {
-  "steam__noun": "steam -> \"stream\" (x5, 7:35, checked)",
-  "needed__verb": "needed -> \"is\" (x4, 6:53, checked)",
-  "places__noun": "places -> \"place\" (10:30, checked)",
-  "parts__noun": "parts -> \"ice\" (16:01, checked)",
-  "engine__noun": "engine -> \"andrah\" (x5, 20:43, checked)",
-  "wheels__noun": "wheels -> \"wins\" (x3, 13:32, checked)",
-  "train__noun": "train -> \"tree\" (x6, 10:15, checked)",
-  "drips__verb": "drips -> \"could\" (x2, 18:52, checked)",
-  "boss__noun": "boss -> \"yes\" (x5, 19:55, checked)",
-  "brothers__noun": "brothers -> \"brother\" (2:10, checked)",
-  "boys__noun": "boys -> \"boy\" (10:59, checked)",
-  "grass__noun": "grass -> \"coy\" (0:00, checked)",
-  "work__verb": "work -> \"what\" (x3, 6:53, checked)",
-  "hard__difficult": "hard -> \"hot\" (x2, 6:03, checked)",
-  "coal__noun": "coal -> \"look\" (x3, 5:47, checked)",
-  "knew__verb": "knew: skipped (x2, 0:00, checked)",
-  "sisters__noun": "sisters -> \"sister\" (2:11, checked)",
-  "machines__noun": "machines -> \"mach\" (2:48, checked)",
-  "locomotive__noun": "locomotive -> \"lumber\" (x3, 3:30, checked)"
+  "steam__noun": "steam -> \"stream\" (7:35, proven: 2 recognisers + clip re-check)",
+  "crackling__verb": "crackling -> \"cracking\" (3:40, proven: 2 recognisers + clip re-check)",
+  "design__verb": "design -> \"decide\" (6:32, proven: 2 recognisers + clip re-check)",
+  "hot__adj": "hot -> \"hard\" (8:00, proven: 2 recognisers + clip re-check)",
+  "laughed__verb": "laughed -> \"left\" (14:54, proven: 2 recognisers + clip re-check)",
+  "another__det": "another -> \"and\" (22:09, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "wheels__noun",
-  "train__noun",
-  "drips__verb",
-  "boss__noun",
-  "brothers__noun",
-  "boys__noun",
-  "grass__noun",
-  "work__verb",
-  "hard__difficult",
-  "coal__noun",
-  "knew__verb",
-  "sisters__noun",
-  "machines__noun",
-  "locomotive__noun"
- ],
- "sound": {
-  "id": "past-ed",
-  "row": 42,
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
-  "words": [
-   "saved__keep_safe",
-   "wanted__verb",
-   "rolled__verb",
-   "boiled__verb",
-   "smelled__verb",
-   "puffed__blow_smoke"
-  ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 11 checked errors on 11 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Could he invent an oil cup that oiled the engine while the train was running?",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -589,10 +545,377 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set4_ev_sentence.mp3",
+  "evidence_span": [
+   984.33,
+   1035.41
+  ],
+  "evidence_heard": "put an in the audio cough that and de engine while the tree was running"
  },
  "analysis": {
   "accuracy": 57.2,
   "wcpm": 21
- }
+ },
+ "evidence": {
+  "crackling__verb": "a/set4_s1.mp3",
+  "design__verb": "a/set4_s2.mp3",
+  "steam__noun": "a/set4_s3.mp3",
+  "hot__adj": "a/set4_s4.mp3",
+  "laughed__verb": "a/set4_s5.mp3",
+  "another__det": "a/set4_s6.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "steam",
+   "crackling",
+   "design",
+   "hot",
+   "laughed",
+   "another"
+  ],
+  "dropped_candidates": [
+   "aboard",
+   "added",
+   "agreed",
+   "ain't",
+   "along",
+   "applied",
+   "ate",
+   "attached",
+   "bail",
+   "bearings",
+   "billowed",
+   "black",
+   "boiled",
+   "boiler",
+   "boiling",
+   "boss",
+   "boy",
+   "boys",
+   "breathing",
+   "brothers",
+   "buggy",
+   "called",
+   "canada",
+   "central",
+   "chug",
+   "chugged",
+   "cinders",
+   "clambered",
+   "clothes",
+   "coal",
+   "conductor",
+   "crawled",
+   "crossed",
+   "cup",
+   "dirty",
+   "down",
+   "drawing",
+   "drawings",
+   "drip",
+   "drips",
+   "eleven",
+   "elijah",
+   "engine",
+   "engineer",
+   "everyone",
+   "exciting",
+   "farms",
+   "fast",
+   "father",
+   "feeding",
+   "feet",
+   "finally",
+   "finished",
+   "fire",
+   "grass",
+   "grease",
+   "greased",
+   "grimy",
+   "gruffly",
+   "hands",
+   "hard",
+   "hated",
+   "he'll",
+   "heading",
+   "heat",
+   "hole",
+   "hopped",
+   "horse",
+   "hour",
+   "huffed",
+   "hurt",
+   "invent",
+   "invention",
+   "it's",
+   "joy",
+   "jumped",
+   "kalamazoo",
+   "kept",
+   "knew",
+   "letdown",
+   "lived",
+   "locomotive",
+   "looking",
+   "machinery",
+   "machines",
+   "mccoy",
+   "mechanical",
+   "metal",
+   "michigan",
+   "mind",
+   "model",
+   "monkey",
+   "monster",
+   "mowing",
+   "needed",
+   "night",
+   "often",
+   "oil",
+   "oiled",
+   "oiling",
+   "ontario",
+   "paid",
+   "parts",
+   "passengers",
+   "passing",
+   "patent",
+   "pennies",
+   "penny",
+   "pig",
+   "places",
+   "poured",
+   "protect",
+   "puffed",
+   "put",
+   "railroad",
+   "raw",
+   "ready",
+   "replied",
+   "rolled",
+   "rumbled",
+   "run",
+   "safer",
+   "saved",
+   "scooped",
+   "scotland",
+   "send",
+   "shovel",
+   "sisters",
+   "sixteen",
+   "slave",
+   "smallest",
+   "smelled",
+   "smoke",
+   "soot",
+   "sparked",
+   "spitting",
+   "stack",
+   "stayed",
+   "stop",
+   "stopped",
+   "surprisingly",
+   "sweat",
+   "takes",
+   "talk",
+   "talked",
+   "tall",
+   "tanked",
+   "that's",
+   "there's",
+   "thought",
+   "tinkering",
+   "told",
+   "train",
+   "train's",
+   "try",
+   "underground",
+   "waited",
+   "waiting",
+   "wanted",
+   "watched",
+   "wheels",
+   "wondered",
+   "work",
+   "worked",
+   "years"
+  ],
+  "old_words": [
+   "steam__noun",
+   "needed__verb",
+   "places__noun",
+   "parts__noun",
+   "engine__noun"
+  ],
+  "check_page": "check-set4.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "crackling__verb",
+  "design__verb",
+  "hot__adj"
+ ],
+ "sentences": [
+  {
+   "label": "crackling",
+   "text": "His mind was crackling with ideas.",
+   "words": [
+    "His",
+    "mind",
+    "was",
+    "crackling",
+    "with",
+    "ideas."
+   ],
+   "hl": [
+    [
+     3,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set4_m1.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "crackling__verb"
+   ]
+  },
+  {
+   "label": "design",
+   "text": "He knew how to design them.",
+   "words": [
+    "He",
+    "knew",
+    "how",
+    "to",
+    "design",
+    "them."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "design__verb"
+   ]
+  },
+  {
+   "label": "steam",
+   "text": "When it had a head of steam, it was faster than a horse and buggy!",
+   "words": [
+    "When",
+    "it",
+    "had",
+    "a",
+    "head",
+    "of",
+    "steam,",
+    "it",
+    "was",
+    "faster",
+    "than",
+    "a",
+    "horse",
+    "and",
+    "buggy!"
+   ],
+   "hl": [
+    [
+     6,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "steam__noun"
+   ]
+  },
+  {
+   "label": "hot",
+   "text": "Feeding coal into the firebox was hot, hard work.",
+   "words": [
+    "Feeding",
+    "coal",
+    "into",
+    "the",
+    "firebox",
+    "was",
+    "hot,",
+    "hard",
+    "work."
+   ],
+   "hl": [
+    [
+     6,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set4_m4.mp3",
+   "evidence": "a/set4_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hot__adj"
+   ]
+  },
+  {
+   "label": "laughed",
+   "text": "They laughed.",
+   "words": [
+    "They",
+    "laughed."
+   ],
+   "hl": [
+    [
+     1,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set4_m5.mp3",
+   "evidence": "a/set4_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "laughed__verb"
+   ]
+  },
+  {
+   "label": "another",
+   "text": "It chugged along for another half hour.",
+   "words": [
+    "It",
+    "chugged",
+    "along",
+    "for",
+    "another",
+    "half",
+    "hour."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set4_m6.mp3",
+   "evidence": "a/set4_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "another__det"
+   ]
+  }
+ ]
 }

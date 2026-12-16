@@ -8,55 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "seeds__noun",
-  "parts__noun",
-  "plants__noun",
-  "observe__verb"
+  "think__verb",
+  "wet__adj",
+  "seeds__noun"
  ],
  "why": {
-  "seeds__noun": "seeds -> \"feet\" (x7, 0:30, checked)",
-  "parts__noun": "parts -> \"part\" (0:48, checked)",
-  "plants__noun": "plants -> \"plans\" (x3, 3:47, checked)",
-  "observe__verb": "observe -> \"after\" (x2, 3:09, checked)",
-  "flowers__noun": "flowers -> \"flower\" (4:34, checked)",
-  "wet__adj": "wet -> \"when\" (x3, 2:11, checked)",
-  "drawings__noun": "drawings -> \"drawing\" (3:00, checked)",
-  "fruits__noun": "fruits -> \"fruit\" (4:21, checked)",
-  "compare__verb": "compare -> \"compares\" (2:54, checked)",
-  "dry__adj": "dry -> \"grand\" (1:13, checked)",
-  "fruit__noun": "fruit -> \"root\" (6:24, checked)",
-  "needed__verb": "needed -> \"made\" (5:07, checked)",
-  "plant__noun": "plant -> \"plants\" (x3, 6:00, checked)"
+  "think__verb": "think -> \"sing\" (0:26, proven: 2 recognisers + clip re-check)",
+  "seeds__noun": "seeds -> \"see\" (6:40, proven: 2 recognisers + clip re-check)",
+  "wet__adj": "wet -> \"when\" (2:11, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "flowers__noun",
-  "wet__adj",
-  "drawings__noun",
-  "fruits__noun",
-  "compare__verb",
-  "dry__adj",
-  "fruit__noun",
-  "needed__verb",
-  "plant__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "parts__noun",
-   "drawings__noun",
-   "fruits__noun",
-   "flowers__noun",
-   "seeds__noun",
-   "birds__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 9 checked errors on 6 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -488,10 +450,153 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   281.35,
+   294.65
+  ],
+  "evidence_heard": "poilin is a keep pounder is the flower that help make seed"
  },
  "analysis": {
   "accuracy": 73.7,
   "wcpm": 30
- }
+ },
+ "evidence": {
+  "think__verb": "a/set2_s1.mp3",
+  "wet__adj": "a/set2_s2.mp3",
+  "seeds__noun": "a/set2_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "think",
+   "seeds",
+   "wet"
+  ],
+  "dropped_candidates": [
+   "bean",
+   "birds",
+   "compare",
+   "cycle",
+   "draw",
+   "drawings",
+   "drink",
+   "dry",
+   "feel",
+   "fingernail",
+   "flowers",
+   "fruit",
+   "fruits",
+   "grows",
+   "hummingbirds",
+   "inside",
+   "lens",
+   "lesson",
+   "lima",
+   "needed",
+   "observe",
+   "parts",
+   "plant",
+   "plants",
+   "pollen",
+   "powder",
+   "protects",
+   "seed",
+   "sticky"
+  ],
+  "old_words": [
+   "seeds__noun",
+   "parts__noun",
+   "plants__noun",
+   "observe__verb"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "think",
+   "text": "Where do you think the seeds in this plant are?",
+   "words": [
+    "Where",
+    "do",
+    "you",
+    "think",
+    "the",
+    "seeds",
+    "in",
+    "this",
+    "plant",
+    "are?"
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "think__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "wet",
+   "text": "Use your fingernail to open the wet seed.",
+   "words": [
+    "Use",
+    "your",
+    "fingernail",
+    "to",
+    "open",
+    "the",
+    "wet",
+    "seed."
+   ],
+   "hl": [
+    [
+     6,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "wet__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "seeds",
+   "text": "How do seeds look?",
+   "words": [
+    "How",
+    "do",
+    "seeds",
+    "look?"
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

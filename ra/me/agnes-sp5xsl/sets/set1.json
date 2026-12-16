@@ -8,33 +8,12 @@
  "made": "2026-12-14",
  "show": 5,
  "words": [
-  "cycle__noun",
-  "larva__noun",
-  "adaptation__noun",
-  "pictures__noun",
-  "helps__verb"
+  "birds__noun"
  ],
  "why": {
-  "cycle__noun": "cycle -> \"circle\" (x3: 0:13, 0:28, 0:42; checked on re-listen)",
-  "larva__noun": "larva -> \"Barrack\" (0:38; checked on re-listen)",
-  "adaptation__noun": "adaptation -> \"abdation, appetition\" (0:47; checked on re-listen)",
-  "pictures__noun": "pictures -> \"character\" (1:24; checked on re-listen)",
-  "helps__verb": "help(s) -> \"have\" (x2: \"gills help them breathe\" 3:03, \"fins help them swim\" 3:05; checked on re-listen)",
-  "lives__noun": "lives -> \"lift\" (0:31)",
-  "live__verb": "live -> \"living\" (2:59)",
-  "hatch__verb": "hatch -> \"hide\" (2:56)",
-  "alike__adj": "alike -> \"aligned\" (1:43)",
-  "backbones__noun": "backbones -> \"backbone\" (x2: 2:22, 2:25)",
-  "mammal__noun": "mammal -> \"namo\" (0:21)"
+  "birds__noun": "birds -> \"bluebirds\" (2:49, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "lives__noun",
-  "live__verb",
-  "hatch__verb",
-  "alike__adj",
-  "backbones__noun",
-  "mammal__noun"
- ],
+ "queue": [],
  "sound": null,
  "sentence": {
   "text": "Their gills help them breathe. Their fins help them swim.",
@@ -266,10 +245,122 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   184.25,
+   190.03
+  ],
+  "evidence_heard": "the ideals have them brief the fin have them sweet"
  },
  "analysis": {
   "accuracy": 95.5,
   "wcpm": 94
- }
+ },
+ "evidence": {
+  "birds__noun": "a/set1_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "birds"
+  ],
+  "dropped_candidates": [
+   "adaptation",
+   "alike",
+   "alligator",
+   "amphibian",
+   "amphibians",
+   "animals",
+   "backbones",
+   "begin",
+   "big",
+   "body",
+   "breathe",
+   "classify",
+   "compare",
+   "cycle",
+   "cycles",
+   "dies",
+   "eggs",
+   "explore",
+   "feeds",
+   "female",
+   "fins",
+   "fur",
+   "gills",
+   "groups",
+   "hair",
+   "hatch",
+   "help",
+   "helps",
+   "idea",
+   "kinds",
+   "larva",
+   "life",
+   "lions",
+   "live",
+   "lives",
+   "living",
+   "mammal",
+   "moist",
+   "need",
+   "part",
+   "partner",
+   "pictures",
+   "put",
+   "reptile",
+   "safe",
+   "scientists",
+   "shelter",
+   "skin",
+   "stage",
+   "stay",
+   "swim",
+   "talk",
+   "thousands",
+   "use",
+   "vocabulary",
+   "young"
+  ],
+  "old_words": [
+   "cycle__noun",
+   "larva__noun",
+   "adaptation__noun",
+   "pictures__noun",
+   "helps__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "birds",
+   "text": "Birds are the only animals with feathers.",
+   "words": [
+    "Birds",
+    "are",
+    "the",
+    "only",
+    "animals",
+    "with",
+    "feathers."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birds__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

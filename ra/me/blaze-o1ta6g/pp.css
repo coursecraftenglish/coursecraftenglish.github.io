@@ -122,3 +122,17 @@ h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:8px}
 .mute.off{opacity:.75}
 @media (prefers-color-scheme:dark){.mute{background:rgba(40,34,56,.9)}}
 .top h1{padding:0 34px}
+
+/* Dec 15, 2026: evidence clip under each word + parts without a verified sound */
+.wcell{display:flex;flex-direction:column;gap:4px;min-width:0}
+.evb{align-self:center;border:1.5px solid #d9cdfa;background:#f6f2ff;color:#5a3fd0;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:700;line-height:1.3;cursor:pointer;min-height:28px}
+.evb.on{background:#5a3fd0;color:#fff;border-color:#5a3fd0}
+.row .evb{align-self:auto;font-size:15px;padding:8px 14px;min-height:44px}
+.chunk.off{cursor:default;opacity:.55;border-style:dashed}
+.help.great{font-size:17px;font-weight:700;color:#1f7a45}
+@media (prefers-color-scheme:dark){.evb{background:#2f2a4a;color:#cbbcff;border-color:#4a3f7a}}
+.coff{font-size:12.5px;color:var(--mute);margin:4px 0 0}
+
+.chunk.whole{min-width:120px}.chunk.whole .ct{font-size:27px}.chunk.turtle{margin-left:10px}.chunk.turtle .ct{font-size:25px}
+.stabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.stab{border:2px solid var(--line);background:#fffdf9;border-radius:999px;padding:5px 11px;font-size:14px;font-weight:700}.stab.on{background:#ffe15a;border-color:#f0b400}
+.sent .tg{color:#e0342b;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}

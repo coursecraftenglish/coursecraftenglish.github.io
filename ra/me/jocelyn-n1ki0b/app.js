@@ -355,7 +355,7 @@ $('splay').onclick=()=>{if(D&&D.sound)play(D.sound.audio,1)};
 /* ---------- sentence ---------- */
 let S=null;const srec=$('srec'),sme=$('sme'),smsg2=$('smsg2');let sentRec=null,sentStarting=false;
 function drawSent(red){const el=$('stext');el.innerHTML='';const ws=S.check&&S.check.words?S.check.words:S.words;const hl=S.hl||[];
-  ws.forEach((w,i)=>{if(i)el.appendChild(document.createTextNode(' '));const s=document.createElement('span');s.className='wd'+(red==null?'':red[i]?' bad':' ok');
+  ws.forEach((w,i)=>{if(i&&!/[\u2014-]$/.test(ws[i-1]))el.appendChild(document.createTextNode(' '));const s=document.createElement('span');s.className='wd'+(red==null?'':red[i]?' bad':' ok');
     const H=hl.filter(h=>h[0]===i).sort((a,b)=>a[1]-b[1]);if(!H.length)s.textContent=w;else{let p=0;H.forEach(h=>{if(h[1]>p)s.appendChild(document.createTextNode(w.slice(p,h[1])));const t=document.createElement('span');t.className='tg';t.textContent=w.slice(h[1],h[2]);s.appendChild(t);p=h[2]});if(p<w.length)s.appendChild(document.createTextNode(w.slice(p)))}
     el.appendChild(s)})}
 function msg2(t,good){smsg2.textContent=t||'';smsg2.className='smsg'+(good?' good':'')}

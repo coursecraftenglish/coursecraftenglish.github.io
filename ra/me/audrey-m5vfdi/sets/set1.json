@@ -8,18 +8,14 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "long__adj",
+  "quiet__adj",
   "duck__noun",
-  "money__noun",
-  "howl__noun",
-  "leaped__verb"
+  "tall__adj"
  ],
  "why": {
-  "long__adj": "long -> \"la\" (1:41, checked)",
-  "duck__noun": "duck -> \"dog\" (x2, 1:05, checked)",
-  "money__noun": "money -> \"bunny\" (0:26, checked)",
-  "howl__noun": "howl -> \"ow\" (2:05, checked)",
-  "leaped__verb": "leaped -> \"lifted\" (1:54, checked)"
+  "quiet__adj": "quiet -> \"quite\" (0:09, proven: 2 recognisers + clip re-check)",
+  "duck__noun": "duck -> \"dog\" (1:05, proven: 2 recognisers + clip re-check)",
+  "tall__adj": "tall -> \"ta\" (1:46, proven: 2 recognisers + clip re-check)"
  },
  "queue": [],
  "sound": null,
@@ -330,10 +326,189 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   91.73,
+   102.47
+  ],
+  "evidence_heard": "but he really was very hungry and didn't stop to speak about it for la"
  },
  "analysis": {
   "accuracy": 87.1,
   "wcpm": 52
- }
+ },
+ "evidence": {
+  "quiet__adj": "a/set1_s1.mp3",
+  "duck__noun": "a/set1_s2.mp3",
+  "tall__adj": "a/set1_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "quiet",
+   "duck",
+   "tall"
+  ],
+  "dropped_candidates": [
+   "ached",
+   "budge",
+   "emergencies",
+   "farm",
+   "find",
+   "howl",
+   "i'll",
+   "leaped",
+   "lives",
+   "long",
+   "money",
+   "reading",
+   "stood",
+   "sun",
+   "there's",
+   "think",
+   "town"
+  ],
+  "old_words": [
+   "long__adj",
+   "duck__noun",
+   "money__noun",
+   "howl__noun",
+   "leaped__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "tall__adj"
+ ],
+ "sentences": [
+  {
+   "label": "quiet",
+   "text": "After walking for many days, a wolf wandered into a quiet little town.",
+   "words": [
+    "After",
+    "walking",
+    "for",
+    "many",
+    "days,",
+    "a",
+    "wolf",
+    "wandered",
+    "into",
+    "a",
+    "quiet",
+    "little",
+    "town."
+   ],
+   "hl": [
+    [
+     10,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "quiet__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "duck",
+   "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
+   "words": [
+    "As",
+    "he",
+    "peered",
+    "over",
+    "the",
+    "farm",
+    "fence,",
+    "he",
+    "saw",
+    "a",
+    "pig,",
+    "a",
+    "duck,",
+    "and",
+    "a",
+    "cow",
+    "reading",
+    "in",
+    "the",
+    "sun."
+   ],
+   "hl": [
+    [
+     12,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "duck__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "tall",
+   "text": "The wolf stood up tall, took a deep breath... and leaped at the animals with a howl—Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
+   "words": [
+    "The",
+    "wolf",
+    "stood",
+    "up",
+    "tall,",
+    "took",
+    "a",
+    "deep",
+    "breath...",
+    "and",
+    "leaped",
+    "at",
+    "the",
+    "animals",
+    "with",
+    "a",
+    "howl—",
+    "Chickens",
+    "and",
+    "rabbits",
+    "ran",
+    "for",
+    "their",
+    "lives,",
+    "but",
+    "the",
+    "duck,",
+    "the",
+    "pig,",
+    "and",
+    "the",
+    "cow",
+    "didn't",
+    "budge."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tall__adj"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

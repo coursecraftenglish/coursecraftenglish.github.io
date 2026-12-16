@@ -8,45 +8,12 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "animals__noun",
-  "even__adv",
-  "big__adj",
-  "run__verb"
+  "opened__verb"
  ],
  "why": {
-  "animals__noun": "animals -> \"and\" (x4, 1:14 part 2, checked)",
-  "even__adv": "even -> \"you\" (1:55 part 1, checked)",
-  "big__adj": "big: skipped (0:00 part 2, checked)",
-  "run__verb": "run -> \"running\" (x2, 1:45 part 1, checked)",
-  "lives__verb": "lives -> \"house\" (2:34 part 2, checked)",
-  "duck__noun": "duck -> \"in\" (x2, 2:36 part 2, checked)",
-  "never__adv": "never -> \"hour\" (4:32 part 2, checked)",
-  "opened__verb": "opened -> \"opens\" (1:33 part 1, checked)",
-  "village__noun": "village -> \"wooded\" (0:41 part 2, checked)",
-  "replied__verb": "replied -> \"quite\" (3:39 part 2, checked)",
-  "class__noun": "class -> \"same\" (x2, 1:09 part 1, checked)",
-  "feeling__verb": "feeling -> \"quiteing\" (0:00 part 1, checked)",
-  "chickens__noun": "chickens -> \"chicken\" (2:28 part 2, checked)",
-  "ignored__verb": "ignored -> \"more\" (3:16 part 2, checked)",
-  "giving__verb": "giving -> \"give\" (4:23 part 2, checked)",
-  "growled__verb": "growled -> \"growl\" (3:24 part 2, checked)",
-  "farm__noun": "farm -> \"it\" (4:02 part 2, checked)"
+  "opened__verb": "opened -> \"opens\" (1:33, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "lives__verb",
-  "duck__noun",
-  "never__adv",
-  "opened__verb",
-  "village__noun",
-  "replied__verb",
-  "class__noun",
-  "feeling__verb",
-  "chickens__noun",
-  "ignored__verb",
-  "giving__verb",
-  "growled__verb",
-  "farm__noun"
- ],
+ "queue": [],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -56,13 +23,10 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "opened__verb",
-   "growled__verb",
-   "jumped__verb",
-   "remembered__verb",
-   "leaped__verb"
+   "you_ve__contr",
+   "didn_t__verb"
   ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 5 checked errors on 5 different words in this recording."
+  "why": "pattern unknown on 2 proven words: you've, didn't"
  },
  "sentence": {
   "text": "This is a farm for educated animals.",
@@ -338,10 +302,171 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   392.89,
+   403.45
+  ],
+  "evidence_heard": "so from to it to get animal"
  },
  "analysis": {
   "accuracy": 74.1,
   "wcpm": 36
- }
+ },
+ "evidence": {
+  "opened__verb": "a/set1_s2.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "hardworking",
+   "opened",
+   "you've",
+   "didn't"
+  ],
+  "dropped_candidates": [
+   "ached",
+   "animals",
+   "awful",
+   "began",
+   "big",
+   "books",
+   "bothering",
+   "chickens",
+   "class",
+   "complained",
+   "couldn't",
+   "cow",
+   "dangerous",
+   "duck",
+   "educated",
+   "effort",
+   "emergencies",
+   "even",
+   "farm",
+   "feeling",
+   "find",
+   "food",
+   "giving",
+   "good",
+   "growled",
+   "himself",
+   "howl",
+   "i'll",
+   "i'm",
+   "ignore",
+   "ignored",
+   "jumped",
+   "kept",
+   "leaped",
+   "learn",
+   "least",
+   "lives",
+   "money",
+   "never",
+   "noise",
+   "pig",
+   "ran",
+   "read",
+   "reading",
+   "really",
+   "remembered",
+   "repeated",
+   "replied",
+   "run",
+   "satisfied",
+   "since",
+   "something",
+   "stood",
+   "strange",
+   "sun",
+   "tall",
+   "there's",
+   "thought",
+   "treated",
+   "trying",
+   "village",
+   "what's",
+   "without",
+   "wolf",
+   "write",
+   "wrong"
+  ],
+  "old_words": [
+   "animals__noun",
+   "even__adv",
+   "big__adj",
+   "run__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "hardworking",
+   "text": "The wolf was serious and hardworking, and after much effort he learned to read and write.",
+   "words": [
+    "The",
+    "wolf",
+    "was",
+    "serious",
+    "and",
+    "hardworking,",
+    "and",
+    "after",
+    "much",
+    "effort",
+    "he",
+    "learned",
+    "to",
+    "read",
+    "and",
+    "write."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "opened",
+   "text": "He opened his book and began to read: \"Run, wolf!",
+   "words": [
+    "He",
+    "opened",
+    "his",
+    "book",
+    "and",
+    "began",
+    "to",
+    "read:",
+    "\"Run,",
+    "wolf!"
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "opened__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
