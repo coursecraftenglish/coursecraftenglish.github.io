@@ -8,51 +8,19 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "hedgehog__noun",
-  "squirrel__noun",
-  "skunk__noun",
-  "mouse__noun",
-  "asked__verb"
+  "perfectly__adv",
+  "looked__verb",
+  "gotten__verb",
+  "watch__verb",
+  "hide__verb"
  ],
  "why": {
-  "hedgehog__noun": "hedgehog -> \"hatch\" (x26, 0:00, checked)",
-  "squirrel__noun": "squirrel -> \"her\" (x6, 3:35, checked)",
-  "skunk__noun": "skunk -> \"chunk\" (x4, 0:25, checked)",
-  "mouse__noun": "mouse -> \"mal\" (x9, 3:08, checked)",
-  "asked__verb": "asked -> \"has\" (x2, 0:14, checked)",
-  "told__verb": "told -> \"said\" (x2, 0:23, checked)",
-  "looked__seem": "looked -> \"could\" (x2, 1:08, checked)",
-  "now__adv": "now -> \"how\" (0:00, checked)",
-  "helped__verb": "helped -> \"have\" (7:53, checked)",
-  "snake__noun": "snake -> \"steve\" (x6, 6:42, checked)",
-  "rabbit__noun": "rabbit -> \"where\" (x4, 6:43, checked)",
-  "climb__verb": "climb -> \"kind\" (7:08, checked)",
-  "whispered__verb": "whispered -> \"whisper\" (0:19, checked)",
-  "little__adj": "little -> \"his\" (0:59, checked)",
-  "dangerous__adj": "dangerous -> \"buttons\" (5:26, checked)",
-  "hole__noun": "hole -> \"coook\" (x3, 4:28, checked)",
-  "hop__verb": "hop -> \"hug\" (4:55, checked)",
-  "gasped__verb": "gasped -> \"gas\" (0:00, checked)",
-  "shade__color": "shade -> \"shape\" (7:38, checked)",
-  "several__adj": "several -> \"just\" (8:13, checked)"
+  "perfectly__adv": "perfectly -> \"perfect\" (0:46, proven: 2 recognisers + clip re-check)",
+  "gotten__verb": "gotten -> \"forgotten\" (2:17, proven: 2 recognisers + clip re-check)",
+  "watch__verb": "watch -> \"catch\" (2:29, proven: 2 recognisers + clip re-check)",
+  "hide__verb": "hide -> \"head\" (5:34, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "told__verb",
-  "looked__seem",
-  "now__adv",
-  "helped__verb",
-  "snake__noun",
-  "rabbit__noun",
-  "climb__verb",
-  "whispered__verb",
-  "little__adj",
-  "dangerous__adj",
-  "hole__noun",
-  "hop__verb",
-  "gasped__verb",
-  "shade__color",
-  "several__adj"
- ],
+ "queue": [],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -62,12 +30,10 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "picked__verb",
-   "looked__seem",
-   "gasped__verb",
-   "turned__verb"
+   "couldn_t__verb",
+   "wouldn_t__verb"
   ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 4 checked errors on 4 different words in this recording."
+  "why": "pattern unknown on 2 proven words: couldn't, wouldn't"
  },
  "sentence": {
   "text": "Snake, Squirrel, Hedgehog, and Rabbit helped Mouse hobble home.",
@@ -477,10 +443,294 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   470.27,
+   476.69
+  ],
+  "evidence_heard": "snakes grow hedgehogs and they have mouths hurry home"
  },
  "analysis": {
   "accuracy": 72.4,
   "wcpm": 51
- }
+ },
+ "evidence": {
+  "perfectly__adv": "a/set1_s1.mp3",
+  "looked__verb": "a/set1_s2.mp3",
+  "gotten__verb": "a/set1_s3.mp3",
+  "watch__verb": "a/set1_s4.mp3",
+  "hide__verb": "a/set1_s5.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "perfectly",
+   "looked",
+   "squirrel",
+   "gotten",
+   "watch",
+   "couldn't",
+   "wouldn't",
+   "hide",
+   "shade"
+  ],
+  "dropped_candidates": [
+   "along",
+   "asked",
+   "bandaged",
+   "bouquet",
+   "calm",
+   "can't",
+   "climb",
+   "covering",
+   "dangerous",
+   "deep",
+   "down",
+   "fell",
+   "flowers",
+   "found",
+   "fox",
+   "gasped",
+   "gossip",
+   "hedgehog",
+   "hello",
+   "helped",
+   "hiding",
+   "hobble",
+   "hole",
+   "hop",
+   "hurt",
+   "i'm",
+   "i've",
+   "insist",
+   "it's",
+   "knot",
+   "later",
+   "little",
+   "mice",
+   "mornings",
+   "mouse",
+   "nervously",
+   "now",
+   "paying",
+   "peered",
+   "picked",
+   "prickly",
+   "rabbit",
+   "rescued",
+   "saved",
+   "scaring",
+   "secret",
+   "several",
+   "silly",
+   "skunk",
+   "snake",
+   "snake's",
+   "someone",
+   "spiders",
+   "stick",
+   "still",
+   "sure",
+   "taking",
+   "talked",
+   "things",
+   "tie",
+   "tied",
+   "together",
+   "told",
+   "turned",
+   "walls",
+   "wasn't",
+   "whispered",
+   "worrying",
+   "yelled"
+  ],
+  "old_words": [
+   "hedgehog__noun",
+   "squirrel__noun",
+   "skunk__noun",
+   "mouse__noun",
+   "asked__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "looked__verb"
+ ],
+ "sentences": [
+  {
+   "label": "perfectly",
+   "text": "We can walk together, and you will be perfectly safe.\"",
+   "words": [
+    "We",
+    "can",
+    "walk",
+    "together,",
+    "and",
+    "you",
+    "will",
+    "be",
+    "perfectly",
+    "safe.\""
+   ],
+   "hl": [
+    [
+     8,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "perfectly__adv"
+   ]
+  },
+  {
+   "label": "looked",
+   "text": "He looked around nervously.",
+   "words": [
+    "He",
+    "looked",
+    "around",
+    "nervously."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "looked__verb"
+   ]
+  },
+  {
+   "label": "gotten",
+   "text": "\"Mouse has gotten it into his head to be afraid of Snake,\" said Hedgehog.",
+   "words": [
+    "\"Mouse",
+    "has",
+    "gotten",
+    "it",
+    "into",
+    "his",
+    "head",
+    "to",
+    "be",
+    "afraid",
+    "of",
+    "Snake,\"",
+    "said",
+    "Hedgehog."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "gotten__verb"
+   ]
+  },
+  {
+   "label": "watch",
+   "text": "\"He was so nervous that he didn't watch where he was going.",
+   "words": [
+    "\"He",
+    "was",
+    "so",
+    "nervous",
+    "that",
+    "he",
+    "didn't",
+    "watch",
+    "where",
+    "he",
+    "was",
+    "going."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "watch__verb"
+   ]
+  },
+  {
+   "label": "hide",
+   "text": "Mouse was trying to hide from you when he fell into the hole.\"",
+   "words": [
+    "Mouse",
+    "was",
+    "trying",
+    "to",
+    "hide",
+    "from",
+    "you",
+    "when",
+    "he",
+    "fell",
+    "into",
+    "the",
+    "hole.\""
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hide__verb"
+   ]
+  },
+  {
+   "label": "shade",
+   "text": "Mouse turned a deep shade of pink.",
+   "words": [
+    "Mouse",
+    "turned",
+    "a",
+    "deep",
+    "shade",
+    "of",
+    "pink."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  }
+ ]
 }

@@ -6,53 +6,24 @@
  "recording": "",
  "lesson": "Yoon and the Jade Bracelet, Reading 2",
  "made": "2026-12-13",
- "show": 5,
+ "show": 6,
  "words": [
-  "wanted__verb",
+  "ran__verb",
   "jump__verb",
-  "pictures__noun",
-  "things__noun",
-  "looking__verb"
+  "classroom__noun",
+  "named__adj",
+  "told__verb",
+  "known__verb"
  ],
  "why": {
-  "wanted__verb": "wanted -> \"want\" (x3, 0:33, checked)",
-  "jump__verb": "jump -> \"drum\" (x6, 5:28, checked)",
-  "pictures__noun": "pictures -> \"picture\" (2:02, checked)",
-  "things__noun": "things: skipped (0:00, checked)",
-  "looking__verb": "looking -> \"look\" (12:41, checked)",
-  "own__adj": "own -> \"old\" (7:35, checked)",
-  "ran__verb": "ran -> \"went\" (x2, 10:54, checked)",
-  "watched__verb": "watched -> \"watch\" (1:38, checked)",
-  "school__learning": "school -> \"schoolyard\" (10:22, checked)",
-  "says__verb": "says -> \"say\" (14:18, checked)",
-  "liked__verb": "liked -> \"like\" (2:06, checked)",
-  "share__verb": "share: skipped (0:00, checked)",
-  "given__verb": "given -> \"gave\" (7:36, checked)",
-  "hiding__verb": "hiding -> \"handy\" (9:37, checked)",
-  "rope__noun": "rope -> \"jumprope\" (x4, 5:48, checked)",
-  "tugging__verb": "tugging -> \"struggled\" (9:58, checked)",
-  "wrapped__verb": "wrapped -> \"wrapping\" (1:07, checked)",
-  "shining__verb": "shining -> \"shiny\" (3:37, checked)",
-  "sang__verb": "sang -> \"sambed\" (6:18, checked)",
-  "trickster__noun": "trickster -> \"trisker\" (12:01, checked)"
+  "ran__verb": "ran -> \"run\" (1:00, proven: 2 recognisers + clip re-check)",
+  "jump__verb": "jump -> \"drum\" (6:36, proven: 2 recognisers + clip re-check)",
+  "classroom__noun": "classroom -> \"class\" (11:22, proven: 2 recognisers + clip re-check)",
+  "told__verb": "told -> \"taught\" (13:56, proven: 2 recognisers + clip re-check)",
+  "named__adj": "named -> \"made\" (13:23, proven: 2 recognisers + clip re-check)",
+  "known__verb": "known -> \"not\" (15:36, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "own__adj",
-  "ran__verb",
-  "watched__verb",
-  "school__learning",
-  "says__verb",
-  "liked__verb",
-  "share__verb",
-  "given__verb",
-  "hiding__verb",
-  "rope__noun",
-  "tugging__verb",
-  "wrapped__verb",
-  "shining__verb",
-  "sang__verb",
-  "trickster__noun"
- ],
+ "queue": [],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -62,12 +33,9 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "wanted__verb",
-   "watched__verb",
-   "liked__verb",
-   "twisted__verb"
+   "classroom__noun"
   ],
-  "why": "Sound Map #42 (Past tense -ed: the e is said only after t or d (hopped = /t/, added = /id/)): 6 checked errors on 4 different words in this recording."
+  "why": "pattern dropped-sound+dropped-sound+dropped-sound on 2 proven words: disappointment, classroom"
  },
  "sentence": {
   "text": "I liked the book, but my heart still longed for a jump rope.",
@@ -545,10 +513,402 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   125.89,
+   131.51
+  ],
+  "evidence_heard": "i like the book but my heart still long for a jum roll"
  },
  "analysis": {
   "accuracy": 88.7,
   "wcpm": 73
- }
+ },
+ "evidence": {
+  "ran__verb": "a/set2_s1.mp3",
+  "jump__verb": "a/set2_s5.mp3",
+  "classroom__noun": "a/set2_s6.mp3",
+  "named__adj": "a/set2_s7.mp3",
+  "told__verb": "a/set2_s8.mp3",
+  "known__verb": "a/set2_s9.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "yoon",
+   "ran",
+   "jump",
+   "disappointment",
+   "etched",
+   "gem",
+   "classroom",
+   "told",
+   "named",
+   "known"
+  ],
+  "dropped_candidates": [
+   "add",
+   "aha",
+   "america",
+   "arm",
+   "awhile",
+   "back",
+   "bed",
+   "belong",
+   "bracelet",
+   "country",
+   "end",
+   "eyes",
+   "fit",
+   "flat",
+   "fool",
+   "freckle",
+   "friend",
+   "friends",
+   "gathered",
+   "girl",
+   "given",
+   "green",
+   "hand",
+   "held",
+   "hiding",
+   "jade",
+   "korean",
+   "liked",
+   "little",
+   "looked",
+   "looking",
+   "mother's",
+   "name",
+   "older",
+   "own",
+   "paper",
+   "pest",
+   "pictures",
+   "plus",
+   "ponytail",
+   "precious",
+   "present",
+   "rope",
+   "sang",
+   "says",
+   "school",
+   "shame",
+   "share",
+   "sharing",
+   "shining",
+   "shrugged",
+   "sleeve",
+   "slipped",
+   "something",
+   "spell",
+   "stone",
+   "storybook",
+   "sure",
+   "teacher",
+   "teacher's",
+   "teary",
+   "thin",
+   "things",
+   "thought",
+   "tied",
+   "today",
+   "tomorrow",
+   "tongue",
+   "trickster",
+   "tugging",
+   "twisted",
+   "wanted",
+   "watched",
+   "wearing",
+   "whispered",
+   "wrapped"
+  ],
+  "old_words": [
+   "wanted__verb",
+   "jump__verb",
+   "pictures__noun",
+   "things__noun",
+   "looking__verb"
+  ],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "ran",
+   "text": "I clapped my hands and ran to her.",
+   "words": [
+    "I",
+    "clapped",
+    "my",
+    "hands",
+    "and",
+    "ran",
+    "to",
+    "her."
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ran__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "disappointment",
+   "text": "I tried not to show my disappointment.",
+   "words": [
+    "I",
+    "tried",
+    "not",
+    "to",
+    "show",
+    "my",
+    "disappointment."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "etched",
+   "text": "\"Here is your Korean name now etched inside.\"",
+   "words": [
+    "\"Here",
+    "is",
+    "your",
+    "Korean",
+    "name",
+    "now",
+    "etched",
+    "inside.\""
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     4
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "gem",
+   "text": "\"Jade is a stone from the earth, but it is called the gem of the heavens.",
+   "words": [
+    "\"Jade",
+    "is",
+    "a",
+    "stone",
+    "from",
+    "the",
+    "earth,",
+    "but",
+    "it",
+    "is",
+    "called",
+    "the",
+    "gem",
+    "of",
+    "the",
+    "heavens."
+   ],
+   "hl": [
+    [
+     12,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "jump",
+   "text": "I had learned the rope part very well, but I really wanted to learn the jump part.",
+   "words": [
+    "I",
+    "had",
+    "learned",
+    "the",
+    "rope",
+    "part",
+    "very",
+    "well,",
+    "but",
+    "I",
+    "really",
+    "wanted",
+    "to",
+    "learn",
+    "the",
+    "jump",
+    "part."
+   ],
+   "hl": [
+    [
+     15,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "jump__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "classroom",
+   "text": "Back in my classroom, I laid my head on my desk.",
+   "words": [
+    "Back",
+    "in",
+    "my",
+    "classroom,",
+    "I",
+    "laid",
+    "my",
+    "head",
+    "on",
+    "my",
+    "desk."
+   ],
+   "hl": [
+    [
+     3,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "classroom__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "named",
+   "text": "My mother should have named me Shining Fool instead.",
+   "words": [
+    "My",
+    "mother",
+    "should",
+    "have",
+    "named",
+    "me",
+    "Shining",
+    "Fool",
+    "instead."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set2_m7.mp3",
+   "evidence": "a/set2_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "named__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "told",
+   "text": "The teacher told her to take it off, and the girl struggled to get it over her hand.",
+   "words": [
+    "The",
+    "teacher",
+    "told",
+    "her",
+    "to",
+    "take",
+    "it",
+    "off,",
+    "and",
+    "the",
+    "girl",
+    "struggled",
+    "to",
+    "get",
+    "it",
+    "over",
+    "her",
+    "hand."
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set2_m8.mp3",
+   "evidence": "a/set2_s8.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "told__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "known",
+   "text": "\"It is known to happen.\"",
+   "words": [
+    "\"It",
+    "is",
+    "known",
+    "to",
+    "happen.\""
+   ],
+   "hl": [
+    [
+     2,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set2_m9.mp3",
+   "evidence": "a/set2_s9.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "known__verb"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }

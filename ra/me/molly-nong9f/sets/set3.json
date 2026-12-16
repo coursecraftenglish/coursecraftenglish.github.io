@@ -8,60 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "liked__verb",
-  "looking__verb",
-  "collected__verb",
-  "pennies__noun",
+  "little__adj",
+  "kids__noun",
   "fruit__noun"
  ],
  "why": {
-  "liked__verb": "liked -> \"like\" (x6, 3:54, checked)",
-  "looking__verb": "looking -> \"look\" (5:21, checked)",
-  "collected__verb": "collected -> \"collect\" (x2, 6:16, checked)",
-  "pennies__noun": "pennies -> \"pannies\" (x3, 6:31, checked)",
-  "fruit__noun": "fruit -> \"food\" (2:56, checked)",
-  "little__adj": "little -> \"bit\" (1:21, checked)",
-  "stayed__verb": "stayed -> \"stay\" (9:38, checked)",
-  "grew__verb": "grew -> \"g\" (0:00, checked)",
-  "american__adj": "american -> \"america\" (15:18, checked)",
-  "men__noun": "men -> \"my\" (0:00, checked)",
-  "war__noun": "war -> \"water\" (3:29, checked)",
-  "jumping__verb": "jumping -> \"jumped\" (4:33, checked)",
-  "sticks__noun": "sticks -> \"i\" (10:10, checked)",
-  "tree__noun": "tree -> \"too\" (0:00, checked)",
-  "scooped__verb": "scooped -> \"swoop\" (13:43, checked)",
-  "patted__verb": "patted -> \"bath\" (13:50, checked)",
-  "culture__noun": "culture -> \"podcast\" (15:19, checked)"
+  "little__adj": "little -> \"bit\" (1:21, proven: 2 recognisers + clip re-check)",
+  "kids__noun": "kids -> \"cats\" (1:53, proven: 2 recognisers + clip re-check)",
+  "fruit__noun": "fruit -> \"food\" (2:56, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "little__adj",
-  "stayed__verb",
-  "grew__verb",
-  "american__adj",
-  "men__noun",
-  "war__noun",
-  "jumping__verb",
-  "sticks__noun",
-  "tree__noun",
-  "scooped__verb",
-  "patted__verb",
-  "culture__noun"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "classmates__noun",
-   "pencils__noun",
-   "books__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 8 checked errors on 8 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "I liked dodge ball, kickball, and foursquare.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -392,10 +349,357 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   438.27,
+   447.81
+  ],
+  "evidence_heard": "i like dog ball ball and square"
  },
  "analysis": {
   "accuracy": 85.2,
   "wcpm": 59
- }
+ },
+ "evidence": {
+  "little__adj": "a/set3_s1.mp3",
+  "kids__noun": "a/set3_s2.mp3",
+  "fruit__noun": "a/set3_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "gary",
+   "little",
+   "kids",
+   "fruit",
+   "jos",
+   "sticky",
+   "cement",
+   "staggered",
+   "american"
+  ],
+  "dropped_candidates": [
+   "admire",
+   "alphabet",
+   "ammo",
+   "answer",
+   "anytime",
+   "author",
+   "back",
+   "beans",
+   "beard",
+   "began",
+   "blared",
+   "blasted",
+   "books",
+   "boots",
+   "bubbles",
+   "canary",
+   "carrot",
+   "cha",
+   "chinatown",
+   "classmates",
+   "climbed",
+   "collected",
+   "culture",
+   "dance",
+   "darrell",
+   "dodge",
+   "door",
+   "dreamed",
+   "engine",
+   "fat",
+   "faucet",
+   "forth",
+   "foursquare",
+   "fun",
+   "grade",
+   "grew",
+   "groceries",
+   "guess",
+   "guitars",
+   "hanging",
+   "high",
+   "holes",
+   "inside",
+   "jumping",
+   "kicked",
+   "leaves",
+   "legs",
+   "liked",
+   "limb",
+   "looking",
+   "lots",
+   "mariachi",
+   "math",
+   "men",
+   "mountains",
+   "mustaches",
+   "naturally",
+   "night",
+   "oatmeal",
+   "oh",
+   "outside",
+   "patted",
+   "paws",
+   "pencils",
+   "pennies",
+   "person's",
+   "picked",
+   "picture",
+   "pinto",
+   "play",
+   "played",
+   "playing",
+   "poems",
+   "pretended",
+   "quick",
+   "racing",
+   "rains",
+   "roared",
+   "roving",
+   "sammie",
+   "sandwich",
+   "scooped",
+   "seeds",
+   "seemed",
+   "shaker",
+   "shiny",
+   "sit",
+   "small",
+   "sombrero",
+   "soto",
+   "spoon",
+   "stayed",
+   "sticks",
+   "still",
+   "store",
+   "tag",
+   "third",
+   "thumb",
+   "thumped",
+   "touchdown",
+   "tree",
+   "trumpets",
+   "tumble",
+   "ups",
+   "violins",
+   "war",
+   "watched",
+   "water",
+   "weep",
+   "wiggled",
+   "wow",
+   "wrappers"
+  ],
+  "old_words": [
+   "liked__verb",
+   "looking__verb",
+   "collected__verb",
+   "pennies__noun",
+   "fruit__noun"
+  ],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "kids__noun"
+ ],
+ "sentences": [
+  {
+   "label": "little",
+   "text": "When I got a little bigger, I got to sit with them.",
+   "words": [
+    "When",
+    "I",
+    "got",
+    "a",
+    "little",
+    "bigger,",
+    "I",
+    "got",
+    "to",
+    "sit",
+    "with",
+    "them."
+   ],
+   "hl": [],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "little__adj"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "kids",
+   "text": "I played tag with the neighbor kids.",
+   "words": [
+    "I",
+    "played",
+    "tag",
+    "with",
+    "the",
+    "neighbor",
+    "kids."
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "kids__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "fruit",
+   "text": "My favorite fruit was watermelon.",
+   "words": [
+    "My",
+    "favorite",
+    "fruit",
+    "was",
+    "watermelon."
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "fruit__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "jos",
+   "text": "I made another friend, José.",
+   "words": [
+    "I",
+    "made",
+    "another",
+    "friend,",
+    "José."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "sticky",
+   "text": "I counted out my answer on my fingers, sticky from the peanut butter and jam inside my \"sammie.\"",
+   "words": [
+    "I",
+    "counted",
+    "out",
+    "my",
+    "answer",
+    "on",
+    "my",
+    "fingers,",
+    "sticky",
+    "from",
+    "the",
+    "peanut",
+    "butter",
+    "and",
+    "jam",
+    "inside",
+    "my",
+    "\"sammie.\""
+   ],
+   "hl": [
+    [
+     8,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "cement",
+   "text": "I put them carefully on my finger and set them on the cement curb.",
+   "words": [
+    "I",
+    "put",
+    "them",
+    "carefully",
+    "on",
+    "my",
+    "finger",
+    "and",
+    "set",
+    "them",
+    "on",
+    "the",
+    "cement",
+    "curb."
+   ],
+   "hl": [
+    [
+     12,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "staggered",
+   "text": "Then they woke up and staggered away.",
+   "words": [
+    "Then",
+    "they",
+    "woke",
+    "up",
+    "and",
+    "staggered",
+    "away."
+   ],
+   "hl": [
+    [
+     5,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set3_m7.mp3",
+   "evidence": "a/set3_s7.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

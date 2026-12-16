@@ -8,38 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "living__adj",
-  "things__noun",
-  "animals__noun",
-  "change__verb",
-  "live__verb"
+  "plants__noun"
  ],
  "why": {
-  "living__adj": "living -> \"levites\" (x3, 0:01, checked)",
-  "things__noun": "things -> \"veryces\" (x4, 0:00, checked)",
-  "animals__noun": "animals -> \"animal\" (x3, 1:17, checked)",
-  "change__verb": "change -> \"unchanged\" (0:04, checked)",
-  "live__verb": "live -> \"this\" (1:41, checked)",
-  "breathe__verb": "breathe -> \"breeze\" (x2, 0:15, checked)"
+  "plants__noun": "plants -> \"pass\" (0:46, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "breathe__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "animals__noun",
-   "plants__noun",
-   "parts__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 5 checked errors on 3 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Like all living things, plants need air, water, and space to live and grow.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -567,10 +542,85 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   35.69,
+   43.39
+  ],
+  "evidence_heard": "like all living thing plant me air water and space to live and grow"
  },
  "analysis": {
   "accuracy": 70.1,
   "wcpm": 61
- }
+ },
+ "evidence": {
+  "plants__noun": "a/set1_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "plants"
+  ],
+  "dropped_candidates": [
+   "air",
+   "animals",
+   "bits",
+   "breathe",
+   "called",
+   "change",
+   "gas",
+   "give",
+   "grow",
+   "help",
+   "humans",
+   "live",
+   "living",
+   "minerals",
+   "move",
+   "need",
+   "oxygen",
+   "parts",
+   "something",
+   "sunlight",
+   "things"
+  ],
+  "old_words": [
+   "living__adj",
+   "things__noun",
+   "animals__noun",
+   "change__verb",
+   "live__verb"
+  ],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "plants",
+   "text": "Plants make their own food.",
+   "words": [
+    "Plants",
+    "make",
+    "their",
+    "own",
+    "food."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
