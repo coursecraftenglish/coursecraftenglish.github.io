@@ -8,55 +8,17 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "essential__adj",
-  "cycle__noun",
-  "seeds__noun",
-  "eyes__noun",
-  "summarize__verb"
+  "put__verb",
+  "water__noun",
+  "seeds__noun"
  ],
  "why": {
-  "essential__adj": "essential -> \"the\" (x2, 2:28, checked)",
-  "cycle__noun": "cycle -> \"kuri\" (x6, 2:56, checked)",
-  "seeds__noun": "seeds -> \"like\" (x7, 4:11, checked)",
-  "eyes__noun": "eyes -> \"ice\" (7:35, checked)",
-  "summarize__verb": "summarize -> \"summary\" (x2, 7:58, checked)",
-  "classify__verb": "classify -> \"classically\" (1:00, checked)",
-  "plant__noun": "plant -> \"plants\" (x7, 6:14, checked)",
-  "happens__verb": "happens -> \"happened\" (1:52, checked)",
-  "studies__verb": "studies -> \"cutant\" (8:21, checked)",
-  "investigate__verb": "investigate -> \"gates\" (2:01, checked)",
-  "grows__verb": "grows -> \"grow\" (3:35, checked)",
-  "plants__noun": "plants -> \"plans\" (x6, 2:33, checked)",
-  "becomes__verb": "becomes -> \"become\" (4:04, checked)",
-  "show__verb": "show -> \"two\" (8:10, checked)"
+  "seeds__noun": "seeds -> \"seats\" (6:07, proven: 2 recognisers + clip re-check)",
+  "put__verb": "put -> \"but\" (0:25, proven: 2 recognisers + clip re-check)",
+  "water__noun": "water -> \"her\" (2:05, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "classify__verb",
-  "plant__noun",
-  "happens__verb",
-  "studies__verb",
-  "investigate__verb",
-  "grows__verb",
-  "plants__noun",
-  "becomes__verb",
-  "show__verb"
- ],
- "sound": {
-  "id": "final-s",
-  "row": 11,
-  "title": "Keep the s at the end",
-  "how": "When a word ends in s, say the s! trees, helps, parts.",
-  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
-  "audio": "../../_lib/sounds/final-s.mp3",
-  "big": "-s",
-  "words": [
-   "becomes__verb",
-   "seeds__noun",
-   "homes__noun",
-   "fruits__noun"
-  ],
-  "why": "Sound Map #11 (Plural -s: add s for more than one (bat -> bats)): 6 checked errors on 5 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "The seed sprouts and becomes a young plant that is called a seedling.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -531,10 +493,231 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set4_ev_sentence.mp3",
+  "evidence_span": [
+   236.19,
+   249.41
+  ],
+  "evidence_heard": "the seeds out and become a young plan that is called a seed"
  },
  "analysis": {
   "accuracy": 72.3,
   "wcpm": 30
- }
+ },
+ "evidence": {
+  "put__verb": "a/set4_s1.mp3",
+  "water__noun": "a/set4_s2.mp3",
+  "seeds__noun": "a/set4_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "seeds",
+   "put",
+   "water",
+   "roofs"
+  ],
+  "dropped_candidates": [
+   "bags",
+   "bamboo",
+   "bean",
+   "beans",
+   "becomes",
+   "begin",
+   "buildings",
+   "classify",
+   "climb",
+   "coleus",
+   "cycle",
+   "cycles",
+   "data",
+   "describe",
+   "diagram",
+   "different",
+   "draw",
+   "drinks",
+   "dry",
+   "eighteen",
+   "essential",
+   "even",
+   "eyes",
+   "fact",
+   "feet",
+   "fix",
+   "fruits",
+   "giraffe",
+   "grass",
+   "grow",
+   "grows",
+   "happens",
+   "homes",
+   "investigate",
+   "lab",
+   "label",
+   "leaf",
+   "lesson",
+   "live",
+   "living",
+   "nutrients",
+   "parent",
+   "place",
+   "plant",
+   "plants",
+   "plastic",
+   "quick",
+   "read",
+   "seed",
+   "seedling",
+   "show",
+   "social",
+   "soil",
+   "soon",
+   "sprout",
+   "sprouting",
+   "sprouts",
+   "studies",
+   "summarize",
+   "talk",
+   "thing",
+   "think",
+   "towel",
+   "towels",
+   "treats",
+   "warm",
+   "wet",
+   "write"
+  ],
+  "old_words": [
+   "essential__adj",
+   "cycle__noun",
+   "seeds__noun",
+   "eyes__noun",
+   "summarize__verb"
+  ],
+  "check_page": "check-set4.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "put",
+   "text": "Put some seeds on a wet paper towel.",
+   "words": [
+    "Put",
+    "some",
+    "seeds",
+    "on",
+    "a",
+    "wet",
+    "paper",
+    "towel."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set4_m1.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "put__verb"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "water",
+   "text": "What will happen if you water both seeds but only one seed has light?",
+   "words": [
+    "What",
+    "will",
+    "happen",
+    "if",
+    "you",
+    "water",
+    "both",
+    "seeds",
+    "but",
+    "only",
+    "one",
+    "seed",
+    "has",
+    "light?"
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "water__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "seeds",
+   "text": "Plants do not always grow from seeds.",
+   "words": [
+    "Plants",
+    "do",
+    "not",
+    "always",
+    "grow",
+    "from",
+    "seeds."
+   ],
+   "hl": [
+    [
+     6,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun"
+   ],
+   "audio_src": "tts remy"
+  },
+  {
+   "label": "roofs",
+   "text": "Sometimes people use bamboo to make floors and roofs for their homes.",
+   "words": [
+    "Sometimes",
+    "people",
+    "use",
+    "bamboo",
+    "to",
+    "make",
+    "floors",
+    "and",
+    "roofs",
+    "for",
+    "their",
+    "homes."
+   ],
+   "hl": [
+    [
+     8,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set4_m4.mp3",
+   "evidence": "a/set4_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [],
+   "audio_src": "tts remy"
+  }
+ ]
 }

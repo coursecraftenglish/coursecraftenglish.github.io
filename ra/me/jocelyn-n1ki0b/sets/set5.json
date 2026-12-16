@@ -8,63 +8,13 @@
  "made": "2026-12-13",
  "show": 5,
  "words": [
-  "plants__noun",
-  "rain__noun",
-  "essential__adj",
-  "vocabulary__noun",
-  "live__verb"
+  "parts__noun"
  ],
  "why": {
-  "plants__noun": "plants -> \"seen\" (x14, 1:06, checked)",
-  "rain__noun": "rain -> \"very\" (x6, 0:00, checked)",
-  "essential__adj": "essential -> \"the\" (x2, 5:28, checked)",
-  "vocabulary__noun": "vocabulary -> \"where\" (1:41, checked)",
-  "live__verb": "live -> \"then\" (x4, 1:51, checked)",
-  "helps__verb": "helps -> \"help\" (5:00, checked)",
-  "coins__noun": "coins -> \"cord\" (x2, 7:04, checked)",
-  "classify__verb": "classify -> \"classic\" (1:11, checked)",
-  "observe__verb": "observe -> \"others\" (0:50, checked)",
-  "happens__verb": "happens -> \"we\" (x2, 1:05, checked)",
-  "studies__verb": "studies -> \"survey\" (5:37, checked)",
-  "predict__verb": "predict -> \"pretext\" (0:42, checked)",
-  "flowers__noun": "flowers: skipped (0:00, checked)",
-  "arctic__noun": "arctic -> \"act\" (x8, 1:44, checked)",
-  "melts__verb": "melts: skipped (0:00, checked)",
-  "kinds__noun": "kinds -> \"kids\" (1:13, checked)",
-  "places__noun": "places -> \"tastes\" (x2, 1:37, checked)",
-  "water__noun": "water -> \"what\" (x3, 0:36, checked)",
-  "cold__adj": "cold -> \"hope\" (3:44, checked)"
+  "parts__noun": "parts -> \"pass\" (5:20, proven: 2 recognisers + clip re-check)"
  },
- "queue": [
-  "helps__verb",
-  "coins__noun",
-  "classify__verb",
-  "observe__verb",
-  "happens__verb",
-  "studies__verb",
-  "predict__verb",
-  "flowers__noun",
-  "arctic__noun",
-  "melts__verb",
-  "kinds__noun",
-  "places__noun",
-  "water__noun",
-  "cold__adj"
- ],
- "sound": {
-  "id": "r05-t",
-  "row": 5,
-  "title": "The t sound",
-  "how": "Say the t clearly, even at the end: get, feet, told, next.",
-  "tip": "Tap your tongue tip just behind your top teeth and let a little puff out: t.",
-  "audio": "../../_lib/sounds/r05-t.mp3",
-  "big": "t",
-  "words": [
-   "write__verb",
-   "plant_s__noun"
-  ],
-  "why": "Sound Map #5 (t = /t/): 2 checked errors on 2 different words in this recording."
- },
+ "queue": [],
+ "sound": null,
  "sentence": {
   "text": "Plants have parts that help them store water in the desert.",
   "note": "Read it 3 times. Then record and listen to yourself.",
@@ -455,10 +405,144 @@
     }
    ],
    "ok": -2.5
-  }
+  },
+  "evidence": "a/set5_ev_sentence.mp3",
+  "evidence_span": [
+   144.15,
+   152.09
+  ],
+  "evidence_heard": "plant have part that how that still waddle in the deser"
  },
  "analysis": {
   "accuracy": 62.9,
   "wcpm": 40
- }
+ },
+ "evidence": {
+  "parts__noun": "a/set5_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "parts",
+   "science"
+  ],
+  "dropped_candidates": [
+   "apple",
+   "arctic",
+   "arizona",
+   "buy",
+   "cents",
+   "classify",
+   "coins",
+   "cold",
+   "count",
+   "data",
+   "day",
+   "desert",
+   "deserts",
+   "different",
+   "dime",
+   "draw",
+   "dry",
+   "eat",
+   "essential",
+   "explore",
+   "extra",
+   "falls",
+   "flowers",
+   "forest",
+   "freezer",
+   "garden",
+   "grow",
+   "happens",
+   "help",
+   "helps",
+   "hot",
+   "jasmine",
+   "kinds",
+   "lab",
+   "labeled",
+   "learn",
+   "leaves",
+   "lemon",
+   "live",
+   "math",
+   "melts",
+   "observe",
+   "place",
+   "places",
+   "plant",
+   "plant's",
+   "plant_s",
+   "plants",
+   "predict",
+   "put",
+   "quarter",
+   "rain",
+   "read",
+   "record",
+   "sale",
+   "social",
+   "solution",
+   "spiny",
+   "stems",
+   "store",
+   "studies",
+   "sunny",
+   "survive",
+   "talk",
+   "tell",
+   "thick",
+   "think",
+   "use",
+   "vocabulary",
+   "wanted",
+   "watch",
+   "water",
+   "wet",
+   "words",
+   "worth",
+   "write"
+  ],
+  "old_words": [
+   "plants__noun",
+   "rain__noun",
+   "essential__adj",
+   "vocabulary__noun",
+   "live__verb"
+  ],
+  "check_page": "check-set5.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "parts",
+   "text": "What parts help plants in the desert survive?",
+   "words": [
+    "What",
+    "parts",
+    "help",
+    "plants",
+    "in",
+    "the",
+    "desert",
+    "survive?"
+   ],
+   "hl": [
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set5_m1.mp3",
+   "evidence": "a/set5_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "parts__noun"
+   ],
+   "audio_src": "tts remy"
+  }
+ ]
 }
