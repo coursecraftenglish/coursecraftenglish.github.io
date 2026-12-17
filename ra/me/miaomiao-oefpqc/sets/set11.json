@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-16-places-to-live",
+ "title": "Chapter 3 Lesson 1 · Places to Live",
+ "book": "A Closer Look G2 (pgs. 88-93)",
+ "date": "2026-12-16",
+ "recording": "2026-12-16 Places to Live (ACL G2 Ch3 L1, pgs. 88-93)",
+ "lesson": "Places to Live, Chapter 3 Lesson 1",
+ "made": "2026-12-16",
+ "show": 5,
+ "words": [
+  "cold__adj",
+  "habitat__noun",
+  "rocky__adj"
+ ],
+ "queue": [],
+ "sound": null,
+ "sentence": {
+  "text": "Plants that live in very wet places can get rid of extra water.",
+  "page": 93,
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "evidence": "a/set11_ev_sentence.mp3",
+  "evidence_span": [
+   176.81,
+   184.51
+  ],
+  "evidence_heard": "plant that live in very white plastic can get rid of extra water",
+  "audio": "a/set11_sentence.mp3"
+ },
+ "analysis": {
+  "accuracy": 74.1,
+  "wcpm": 76
+ },
+ "why": {
+  "habitat__noun": "habitat -> \"habit\" (proven 4 times: 2:07, 2:14, 2:17, 3:44; habitat/habitats heard as habit/habits 14 times in the recording)",
+  "cold__adj": "cold -> \"told\" (1:44, proven: 2 recognisers + clip re-check)",
+  "rocky__adj": "rocky -> \"rotty\" (2:51, proven: 2 recognisers + clip re-check)"
+ },
+ "evidence": {
+  "cold__adj": "a/set11_s1.mp3",
+  "habitat__noun": "a/set11_s2.mp3",
+  "rocky__adj": "a/set11_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "habitat",
+   "cold",
+   "rocky"
+  ],
+  "dropped_candidates": [
+   "animal",
+   "animals",
+   "chart",
+   "communicate",
+   "diagram",
+   "different",
+   "dig",
+   "draw",
+   "dry",
+   "essential",
+   "extra",
+   "feet",
+   "footprints",
+   "grassy",
+   "habitats",
+   "homes",
+   "hot",
+   "insects",
+   "kinds",
+   "lab",
+   "live",
+   "lives",
+   "living",
+   "moles",
+   "need",
+   "others",
+   "picture",
+   "pictures",
+   "places",
+   "plant",
+   "plants",
+   "point",
+   "question",
+   "quick",
+   "rain",
+   "read",
+   "rid",
+   "shape",
+   "share",
+   "shelter",
+   "show",
+   "soil",
+   "squirrel",
+   "store",
+   "summarize",
+   "survive",
+   "talk",
+   "things",
+   "think",
+   "tunnels",
+   "under",
+   "use",
+   "visit",
+   "vocabulary",
+   "wet",
+   "write"
+  ],
+  "old_words": [],
+  "check_page": "check-set11.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "habitat__noun",
+  "rocky__adj"
+ ],
+ "sentences": [
+  {
+   "label": "cold",
+   "text": "Some places are windy and others are cold.",
+   "words": [
+    "Some",
+    "places",
+    "are",
+    "windy",
+    "and",
+    "others",
+    "are",
+    "cold."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set11_m1.mp3",
+   "evidence": "a/set11_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "cold__adj"
+   ]
+  },
+  {
+   "label": "habitat",
+   "text": "Some animals eat other animals that live in the same habitat.",
+   "words": [
+    "Some",
+    "animals",
+    "eat",
+    "other",
+    "animals",
+    "that",
+    "live",
+    "in",
+    "the",
+    "same",
+    "habitat."
+   ],
+   "hl": [
+    [
+     10,
+     5,
+     7
+    ]
+   ],
+   "audio": "a/set11_m2.mp3",
+   "evidence": "a/set11_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "habitat__noun"
+   ]
+  },
+  {
+   "label": "rocky",
+   "text": "Some plants grow in sandy soil and some plants grow in rocky soil.",
+   "words": [
+    "Some",
+    "plants",
+    "grow",
+    "in",
+    "sandy",
+    "soil",
+    "and",
+    "some",
+    "plants",
+    "grow",
+    "in",
+    "rocky",
+    "soil."
+   ],
+   "hl": [
+    [
+     11,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set11_m3.mp3",
+   "evidence": "a/set11_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "rocky__adj"
+   ]
+  }
+ ]
+}
