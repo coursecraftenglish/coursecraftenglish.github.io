@@ -220,7 +220,7 @@ function tap(w){setCur(w);if(sel)sel.el.classList.remove('sel');
 function openCard(w){const c=D.cards[w.g];sel=w;w.el.classList.add('sel');
  au.pause();stopAt=null;if(w.s!=null)au.currentTime=w.s+0.005;setCur(w);
  const sh=$('sheet');sh.classList.remove('empty');
- $('cpic').src=c.img;$('cpic').alt='Picture for '+c.w;
+ $('cpic').src=c.img+(c.img.startsWith('pics/')?'?v=3':'');$('cpic').style.display=c.img?'':'none';$('cpic').alt='Picture for '+c.w;
  $('cword').textContent=c.w;$('cpos').textContent=c.pos;$('cmean').textContent=c.d;
  const re=new RegExp('\\b('+c.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/^the /i,'')+')','i');
  $('cex').innerHTML=esc(c.ex).replace(re,'<b>$1</b>');
@@ -229,12 +229,12 @@ function openCard(w){const c=D.cards[w.g];sel=w;w.el.classList.add('sel');
  if(!desk.matches){sh.classList.add('open');$('scrim').classList.add('open');const r=w.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight*0.3)scrollBy({top:r.top-Math.min(140,innerHeight*0.16),behavior:'instant'})}
  playClip(c);
 }
-function playClip(c){au.pause();clip.src=c.clip;clip.currentTime=0;clip.play().catch(()=>{})}
+function playClip(c){au.pause();clip.src=c.clip+'?v=3';clip.currentTime=0;clip.play().catch(()=>{})}
 function closeCard(keep){const sh=$('sheet');sh.classList.remove('open');$('scrim').classList.remove('open');if(sel){sel.el.classList.remove('sel');sel=null}if(desk.matches&&keep)sh.classList.add('empty')}
 $('close').onclick=()=>closeCard();$('scrim').onclick=()=>closeCard();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard();if(e.key===' '&&e.target===document.body){e.preventDefault();$('play').click()}});
 addEventListener('hashchange',()=>{const id=parseHash();if(id)go(id,true)});
-fetch('data.json?v=2').then(r=>r.json()).then(d=>{D=d;curId=null;buildPicker();go(parseHash()||'d1a',!!parseHash())});
+fetch('data.json?v=3').then(r=>r.json()).then(d=>{D=d;curId=null;buildPicker();go(parseHash()||'d1a',!!parseHash())});
 })();
 </script>
 </body>
