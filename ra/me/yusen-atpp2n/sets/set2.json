@@ -1,0 +1,270 @@
+{
+ "id": "2026-12-18-castle-on-hester-street",
+ "title": "Reading 8 · The Castle on Hester Street",
+ "book": "Wonders G3 Anthology (pgs. 124-139)",
+ "date": "2026-12-18",
+ "recording": "2026-12-18 The Castle on Hester Street",
+ "lesson": "The Castle on Hester Street, Reading 8",
+ "made": "2026-12-19",
+ "show": 5,
+ "words": [
+  "photograph__noun",
+  "stitches__noun",
+  "seen__verb"
+ ],
+ "queue": [],
+ "sound": null,
+ "sentence": {
+  "text": "Julie was about to join in, when her grandmother said, “Sol, what are you telling that child?”",
+  "page": 129,
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set2_sentence.mp3",
+  "evidence": "a/set2_ev_sentence.mp3",
+  "evidence_span": [
+   92.59,
+   102.13
+  ],
+  "evidence_heard": "troy was about to from in when her grandmother said so what are you telling the children"
+ },
+ "why": {
+  "photograph__noun": "photograph -> \"photo\" (6:21, proven: 2 recognisers + clip re-check)",
+  "stitches__noun": "stitches -> \"which\" (7:14, proven: 2 recognisers + clip re-check)",
+  "seen__verb": "seen -> \"since\" (7:52, proven: 2 recognisers + clip re-check)"
+ },
+ "evidence": {
+  "photograph__noun": "a/set2_s1.mp3",
+  "stitches__noun": "a/set2_s2.mp3",
+  "seen__verb": "a/set2_s3.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "julie's",
+   "sol",
+   "photograph",
+   "stitches",
+   "seen"
+  ],
+  "dropped_candidates": [
+   "astronomer",
+   "bennie",
+   "blizzard",
+   "boarders",
+   "boat",
+   "box",
+   "braids",
+   "brothers",
+   "bundles",
+   "buttonholes",
+   "buttons",
+   "carrying",
+   "carved",
+   "child",
+   "chocolates",
+   "closet",
+   "couldn't",
+   "day",
+   "docked",
+   "don't",
+   "dresses",
+   "drown",
+   "ellis",
+   "enough",
+   "essential",
+   "esther",
+   "even",
+   "ever",
+   "factory",
+   "families",
+   "filled",
+   "fly",
+   "fourteen",
+   "full",
+   "given",
+   "glad",
+   "goat",
+   "grandfather",
+   "grandmother",
+   "grandpa",
+   "grandpa's",
+   "hair",
+   "hard",
+   "hear",
+   "help",
+   "herman",
+   "home",
+   "hooray",
+   "hundreds",
+   "immigrate",
+   "insist",
+   "inspected",
+   "jews",
+   "join",
+   "julie",
+   "let",
+   "life",
+   "louie",
+   "matzoh",
+   "met",
+   "mighty",
+   "miles",
+   "moishe",
+   "mr",
+   "nibbling",
+   "old",
+   "passed",
+   "patch",
+   "patted",
+   "pay",
+   "pigeons",
+   "piled",
+   "precious",
+   "president",
+   "proudly",
+   "puddles",
+   "rocked",
+   "rode",
+   "roosevelt",
+   "rose",
+   "rough",
+   "russia",
+   "ruthie",
+   "sabbath",
+   "sad",
+   "sang",
+   "sat",
+   "sewed",
+   "shared",
+   "shone",
+   "showed",
+   "sick",
+   "sleds",
+   "smiled",
+   "snow",
+   "sofa",
+   "sold",
+   "started",
+   "stayed",
+   "tailor",
+   "tell",
+   "theodore",
+   "thought",
+   "through",
+   "true",
+   "truth",
+   "united",
+   "wagon",
+   "waited",
+   "wanted",
+   "watch",
+   "we'll",
+   "whose",
+   "wilson",
+   "winter",
+   "wondered",
+   "work"
+  ],
+  "old_words": [],
+  "check_page": "check-set2.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "photograph__noun",
+  "stitches__noun"
+ ],
+ "sentences": [
+  {
+   "label": "photograph",
+   "text": "Julie’s grandfather found a photograph of a young girl and showed it to Julie.",
+   "words": [
+    "Julie’s",
+    "grandfather",
+    "found",
+    "a",
+    "photograph",
+    "of",
+    "a",
+    "young",
+    "girl",
+    "and",
+    "showed",
+    "it",
+    "to",
+    "Julie."
+   ],
+   "hl": [
+    [
+     4,
+     5,
+     10
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "photograph__noun"
+   ]
+  },
+  {
+   "label": "stitches",
+   "text": "She made stitches so small, they couldn’t be seen.",
+   "words": [
+    "She",
+    "made",
+    "stitches",
+    "so",
+    "small,",
+    "they",
+    "couldn’t",
+    "be",
+    "seen."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "stitches__noun"
+   ]
+  },
+  {
+   "label": "seen",
+   "text": "No one had ever seen such a beautiful child.",
+   "words": [
+    "No",
+    "one",
+    "had",
+    "ever",
+    "seen",
+    "such",
+    "a",
+    "beautiful",
+    "child."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seen__verb"
+   ]
+  }
+ ],
+ "analysis": {
+  "accuracy": 85.0,
+  "wcpm": 93
+ }
+}

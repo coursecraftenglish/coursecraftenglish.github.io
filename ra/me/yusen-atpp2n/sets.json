@@ -1,0 +1,21 @@
+{
+ "student": "Yusen",
+ "lib": "../../_lib/words/",
+ "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
+ "sets": [
+  {
+   "id": "2026-12-18-castle-on-hester-street",
+   "title": "Reading 8 · The Castle on Hester Street",
+   "book": "Wonders G3 Anthology (pgs. 124-139)",
+   "date": "2026-12-18",
+   "file": "sets/set2.json"
+  },
+  {
+   "id": "2026-12-18-deltona-going-batty",
+   "title": "Reading 7 · Deltona Is Going Batty",
+   "book": "Wonders G3 Anthology (pgs. 120-123)",
+   "date": "2026-12-18",
+   "file": "sets/set1.json"
+  }
+ ]
+}

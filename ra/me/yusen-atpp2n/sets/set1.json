@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-18-deltona-going-batty",
+ "title": "Reading 7 · Deltona Is Going Batty",
+ "book": "Wonders G3 Anthology (pgs. 120-123)",
+ "date": "2026-12-18",
+ "recording": "2026-12-18 Deltona Is Going Batty",
+ "lesson": "Deltona Is Going Batty, Reading 7",
+ "made": "2026-12-19",
+ "show": 5,
+ "words": [
+  "town__noun",
+  "bat__noun",
+  "provide__verb",
+  "compare__verb"
+ ],
+ "queue": [],
+ "sound": null,
+ "sentence": {
+  "text": "The officials met again to vote on the plan.",
+  "page": 121,
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set1_sentence.mp3",
+  "evidence": "a/set1_ev_sentence.mp3",
+  "evidence_span": [
+   109.51,
+   117.05
+  ],
+  "evidence_heard": "the officers met again to vote on the plan"
+ },
+ "why": {
+  "town__noun": "town -> \"time\" (1:09, proven: 2 recognisers + clip re-check)",
+  "bat__noun": "bat -> \"best\" (1:18, proven: 2 recognisers + clip re-check)",
+  "provide__verb": "provide -> \"prove\" (4:10, proven: 2 recognisers + clip re-check)",
+  "compare__verb": "compare -> \"complete\" (4:45, proven: 2 recognisers + clip re-check)"
+ },
+ "evidence": {
+  "town__noun": "a/set1_s1.mp3",
+  "bat__noun": "a/set1_s2.mp3",
+  "provide__verb": "a/set1_s3.mp3",
+  "compare__verb": "a/set1_s4.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "town",
+   "bat",
+   "provide",
+   "compare"
+  ],
+  "dropped_candidates": [
+   "answer",
+   "answers",
+   "bats",
+   "batty",
+   "bug",
+   "bugs",
+   "celebrated",
+   "city",
+   "cooperation",
+   "deltona's",
+   "elected",
+   "enjoy",
+   "going",
+   "group",
+   "house",
+   "houses",
+   "involved",
+   "let",
+   "libraries",
+   "liked",
+   "live",
+   "local",
+   "manager",
+   "mayor",
+   "move",
+   "officials",
+   "pay",
+   "police",
+   "question",
+   "ran",
+   "services",
+   "solve",
+   "sounds",
+   "talked",
+   "towns",
+   "utilities",
+   "wanted",
+   "worked"
+  ],
+  "old_words": [],
+  "check_page": "check-set1.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "town__noun",
+  "bat__noun",
+  "provide__verb"
+ ],
+ "sentences": [
+  {
+   "label": "town",
+   "text": "It would not cost the town any money.",
+   "words": [
+    "It",
+    "would",
+    "not",
+    "cost",
+    "the",
+    "town",
+    "any",
+    "money."
+   ],
+   "hl": [
+    [
+     5,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "town__noun"
+   ]
+  },
+  {
+   "label": "bat",
+   "text": "Volunteers will put the bat houses in parks and public places.",
+   "words": [
+    "Volunteers",
+    "will",
+    "put",
+    "the",
+    "bat",
+    "houses",
+    "in",
+    "parks",
+    "and",
+    "public",
+    "places."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bat__noun"
+   ]
+  },
+  {
+   "label": "provide",
+   "text": "The city manager works with the mayor, the commission, and town departments, such as the fire and police departments, to provide services.",
+   "words": [
+    "The",
+    "city",
+    "manager",
+    "works",
+    "with",
+    "the",
+    "mayor,",
+    "the",
+    "commission,",
+    "and",
+    "town",
+    "departments,",
+    "such",
+    "as",
+    "the",
+    "fire",
+    "and",
+    "police",
+    "departments,",
+    "to",
+    "provide",
+    "services."
+   ],
+   "hl": [
+    [
+     20,
+     4,
+     7
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "provide__verb"
+   ]
+  },
+  {
+   "label": "compare",
+   "text": "Compare this story about people working together to other stories you have read.",
+   "words": [
+    "Compare",
+    "this",
+    "story",
+    "about",
+    "people",
+    "working",
+    "together",
+    "to",
+    "other",
+    "stories",
+    "you",
+    "have",
+    "read."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     7
+    ]
+   ],
+   "audio": null,
+   "evidence": "a/set1_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "compare__verb"
+   ]
+  }
+ ],
+ "analysis": {
+  "accuracy": 82.5,
+  "wcpm": 91
+ }
+}
