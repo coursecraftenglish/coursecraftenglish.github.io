@@ -1,0 +1,274 @@
+{
+ "id": "2026-12-19-deltona-going-batty",
+ "title": "Reading 7 · Deltona Is Going Batty",
+ "book": "Wonders G3 Anthology (pgs. 120-123)",
+ "date": "2026-12-19",
+ "recording": "2026-12-19 Deltona Is Going Batty (G3 L7, pgs. 120-123)",
+ "lesson": "Deltona Is Going Batty, Reading 7",
+ "made": "2026-12-19",
+ "show": 5,
+ "words": [
+  "solve__verb",
+  "bats__noun",
+  "ran__lead",
+  "cost__verb",
+  "text__noun"
+ ],
+ "queue": [],
+ "sound": null,
+ "sentence": {
+  "text": "Because it takes many people to keep things running smoothly, Deltona hires a city manager.",
+  "page": 123,
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set12_sentence.mp3",
+  "evidence": "a/set12_ev_sentence.mp3",
+  "evidence_span": [
+   251.14,
+   265.2
+  ],
+  "evidence_heard": "because it take many people to tip sing run smoothly ... hires a city manager (5.8 s stop before \"city\")"
+ },
+ "why": {
+  "solve__verb": "solve -> \"stuff\" (0:24, proven: 2 recognisers + clip re-check)",
+  "bats__noun": "bats -> \"bad\" (1:04, proven: 2 recognisers + clip re-check)",
+  "cost__verb": "cost -> \"toss\" (1:34, proven: 2 recognisers + clip re-check)",
+  "text__noun": "text -> \"test\" (5:30, proven: 2 recognisers + clip re-check)",
+  "ran__lead": "ran -> \"run\" (1:09, proven: 2 recognisers + clip re-check)"
+ },
+ "evidence": {
+  "solve__verb": "a/set12_s1.mp3",
+  "bats__noun": "a/set12_s2.mp3",
+  "ran__lead": "a/set12_s3.mp3",
+  "cost__verb": "a/set12_s4.mp3",
+  "text__noun": "a/set12_s5.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "solve",
+   "bats",
+   "ran",
+   "cost",
+   "text"
+  ],
+  "dropped_candidates": [
+   "answers",
+   "ask",
+   "bat",
+   "batty",
+   "bring",
+   "bug",
+   "bugs",
+   "celebrated",
+   "city",
+   "commission",
+   "communities",
+   "community",
+   "compare",
+   "connections",
+   "cooperation",
+   "decided",
+   "decides",
+   "deltona's",
+   "departments",
+   "elected",
+   "essential",
+   "florida",
+   "going",
+   "government",
+   "group",
+   "hires",
+   "houses",
+   "keep",
+   "know",
+   "let",
+   "liked",
+   "live",
+   "local",
+   "manager",
+   "mayor",
+   "members",
+   "met",
+   "officials",
+   "parks",
+   "people",
+   "places",
+   "plan",
+   "provide",
+   "public",
+   "question",
+   "questions",
+   "rid",
+   "running",
+   "secret",
+   "services",
+   "sounds",
+   "successful",
+   "takes",
+   "talk",
+   "things",
+   "together",
+   "town",
+   "towns",
+   "volunteers",
+   "vote",
+   "voters",
+   "wait",
+   "willing",
+   "work",
+   "working",
+   "works"
+  ],
+  "old_words": [],
+  "check_page": "check-set12.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ },
+ "nosay": [
+  "solve__verb",
+  "bats__noun",
+  "ran__lead",
+  "cost__verb"
+ ],
+ "sentences": [
+  {
+   "label": "solve",
+   "text": "The mayor of Deltona worked with a group of people to solve the bug problem.",
+   "words": [
+    "The",
+    "mayor",
+    "of",
+    "Deltona",
+    "worked",
+    "with",
+    "a",
+    "group",
+    "of",
+    "people",
+    "to",
+    "solve",
+    "the",
+    "bug",
+    "problem."
+   ],
+   "hl": [
+    [
+     11,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set12_m1.mp3",
+   "evidence": "a/set12_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "solve__verb"
+   ]
+  },
+  {
+   "label": "bats",
+   "text": "Where would the bats live?",
+   "words": [
+    "Where",
+    "would",
+    "the",
+    "bats",
+    "live?"
+   ],
+   "hl": [
+    [
+     3,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set12_m2.mp3",
+   "evidence": "a/set12_s2.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bats__noun"
+   ]
+  },
+  {
+   "label": "ran",
+   "text": "The people who ran the city had to find answers.",
+   "words": [
+    "The",
+    "people",
+    "who",
+    "ran",
+    "the",
+    "city",
+    "had",
+    "to",
+    "find",
+    "answers."
+   ],
+   "hl": [
+    [
+     3,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set12_m3.mp3",
+   "evidence": "a/set12_s3.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ran__lead"
+   ]
+  },
+  {
+   "label": "cost",
+   "text": "It would not cost the town any money.",
+   "words": [
+    "It",
+    "would",
+    "not",
+    "cost",
+    "the",
+    "town",
+    "any",
+    "money."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set12_m4.mp3",
+   "evidence": "a/set12_s4.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "cost__verb"
+   ]
+  },
+  {
+   "label": "text",
+   "text": "Text to Text",
+   "words": [
+    "Text",
+    "to",
+    "Text"
+   ],
+   "hl": [
+    [
+     0,
+     2,
+     3
+    ]
+   ],
+   "audio": null,
+   "evidence": "a/set12_s5.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "text__noun"
+   ]
+  }
+ ],
+ "analysis": {
+  "accuracy": 71.2,
+  "wcpm": 61
+ }
+}
