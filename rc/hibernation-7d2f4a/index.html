@@ -187,7 +187,7 @@ function go(id,fromHash){
   para.forEach((w,wi)=>{const s=document.createElement('span');s.className='w'+(w[4]?' k':'');const m=/^(["“(]?)(.*?)([.,;:!?"”)]*)$/.exec(w[0]);if(m[1])s.appendChild(document.createTextNode(m[1]));const c=document.createElement('span');c.className='c';c.textContent=m[2];s.appendChild(c);if(m[3])s.appendChild(document.createTextNode(m[3]));
    const o={t:w[0],s:w[1],e:w[2],g:w[3],el:s};s.onclick=()=>tap(o);words.push(o);el.appendChild(s);if(wi<para.length-1)el.appendChild(document.createTextNode(' '))});
   tx.appendChild(el)});
- au.pause();au.src=id+'.mp3?v=1';au.playbackRate=speeds[si];stopAt=null;setCur(null);closeCard(true);
+ au.pause();au.src=id+'.mp3?v=2';au.playbackRate=speeds[si];stopAt=null;setCur(null);closeCard(true);
  $('dl').href=id+'.mp3';$('dl').setAttribute('download','Hibernation-Day'+p.day+'-Level'+p.level+'.mp3');
  $('now').innerHTML='<b>Day '+p.day+' · Level '+p.level+'</b> — '+esc(p.title);
  $('tc').textContent='0:00';$('seek').value=0;
@@ -234,7 +234,7 @@ function closeCard(keep){const sh=$('sheet');sh.classList.remove('open');$('scri
 $('close').onclick=()=>closeCard();$('scrim').onclick=()=>closeCard();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard();if(e.key===' '&&e.target===document.body){e.preventDefault();$('play').click()}});
 addEventListener('hashchange',()=>{const id=parseHash();if(id)go(id,true)});
-fetch('data.json?v=1').then(r=>r.json()).then(d=>{D=d;curId=null;buildPicker();go(parseHash()||'d1a',!!parseHash())});
+fetch('data.json?v=2').then(r=>r.json()).then(d=>{D=d;curId=null;buildPicker();go(parseHash()||'d1a',!!parseHash())});
 })();
 </script>
 </body>
