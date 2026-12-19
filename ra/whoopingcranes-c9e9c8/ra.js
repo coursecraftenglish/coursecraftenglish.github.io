@@ -4,7 +4,7 @@
 const SLUG='whoopingcranes';
 const A='';
 const ENGINE_BASE=location.origin+'/ph/miaomiao-wb1-k7c2/';   // shared speech model (same files and phone cache as the phonics site)
-const D=await (await fetch('data.json?v=pics168')).json();
+const D=await (await fetch('data.json?v=fix1219')).json();
 const picUrl=g=>g.img?(g.img.indexOf('/')>=0?g.img:A+'pics/'+g.img+'.jpg'):'';
 const $=id=>document.getElementById(id);
 const au=$('au'),spread=$('spread');
