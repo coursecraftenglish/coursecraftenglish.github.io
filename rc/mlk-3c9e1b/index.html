@@ -234,7 +234,7 @@ function closeCard(keep){const sh=$('sheet');sh.classList.remove('open');$('scri
 $('close').onclick=()=>closeCard();$('scrim').onclick=()=>closeCard();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard();if(e.key===' '&&e.target===document.body){e.preventDefault();$('play').click()}});
 addEventListener('hashchange',()=>{const id=parseHash();if(id)go(id,true)});
-fetch('data.json?v=2').then(r=>r.json()).then(d=>{D=d;curId=null;buildPicker();go(parseHash()||'d1a',!!parseHash())});
+fetch('data.json?v=3').then(r=>r.json()).then(d=>{D=d;curId=null;buildPicker();go(parseHash()||'d1a',!!parseHash())});
 })();
 </script>
 </body>
