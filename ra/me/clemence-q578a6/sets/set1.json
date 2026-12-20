@@ -75,7 +75,22 @@
   "leaped__verb": "a/set1_s5.mp3",
   "howl__noun": "a/set1_s5.mp3",
   "emergencies__noun": "a/set1_s1.mp3",
-  "awful__adj": "a/set1_w_awful.mp3"
+  "awful__adj": "a/set1_w_awful.mp3",
+  "town__noun": "a/set1_q_town.mp3",
+  "deep__adj": "a/set1_q_deep.mp3",
+  "feet__noun": "a/set1_q_feet.mp3",
+  "ached__verb": "a/set1_q_ached.mp3",
+  "stood__verb": "a/set1_q_stood.mp3",
+  "fence__noun": "a/set1_q_fence.mp3",
+  "cow__noun": "a/set1_q_cow.mp3",
+  "read__verb": "a/set1_q_read.mp3",
+  "took__verb": "a/set1_q_took.mp3",
+  "breath__noun": "a/set1_q_breath.mp3",
+  "complained__verb": "a/set1_q_complained.mp3",
+  "reading__verb": "a/set1_q_reading.mp3",
+  "tricks__noun": "a/set1_q_tricks.mp3",
+  "really__adv": "a/set1_q_really.mp3",
+  "tall__adj": "a/set1_q_tall.mp3"
  },
  "nosay": [],
  "sentences": [
