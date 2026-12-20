@@ -1,0 +1,30 @@
+{
+ "key": "oxygen__noun",
+ "word": "oxygen",
+ "exact_form": "oxygen",
+ "headword": "oxygen",
+ "part_of_speech": "noun",
+ "definition": "a gas in the air that people, animals and plants need to live",
+ "example": "We breathe in oxygen.",
+ "sense_note": "Meaning: a gas in the air that people, animals and plants need to live",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 1
+ },
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), 2026-12-20, practice pages redo (group D)",
+  "checked": "2026-12-20 (one subject, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

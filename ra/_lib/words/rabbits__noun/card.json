@@ -23,6 +23,10 @@
   "source_site": "wolfwolf-3aa3cb",
   "checked": "checked when its site was built"
  },
- "clip": null,
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
  "say": null
 }
