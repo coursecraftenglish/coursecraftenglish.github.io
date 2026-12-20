@@ -3,19 +3,51 @@
  "title": "Reading 1 · Wolf!",
  "book": "Wonders G3 Anthology",
  "date": "2026-11-08",
- "recording": "",
+ "recording": "Molly_1_0.opus",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 90.5,
+  "wcpm": 56
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "giving__verb",
-  "himself__pron"
+  "bothering__verb",
+  "complained__verb",
+  "interrupted__verb",
+  "quite__adv",
+  "reading__verb",
+  "walked__verb",
+  "storybook__noun",
+  "ran__verb"
  ],
  "why": {
-  "giving__verb": "giving -> \"give\" (2:54, proven: 2 recognisers + clip re-check)",
-  "himself__pron": "himself -> \"him\" (9:07, proven: 2 recognisers + clip re-check)"
+  "bothering__verb": "bothering: 3/3 (par=\"both\", ctc=\"both\", zip=\"both\"); RESTART; HELP: quiet voice 305.0-305.6s says \"most things both the acc\"; clip re-check missed it (5:06)",
+  "complained__verb": "complained: 3/3 (par=\"complain\", ctc=\"comply\", zip=\"compaed\"); RESTART; HELP? quiet voice 99.6-100.0s (\"nice christ by\"); clip re-check missed it (1:40)",
+  "interrupted__verb": "interrupted: 3/3 (par=\"rat\", ctc=\"rap\", zip=\"rap\"); RESTART; HELP? quiet voice 429.2-430.2s (\"rats\"); clip re-check missed it (7:11)",
+  "quite__adv": "quite: 3/3 (par=\"quiet\", ctc=\"quiet\", zip=\"feel\"); RESTART; clip re-check missed it (4:30)",
+  "reading__verb": "reading: 3/3 (par=\"to\", ctc=\"to\", zip=\"to\"); RESTART; clip re-check missed it (5:17)",
+  "walked__verb": "walked: 3/3 (par=\"walk\", ctc=\"walk\", zip=\"walk\"); RESTART; clip re-check missed it (6:20)",
+  "storybook__noun": "storybook: 3/3 (par=\"story\", ctc=\"story\", zip=\"story\"); RESTART; clip re-check missed it (8:19)",
+  "ran__verb": "ran: 3/3 (par=\"went\", ctc=\"went\", zip=\"when\"); RESTART; clip re-check missed it (1:22)"
  },
- "queue": [],
+ "queue": [
+  "practiced__verb",
+  "today__noun",
+  "duck__noun",
+  "tomorrow__noun",
+  "admire__verb",
+  "impressed__adj",
+  "giving__verb",
+  "feeling__verb",
+  "satisfied__adj",
+  "hard__adv",
+  "began__verb",
+  "leaped__verb",
+  "howl__noun",
+  "awful__adj",
+  "educated__adj"
+ ],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -25,856 +57,263 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "didn_t__verb",
-   "you_ve__contr"
+   "complained__verb",
+   "interrupted__verb",
+   "walked__verb",
+   "impressed__adj",
+   "knocked__verb"
   ],
-  "why": "pattern unknown on 3 proven words: didn't, you've, swashbuckling"
+  "why": "pattern -ed on 7 doubted words: complained, interrupted, walked, impressed, knocked, listened, show"
  },
- "sentence": {
-  "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "You've",
-    "got",
-    "a",
-    "long",
-    "way",
-    "to",
-    "go,",
-    "said",
-    "the",
-    "duck,",
-    "without",
-    "even",
-    "bothering",
-    "to",
-    "look",
-    "up."
-   ],
-   "ids": [
-    921,
-    1053,
-    1392,
-    257,
-    890,
-    835,
-    284,
-    467,
-    11,
-    531,
-    262,
-    22045,
-    11,
-    1231,
-    772,
-    41656,
-    284,
-    804,
-    510,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15
-    ],
-    [
-     16
-    ],
-    [
-     17
-    ],
-    [
-     18,
-     19
-    ]
-   ],
-   "rv": [
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      262,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      26684,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      262,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      262,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      262,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      286,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   297.13,
-   309.49
-  ],
-  "evidence_heard": "i've got a long way to go said the dog without even ring to look up"
- },
- "analysis": {
-  "accuracy": 90.5,
-  "wcpm": 56
- },
+ "sentence": null,
  "evidence": {
-  "giving__verb": "a/set1_s1.mp3",
-  "himself__pron": "a/set1_s4.mp3"
+  "complained__verb": "a/set1_s2.mp3",
+  "interrupted__verb": "a/set1_s5.mp3",
+  "quite__adv": "a/set1_s3.mp3",
+  "reading__verb": "a/set1_s4.mp3",
+  "storybook__noun": "a/set1_s6.mp3",
+  "ran__verb": "a/set1_s1.mp3",
+  "bothering__verb": "a/set1_w_bothering.mp3",
+  "walked__verb": "a/set1_w_walked.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "didn't",
-   "giving",
-   "effort",
-   "you've",
-   "studied",
-   "himself",
-   "swashbuckling"
-  ],
-  "dropped_candidates": [
-   "admire",
-   "animals",
-   "anyone",
-   "book",
-   "bothering",
-   "bought",
-   "budge",
-   "can't",
-   "class",
-   "complained",
-   "ding",
-   "dong",
-   "duck",
-   "educated",
-   "emerging",
-   "farm",
-   "feeling",
-   "genie",
-   "hard",
-   "howl",
-   "i'll",
-   "i'm",
-   "interrupted",
-   "join",
-   "knocked",
-   "leaped",
-   "offered",
-   "picnic",
-   "practiced",
-   "quite",
-   "racket",
-   "ran",
-   "rang",
-   "read",
-   "reading",
-   "red",
-   "run",
-   "show",
-   "since",
-   "start",
-   "storybook",
-   "today",
-   "told",
-   "tomorrow",
-   "tucked",
-   "walked",
-   "walking",
-   "wolf"
-  ],
-  "old_words": [
-   "duck__noun",
-   "ran__verb",
-   "walking__verb",
-   "howl__noun",
-   "feeling__verb"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "bothering__verb",
+  "interrupted__verb",
+  "quite__adv",
+  "reading__verb",
+  "storybook__noun",
+  "impressed__adj"
+ ],
  "sentences": [
   {
-   "label": "giving",
-   "text": "Now be a good wolf and go away,\" said the pig, giving him a push.",
+   "label": "ran",
+   "text": "Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
    "words": [
-    "Now",
-    "be",
-    "a",
-    "good",
-    "wolf",
+    "Chickens",
     "and",
-    "go",
-    "away,\"",
-    "said",
+    "rabbits",
+    "ran",
+    "for",
+    "their",
+    "lives,",
+    "but",
+    "the",
+    "duck,",
     "the",
     "pig,",
-    "giving",
-    "him",
-    "a",
-    "push."
+    "and",
+    "the",
+    "cow",
+    "didn't",
+    "budge."
    ],
    "hl": [
     [
-     11,
      3,
-     4
+     0,
+     3
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    76.43,
+    93.18
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "giving__verb"
-   ],
-   "audio_src": "tts remy"
+    "ran__verb"
+   ]
   },
   {
-   "label": "effort",
-   "text": "The wolf was serious and hardworking, and after much effort he learned to read and write.",
+   "label": "complained",
+   "text": "\"What is that awful noise?\" complained the cow.",
    "words": [
-    "The",
-    "wolf",
-    "was",
-    "serious",
-    "and",
-    "hardworking,",
-    "and",
-    "after",
-    "much",
-    "effort",
-    "he",
-    "learned",
-    "to",
-    "read",
-    "and",
-    "write."
+    "\"What",
+    "is",
+    "that",
+    "awful",
+    "noise?\"",
+    "complained",
+    "the",
+    "cow."
    ],
    "hl": [
     [
-     9,
-     0,
-     1
+     5,
+     8,
+     10
     ]
    ],
    "audio": "a/set1_m2.mp3",
    "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    95.01,
+    105.06
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "complained__verb"
+   ]
   },
   {
-   "label": "studied",
-   "text": "He studied long and hard, reading lots of dusty old books, and he practiced and practiced until he could read without stopping.",
+   "label": "quite",
+   "text": "Feeling quite satisfied, the wolf went back to the farm and jumped over the fence.",
    "words": [
-    "He",
-    "studied",
-    "long",
+    "Feeling",
+    "quite",
+    "satisfied,",
+    "the",
+    "wolf",
+    "went",
+    "back",
+    "to",
+    "the",
+    "farm",
     "and",
-    "hard,",
-    "reading",
-    "lots",
-    "of",
-    "dusty",
-    "old",
-    "books,",
-    "and",
-    "he",
-    "practiced",
-    "and",
-    "practiced",
-    "until",
-    "he",
-    "could",
-    "read",
-    "without",
-    "stopping."
+    "jumped",
+    "over",
+    "the",
+    "fence."
    ],
    "hl": [
     [
      1,
-     2,
-     3
+     3,
+     5
     ]
    ],
    "audio": "a/set1_m3.mp3",
    "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    266.34,
+    286.65
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "quite__adv"
+   ]
   },
   {
-   "label": "himself",
-   "text": "He lay down on the grass, made himself comfortable, took out his new book, and began to read.",
+   "label": "reading",
+   "text": "And the pig, the duck, and the cow went on reading their own books, not the least impressed.",
    "words": [
-    "He",
-    "lay",
-    "down",
-    "on",
+    "And",
     "the",
-    "grass,",
-    "made",
-    "himself",
-    "comfortable,",
-    "took",
-    "out",
-    "his",
-    "new",
-    "book,",
+    "pig,",
+    "the",
+    "duck,",
     "and",
-    "began",
-    "to",
-    "read."
+    "the",
+    "cow",
+    "went",
+    "on",
+    "reading",
+    "their",
+    "own",
+    "books,",
+    "not",
+    "the",
+    "least",
+    "impressed."
    ],
    "hl": [
     [
-     7,
-     3,
-     4
+     10,
+     4,
+     7
     ]
    ],
    "audio": "a/set1_m4.mp3",
    "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    309.29,
+    326.0
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "himself__pron"
-   ],
-   "audio_src": "tts remy"
+    "reading__verb"
+   ]
   },
   {
-   "label": "swashbuckling",
-   "text": "One minute he was Little Red Riding Hood, the next a genie emerging from a lamp, and then a swashbuckling pirate.",
+   "label": "interrupted",
+   "text": "\"Stop that racket,\" interrupted the duck.",
    "words": [
-    "One",
-    "minute",
-    "he",
-    "was",
-    "Little",
-    "Red",
-    "Riding",
-    "Hood,",
+    "\"Stop",
+    "that",
+    "racket,\"",
+    "interrupted",
     "the",
-    "next",
-    "a",
-    "genie",
-    "emerging",
-    "from",
-    "a",
-    "lamp,",
-    "and",
-    "then",
-    "a",
-    "swashbuckling",
-    "pirate."
+    "duck."
    ],
-   "hl": [],
+   "hl": [
+    [
+     3,
+     9,
+     11
+    ]
+   ],
    "audio": "a/set1_m5.mp3",
    "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    422.57,
+    434.58
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "interrupted__verb"
+   ]
+  },
+  {
+   "label": "storybook",
+   "text": "He counted the little money he had left, went to the bookshop, and bought a splendid new storybook.",
+   "words": [
+    "He",
+    "counted",
+    "the",
+    "little",
+    "money",
+    "he",
+    "had",
+    "left,",
+    "went",
+    "to",
+    "the",
+    "bookshop,",
+    "and",
+    "bought",
+    "a",
+    "splendid",
+    "new",
+    "storybook."
+   ],
+   "hl": [
+    [
+     17,
+     5,
+     9
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    476.43,
+    500.4
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "storybook__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 113,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "giving__verb",
+   "himself__pron"
+  ]
+ }
 }

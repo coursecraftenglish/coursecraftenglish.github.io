@@ -3,693 +3,88 @@
  "title": "Reading 2 · Yoon and the Jade Bracelet",
  "book": "Wonders G3 Anthology",
  "date": "2026-11-15",
- "recording": "",
+ "recording": "Molly_2_0.opus",
  "lesson": "Yoon and the Jade Bracelet, Reading 2",
- "made": "2026-12-13",
- "show": 6,
- "words": [
-  "ran__verb",
-  "jump__verb",
-  "classroom__noun",
-  "named__adj",
-  "told__verb",
-  "known__verb"
- ],
- "why": {
-  "ran__verb": "ran -> \"run\" (1:00, proven: 2 recognisers + clip re-check)",
-  "jump__verb": "jump -> \"drum\" (6:36, proven: 2 recognisers + clip re-check)",
-  "classroom__noun": "classroom -> \"class\" (11:22, proven: 2 recognisers + clip re-check)",
-  "told__verb": "told -> \"taught\" (13:56, proven: 2 recognisers + clip re-check)",
-  "named__adj": "named -> \"made\" (13:23, proven: 2 recognisers + clip re-check)",
-  "known__verb": "known -> \"not\" (15:36, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": {
-  "id": "past-ed",
-  "row": 42,
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
-  "words": [
-   "classroom__noun"
-  ],
-  "why": "pattern dropped-sound+dropped-sound+dropped-sound on 2 proven words: disappointment, classroom"
- },
- "sentence": {
-  "text": "I liked the book, but my heart still longed for a jump rope.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "I",
-    "liked",
-    "the",
-    "book,",
-    "but",
-    "my",
-    "heart",
-    "still",
-    "longed",
-    "for",
-    "a",
-    "jump",
-    "rope."
-   ],
-   "ids": [
-    314,
-    8288,
-    262,
-    1492,
-    11,
-    475,
-    616,
-    2612,
-    991,
-    890,
-    276,
-    329,
-    257,
-    4391,
-    17182,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      314,
-      588,
-      262,
-      1492,
-      11,
-      475,
-      616,
-      2612,
-      991,
-      890,
-      276,
-      329,
-      257,
-      4391,
-      17182,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      314,
-      8288,
-      616,
-      1492,
-      11,
-      475,
-      616,
-      2612,
-      991,
-      890,
-      276,
-      329,
-      257,
-      4391,
-      17182,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      314,
-      8288,
-      257,
-      1492,
-      11,
-      475,
-      616,
-      2612,
-      991,
-      890,
-      276,
-      329,
-      257,
-      4391,
-      17182,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      314,
-      8288,
-      26684,
-      1492,
-      11,
-      475,
-      616,
-      2612,
-      991,
-      890,
-      276,
-      329,
-      257,
-      4391,
-      17182,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      314,
-      8288,
-      616,
-      1492,
-      11,
-      475,
-      616,
-      2612,
-      991,
-      890,
-      276,
-      329,
-      257,
-      4391,
-      17182,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      314,
-      8288,
-      281,
-      1492,
-      11,
-      475,
-      616,
-      2612,
-      991,
-      890,
-      276,
-      329,
-      257,
-      4391,
-      17182,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   125.89,
-   131.51
-  ],
-  "evidence_heard": "i like the book but my heart still long for a jum roll"
- },
  "analysis": {
   "accuracy": 88.7,
   "wcpm": 73
  },
- "evidence": {
-  "ran__verb": "a/set2_s1.mp3",
-  "jump__verb": "a/set2_s5.mp3",
-  "classroom__noun": "a/set2_s6.mp3",
-  "named__adj": "a/set2_s7.mp3",
-  "told__verb": "a/set2_s8.mp3",
-  "known__verb": "a/set2_s9.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "etched__verb",
+  "storybook__noun",
+  "classroom__noun",
+  "jump__verb",
+  "disappointment__noun",
+  "tomorrow__noun",
+  "watched__verb",
+  "bracelet__noun"
+ ],
+ "why": {
+  "etched__verb": "etched: 3/3 (par=\"x\", ctc=\"ex\", zip=\"ex\"); RESTART; HELP? quiet voice 208.1-208.2s (\"actually asked\"); clip re-check missed it (3:28)",
+  "storybook__noun": "storybook: 3/3 (par=\"story\", ctc=\"story\", zip=\"story\"); RESTART; clip re-check missed it (9:05)",
+  "classroom__noun": "classroom: 3/3 (par=\"class\", ctc=\"class\", zip=\"class\"); RESTART; clip re-check missed it (11:22)",
+  "jump__verb": "jump: 3/3 (par=\"drum\", ctc=\"drum\", zip=\"drumbroad\"); clip re-check missed it (5:28)",
+  "disappointment__noun": "disappointment: 2/3 (ctc=\"thisapointment\", zip=\"this\"); RESTART; clip re-check missed it (1:24)",
+  "tomorrow__noun": "tomorrow: 2/3 (par=\"to\", zip=\"to\"); RESTART (6:47)",
+  "watched__verb": "watched: 3/3 (par=\"watch\", ctc=\"was\", zip=\"what\"); PAUSE 1.3s; clip re-check missed it (1:38)",
+  "bracelet__noun": "bracelet: 2/3 (ctc=\"braveot\", zip=\"breathud\"); clip re-check missed it (7:16)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "yoon",
-   "ran",
-   "jump",
-   "disappointment",
-   "etched",
-   "gem",
-   "classroom",
-   "told",
-   "named",
-   "known"
-  ],
-  "dropped_candidates": [
-   "add",
-   "aha",
-   "america",
-   "arm",
-   "awhile",
-   "back",
-   "bed",
-   "belong",
-   "bracelet",
-   "country",
-   "end",
-   "eyes",
-   "fit",
-   "flat",
-   "fool",
-   "freckle",
-   "friend",
-   "friends",
-   "gathered",
-   "girl",
-   "given",
-   "green",
-   "hand",
-   "held",
-   "hiding",
-   "jade",
-   "korean",
-   "liked",
-   "little",
-   "looked",
-   "looking",
-   "mother's",
-   "name",
-   "older",
-   "own",
-   "paper",
-   "pest",
-   "pictures",
-   "plus",
-   "ponytail",
-   "precious",
-   "present",
-   "rope",
-   "sang",
-   "says",
-   "school",
-   "shame",
-   "share",
-   "sharing",
-   "shining",
-   "shrugged",
-   "sleeve",
-   "slipped",
-   "something",
-   "spell",
-   "stone",
-   "storybook",
-   "sure",
-   "teacher",
-   "teacher's",
-   "teary",
-   "thin",
-   "things",
-   "thought",
-   "tied",
-   "today",
-   "tomorrow",
-   "tongue",
-   "trickster",
-   "tugging",
-   "twisted",
-   "wanted",
-   "watched",
-   "wearing",
-   "whispered",
-   "wrapped"
-  ],
-  "old_words": [
-   "wanted__verb",
-   "jump__verb",
+ "queue": [
+  "rope__noun",
+  "told__verb",
+  "wanted__verb",
+  "own__adj",
+  "green__adj",
+  "wrapped__verb",
+  "paper__noun",
+  "pictures__noun",
+  "tied__verb",
+  "other__det",
+  "sang__verb",
+  "took__verb",
+  "hiding__verb",
+  "tugging__verb",
+  "trickster__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
    "pictures__noun",
-   "things__noun",
-   "looking__verb"
+   "girls__noun",
+   "songs__noun",
+   "hands__noun",
+   "symbols__noun",
+   "precious__adj"
   ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 9 doubted words: bracelet, paper, pictures, arm, girl, friend, belong, make, hand"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "etched__verb": "a/set2_s1.mp3",
+  "storybook__noun": "a/set2_s5.mp3",
+  "classroom__noun": "a/set2_s6.mp3",
+  "jump__verb": "a/set2_s2.mp3",
+  "tomorrow__noun": "a/set2_s3.mp3",
+  "bracelet__noun": "a/set2_s4.mp3",
+  "disappointment__noun": "a/set2_w_disappointment.mp3",
+  "watched__verb": "a/set2_w_watched.mp3"
+ },
+ "nosay": [
+  "etched__verb",
+  "storybook__noun",
+  "disappointment__noun",
+  "tomorrow__noun",
+  "precious__adj"
+ ],
  "sentences": [
-  {
-   "label": "ran",
-   "text": "I clapped my hands and ran to her.",
-   "words": [
-    "I",
-    "clapped",
-    "my",
-    "hands",
-    "and",
-    "ran",
-    "to",
-    "her."
-   ],
-   "hl": [
-    [
-     5,
-     1,
-     2
-    ]
-   ],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "ran__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "disappointment",
-   "text": "I tried not to show my disappointment.",
-   "words": [
-    "I",
-    "tried",
-    "not",
-    "to",
-    "show",
-    "my",
-    "disappointment."
-   ],
-   "hl": [
-    [
-     6,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set2_m2.mp3",
-   "evidence": "a/set2_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
-  },
   {
    "label": "etched",
    "text": "\"Here is your Korean name now etched inside.\"",
@@ -706,86 +101,162 @@
    "hl": [
     [
      6,
-     1,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    204.07,
+    209.88
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "etched__verb"
+   ]
+  },
+  {
+   "label": "jump",
+   "text": "Would you like to play jump rope with me?\" the older girl asked.",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "to",
+    "play",
+    "jump",
+    "rope",
+    "with",
+    "me?\"",
+    "the",
+    "older",
+    "girl",
+    "asked."
+   ],
+   "hl": [
+    [
+     5,
+     0,
      4
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    326.77,
+    333.78
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "jump__verb"
+   ]
+  },
+  {
+   "label": "tomorrow",
+   "text": "\"Tomorrow,\" the older girl said.",
+   "words": [
+    "\"Tomorrow,\"",
+    "the",
+    "older",
+    "girl",
+    "said."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     9
     ]
    ],
    "audio": "a/set2_m3.mp3",
    "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    406.77,
+    409.86
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "tomorrow__noun"
+   ]
   },
   {
-   "label": "gem",
-   "text": "\"Jade is a stone from the earth, but it is called the gem of the heavens.",
+   "label": "bracelet",
+   "text": "If we are going to be friends, you should share your bracelet with me.",
    "words": [
-    "\"Jade",
-    "is",
-    "a",
-    "stone",
-    "from",
-    "the",
-    "earth,",
-    "but",
-    "it",
-    "is",
-    "called",
-    "the",
-    "gem",
-    "of",
-    "the",
-    "heavens."
+    "If",
+    "we",
+    "are",
+    "going",
+    "to",
+    "be",
+    "friends,",
+    "you",
+    "should",
+    "share",
+    "your",
+    "bracelet",
+    "with",
+    "me."
    ],
    "hl": [
     [
-     12,
-     0,
-     1
+     11,
+     3,
+     7
     ]
    ],
    "audio": "a/set2_m4.mp3",
    "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    431.47,
+    439.04
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "bracelet__noun"
+   ]
   },
   {
-   "label": "jump",
-   "text": "I had learned the rope part very well, but I really wanted to learn the jump part.",
+   "label": "storybook",
+   "text": "As I sat on my bed reading my new Korean storybook, she reached for my arm and gasped.",
    "words": [
+    "As",
     "I",
-    "had",
-    "learned",
-    "the",
-    "rope",
-    "part",
-    "very",
-    "well,",
-    "but",
-    "I",
-    "really",
-    "wanted",
-    "to",
-    "learn",
-    "the",
-    "jump",
-    "part."
+    "sat",
+    "on",
+    "my",
+    "bed",
+    "reading",
+    "my",
+    "new",
+    "Korean",
+    "storybook,",
+    "she",
+    "reached",
+    "for",
+    "my",
+    "arm",
+    "and",
+    "gasped."
    ],
    "hl": [
     [
-     15,
-     0,
-     1
+     10,
+     5,
+     9
     ]
    ],
    "audio": "a/set2_m5.mp3",
    "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    540.41,
+    552.84
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "jump__verb"
-   ],
-   "audio_src": "tts remy"
+    "storybook__noun"
+   ]
   },
   {
    "label": "classroom",
@@ -807,108 +278,33 @@
     [
      3,
      5,
-     6
+     9
     ]
    ],
    "audio": "a/set2_m6.mp3",
    "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    681.47,
+    690.21
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "classroom__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "named",
-   "text": "My mother should have named me Shining Fool instead.",
-   "words": [
-    "My",
-    "mother",
-    "should",
-    "have",
-    "named",
-    "me",
-    "Shining",
-    "Fool",
-    "instead."
-   ],
-   "hl": [
-    [
-     4,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set2_m7.mp3",
-   "evidence": "a/set2_s7.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "named__adj"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "told",
-   "text": "The teacher told her to take it off, and the girl struggled to get it over her hand.",
-   "words": [
-    "The",
-    "teacher",
-    "told",
-    "her",
-    "to",
-    "take",
-    "it",
-    "off,",
-    "and",
-    "the",
-    "girl",
-    "struggled",
-    "to",
-    "get",
-    "it",
-    "over",
-    "her",
-    "hand."
-   ],
-   "hl": [
-    [
-     2,
-     1,
-     2
-    ]
-   ],
-   "audio": "a/set2_m8.mp3",
-   "evidence": "a/set2_s8.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "told__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "known",
-   "text": "\"It is known to happen.\"",
-   "words": [
-    "\"It",
-    "is",
-    "known",
-    "to",
-    "happen.\""
-   ],
-   "hl": [
-    [
-     2,
-     2,
-     4
-    ]
-   ],
-   "audio": "a/set2_m9.mp3",
-   "evidence": "a/set2_s9.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "known__verb"
-   ],
-   "audio_src": "tts remy"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 130,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "ran__verb",
+   "jump__verb",
+   "classroom__noun",
+   "named__adj",
+   "told__verb",
+   "known__verb"
+  ]
+ }
 }

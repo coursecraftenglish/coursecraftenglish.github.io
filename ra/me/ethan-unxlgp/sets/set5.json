@@ -3,566 +3,84 @@
  "title": "Reading 5 · A Mountain of History",
  "book": "Wonders G3 Anthology",
  "date": "2026-11-27",
- "recording": "",
+ "recording": "Ethan_5_0 + Ethan_5_1",
  "lesson": "A Mountain of History, Reading 5",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "visit__verb",
-  "ended__verb",
-  "history__noun"
- ],
- "why": {
-  "history__noun": "history -> \"histories\" (5:45, proven: 2 recognisers + clip re-check)",
-  "visit__verb": "visit -> \"is\" (1:19, proven: 2 recognisers + clip re-check)",
-  "ended__verb": "ended -> \"and\" (3:25, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "The heads of four United States presidents have been carved into its side.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set5.mp3",
-  "source": "narration mountain-454289",
-  "check": {
-   "words": [
-    "The",
-    "heads",
-    "of",
-    "four",
-    "United",
-    "States",
-    "presidents",
-    "have",
-    "been",
-    "carved",
-    "into",
-    "its",
-    "side."
-   ],
-   "ids": [
-    383,
-    6665,
-    286,
-    1440,
-    1578,
-    1829,
-    19033,
-    423,
-    587,
-    23470,
-    656,
-    663,
-    1735,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      2566,
-      6665,
-      286,
-      1440,
-      1578,
-      1829,
-      19033,
-      423,
-      587,
-      23470,
-      656,
-      663,
-      1735,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      428,
-      6665,
-      286,
-      1440,
-      1578,
-      1829,
-      19033,
-      423,
-      587,
-      23470,
-      656,
-      663,
-      1735,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      26684,
-      6665,
-      286,
-      1440,
-      1578,
-      1829,
-      19033,
-      423,
-      587,
-      23470,
-      656,
-      663,
-      1735,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      383,
-      1182,
-      286,
-      1440,
-      1578,
-      1829,
-      19033,
-      423,
-      587,
-      23470,
-      656,
-      663,
-      1735,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      383,
-      6665,
-      783,
-      1440,
-      1578,
-      1829,
-      19033,
-      423,
-      587,
-      23470,
-      656,
-      663,
-      1735,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      383,
-      6665,
-      286,
-      329,
-      1578,
-      1829,
-      19033,
-      423,
-      587,
-      23470,
-      656,
-      663,
-      1735,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set5_ev_sentence.mp3",
-  "evidence_span": [
-   129.09,
-   141.83
-  ],
-  "evidence_heard": "the head of our unity distance prevents have been carv you it side"
- },
  "analysis": {
   "accuracy": 79.5,
   "wcpm": 50
  },
- "evidence": {
-  "visit__verb": "a/set5_s1.mp3",
-  "ended__verb": "a/set5_s2.mp3",
-  "history__noun": "a/set5_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "presidents__noun",
+  "dynamite__noun",
+  "four__num",
+  "saved__keep_safe",
+  "visit__verb",
+  "national__adj",
+  "monument__noun",
+  "used__verb"
+ ],
+ "why": {
+  "presidents__noun": "presidents: 3/3 (par=\"distance\", ctc=\"might\", zip=\"presc\"); RESTART; PAUSE 2.6s; clip re-check missed it (2:16)",
+  "dynamite__noun": "dynamite: 3/3 (par=\"the\", ctc=\"the\", zip=\"the\"); RESTART; PAUSE 1.3s; clip re-check missed it (4:50)",
+  "four__num": "four: 3/3 (par=\"our\", ctc=\"for\", zip=\"were\"); HELP: quiet voice 130.5-130.7s says \"fast flow afore\"; clip re-check missed it (2:10)",
+  "saved__keep_safe": "saved: 3/3 (par=\"roosevelt\", ctc=\"ro\", zip=\"rosabel\"); RESTART; clip re-check missed it (3:58)",
+  "visit__verb": "visit: 3/3 (par=\"this\", ctc=\"this\", zip=\"this\"); RESTART; clip re-check missed it (1:19)",
+  "national__adj": "national: 3/3 (par=\"-\", ctc=\"-\", zip=\"linkmark\"); HELP? quiet voice 145.1-145.3s (\"okay there spoke\"); clip re-check missed it (2:25)",
+  "monument__noun": "monument: 3/3 (par=\"monuments\", ctc=\"mamment\", zip=\"marmountment\"); clip re-check missed it (5:49)",
+  "used__verb": "used: 3/3 (par=\"use\", ctc=\"is\", zip=\"use\"); clip re-check missed it (5:05)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "history",
-   "visit",
-   "ended",
-   "artist's"
-  ],
-  "dropped_candidates": [
-   "ago",
-   "artist",
-   "away",
-   "best",
-   "big",
-   "black",
-   "blast",
-   "carving",
-   "chose",
-   "civil",
-   "country's",
-   "creating",
-   "dakota",
-   "dakota's",
-   "designed",
-   "dynamite",
-   "eighty",
-   "eleven",
-   "feet",
-   "guide",
-   "heads",
-   "helped",
-   "hills",
-   "important",
-   "jefferson",
-   "job",
-   "land",
-   "landmark",
-   "landmarks",
-   "led",
-   "life",
-   "lived",
-   "models",
-   "monument",
-   "mount",
-   "mountain",
-   "mouths",
-   "named",
-   "nation",
-   "national",
-   "native",
-   "parks",
-   "people",
-   "presidents",
-   "roosevelt",
-   "rushmore",
-   "saved",
-   "south",
-   "states",
-   "tells",
-   "theodore",
-   "thomas",
-   "treasure",
-   "united",
-   "used",
-   "war",
-   "washington",
-   "wide"
-  ],
-  "old_words": [
+ "queue": [
+  "tells__verb",
+  "heads__noun",
+  "named__adj",
+  "designed__verb",
+  "led__verb",
+  "ended__verb",
+  "carving__verb",
+  "models__noun",
+  "away__adv",
+  "eleven__num",
+  "feet__noun",
+  "wide__adj",
+  "life__noun",
+  "honors__verb",
+  "big__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "presidents__noun",
    "tells__verb",
-   "used__verb",
-   "mountain__noun",
-   "feet__measure",
-   "life__noun"
+   "heads__noun",
+   "honors__verb",
+   "mouths__noun"
   ],
-  "check_page": "check-set5.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 8 doubted words: presidents, monument, tells, heads, honors, artist, mouths, job"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "presidents__noun": "a/set5_s2.mp3",
+  "dynamite__noun": "a/set5_s5.mp3",
+  "four__num": "a/set5_s2.mp3",
+  "saved__keep_safe": "a/set5_s4.mp3",
+  "visit__verb": "a/set5_s1.mp3",
+  "national__adj": "a/set5_s3.mp3",
+  "used__verb": "a/set5_s6.mp3",
+  "monument__noun": "a/set5_w_monument.mp3"
+ },
+ "nosay": [
+  "four__num",
+  "honors__verb",
+  "mouths__noun"
+ ],
  "sentences": [
   {
    "label": "visit",
@@ -584,68 +102,198 @@
     [
      4,
      0,
-     1
+     5
     ]
    ],
    "audio": "a/set5_m1.mp3",
    "evidence": "a/set5_s1.mp3",
+   "evidence_span": [
+    75.63,
+    88.5
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "visit__verb"
    ]
   },
   {
-   "label": "ended",
-   "text": "Abraham Lincoln ended slavery.",
+   "label": "presidents · four",
+   "text": "The heads of four United States presidents have been carved into its side.",
    "words": [
-    "Abraham",
-    "Lincoln",
-    "ended",
-    "slavery."
+    "The",
+    "heads",
+    "of",
+    "four",
+    "United",
+    "States",
+    "presidents",
+    "have",
+    "been",
+    "carved",
+    "into",
+    "its",
+    "side."
    ],
    "hl": [
     [
-     2,
+     6,
+     4,
+     10
+    ],
+    [
+     3,
      0,
      1
     ]
    ],
    "audio": "a/set5_m2.mp3",
    "evidence": "a/set5_s2.mp3",
+   "evidence_span": [
+    128.99,
+    142.08
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "ended__verb"
+    "presidents__noun",
+    "four__num"
    ]
   },
   {
-   "label": "history",
-   "text": "It is important to learn about Native Americans and their history.",
+   "label": "national",
+   "text": "Mount Rushmore is a national landmark.",
    "words": [
-    "It",
+    "Mount",
+    "Rushmore",
     "is",
-    "important",
-    "to",
-    "learn",
-    "about",
-    "Native",
-    "Americans",
-    "and",
-    "their",
-    "history."
+    "a",
+    "national",
+    "landmark."
    ],
    "hl": [
     [
-     10,
-     6,
-     7
+     4,
+     0,
+     8
     ]
    ],
    "audio": "a/set5_m3.mp3",
    "evidence": "a/set5_s3.mp3",
+   "evidence_span": [
+    142.67,
+    148.24
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "history__noun"
+    "national__adj"
+   ]
+  },
+  {
+   "label": "saved",
+   "text": "Theodore Roosevelt saved land for parks.",
+   "words": [
+    "Theodore",
+    "Roosevelt",
+    "saved",
+    "land",
+    "for",
+    "parks."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set5_m4.mp3",
+   "evidence": "a/set5_s4.mp3",
+   "evidence_span": [
+    226.03,
+    242.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "saved__keep_safe"
+   ]
+  },
+  {
+   "label": "dynamite",
+   "text": "The workers used dynamite to carefully blast away the rock.",
+   "words": [
+    "The",
+    "workers",
+    "used",
+    "dynamite",
+    "to",
+    "carefully",
+    "blast",
+    "away",
+    "the",
+    "rock."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     8
+    ]
+   ],
+   "audio": "a/set5_m5.mp3",
+   "evidence": "a/set5_s5.mp3",
+   "evidence_span": [
+    285.75,
+    303.6
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dynamite__noun"
+   ]
+  },
+  {
+   "label": "used",
+   "text": "Then they used tools to carve the faces into the massive mountain.",
+   "words": [
+    "Then",
+    "they",
+    "used",
+    "tools",
+    "to",
+    "carve",
+    "the",
+    "faces",
+    "into",
+    "the",
+    "massive",
+    "mountain."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set5_m6.mp3",
+   "evidence": "a/set5_s6.mp3",
+   "evidence_span": [
+    304.03,
+    316.24
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "used__verb"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 100,
+  "sentence_only": [],
+  "check_page": "check-set5.html",
+  "old_words": [
+   "visit__verb",
+   "ended__verb",
+   "history__noun"
+  ]
+ }
 }

@@ -3,703 +3,299 @@
  "title": "Reading 3 · Gary the Dreamer",
  "book": "Wonders G3 Anthology",
  "date": "2026-11-22",
- "recording": "",
+ "recording": "Molly_3_0.opus",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "little__adj",
-  "kids__noun",
-  "fruit__noun"
- ],
- "why": {
-  "little__adj": "little -> \"bit\" (1:21, proven: 2 recognisers + clip re-check)",
-  "kids__noun": "kids -> \"cats\" (1:53, proven: 2 recognisers + clip re-check)",
-  "fruit__noun": "fruit -> \"food\" (2:56, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "I liked dodge ball, kickball, and foursquare.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set3.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "I",
-    "liked",
-    "dodge",
-    "ball,",
-    "kickball,",
-    "and",
-    "foursquare."
-   ],
-   "ids": [
-    314,
-    8288,
-    24885,
-    2613,
-    11,
-    4829,
-    1894,
-    11,
-    290,
-    1440,
-    6616,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     5,
-     6,
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      2952,
-      8288,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      262,
-      8288,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      290,
-      8288,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      314,
-      588,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      314,
-      588,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      314,
-      588,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set3_ev_sentence.mp3",
-  "evidence_span": [
-   438.27,
-   447.81
-  ],
-  "evidence_heard": "i like dog ball ball and square"
- },
  "analysis": {
   "accuracy": 85.2,
   "wcpm": 59
  },
- "evidence": {
-  "little__adj": "a/set3_s1.mp3",
-  "kids__noun": "a/set3_s2.mp3",
-  "fruit__noun": "a/set3_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "admire__verb",
+  "pennies__noun",
+  "collected__verb",
+  "anytime__adv",
+  "looking__verb",
+  "stayed__verb",
+  "liked__verb",
+  "engine__noun"
+ ],
+ "why": {
+  "admire__verb": "admire: 3/3 (par=\"at\", ctc=\"at\", zip=\"at\"); RESTART; PAUSE 1.5s; clip re-check missed it (7:40)",
+  "pennies__noun": "pennies: 3/3 (par=\"beans\", ctc=\"parentsms\", zip=\"panics\"); RESTART; clip re-check missed it (6:30)",
+  "collected__verb": "collected: 3/3 (par=\"collect\", ctc=\"collect\", zip=\"collect\"); RESTART; clip re-check missed it (6:29)",
+  "anytime__adv": "anytime: 3/3 (par=\"any\", ctc=\"any\", zip=\"any\"); RESTART; clip re-check missed it (2:15)",
+  "looking__verb": "looking: 3/3 (par=\"to\", ctc=\"to\", zip=\"to\"); RESTART; clip re-check missed it (5:21)",
+  "stayed__verb": "stayed: 3/3 (par=\"stay\", ctc=\"that\", zip=\"that\"); HELP: quiet voice 577.9-578.1s says \"i still as little\"; clip re-check missed it (9:38)",
+  "liked__verb": "liked: 3/3 (par=\"like\", ctc=\"like\", zip=\"like\"); clip re-check missed it (3:54)",
+  "engine__noun": "engine: 3/3 (par=\"pause\", ctc=\"palse\", zip=\"pulse\"); PAUSE 1.8s; clip re-check missed it (11:11)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "gary",
-   "little",
-   "kids",
-   "fruit",
-   "jos",
-   "sticky",
-   "cement",
-   "staggered",
-   "american"
+ "queue": [
+  "still__adj",
+  "ball__noun",
+  "math__noun",
+  "water__noun",
+  "sort__verb",
+  "fun__noun",
+  "rains__verb",
+  "canary__noun",
+  "fruit__noun",
+  "little__adj",
+  "men__noun",
+  "back__adv",
+  "war__noun",
+  "shiny__adj",
+  "jumping__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "rains__verb",
+   "classmates__noun",
+   "pencils__noun",
+   "books__noun",
+   "leaves__plant"
   ],
-  "dropped_candidates": [
-   "admire",
-   "alphabet",
-   "ammo",
-   "answer",
-   "anytime",
-   "author",
-   "back",
-   "beans",
-   "beard",
-   "began",
-   "blared",
-   "blasted",
-   "books",
-   "boots",
-   "bubbles",
-   "canary",
-   "carrot",
-   "cha",
-   "chinatown",
-   "classmates",
-   "climbed",
-   "collected",
-   "culture",
-   "dance",
-   "darrell",
-   "dodge",
-   "door",
-   "dreamed",
-   "engine",
-   "fat",
-   "faucet",
-   "forth",
-   "foursquare",
-   "fun",
-   "grade",
-   "grew",
-   "groceries",
-   "guess",
-   "guitars",
-   "hanging",
-   "high",
-   "holes",
-   "inside",
-   "jumping",
-   "kicked",
-   "leaves",
-   "legs",
-   "liked",
-   "limb",
-   "looking",
-   "lots",
-   "mariachi",
-   "math",
-   "men",
-   "mountains",
-   "mustaches",
-   "naturally",
-   "night",
-   "oatmeal",
-   "oh",
-   "outside",
-   "patted",
-   "paws",
-   "pencils",
-   "pennies",
-   "person's",
-   "picked",
-   "picture",
-   "pinto",
-   "play",
-   "played",
-   "playing",
-   "poems",
-   "pretended",
-   "quick",
-   "racing",
-   "rains",
-   "roared",
-   "roving",
-   "sammie",
-   "sandwich",
-   "scooped",
-   "seeds",
-   "seemed",
-   "shaker",
-   "shiny",
-   "sit",
-   "small",
-   "sombrero",
-   "soto",
-   "spoon",
-   "stayed",
-   "sticks",
-   "still",
-   "store",
-   "tag",
-   "third",
-   "thumb",
-   "thumped",
-   "touchdown",
-   "tree",
-   "trumpets",
-   "tumble",
-   "ups",
-   "violins",
-   "war",
-   "watched",
-   "water",
-   "weep",
-   "wiggled",
-   "wow",
-   "wrappers"
-  ],
-  "old_words": [
-   "liked__verb",
-   "looking__verb",
-   "collected__verb",
-   "pennies__noun",
-   "fruit__noun"
-  ],
-  "check_page": "check-set3.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 18 doubted words: lots, guitars, rains, oatmeal, back, answer, classmates, picture, pencils, store, violins, bubbles, mountains, books, leaves, sit, play, clouds"
+ },
+ "sentence": null,
+ "evidence": {
+  "admire__verb": "a/set3_s4.mp3",
+  "pennies__noun": "a/set3_s3.mp3",
+  "collected__verb": "a/set3_s3.mp3",
+  "anytime__adv": "a/set3_s1.mp3",
+  "looking__verb": "a/set3_s2.mp3",
+  "stayed__verb": "a/set3_s5.mp3",
+  "engine__noun": "a/set3_s6.mp3",
+  "liked__verb": "a/set3_w_liked.mp3"
  },
  "nosay": [
-  "kids__noun"
+  "admire__verb",
+  "anytime__adv"
  ],
  "sentences": [
   {
-   "label": "little",
-   "text": "When I got a little bigger, I got to sit with them.",
+   "label": "anytime",
+   "text": "Anytime I was hungry for a snack, I just went outside and picked a fruit!",
    "words": [
-    "When",
+    "Anytime",
     "I",
-    "got",
+    "was",
+    "hungry",
+    "for",
     "a",
-    "little",
-    "bigger,",
+    "snack,",
     "I",
-    "got",
-    "to",
-    "sit",
-    "with",
-    "them."
-   ],
-   "hl": [],
-   "audio": "a/set3_m1.mp3",
-   "evidence": "a/set3_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "little__adj"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "kids",
-   "text": "I played tag with the neighbor kids.",
-   "words": [
-    "I",
-    "played",
-    "tag",
-    "with",
-    "the",
-    "neighbor",
-    "kids."
+    "just",
+    "went",
+    "outside",
+    "and",
+    "picked",
+    "a",
+    "fruit!"
    ],
    "hl": [
     [
-     6,
-     1,
-     2
+     0,
+     3,
+     7
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    133.97,
+    140.96
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "anytime__adv"
+   ]
+  },
+  {
+   "label": "looking",
+   "text": "I was busy looking at the floor, or my hands, or out the window—",
+   "words": [
+    "I",
+    "was",
+    "busy",
+    "looking",
+    "at",
+    "the",
+    "floor,",
+    "or",
+    "my",
+    "hands,",
+    "or",
+    "out",
+    "the",
+    "window—"
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     7
     ]
    ],
    "audio": "a/set3_m2.mp3",
    "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    319.77,
+    326.49
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "kids__noun"
-   ],
-   "audio_src": "tts remy"
+    "looking__verb"
+   ]
   },
   {
-   "label": "fruit",
-   "text": "My favorite fruit was watermelon.",
+   "label": "pennies · collected",
+   "text": "I collected pennies, lots of pennies.",
    "words": [
-    "My",
-    "favorite",
-    "fruit",
-    "was",
-    "watermelon."
+    "I",
+    "collected",
+    "pennies,",
+    "lots",
+    "of",
+    "pennies."
    ],
    "hl": [
     [
      2,
      1,
-     2
+     6
+    ],
+    [
+     1,
+     7,
+     9
     ]
    ],
    "audio": "a/set3_m3.mp3",
    "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    385.12,
+    392.13
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "fruit__noun"
-   ],
-   "audio_src": "tts remy"
+    "pennies__noun",
+    "collected__verb"
+   ]
   },
   {
-   "label": "jos",
-   "text": "I made another friend, José.",
+   "label": "admire",
+   "text": "I admire people who are quick, and who play fair.",
    "words": [
     "I",
-    "made",
-    "another",
-    "friend,",
-    "José."
+    "admire",
+    "people",
+    "who",
+    "are",
+    "quick,",
+    "and",
+    "who",
+    "play",
+    "fair."
    ],
    "hl": [
     [
-     4,
      1,
-     2
+     5,
+     6
     ]
    ],
    "audio": "a/set3_m4.mp3",
    "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    457.31,
+    467.66
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "admire__verb"
+   ]
   },
   {
-   "label": "sticky",
-   "text": "I counted out my answer on my fingers, sticky from the peanut butter and jam inside my \"sammie.\"",
+   "label": "stayed",
+   "text": "I still stayed small, like those ants I guess.",
    "words": [
     "I",
-    "counted",
-    "out",
-    "my",
-    "answer",
-    "on",
-    "my",
-    "fingers,",
-    "sticky",
-    "from",
-    "the",
-    "peanut",
-    "butter",
-    "and",
-    "jam",
-    "inside",
-    "my",
-    "\"sammie.\""
+    "still",
+    "stayed",
+    "small,",
+    "like",
+    "those",
+    "ants",
+    "I",
+    "guess."
    ],
    "hl": [
     [
-     8,
      2,
-     3
+     4,
+     6
     ]
    ],
    "audio": "a/set3_m5.mp3",
    "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    577.47,
+    584.5
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "stayed__verb"
+   ]
   },
   {
-   "label": "cement",
-   "text": "I put them carefully on my finger and set them on the cement curb.",
+   "label": "engine",
+   "text": "The engine inside him began to purr.",
    "words": [
-    "I",
-    "put",
-    "them",
-    "carefully",
-    "on",
-    "my",
-    "finger",
-    "and",
-    "set",
-    "them",
-    "on",
-    "the",
-    "cement",
-    "curb."
+    "The",
+    "engine",
+    "inside",
+    "him",
+    "began",
+    "to",
+    "purr."
    ],
    "hl": [
     [
-     12,
+     1,
      0,
-     1
+     6
     ]
    ],
    "audio": "a/set3_m6.mp3",
    "evidence": "a/set3_s6.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "staggered",
-   "text": "Then they woke up and staggered away.",
-   "words": [
-    "Then",
-    "they",
-    "woke",
-    "up",
-    "and",
-    "staggered",
-    "away."
+   "evidence_span": [
+    669.03,
+    675.97
    ],
-   "hl": [
-    [
-     5,
-     2,
-     4
-    ]
-   ],
-   "audio": "a/set3_m7.mp3",
-   "evidence": "a/set3_s7.mp3",
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "engine__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 196,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": [
+   "little__adj",
+   "kids__noun",
+   "fruit__noun"
+  ]
+ }
 }
