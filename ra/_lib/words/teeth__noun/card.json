@@ -1,0 +1,21 @@
+{
+ "key": "teeth__noun",
+ "word": "teeth",
+ "exact_form": "teeth",
+ "headword": "tooth",
+ "part_of_speech": "noun",
+ "definition": "the hard white parts in your mouth that you bite with",
+ "example": "Brush your teeth every day.",
+ "sense_note": "Meaning: the hard white parts in your mouth that you bite with",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

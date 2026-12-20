@@ -1,0 +1,21 @@
+{
+ "key": "sunflowers__noun",
+ "word": "sunflowers",
+ "exact_form": "sunflowers",
+ "headword": "sunflower",
+ "part_of_speech": "noun",
+ "definition": "very tall plants with big yellow flowers",
+ "example": "Sunflowers turn to face the sun.",
+ "sense_note": "Meaning: very tall plants with big yellow flowers",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

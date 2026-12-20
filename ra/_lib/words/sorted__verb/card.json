@@ -1,0 +1,21 @@
+{
+ "key": "sorted__verb",
+ "word": "sorted",
+ "exact_form": "sorted",
+ "headword": "sort",
+ "part_of_speech": "verb",
+ "definition": "put things into groups",
+ "example": "She sorted the blocks by color.",
+ "sense_note": "Meaning: put things into groups",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

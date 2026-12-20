@@ -1,0 +1,21 @@
+{
+ "key": "foods__noun",
+ "word": "foods",
+ "exact_form": "foods",
+ "headword": "food",
+ "part_of_speech": "noun",
+ "definition": "the things people and animals eat",
+ "example": "Apples, bread and rice are foods.",
+ "sense_note": "Meaning: the things people and animals eat",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}
