@@ -3,417 +3,237 @@
  "title": "Chapter 1 Lessons 2-3 · Parts of Plants",
  "book": "A Closer Look G1 (pgs. 28-39)",
  "date": "2026-11-07",
- "recording": "",
+ "recording": "2026-11-07 ACL G1 pp.28-39",
  "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "essential__adj",
-  "spread__verb"
- ],
- "why": {
-  "essential__adj": "essential -> \"isn't\" (1:31, proven: 2 recognisers + clip re-check)",
-  "spread__verb": "spread -> \"spares\" (13:04, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "How do plant parts help plants?",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "How",
-    "do",
-    "plant",
-    "parts",
-    "help",
-    "plants?"
-   ],
-   "ids": [
-    1374,
-    466,
-    4618,
-    3354,
-    1037,
-    6134,
-    30
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5,
-     6
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      1374,
-      345,
-      4618,
-      3354,
-      1037,
-      6134,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1374,
-      466,
-      6134,
-      3354,
-      1037,
-      6134,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1374,
-      466,
-      6134,
-      3354,
-      1037,
-      6134,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1374,
-      466,
-      6134,
-      3354,
-      1037,
-      6134,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1374,
-      466,
-      1243,
-      3354,
-      1037,
-      6134,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1374,
-      466,
-      6134,
-      3354,
-      1037,
-      6134,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   93.27,
-   97.61
-  ],
-  "evidence_heard": "how do plants part how plant"
- },
  "analysis": {
   "accuracy": 75.2,
   "wcpm": 35
  },
- "evidence": {
-  "essential__adj": "a/set2_s1.mp3",
-  "spread__verb": "a/set2_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "plant__noun",
+  "sorted__verb",
+  "parts__noun",
+  "spread__verb",
+  "communicate__verb",
+  "essential__adj",
+  "seed__noun",
+  "words__noun"
+ ],
+ "why": {
+  "plant__noun": "plant: 3/3 (par=\"plants\", ctc=\"s\", zip=\"plans\"); PAUSE 3.2s; HELP? quiet voice 35.6-36.0s (\"but but\"); clip re-check missed it (0:38)",
+  "sorted__verb": "sorted: 3/3 (par=\"marching\", ctc=\"march\", zip=\"maxin\"); RESTART; PAUSE 1.4s; HELP? quiet voice 515.2-515.5s (\"gotcha kerchief\"); clip re-check missed it (8:39)",
+  "parts__noun": "parts: 3/3 (par=\"plants\", ctc=\"plants\", zip=\"plants\"); RESTART; HELP? quiet voice 481.9-482.8s (\"hans\"); clip re-check missed it (8:03)",
+  "spread__verb": "spread: 3/3 (par=\"spares\", ctc=\"spars\", zip=\"spars\"); RESTART; HELP? quiet voice 784.3-784.6s (\"ports\"); clip re-check missed it (13:04)",
+  "communicate__verb": "communicate: 3/3 (par=\"concrete\", ctc=\"come\", zip=\"come\"); HELP: quiet voice 676.5-676.8s says \"come\"; clip re-check missed it (11:16)",
+  "essential__adj": "essential: 3/3 (par=\"plant\", ctc=\"this\", zip=\"-\"); RESTART; clip re-check missed it (5:53)",
+  "seed__noun": "seed: 3/3 (par=\"seeds\", ctc=\"his\", zip=\"see\"); HELP: quiet voice 531.9-532.2s says \"did you see each seated\"; clip re-check missed it (8:52)",
+  "words__noun": "words: RESTART; HELP: quiet voice 487.8-488.2s says \"use what ors were\" (8:08)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "essential",
-   "celery",
-   "spread"
-  ],
-  "dropped_candidates": [
-   "beans",
-   "bryce",
-   "building",
-   "california's",
-   "called",
-   "canyon",
-   "communicate",
-   "compare",
-   "corn",
-   "crayons",
-   "data",
-   "describe",
-   "diagram",
-   "different",
-   "draw",
-   "explore",
-   "general",
-   "gently",
-   "glory",
-   "graph",
-   "help",
-   "helps",
-   "kernels",
-   "kinds",
-   "lab",
-   "leaves",
-   "lengths",
-   "lens",
-   "lesson",
-   "lily",
-   "math",
-   "meet",
-   "michael",
-   "morning",
-   "need",
-   "nutrients",
-   "observe",
-   "others",
-   "parts",
-   "peas",
-   "photo",
-   "picture",
-   "plant",
-   "plants",
-   "pull",
-   "read",
-   "record",
-   "remember",
-   "roots",
-   "science",
-   "seed",
-   "seeds",
-   "sequoia",
-   "sherman",
-   "sizes",
-   "soil",
-   "sorted",
-   "stem",
-   "stems",
-   "summarize",
-   "sunflower",
-   "sunlight",
-   "tall",
-   "tallest",
-   "thick",
-   "thin",
-   "think",
-   "together",
-   "tree",
-   "use",
-   "utah",
-   "valley",
-   "vocabulary",
-   "water",
-   "write",
-   "writing"
-  ],
-  "old_words": [
+ "queue": [
+  "trees__noun",
+  "different__adj",
+  "read__verb",
+  "roots__noun",
+  "peas__noun",
+  "seeds__noun",
+  "lesson__noun",
+  "stems__noun",
+  "describe__verb",
+  "math__noun",
+  "thick__adj",
+  "help__verb",
+  "leaves__go_away",
+  "kinds__noun",
+  "writing__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
    "parts__noun",
-   "essential__adj",
+   "trees__noun",
    "kinds__noun",
-   "plants__noun"
+   "helps__verb",
+   "others__adj"
   ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 13 doubted words: plant, plants, parts, trees, lesson, kinds, number, root, lengths, sizes, helps, sunlight, others"
+ },
+ "sentence": null,
+ "evidence": {
+  "plant__noun": "a/set2_s1.mp3",
+  "sorted__verb": "a/set2_s4.mp3",
+  "parts__noun": "a/set2_s2.mp3",
+  "spread__verb": "a/set2_s6.mp3",
+  "seed__noun": "a/set2_s5.mp3",
+  "words__noun": "a/set2_s3.mp3",
+  "communicate__verb": "a/set2_w_communicate.mp3",
+  "essential__adj": "a/set2_w_essential.mp3"
  },
  "nosay": [
-  "spread__verb"
+  "sorted__verb",
+  "spread__verb",
+  "communicate__verb"
  ],
  "sentences": [
   {
-   "label": "essential",
-   "text": "Essential Question.",
+   "label": "plant",
+   "text": "Gently pull a plant from the soil.",
    "words": [
-    "Essential",
-    "Question."
-   ],
-   "hl": [],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "essential__adj"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "celery",
-   "text": "Put celery in colored water.",
-   "words": [
-    "Put",
-    "celery",
-    "in",
-    "colored",
-    "water."
+    "Gently",
+    "pull",
+    "a",
+    "plant",
+    "from",
+    "the",
+    "soil."
    ],
    "hl": [
     [
+     3,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    32.97,
+    41.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plant__noun"
+   ]
+  },
+  {
+   "label": "parts",
+   "text": "Draw it and label its parts.",
+   "words": [
+    "Draw",
+    "it",
+    "and",
+    "label",
+    "its",
+    "parts."
+   ],
+   "hl": [
+    [
+     5,
      1,
-     1,
-     2
+     3
     ]
    ],
    "audio": "a/set2_m2.mp3",
    "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    477.35,
+    484.84
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "parts__noun"
+   ]
+  },
+  {
+   "label": "words",
+   "text": "Use words that describe the plant.",
+   "words": [
+    "Use",
+    "words",
+    "that",
+    "describe",
+    "the",
+    "plant."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    486.55,
+    497.16
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "words__noun"
+   ]
+  },
+  {
+   "label": "sorted",
+   "text": "Michael sorted his seeds.",
+   "words": [
+    "Michael",
+    "sorted",
+    "his",
+    "seeds."
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     5
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    510.07,
+    522.26
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sorted__verb"
+   ]
+  },
+  {
+   "label": "seed",
+   "text": "He made a picture graph to show how many of each seed he has.",
+   "words": [
+    "He",
+    "made",
+    "a",
+    "picture",
+    "graph",
+    "to",
+    "show",
+    "how",
+    "many",
+    "of",
+    "each",
+    "seed",
+    "he",
+    "has."
+   ],
+   "hl": [
+    [
+     11,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    522.49,
+    534.06
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seed__noun"
+   ]
   },
   {
    "label": "spread",
@@ -433,16 +253,29 @@
     [
      4,
      2,
-     3
+     6
     ]
    ],
-   "audio": "a/set2_m3.mp3",
-   "evidence": "a/set2_s3.mp3",
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    781.35,
+    793.45
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "spread__verb"
-   ],
-   "audio_src": "tts remy"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 136,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "essential__adj",
+   "spread__verb"
+  ]
+ }
 }

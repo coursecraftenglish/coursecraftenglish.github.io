@@ -3,496 +3,254 @@
  "title": "Chapter 1 Lesson 1 · Learning About Living Things",
  "book": "A Closer Look G1 (pgs. 20-27)",
  "date": "2026-10-31",
- "recording": "",
+ "recording": "2026-10-31 ACL G1 pp.20-27",
  "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "observe__verb"
- ],
- "why": {
-  "observe__verb": "observe -> \"serve\" (3:39, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Draw a picture with living and nonliving things in it.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Draw",
-    "a",
-    "picture",
-    "with",
-    "living",
-    "and",
-    "nonliving",
-    "things",
-    "in",
-    "it."
-   ],
-   "ids": [
-    15315,
-    257,
-    4286,
-    351,
-    2877,
-    290,
-    1729,
-    19950,
-    1243,
-    287,
-    340,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      1312,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      2877,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      262,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      389,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      15315,
-      257,
-      4286,
-      351,
-      23956,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      15315,
-      257,
-      4286,
-      351,
-      443,
-      1075,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   538.31,
-   545.69
-  ],
-  "evidence_heard": "draw a picture with been andn living thing in it"
- },
  "analysis": {
   "accuracy": 75.9,
   "wcpm": 37
  },
- "evidence": {
-  "observe__verb": "a/set1_s1.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "survive__verb",
+  "living__adj",
+  "sort__verb",
+  "objects__noun",
+  "sunflowers__noun",
+  "infer__verb",
+  "explore__verb",
+  "enough__adv"
+ ],
+ "why": {
+  "survive__verb": "survive: 3/3 (par=\"serve\", ctc=\"hey\", zip=\"so\"); RESTART; PAUSE 1.4s; HELP? quiet voice 87.5-87.8s (\"just so to sell\"); clip re-check missed it (1:31)",
+  "living__adj": "living: 3/3 (par=\"navy\", ctc=\"mey\", zip=\"navy\"); RESTART; clip re-check missed it (8:50)",
+  "sort__verb": "sort: 3/3 (par=\"cases\", ctc=\"cas\", zip=\"caste\"); RESTART; HELP? quiet voice 246.2-246.4s (\"i\"); clip re-check missed it (4:07)",
+  "objects__noun": "objects: 3/3 (par=\"ex\", ctc=\"laying\", zip=\"living\"); RESTART; PAUSE 1.4s; clip re-check missed it (4:15)",
+  "sunflowers__noun": "sunflowers: 3/3 (par=\"flowers\", ctc=\"flowers\", zip=\"flowers\"); RESTART; HELP? quiet voice 477.6-478.0s (\"clouds cloud doves lap\"); clip re-check missed it (7:59)",
+  "infer__verb": "infer: 3/3 (par=\"for\", ctc=\"for\", zip=\"for\"); RESTART; clip re-check missed it (3:44)",
+  "explore__verb": "explore: 3/3 (par=\"nor\", ctc=\"no\", zip=\"living\"); RESTART; clip re-check missed it (3:58)",
+  "enough__adv": "enough: 3/3 (par=\"through\", ctc=\"through\", zip=\"through\"); RESTART; clip re-check missed it (7:14)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "observe"
-  ],
-  "dropped_candidates": [
-   "air",
-   "art",
-   "bin",
-   "cactus",
-   "car",
-   "change",
-   "classify",
-   "compare",
-   "different",
-   "enough",
-   "essential",
-   "explore",
-   "find",
-   "food",
-   "grow",
-   "grows",
-   "help",
-   "helps",
-   "infer",
-   "keeps",
-   "lab",
-   "label",
-   "lesson",
-   "living",
-   "main",
-   "need",
-   "needs",
-   "nonliving",
-   "nutrient",
-   "nutrients",
-   "objects",
-   "own",
-   "page",
-   "part",
-   "parts",
-   "plant",
-   "plants",
-   "read",
-   "root",
-   "sort",
-   "sunflowers",
-   "sunlight",
-   "survive",
-   "talk",
-   "thing",
-   "things",
-   "think",
-   "write"
-  ],
-  "old_words": [
-   "nonliving__adj",
-   "essential__adj",
+ "queue": [
+  "bin__noun",
+  "essential__adj",
+  "plant__noun",
+  "classify__verb",
+  "food__noun",
+  "thing__noun",
+  "find__verb",
+  "main__adj",
+  "plants__noun",
+  "inside__adv",
+  "different__adj",
+  "parts__noun",
+  "read__verb",
+  "helps__verb",
+  "last__before_now"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
    "parts__noun",
-   "classify__verb"
+   "helps__verb",
+   "keeps__verb"
   ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 8 doubted words: nutrient, plant, thing, plants, parts, helps, root, keeps"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "survive__verb": "a/set1_s1.mp3",
+  "sort__verb": "a/set1_s2.mp3",
+  "objects__noun": "a/set1_s2.mp3",
+  "sunflowers__noun": "a/set1_s5.mp3",
+  "enough__adv": "a/set1_s4.mp3",
+  "living__adj": "a/set1_w_living.mp3",
+  "infer__verb": "a/set1_w_infer.mp3",
+  "explore__verb": "a/set1_w_explore.mp3"
+ },
+ "nosay": [
+  "objects__noun",
+  "sunflowers__noun"
+ ],
  "sentences": [
   {
-   "label": "observe",
-   "text": "Observe.",
+   "label": "survive",
+   "text": "A thing that does not grow and change, or need food, air, or water to survive.",
    "words": [
-    "Observe."
+    "A",
+    "thing",
+    "that",
+    "does",
+    "not",
+    "grow",
+    "and",
+    "change,",
+    "or",
+    "need",
+    "food,",
+    "air,",
+    "or",
+    "water",
+    "to",
+    "survive."
+   ],
+   "hl": [
+    [
+     15,
+     1,
+     5
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    72.69,
+    92.2
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "survive__verb"
+   ]
+  },
+  {
+   "label": "sort · objects",
+   "text": "Sort living and nonliving objects.",
+   "words": [
+    "Sort",
+    "living",
+    "and",
+    "nonliving",
+    "objects."
    ],
    "hl": [
     [
      0,
      0,
-     1
+     4
+    ],
+    [
+     4,
+     0,
+     7
     ]
    ],
-   "audio": "a/set1_m1.mp3",
-   "evidence": "a/set1_s1.mp3",
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    243.42,
+    256.72
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "observe__verb"
+    "sort__verb",
+    "objects__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "How are living and nonliving things different?",
+   "words": [
+    "How",
+    "are",
+    "living",
+    "and",
+    "nonliving",
+    "things",
+    "different?"
    ],
-   "audio_src": "tts remy"
+   "hl": [],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    278.29,
+    286.74
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "enough",
+   "text": "A cactus plant can hold enough water inside it to last a whole year.",
+   "words": [
+    "A",
+    "cactus",
+    "plant",
+    "can",
+    "hold",
+    "enough",
+    "water",
+    "inside",
+    "it",
+    "to",
+    "last",
+    "a",
+    "whole",
+    "year."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    430.95,
+    456.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "enough__adv"
+   ]
+  },
+  {
+   "label": "sunflowers",
+   "text": "Sunflowers need a lot of sunlight to live.",
+   "words": [
+    "Sunflowers",
+    "need",
+    "a",
+    "lot",
+    "of",
+    "sunlight",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    477.73,
+    484.98
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sunflowers__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 85,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "observe__verb"
+  ]
+ }
 }

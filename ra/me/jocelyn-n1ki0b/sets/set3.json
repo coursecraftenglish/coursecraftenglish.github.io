@@ -3,760 +3,271 @@
  "title": "Chapter 2 Lesson 1 · Flowers, Fruits, and Seeds",
  "book": "A Closer Look G1 (pgs. 50-57)",
  "date": "2026-11-14",
- "recording": "",
+ "recording": "2026-11-14 ACL G1 pp.50-57",
  "lesson": "Flowers, Fruits, and Seeds, Chapter 2 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "seeds__noun",
-  "seedling__noun",
-  "always__adv"
- ],
- "why": {
-  "seeds__noun": "seeds -> \"see\" (6:01, proven: 2 recognisers + clip re-check)",
-  "seedling__noun": "seedling -> \"season\" (0:51, proven: 2 recognisers + clip re-check)",
-  "always__adv": "always -> \"away\" (7:18, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "If they do not go back to eat the seeds, a new plant will grow there.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set3.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "If",
-    "they",
-    "do",
-    "not",
-    "go",
-    "back",
-    "to",
-    "eat",
-    "the",
-    "seeds,",
-    "a",
-    "new",
-    "plant",
-    "will",
-    "grow",
-    "there."
-   ],
-   "ids": [
-    1002,
-    484,
-    466,
-    407,
-    467,
-    736,
-    284,
-    4483,
-    262,
-    11904,
-    11,
-    257,
-    649,
-    4618,
-    481,
-    1663,
-    612,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15
-    ],
-    [
-     16,
-     17
-    ]
-   ],
-   "rv": [
-    {
-     "i": 2,
-     "ids": [
-      1002,
-      484,
-      345,
-      407,
-      467,
-      736,
-      284,
-      4483,
-      262,
-      11904,
-      11,
-      257,
-      649,
-      4618,
-      481,
-      1663,
-      612,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      1002,
-      484,
-      466,
-      407,
-      467,
-      736,
-      277,
-      4483,
-      262,
-      11904,
-      11,
-      257,
-      649,
-      4618,
-      481,
-      1663,
-      612,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      1002,
-      484,
-      466,
-      407,
-      467,
-      736,
-      832,
-      4483,
-      262,
-      11904,
-      11,
-      257,
-      649,
-      4618,
-      481,
-      1663,
-      612,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      1002,
-      484,
-      466,
-      407,
-      467,
-      736,
-      832,
-      4483,
-      262,
-      11904,
-      11,
-      257,
-      649,
-      4618,
-      481,
-      1663,
-      612,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      1002,
-      484,
-      466,
-      407,
-      467,
-      736,
-      284,
-      761,
-      262,
-      11904,
-      11,
-      257,
-      649,
-      4618,
-      481,
-      1663,
-      612,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      1002,
-      484,
-      466,
-      407,
-      467,
-      736,
-      284,
-      4483,
-      12000,
-      11904,
-      11,
-      257,
-      649,
-      4618,
-      481,
-      1663,
-      612,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set3_ev_sentence.mp3",
-  "evidence_span": [
-   494.03,
-   503.73
-  ],
-  "evidence_heard": "if they do not go back to eat the seed our new plants will grow there"
- },
  "analysis": {
   "accuracy": 70.4,
   "wcpm": 38
  },
- "evidence": {
-  "seedling__noun": "a/set3_s1.mp3",
-  "seeds__noun": "a/set3_s2.mp3",
-  "always__adv": "a/set3_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "seeds__noun",
+  "seedling__noun",
+  "sort__verb",
+  "move__verb",
+  "classify__verb",
+  "essential__adj",
+  "chart__noun",
+  "plant__noun"
+ ],
+ "why": {
+  "seeds__noun": "seeds: 3/3 (par=\"fifth\", ctc=\"last\", zip=\"faith\"); RESTART; PAUSE 1.5s; clip re-check missed it (1:55)",
+  "seedling__noun": "seedling: 3/3 (par=\"four\", ctc=\"four\", zip=\"four\"); RESTART; HELP? quiet voice 49.2-49.8s (\"the world\"); clip re-check missed it (0:51)",
+  "sort__verb": "sort: 3/3 (par=\"source\", ctc=\"sturce\", zip=\"stars\"); RESTART; clip re-check missed it (2:22)",
+  "move__verb": "move: 2/3 (ctc=\"more\", zip=\"mo\"); RESTART; PAUSE 1.6s; clip re-check missed it (7:42)",
+  "classify__verb": "classify: 3/3 (par=\"last\", ctc=\"the\", zip=\"last\"); PAUSE 1.8s; clip re-check missed it (1:52)",
+  "essential__adj": "essential: 3/3 (par=\"see\", ctc=\"say\", zip=\"faces\"); RESTART; clip re-check missed it (8:41)",
+  "chart__noun": "chart: 2/3 (par=\"charts\", zip=\"charts\"); RESTART; clip re-check missed it (2:53)",
+  "plant__noun": "plant: 3/3 (par=\"plants\", ctc=\"-\", zip=\"plat\"); PAUSE 1.4s; clip re-check missed it (4:39)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "seeds",
-   "seedling",
-   "always"
+ "queue": [
+  "parts__noun",
+  "seed__noun",
+  "read__verb",
+  "wind__noun",
+  "record__verb",
+  "flowers__noun",
+  "think__verb",
+  "part__noun",
+  "always__adv",
+  "summarize__verb",
+  "places__noun",
+  "lesson__noun",
+  "eat__verb",
+  "fruit__noun",
+  "many__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "flowers__noun",
+   "protects__verb",
+   "animals__noun",
+   "plants__noun",
+   "grows__verb"
   ],
-  "dropped_candidates": [
-   "animals",
-   "arctic",
-   "art",
-   "bean",
-   "bury",
-   "chart",
-   "classify",
-   "collage",
-   "data",
-   "desert",
-   "diagram",
-   "do",
-   "draw",
-   "dry",
-   "eat",
-   "essential",
-   "explore",
-   "fewest",
-   "fill",
-   "flower",
-   "flowers",
-   "food",
-   "fruit",
-   "fruits",
-   "grows",
-   "icy",
-   "important",
-   "keeps",
-   "lab",
-   "learn",
-   "lens",
-   "lesson",
-   "lima",
-   "link",
-   "live",
-   "living",
-   "makes",
-   "move",
-   "north",
-   "open",
-   "outer",
-   "page",
-   "part",
-   "parts",
-   "peach",
-   "peaches",
-   "place",
-   "places",
-   "plant",
-   "plant's",
-   "plants",
-   "pole",
-   "protects",
-   "read",
-   "record",
-   "seed",
-   "sizes",
-   "sort",
-   "sorted",
-   "squirrels",
-   "summarize",
-   "things",
-   "think",
-   "tiny",
-   "together",
-   "trees",
-   "warm",
-   "wind",
-   "write"
-  ],
-  "old_words": [
-   "parts__noun",
-   "seeds__noun",
-   "essential__adj",
-   "classify__verb",
-   "animals__noun"
-  ],
-  "check_page": "check-set3.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 11 doubted words: plant, chart, flowers, part, fruit, peaches, protects, animals, plants, flower, grows"
+ },
+ "sentence": null,
+ "evidence": {
+  "seeds__noun": "a/set3_s1.mp3",
+  "sort__verb": "a/set3_s2.mp3",
+  "move__verb": "a/set3_s6.mp3",
+  "classify__verb": "a/set3_s1.mp3",
+  "chart__noun": "a/set3_s3.mp3",
+  "plant__noun": "a/set3_s4.mp3",
+  "seedling__noun": "a/set3_w_seedling.mp3",
+  "essential__adj": "a/set3_w_essential.mp3"
  },
  "nosay": [],
  "sentences": [
   {
-   "label": "seedling",
-   "text": "Seedling.",
+   "label": "seeds · classify",
+   "text": "How can you classify seeds?",
    "words": [
-    "Seedling."
+    "How",
+    "can",
+    "you",
+    "classify",
+    "seeds?"
    ],
    "hl": [
     [
-     0,
+     4,
      3,
-     4
+     5
+    ],
+    [
+     3,
+     0,
+     8
     ]
    ],
    "audio": "a/set3_m1.mp3",
    "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    108.69,
+    116.5
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "seedling__noun"
-   ],
-   "audio_src": "tts remy"
+    "seeds__noun",
+    "classify__verb"
+   ]
   },
   {
-   "label": "seeds",
-   "text": "Seeds have parts to help them grow.",
+   "label": "sort",
+   "text": "How did you sort the seeds?",
    "words": [
-    "Seeds",
-    "have",
-    "parts",
-    "to",
-    "help",
-    "them",
-    "grow."
+    "How",
+    "did",
+    "you",
+    "sort",
+    "the",
+    "seeds?"
    ],
    "hl": [
     [
-     0,
      3,
+     2,
      4
     ]
    ],
    "audio": "a/set3_m2.mp3",
    "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    140.23,
+    144.52
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "seeds__noun"
-   ],
-   "audio_src": "tts remy"
+    "sort__verb"
+   ]
   },
   {
-   "label": "always",
-   "text": "Seeds do not always grow in the same place as the plant they came from.",
+   "label": "chart",
+   "text": "Glue your seed groups onto the chart.",
    "words": [
-    "Seeds",
-    "do",
-    "not",
-    "always",
-    "grow",
-    "in",
+    "Glue",
+    "your",
+    "seed",
+    "groups",
+    "onto",
     "the",
-    "same",
-    "place",
-    "as",
-    "the",
-    "plant",
-    "they",
-    "came",
-    "from."
+    "chart."
    ],
    "hl": [
     [
-     3,
-     0,
-     1
+     6,
+     4,
+     5
     ]
    ],
    "audio": "a/set3_m3.mp3",
    "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    162.31,
+    175.3
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "always__adv"
+    "chart__noun"
+   ]
+  },
+  {
+   "label": "plant",
+   "text": "A fruit is the plant part that grows around seeds.",
+   "words": [
+    "A",
+    "fruit",
+    "is",
+    "the",
+    "plant",
+    "part",
+    "that",
+    "grows",
+    "around",
+    "seeds."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     4,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    275.43,
+    286.36
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plant__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Many seeds have an outer covering that keeps the seed safe.",
+   "words": [
+    "Many",
+    "seeds",
+    "have",
+    "an",
+    "outer",
+    "covering",
+    "that",
+    "keeps",
+    "the",
+    "seed",
+    "safe."
+   ],
+   "hl": [],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    399.95,
+    411.76
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "move",
+   "text": "Animals can also move seeds.",
+   "words": [
+    "Animals",
+    "can",
+    "also",
+    "move",
+    "seeds."
+   ],
+   "hl": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "evidence_span": [
+    458.49,
+    466.7
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "move__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 107,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": [
+   "seeds__noun",
+   "seedling__noun",
+   "always__adv"
+  ]
+ }
 }

@@ -3,529 +3,235 @@
  "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
  "book": "A Closer Look G1 (pgs. 86-93)",
  "date": "2026-12-01",
- "recording": "",
+ "recording": "2026-12-01 ACL G1 pgs 86-93",
  "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "salamanders__noun",
-  "art__noun"
- ],
- "why": {
-  "salamanders__noun": "salamanders -> \"manners\" (6:38, proven: 2 recognisers + clip re-check)",
-  "art__noun": "art -> \"at\" (9:57, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Insects are animals that have three body parts and six legs.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set6.mp3",
-  "source": "narration allkindsanimals-8bc3e1",
-  "check": {
-   "words": [
-    "Insects",
-    "are",
-    "animals",
-    "that",
-    "have",
-    "three",
-    "body",
-    "parts",
-    "and",
-    "six",
-    "legs."
-   ],
-   "ids": [
-    36652,
-    82,
-    389,
-    4695,
-    326,
-    423,
-    1115,
-    1767,
-    3354,
-    290,
-    2237,
-    7405,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      12833,
-      389,
-      4695,
-      326,
-      423,
-      1115,
-      1767,
-      3354,
-      290,
-      2237,
-      7405,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      2427,
-      389,
-      4695,
-      326,
-      423,
-      1115,
-      1767,
-      3354,
-      290,
-      2237,
-      7405,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9454,
-      389,
-      4695,
-      326,
-      423,
-      1115,
-      1767,
-      3354,
-      290,
-      2237,
-      7405,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      2641,
-      389,
-      4695,
-      326,
-      423,
-      1115,
-      1767,
-      3354,
-      290,
-      2237,
-      7405,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      12833,
-      389,
-      4695,
-      326,
-      423,
-      1115,
-      1767,
-      3354,
-      290,
-      2237,
-      7405,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      36652,
-      82,
-      26684,
-      4695,
-      326,
-      423,
-      1115,
-      1767,
-      3354,
-      290,
-      2237,
-      7405,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set6_ev_sentence.mp3",
-  "evidence_span": [
-   521.95,
-   530.53
-  ],
-  "evidence_heard": "insect our animal they have three body part and six leg"
- },
  "analysis": {
   "accuracy": 71.2,
   "wcpm": 30
  },
- "evidence": {
-  "salamanders__noun": "a/set6_s1.mp3",
-  "art__noun": "a/set6_s2.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "classmates__noun",
+  "reptiles__noun",
+  "covered__adj",
+  "animals__noun",
+  "amphibians__noun",
+  "cut__verb",
+  "porcupines__noun",
+  "salamanders__noun"
+ ],
+ "why": {
+  "classmates__noun": "classmates: 3/3 (par=\"the\", ctc=\"you\", zip=\"glassy\"); RESTART; PAUSE 5.9s; HELP? quiet voice 85.6-85.8s (\"tit\"); clip re-check missed it (1:30)",
+  "reptiles__noun": "reptiles: 3/3 (par=\"we\", ctc=\"with\", zip=\"we\"); RESTART; HELP? quiet voice 295.3-295.8s (\"the that\"); clip re-check missed it (4:56)",
+  "covered__adj": "covered: 3/3 (par=\"cover\", ctc=\"cover\", zip=\"cowworth\"); RESTART; PAUSE 3.5s; clip re-check missed it (5:17)",
+  "animals__noun": "animals: 1/3 (ctc=\"andal\"); RESTART; PAUSE 2.0s; HELP? quiet voice 173.8-174.0s (\"\"); clip re-check missed it (2:55)",
+  "amphibians__noun": "amphibians: 3/3 (par=\"and\", ctc=\"she\", zip=\"bears\"); RESTART; HELP? quiet voice 376.8-377.1s (\"and she\"); clip re-check missed it (6:17)",
+  "cut__verb": "cut: 3/3 (par=\"one\", ctc=\"want\", zip=\"one\"); RESTART; HELP? quiet voice 30.3-30.7s (\"cross\"); clip re-check missed it (0:37)",
+  "porcupines__noun": "porcupines: 3/3 (par=\"pro\", ctc=\"two\", zip=\"will\"); RESTART; HELP? quiet voice 198.0-198.2s (\"yeah\"); clip re-check missed it (3:24)",
+  "salamanders__noun": "salamanders: 3/3 (par=\"san\", ctc=\"sa\", zip=\"and\"); RESTART; clip re-check missed it (6:38)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "salamanders",
-   "art"
-  ],
-  "dropped_candidates": [
-   "adults",
-   "alligator",
-   "alligators",
-   "amphibian",
-   "amphibians",
-   "animals",
-   "ant",
-   "ants",
-   "bats",
-   "beaks",
-   "bird",
-   "birds",
-   "butterflies",
-   "carry",
-   "classify",
-   "classmates",
-   "contrast",
-   "covered",
-   "cut",
-   "damp",
-   "describe",
-   "diagram",
-   "different",
-   "draw",
-   "dry",
-   "eggs",
-   "essential",
-   "explore",
-   "fins",
-   "fish",
-   "fly",
-   "gills",
-   "giraffes",
-   "group",
-   "groups",
-   "guess",
-   "hand",
-   "insect",
-   "insects",
-   "kinds",
-   "lab",
-   "land",
-   "lay",
-   "learn",
-   "legs",
-   "lens",
-   "lesson",
-   "magazines",
-   "mammal",
-   "mammals",
-   "need",
-   "nests",
-   "partner",
-   "parts",
-   "porcupines",
-   "puppies",
-   "read",
-   "reptile",
-   "reptiles",
-   "salamander",
-   "scissors",
-   "skin",
-   "sort",
-   "spider",
-   "spiders",
-   "swim",
-   "things",
-   "think",
-   "travel",
-   "turtle",
-   "vocabulary",
-   "walk",
-   "water",
-   "wings",
-   "wonder",
-   "write"
-  ],
-  "old_words": [
-   "essential__adj",
-   "things__noun",
-   "parts__noun",
+ "queue": [
+  "partner__noun",
+  "spider__noun",
+  "salamander__noun",
+  "legs__noun",
+  "groups__noun",
+  "bird__noun",
+  "birds__noun",
+  "describe__verb",
+  "magazines__noun",
+  "fins__noun",
+  "eggs__noun",
+  "skin__noun",
+  "fish__noun",
+  "classify__verb",
+  "read__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
    "animals__noun",
-   "insects__noun"
+   "insects__noun",
+   "spiders__noun",
+   "nests__noun",
+   "parts__noun"
   ],
-  "check_page": "check-set6.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 8 doubted words: animals, cut, insects, spiders, nests, parts, walk, travel"
+ },
+ "sentence": null,
+ "evidence": {
+  "classmates__noun": "a/set6_s2.mp3",
+  "reptiles__noun": "a/set6_s4.mp3",
+  "covered__adj": "a/set6_s5.mp3",
+  "animals__noun": "a/set6_s3.mp3",
+  "cut__verb": "a/set6_s1.mp3",
+  "salamanders__noun": "a/set6_s6.mp3",
+  "amphibians__noun": "a/set6_w_amphibians.mp3",
+  "porcupines__noun": "a/set6_w_porcupines.mp3"
  },
  "nosay": [
-  "salamanders__noun",
-  "art__noun"
+  "covered__adj",
+  "salamanders__noun"
  ],
  "sentences": [
+  {
+   "label": "cut",
+   "text": "Cut out pictures of different animals.",
+   "words": [
+    "Cut",
+    "out",
+    "pictures",
+    "of",
+    "different",
+    "animals."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set6_m1.mp3",
+   "evidence": "a/set6_s1.mp3",
+   "evidence_span": [
+    33.54,
+    45.4
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "cut__verb"
+   ]
+  },
+  {
+   "label": "classmates",
+   "text": "Are your groups the same as your classmates?",
+   "words": [
+    "Are",
+    "your",
+    "groups",
+    "the",
+    "same",
+    "as",
+    "your",
+    "classmates?"
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     10
+    ]
+   ],
+   "audio": "a/set6_m2.mp3",
+   "evidence": "a/set6_s2.mp3",
+   "evidence_span": [
+    74.77,
+    91.78
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "classmates__noun"
+   ]
+  },
+  {
+   "label": "animals",
+   "text": "There are many different kinds of animals.",
+   "words": [
+    "There",
+    "are",
+    "many",
+    "different",
+    "kinds",
+    "of",
+    "animals."
+   ],
+   "hl": [
+    [
+     6,
+     2,
+     7
+    ]
+   ],
+   "audio": "a/set6_m3.mp3",
+   "evidence": "a/set6_s3.mp3",
+   "evidence_span": [
+    169.31,
+    177.2
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "animals__noun"
+   ]
+  },
+  {
+   "label": "reptiles",
+   "text": "What are reptiles and amphibians?",
+   "words": [
+    "What",
+    "are",
+    "reptiles",
+    "and",
+    "amphibians?"
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set6_m4.mp3",
+   "evidence": "a/set6_s4.mp3",
+   "evidence_span": [
+    288.62,
+    304.24
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "reptiles__noun"
+   ]
+  },
+  {
+   "label": "covered",
+   "text": "Reptiles are animals that have dry skin covered with scales.",
+   "words": [
+    "Reptiles",
+    "are",
+    "animals",
+    "that",
+    "have",
+    "dry",
+    "skin",
+    "covered",
+    "with",
+    "scales."
+   ],
+   "hl": [
+    [
+     7,
+     5,
+     7
+    ]
+   ],
+   "audio": "a/set6_m5.mp3",
+   "evidence": "a/set6_s5.mp3",
+   "evidence_span": [
+    303.79,
+    324.02
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "covered__adj"
+   ]
+  },
   {
    "label": "salamanders",
    "text": "Salamanders and frogs are amphibians.",
@@ -539,39 +245,30 @@
    "hl": [
     [
      0,
-     0,
-     1
+     2,
+     11
     ]
    ],
-   "audio": "a/set6_m1.mp3",
-   "evidence": "a/set6_s1.mp3",
+   "audio": "a/set6_m6.mp3",
+   "evidence": "a/set6_s6.mp3",
+   "evidence_span": [
+    394.32,
+    407.64
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "salamanders__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "art",
-   "text": "Art Link.",
-   "words": [
-    "Art",
-    "Link."
-   ],
-   "hl": [
-    [
-     0,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set6_m2.mp3",
-   "evidence": "a/set6_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "art__noun"
-   ],
-   "audio_src": "tts remy"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 115,
+  "sentence_only": [],
+  "check_page": "check-set6.html",
+  "old_words": [
+   "salamanders__noun",
+   "art__noun"
+  ]
+ }
 }

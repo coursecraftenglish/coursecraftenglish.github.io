@@ -3,465 +3,278 @@
  "title": "Chapter 3 Lesson 3 · How Animals Eat Food",
  "book": "A Closer Look G1 (pgs. 102-107)",
  "date": "2026-12-15",
- "recording": "",
+ "recording": "2026-12-15 How Animals Eat Food (pgs. 102-107)",
  "lesson": "How Animals Eat Food, Chapter 3 Lesson 3",
- "made": "2026-12-15",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Carnivores have sharp teeth to rip and tear meat.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set8.mp3",
-  "source": "narration animalseat-62a03a",
-  "check": {
-   "words": [
-    "Carnivores",
-    "have",
-    "sharp",
-    "teeth",
-    "to",
-    "rip",
-    "and",
-    "tear",
-    "meat."
-   ],
-   "ids": [
-    19659,
-    452,
-    2850,
-    423,
-    7786,
-    9941,
-    284,
-    18344,
-    290,
-    11626,
-    6174,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1,
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      1766,
-      690,
-      423,
-      7786,
-      9941,
-      284,
-      18344,
-      290,
-      11626,
-      6174,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      19659,
-      452,
-      2850,
-      423,
-      7786,
-      573,
-      292,
-      284,
-      18344,
-      290,
-      11626,
-      6174,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      19659,
-      452,
-      2850,
-      423,
-      7786,
-      9941,
-      284,
-      2266,
-      290,
-      11626,
-      6174,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      19659,
-      452,
-      2850,
-      423,
-      7786,
-      9941,
-      284,
-      18344,
-      290,
-      7894,
-      6174,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      19659,
-      452,
-      2850,
-      423,
-      7786,
-      9941,
-      284,
-      18344,
-      290,
-      11626,
-      502,
-      5643,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11,
-       12
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set8_ev_sentence.mp3",
-  "evidence_span": [
-   220.87,
-   228.65
-  ],
-  "evidence_heard": "cowars have sharp teet to red and tail meads"
- },
  "analysis": {
   "accuracy": 67.9,
   "wcpm": 40
  },
- "evidence": {},
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "foods",
-   "mirror"
-  ],
-  "dropped_candidates": [
-   "activity",
-   "animal",
-   "animals",
-   "ants",
-   "carnivore",
-   "carnivores",
-   "classify",
-   "claws",
-   "data",
-   "different",
-   "dried",
-   "eat",
-   "eating",
-   "eats",
-   "essential",
-   "flat",
-   "food",
-   "gets",
-   "giraffes",
-   "goat",
-   "grind",
-   "health",
-   "help",
-   "herbivore",
-   "horses",
-   "inquiry",
-   "insects",
-   "investigate",
-   "kinds",
-   "lab",
-   "lesson",
-   "live",
-   "meat",
-   "meet",
-   "nests",
-   "parts",
-   "plants",
-   "popcorn",
-   "predict",
-   "quick",
-   "rabbit",
-   "read",
-   "record",
-   "reptiles",
-   "rip",
-   "spiders",
-   "swim",
-   "tear",
-   "teeth",
-   "things",
-   "think",
-   "use",
-   "used",
-   "water",
-   "write"
-  ],
-  "old_words": [
-   "kinds__noun",
-   "eat__verb",
-   "help__verb",
-   "essential__adj",
-   "lesson__noun"
-  ],
-  "check_page": "check-set8.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "foods__noun",
+  "eat__verb",
+  "teeth__noun",
+  "horses__noun",
+  "record__verb",
+  "carnivore__noun",
+  "animals__noun",
+  "kinds__noun"
+ ],
+ "why": {
+  "foods__noun": "foods: 2/3 (ctc=\"food\", zip=\"food\"); fixed it: \"food\"; RESTART; PAUSE 1.4s; clip re-check missed it (4:49)",
+  "eat__verb": "eat: 3/3 (par=\"it's\", ctc=\"it\", zip=\"each\"); PAUSE 1.3s; clip re-check missed it (3:28)",
+  "teeth__noun": "teeth: 3/3 (par=\"trees\", ctc=\"-\", zip=\"-\"); clip re-check missed it (0:24)",
+  "horses__noun": "horses: 2/3 (ctc=\"horsese\", zip=\"horse\"); HELP: quiet voice 152.9-153.2s says \"and four and horrid\"; clip re-check missed it (2:33)",
+  "record__verb": "record: 2/3 (ctc=\"to\", zip=\"kill\"); RESTART; clip re-check missed it (0:52)",
+  "carnivore__noun": "carnivore: 3/3 (par=\"carvers\", ctc=\"covers\", zip=\"colors\"); HELP? quiet voice 188.6-188.8s (\"at the\"); clip re-check missed it (3:08)",
+  "animals__noun": "animals: 3/3 (par=\"animal\", ctc=\"car\", zip=\"what\"); clip re-check missed it (1:58)",
+  "kinds__noun": "kinds: 3/3 (par=\"kind\", ctc=\"what's\", zip=\"kind\"); clip re-check missed it (0:07)"
  },
- "nosay": [],
+ "queue": [
+  "goat__noun",
+  "help__verb",
+  "live__verb",
+  "claws__noun",
+  "lesson__noun",
+  "different__adj",
+  "eating__verb",
+  "dried__adj",
+  "rabbit__noun",
+  "read__verb",
+  "tear__verb",
+  "think__verb",
+  "flat__adv",
+  "compare__verb",
+  "write__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "animals__noun",
+   "kinds__noun",
+   "helps__verb",
+   "shapes__noun",
+   "plants__noun",
+   "things__noun"
+  ],
+  "why": "pattern -s on 9 doubted words: foods, eat, teeth, horses, animals, kinds, lesson, rabbit, flat"
+ },
+ "sentence": null,
+ "evidence": {
+  "foods__noun": "a/set8_s6.mp3",
+  "eat__verb": "a/set8_s5.mp3",
+  "teeth__noun": "a/set8_s2.mp3",
+  "carnivore__noun": "a/set8_s4.mp3",
+  "animals__noun": "a/set8_s3.mp3",
+  "kinds__noun": "a/set8_s1.mp3",
+  "horses__noun": "a/set8_w_horses.mp3",
+  "record__verb": "a/set8_w_record.mp3"
+ },
+ "nosay": [
+  "foods__noun",
+  "teeth__noun",
+  "horses__noun",
+  "record__verb",
+  "carnivore__noun"
+ ],
  "sentences": [
   {
-   "label": "mirror",
-   "text": "Use a mirror to see which teeth you use.",
+   "label": "kinds",
+   "text": "What kinds of food does this goat eat?",
    "words": [
-    "Use",
-    "a",
-    "mirror",
-    "to",
-    "see",
-    "which",
-    "teeth",
-    "you",
-    "use."
+    "What",
+    "kinds",
+    "of",
+    "food",
+    "does",
+    "this",
+    "goat",
+    "eat?"
    ],
    "hl": [
     [
-     2,
-     0,
-     1
+     1,
+     4,
+     5
     ]
    ],
    "audio": "a/set8_m1.mp3",
    "evidence": "a/set8_s1.mp3",
+   "evidence_span": [
+    7.17,
+    14.02
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": []
+   "keys": [
+    "kinds__noun"
+   ]
   },
   {
-   "label": "foods",
-   "text": "Compare what foods your classmates like to eat.",
+   "label": "teeth",
+   "text": "How do teeth help you eat different foods?",
    "words": [
-    "Compare",
-    "what",
-    "foods",
-    "your",
-    "classmates",
-    "like",
-    "to",
-    "eat."
+    "How",
+    "do",
+    "teeth",
+    "help",
+    "you",
+    "eat",
+    "different",
+    "foods?"
    ],
    "hl": [
     [
      2,
      0,
-     1
+     5
     ]
    ],
    "audio": "a/set8_m2.mp3",
    "evidence": "a/set8_s2.mp3",
+   "evidence_span": [
+    22.41,
+    29.66
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": []
+   "keys": [
+    "teeth__noun"
+   ]
+  },
+  {
+   "label": "animals",
+   "text": "Which animals eat plants?",
+   "words": [
+    "Which",
+    "animals",
+    "eat",
+    "plants?"
+   ],
+   "hl": [
+    [
+     1,
+     6,
+     7
+    ]
+   ],
+   "audio": "a/set8_m3.mp3",
+   "evidence": "a/set8_s3.mp3",
+   "evidence_span": [
+    117.63,
+    120.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "animals__noun"
+   ]
+  },
+  {
+   "label": "carnivore",
+   "text": "A carnivore is an animal that eats only other animals.",
+   "words": [
+    "A",
+    "carnivore",
+    "is",
+    "an",
+    "animal",
+    "that",
+    "eats",
+    "only",
+    "other",
+    "animals."
+   ],
+   "hl": [
+    [
+     1,
+     3,
+     9
+    ]
+   ],
+   "audio": "a/set8_m4.mp3",
+   "evidence": "a/set8_s4.mp3",
+   "evidence_span": [
+    188.25,
+    194.7
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carnivore__noun"
+   ]
+  },
+  {
+   "label": "eat",
+   "text": "How do these teeth help a carnivore eat?",
+   "words": [
+    "How",
+    "do",
+    "these",
+    "teeth",
+    "help",
+    "a",
+    "carnivore",
+    "eat?"
+   ],
+   "hl": [
+    [
+     7,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set8_m5.mp3",
+   "evidence": "a/set8_s5.mp3",
+   "evidence_span": [
+    201.27,
+    209.91
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "eat__verb"
+   ]
+  },
+  {
+   "label": "foods",
+   "text": "What kinds of foods do different animals eat?",
+   "words": [
+    "What",
+    "kinds",
+    "of",
+    "foods",
+    "do",
+    "different",
+    "animals",
+    "eat?"
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set8_m6.mp3",
+   "evidence": "a/set8_s6.mp3",
+   "evidence_span": [
+    284.95,
+    297.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "foods__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 64,
+  "sentence_only": [],
+  "check_page": "check-set8.html",
+  "old_words": []
+ }
 }

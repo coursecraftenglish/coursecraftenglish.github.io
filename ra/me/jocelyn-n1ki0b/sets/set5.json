@@ -3,546 +3,269 @@
  "title": "Chapter 2 Lesson 3 · Plants Live in Many Places",
  "book": "A Closer Look G1 (pgs. 66-73)",
  "date": "2026-11-28",
- "recording": "",
+ "recording": "2026-11-28 pp.66-73",
  "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "parts__noun"
- ],
- "why": {
-  "parts__noun": "parts -> \"pass\" (5:20, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Plants have parts that help them store water in the desert.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set5.mp3",
-  "source": "narration plantsplaces-624ed6",
-  "check": {
-   "words": [
-    "Plants",
-    "have",
-    "parts",
-    "that",
-    "help",
-    "them",
-    "store",
-    "water",
-    "in",
-    "the",
-    "desert."
-   ],
-   "ids": [
-    39269,
-    423,
-    3354,
-    326,
-    1037,
-    606,
-    3650,
-    1660,
-    287,
-    262,
-    10326,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      3352,
-      423,
-      3354,
-      326,
-      1037,
-      606,
-      3650,
-      1660,
-      287,
-      262,
-      10326,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      1775,
-      423,
-      3354,
-      326,
-      1037,
-      606,
-      3650,
-      1660,
-      287,
-      262,
-      10326,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      2832,
-      423,
-      3354,
-      326,
-      1037,
-      606,
-      3650,
-      1660,
-      287,
-      262,
-      10326,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      2832,
-      423,
-      3354,
-      326,
-      1037,
-      606,
-      3650,
-      1660,
-      287,
-      262,
-      10326,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      345,
-      423,
-      3354,
-      326,
-      1037,
-      606,
-      3650,
-      1660,
-      287,
-      262,
-      10326,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      460,
-      423,
-      3354,
-      326,
-      1037,
-      606,
-      3650,
-      1660,
-      287,
-      262,
-      10326,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set5_ev_sentence.mp3",
-  "evidence_span": [
-   144.15,
-   152.09
-  ],
-  "evidence_heard": "plant have part that how that still waddle in the deser"
- },
  "analysis": {
   "accuracy": 62.9,
   "wcpm": 40
  },
- "evidence": {
-  "parts__noun": "a/set5_s1.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "live__verb",
+  "plants__noun",
+  "essential__adj",
+  "predict__verb",
+  "classify__verb",
+  "observe__verb",
+  "week__noun",
+  "math__noun"
+ ],
+ "why": {
+  "live__verb": "live: 3/3 (par=\"need\", ctc=\"pu\", zip=\"plansor\"); RESTART; PAUSE 6.6s; clip re-check missed it (5:56)",
+  "plants__noun": "plants: 3/3 (par=\"you\", ctc=\"she\", zip=\"placed\"); PAUSE 1.9s; clip re-check missed it (5:34)",
+  "essential__adj": "essential: 3/3 (par=\"is\", ctc=\"-\", zip=\"is\"); RESTART; clip re-check missed it (1:32)",
+  "predict__verb": "predict: 3/3 (par=\"plants\", ctc=\"two\", zip=\"to\"); RESTART; clip re-check missed it (0:42)",
+  "classify__verb": "classify: 3/3 (par=\"for\", ctc=\"plans\", zip=\"four\"); RESTART; clip re-check missed it (1:11)",
+  "observe__verb": "observe: 3/3 (par=\"three\", ctc=\"tennce\", zip=\"three\"); RESTART; clip re-check missed it (0:50)",
+  "week__noun": "week: 2/3 (par=\"four\", ctc=\"-\"); RESTART; PAUSE 1.5s; clip re-check missed it (1:00)",
+  "math__noun": "math: 3/3 (par=\"plus\", ctc=\"mas\", zip=\"-\"); RESTART; clip re-check missed it (6:47)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "parts",
-   "science"
-  ],
-  "dropped_candidates": [
-   "apple",
-   "arctic",
-   "arizona",
-   "buy",
-   "cents",
-   "classify",
-   "coins",
-   "cold",
-   "count",
-   "data",
-   "day",
-   "desert",
-   "deserts",
-   "different",
-   "dime",
-   "draw",
-   "dry",
-   "eat",
-   "essential",
-   "explore",
-   "extra",
-   "falls",
-   "flowers",
-   "forest",
-   "freezer",
-   "garden",
-   "grow",
-   "happens",
-   "help",
-   "helps",
-   "hot",
-   "jasmine",
-   "kinds",
-   "lab",
-   "labeled",
-   "learn",
-   "leaves",
-   "lemon",
-   "live",
-   "math",
-   "melts",
-   "observe",
-   "place",
-   "places",
-   "plant",
-   "plant's",
-   "plant_s",
-   "plants",
-   "predict",
-   "put",
-   "quarter",
-   "rain",
-   "read",
-   "record",
-   "sale",
-   "social",
-   "solution",
-   "spiny",
-   "stems",
-   "store",
-   "studies",
-   "sunny",
-   "survive",
-   "talk",
-   "tell",
-   "thick",
-   "think",
-   "use",
-   "vocabulary",
-   "wanted",
-   "watch",
-   "water",
-   "wet",
-   "words",
-   "worth",
-   "write"
-  ],
-  "old_words": [
+ "queue": [
+  "jasmine__name",
+  "survive__verb",
+  "desert__noun",
+  "rain__noun",
+  "cents__noun",
+  "falls__verb",
+  "helps__verb",
+  "forest__noun",
+  "water__noun",
+  "happens__verb",
+  "places__noun",
+  "read__verb",
+  "wind__noun",
+  "think__verb",
+  "leaves__go_away"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
    "plants__noun",
-   "rain__noun",
-   "essential__adj",
-   "vocabulary__noun",
-   "live__verb"
+   "falls__verb",
+   "helps__verb",
+   "places__noun",
+   "leaves__plant",
+   "gardens__noun"
   ],
-  "check_page": "check-set5.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 9 doubted words: plants, desert, falls, helps, places, leaves, plant, gardens, parts"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "live__verb": "a/set5_s6.mp3",
+  "plants__noun": "a/set5_s5.mp3",
+  "week__noun": "a/set5_s1.mp3",
+  "essential__adj": "a/set5_w_essential.mp3",
+  "predict__verb": "a/set5_w_predict.mp3",
+  "classify__verb": "a/set5_w_classify.mp3",
+  "observe__verb": "a/set5_w_observe.mp3",
+  "math__noun": "a/set5_w_math.mp3"
+ },
+ "nosay": [
+  "week__noun"
+ ],
  "sentences": [
   {
-   "label": "parts",
-   "text": "What parts help plants in the desert survive?",
+   "label": "week",
+   "text": "Watch your plants for a week.",
    "words": [
-    "What",
-    "parts",
-    "help",
+    "Watch",
+    "your",
     "plants",
-    "in",
-    "the",
-    "desert",
-    "survive?"
+    "for",
+    "a",
+    "week."
    ],
    "hl": [
     [
-     1,
-     1,
-     2
+     5,
+     0,
+     4
     ]
    ],
    "audio": "a/set5_m1.mp3",
    "evidence": "a/set5_s1.mp3",
+   "evidence_span": [
+    50.77,
+    60.85
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "parts__noun"
+    "week__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Many desert plants have thick stems and spiny leaves that help them store water.",
+   "words": [
+    "Many",
+    "desert",
+    "plants",
+    "have",
+    "thick",
+    "stems",
+    "and",
+    "spiny",
+    "leaves",
+    "that",
+    "help",
+    "them",
+    "store",
+    "water."
    ],
-   "audio_src": "tts remy"
+   "hl": [],
+   "audio": "a/set5_m2.mp3",
+   "evidence": "a/set5_s2.mp3",
+   "evidence_span": [
+    152.37,
+    164.24
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "read smoothly",
+   "text": "Extra water falls off these leaves so that plants do not get too much water.",
+   "words": [
+    "Extra",
+    "water",
+    "falls",
+    "off",
+    "these",
+    "leaves",
+    "so",
+    "that",
+    "plants",
+    "do",
+    "not",
+    "get",
+    "too",
+    "much",
+    "water."
+   ],
+   "hl": [],
+   "audio": "a/set5_m3.mp3",
+   "evidence": "a/set5_s3.mp3",
+   "evidence_span": [
+    182.87,
+    194.23
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "read smoothly",
+   "text": "How does the shape of this plant's leaves help it survive in the rain forest?",
+   "words": [
+    "How",
+    "does",
+    "the",
+    "shape",
+    "of",
+    "this",
+    "plant's",
+    "leaves",
+    "help",
+    "it",
+    "survive",
+    "in",
+    "the",
+    "rain",
+    "forest?"
+   ],
+   "hl": [],
+   "audio": "a/set5_m4.mp3",
+   "evidence": "a/set5_s4.mp3",
+   "evidence_span": [
+    203.43,
+    220.63
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "plants",
+   "text": "What different places do plants live?",
+   "words": [
+    "What",
+    "different",
+    "places",
+    "do",
+    "plants",
+    "live?"
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     6
+    ]
+   ],
+   "audio": "a/set5_m5.mp3",
+   "evidence": "a/set5_s5.mp3",
+   "evidence_span": [
+    329.01,
+    335.41
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ]
+  },
+  {
+   "label": "live",
+   "text": "How do plants survive where you live?",
+   "words": [
+    "How",
+    "do",
+    "plants",
+    "survive",
+    "where",
+    "you",
+    "live?"
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set5_m6.mp3",
+   "evidence": "a/set5_s6.mp3",
+   "evidence_span": [
+    340.93,
+    357.19
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "live__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 117,
+  "sentence_only": [],
+  "check_page": "check-set5.html",
+  "old_words": [
+   "parts__noun"
+  ]
+ }
 }

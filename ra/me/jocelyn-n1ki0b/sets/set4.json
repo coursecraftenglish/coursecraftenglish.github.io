@@ -3,28 +3,186 @@
  "title": "Chapter 2 Lesson 2 · How Plants Grow and Change",
  "book": "A Closer Look G1 (pgs. 58-65)",
  "date": "2026-11-22",
- "recording": "",
+ "recording": "2026-11-22 ACL G1 pp.58-65",
  "lesson": "How Plants Grow and Change, Chapter 2 Lesson 2",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 72.3,
+  "wcpm": 30
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
+  "seeds__noun",
+  "cycle__noun",
+  "seedling__noun",
+  "place__noun",
+  "bags__noun",
+  "warm__adj",
   "put__verb",
-  "water__noun",
-  "seeds__noun"
+  "summarize__verb"
  ],
  "why": {
-  "seeds__noun": "seeds -> \"seats\" (6:07, proven: 2 recognisers + clip re-check)",
-  "put__verb": "put -> \"but\" (0:25, proven: 2 recognisers + clip re-check)",
-  "water__noun": "water -> \"her\" (2:05, proven: 2 recognisers + clip re-check)"
+  "seeds__noun": "seeds: 3/3 (par=\"um\", ctc=\"um\", zip=\"sees\"); RESTART; PAUSE 1.1s; HELP? quiet voice 26.7-26.9s (\"\"); clip re-check missed it (0:27)",
+  "cycle__noun": "cycle: 3/3 (par=\"prico\", ctc=\"high\", zip=\"physical\"); PAUSE 4.1s; clip re-check missed it (5:16)",
+  "seedling__noun": "seedling: 3/3 (par=\"-\", ctc=\"see\", zip=\"seen\"); clip re-check missed it (4:08)",
+  "place__noun": "place: 3/3 (par=\"three\", ctc=\"places\", zip=\"places\"); RESTART; PAUSE 3.4s; HELP? quiet voice 87.5-87.7s (\"yeah oh\"); clip re-check missed it (1:28)",
+  "bags__noun": "bags: 3/3 (par=\"back\", ctc=\"back\", zip=\"class\"); RESTART; PAUSE 1.4s; clip re-check missed it (1:12)",
+  "warm__adj": "warm: 3/3 (par=\"places\", ctc=\"one\", zip=\"one\"); RESTART; PAUSE 1.0s; HELP? quiet voice 82.7-83.2s (\"this\"); clip re-check missed it (1:24)",
+  "put__verb": "put: 1/3 (zip=\"one\"); RESTART; HELP: quiet voice 25.3-25.5s says \"but but\"; clip re-check missed it (0:25)",
+  "summarize__verb": "summarize: 3/3 (par=\"seem\", ctc=\"somemplely\", zip=\"sumparly\"); RESTART; HELP? quiet voice 470.9-471.6s (\"fright\"); clip re-check missed it (7:58)"
  },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "The seed sprouts and becomes a young plant that is called a seedling.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set4.mp3",
-  "source": "remy tts",
-  "check": {
+ "queue": [
+  "investigate__verb",
+  "sprouts__verb",
+  "leaf__noun",
+  "essential__adj",
+  "plants__noun",
+  "happens__verb",
+  "drinks__noun",
+  "seed__noun",
+  "fact__noun",
+  "grow__verb",
+  "bamboo__noun",
+  "becomes__verb",
+  "dry__adj",
+  "beans__noun",
+  "describe__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "becomes__verb",
+   "grows__verb",
+   "homes__noun",
+   "fruits__noun"
+  ],
+  "why": "pattern -s on 11 doubted words: place, plants, becomes, describe, thing, towels, grows, parent, homes, fruits, living"
+ },
+ "sentence": null,
+ "evidence": {
+  "seeds__noun": "a/set4_s1.mp3",
+  "cycle__noun": "a/set4_s5.mp3",
+  "seedling__noun": "a/set4_s4.mp3",
+  "place__noun": "a/set4_s3.mp3",
+  "bags__noun": "a/set4_s2.mp3",
+  "warm__adj": "a/set4_s3.mp3",
+  "put__verb": "a/set4_s1.mp3",
+  "summarize__verb": "a/set4_w_summarize.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "seeds · put",
+   "text": "Put some seeds on a wet paper towel.",
+   "words": [
+    "Put",
+    "some",
+    "seeds",
+    "on",
+    "a",
+    "wet",
+    "paper",
+    "towel."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set4_m1.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "evidence_span": [
+    23.17,
+    42.64
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seeds__noun",
+    "put__verb"
+   ]
+  },
+  {
+   "label": "bags",
+   "text": "Label the bags \"Dry\" and \"Wet.\"",
+   "words": [
+    "Label",
+    "the",
+    "bags",
+    "\"Dry\"",
+    "and",
+    "\"Wet.\""
+   ],
+   "hl": [
+    [
+     2,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "evidence_span": [
+    63.52,
+    75.66
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bags__noun"
+   ]
+  },
+  {
+   "label": "place · warm",
+   "text": "Place both bags in a warm place.",
+   "words": [
+    "Place",
+    "both",
+    "bags",
+    "in",
+    "a",
+    "warm",
+    "place."
+   ],
+   "hl": [
+    [
+     6,
+     4,
+     5
+    ],
+    [
+     5,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "evidence_span": [
+    75.21,
+    89.58
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "place__noun",
+    "warm__adj"
+   ]
+  },
+  {
+   "label": "seedling",
+   "text": "The seed sprouts and becomes a young plant that is called a seedling.",
    "words": [
     "The",
     "seed",
@@ -40,684 +198,100 @@
     "a",
     "seedling."
    ],
-   "ids": [
-    383,
-    9403,
-    7500,
-    5269,
-    290,
-    4329,
-    257,
-    1862,
-    4618,
-    326,
-    318,
-    1444,
-    257,
-    9403,
-    1359,
-    13
-   ],
-   "wm": [
+   "hl": [
     [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
+     12,
+     3,
      8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13,
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      26684,
-      9403,
-      7500,
-      5269,
-      290,
-      4329,
-      257,
-      1862,
-      4618,
-      326,
-      318,
-      1444,
-      257,
-      9403,
-      1359,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      383,
-      11904,
-      7500,
-      5269,
-      290,
-      4329,
-      257,
-      1862,
-      4618,
-      326,
-      318,
-      1444,
-      257,
-      9403,
-      1359,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      383,
-      11904,
-      7500,
-      5269,
-      290,
-      4329,
-      257,
-      1862,
-      4618,
-      326,
-      318,
-      1444,
-      257,
-      9403,
-      1359,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      383,
-      11904,
-      7500,
-      5269,
-      290,
-      4329,
-      257,
-      1862,
-      4618,
-      326,
-      318,
-      1444,
-      257,
-      9403,
-      1359,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      383,
-      428,
-      7500,
-      5269,
-      290,
-      4329,
-      257,
-      1862,
-      4618,
-      326,
-      318,
-      1444,
-      257,
-      9403,
-      1359,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      383,
-      9403,
-      503,
-      290,
-      4329,
-      257,
-      1862,
-      4618,
-      326,
-      318,
-      1444,
-      257,
-      9403,
-      1359,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set4_ev_sentence.mp3",
-  "evidence_span": [
-   236.19,
-   249.41
-  ],
-  "evidence_heard": "the seeds out and become a young plan that is called a seed"
- },
- "analysis": {
-  "accuracy": 72.3,
-  "wcpm": 30
- },
- "evidence": {
-  "put__verb": "a/set4_s1.mp3",
-  "water__noun": "a/set4_s2.mp3",
-  "seeds__noun": "a/set4_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "seeds",
-   "put",
-   "water",
-   "roofs"
-  ],
-  "dropped_candidates": [
-   "bags",
-   "bamboo",
-   "bean",
-   "beans",
-   "becomes",
-   "begin",
-   "buildings",
-   "classify",
-   "climb",
-   "coleus",
-   "cycle",
-   "cycles",
-   "data",
-   "describe",
-   "diagram",
-   "different",
-   "draw",
-   "drinks",
-   "dry",
-   "eighteen",
-   "essential",
-   "even",
-   "eyes",
-   "fact",
-   "feet",
-   "fix",
-   "fruits",
-   "giraffe",
-   "grass",
-   "grow",
-   "grows",
-   "happens",
-   "homes",
-   "investigate",
-   "lab",
-   "label",
-   "leaf",
-   "lesson",
-   "live",
-   "living",
-   "nutrients",
-   "parent",
-   "place",
-   "plant",
-   "plants",
-   "plastic",
-   "quick",
-   "read",
-   "seed",
-   "seedling",
-   "show",
-   "social",
-   "soil",
-   "soon",
-   "sprout",
-   "sprouting",
-   "sprouts",
-   "studies",
-   "summarize",
-   "talk",
-   "thing",
-   "think",
-   "towel",
-   "towels",
-   "treats",
-   "warm",
-   "wet",
-   "write"
-  ],
-  "old_words": [
-   "essential__adj",
-   "cycle__noun",
-   "seeds__noun",
-   "eyes__noun",
-   "summarize__verb"
-  ],
-  "check_page": "check-set4.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [
-  {
-   "label": "put",
-   "text": "Put some seeds on a wet paper towel.",
-   "words": [
-    "Put",
-    "some",
-    "seeds",
-    "on",
-    "a",
-    "wet",
-    "paper",
-    "towel."
-   ],
-   "hl": [
-    [
-     0,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set4_m1.mp3",
-   "evidence": "a/set4_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "put__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "water",
-   "text": "What will happen if you water both seeds but only one seed has light?",
-   "words": [
-    "What",
-    "will",
-    "happen",
-    "if",
-    "you",
-    "water",
-    "both",
-    "seeds",
-    "but",
-    "only",
-    "one",
-    "seed",
-    "has",
-    "light?"
-   ],
-   "hl": [
-    [
-     5,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set4_m2.mp3",
-   "evidence": "a/set4_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "water__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "seeds",
-   "text": "Plants do not always grow from seeds.",
-   "words": [
-    "Plants",
-    "do",
-    "not",
-    "always",
-    "grow",
-    "from",
-    "seeds."
-   ],
-   "hl": [
-    [
-     6,
-     3,
-     4
-    ]
-   ],
-   "audio": "a/set4_m3.mp3",
-   "evidence": "a/set4_s3.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "seeds__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "roofs",
-   "text": "Sometimes people use bamboo to make floors and roofs for their homes.",
-   "words": [
-    "Sometimes",
-    "people",
-    "use",
-    "bamboo",
-    "to",
-    "make",
-    "floors",
-    "and",
-    "roofs",
-    "for",
-    "their",
-    "homes."
-   ],
-   "hl": [
-    [
-     8,
-     3,
-     4
     ]
    ],
    "audio": "a/set4_m4.mp3",
    "evidence": "a/set4_s4.mp3",
+   "evidence_span": [
+    234.49,
+    249.66
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "seedling__noun"
+   ]
+  },
+  {
+   "label": "cycle",
+   "text": "The new plant will make more seeds and the life cycle goes on.",
+   "words": [
+    "The",
+    "new",
+    "plant",
+    "will",
+    "make",
+    "more",
+    "seeds",
+    "and",
+    "the",
+    "life",
+    "cycle",
+    "goes",
+    "on."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set4_m5.mp3",
+   "evidence": "a/set4_s5.mp3",
+   "evidence_span": [
+    298.51,
+    320.06
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "cycle__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "If you cut a coleus leaf and put it in water, it will grow roots.",
+   "words": [
+    "If",
+    "you",
+    "cut",
+    "a",
+    "coleus",
+    "leaf",
+    "and",
+    "put",
+    "it",
+    "in",
+    "water,",
+    "it",
+    "will",
+    "grow",
+    "roots."
+   ],
+   "hl": [],
+   "audio": "a/set4_m6.mp3",
+   "evidence": "a/set4_s6.mp3",
+   "evidence_span": [
+    382.79,
+    404.08
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 102,
+  "sentence_only": [],
+  "check_page": "check-set4.html",
+  "old_words": [
+   "put__verb",
+   "water__noun",
+   "seeds__noun"
+  ]
+ }
 }
