@@ -67,7 +67,7 @@
  "sentence": null,
  "evidence": {
   "energy__noun": "a/set8_s3.mp3",
-  "meat__noun": "a/set8_s2.mp3",
+  "meat__noun": "a/set8_s8.mp3",
   "predict__verb": "a/set8_s2.mp3",
   "observe__verb": "a/set8_s1.mp3",
   "herbivore__noun": "a/set8_w_herbivore.mp3",
@@ -75,49 +75,42 @@
   "carnivores__noun": "a/set8_w_carnivores.mp3",
   "teeth__noun": "a/set8_w_teeth.mp3"
  },
- "nosay": [
-  "herbivore__noun",
-  "carnivores__noun",
-  "energy__noun",
-  "meat__noun",
-  "teeth__noun",
-  "herbivores__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
-   "label": "observe",
-   "text": "Observe. Try each type of food.",
+   "label": "mirror",
+   "text": "Use a mirror to see which teeth you use.",
    "words": [
-    "Observe.",
-    "Try",
-    "each",
-    "type",
-    "of",
-    "food."
+    "Use",
+    "a",
+    "mirror",
+    "to",
+    "see",
+    "which",
+    "teeth",
+    "you",
+    "use."
    ],
    "hl": [
     [
+     2,
      0,
-     0,
-     7
+     6
     ]
    ],
-   "audio": "a/set8_m1.mp3",
-   "evidence": "a/set8_s1.mp3",
+   "audio": "a/set8_m7.mp3",
+   "evidence": "a/set8_s7.mp3",
    "evidence_span": [
-    33.79,
-    37.44
+    37.47,
+    44.1
    ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "observe__verb"
-   ]
+   "keys": []
   },
   {
-   "label": "predict · teeth · meat",
-   "text": "Predict. Which teeth would you use to bite a piece of meat?",
+   "label": "teeth · meat",
+   "text": "Which teeth would you use to bite a piece of meat?",
    "words": [
-    "Predict.",
     "Which",
     "teeth",
     "would",
@@ -132,31 +125,26 @@
    ],
    "hl": [
     [
-     0,
-     0,
-     7
-    ],
-    [
-     2,
+     1,
      0,
      5
     ],
     [
-     11,
+     10,
      0,
      4
     ]
    ],
-   "audio": "a/set8_m2.mp3",
-   "evidence": "a/set8_s2.mp3",
+   "audio": "a/set8_m8.mp3",
+   "evidence": "a/set8_s8.mp3",
    "evidence_span": [
-    83.81,
+    89.89,
     111.46
    ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "meat__noun",
-    "predict__verb"
+    "teeth__noun",
+    "meat__noun"
    ]
   },
   {
@@ -287,6 +275,7 @@
   "candidates": 104,
   "sentence_only": [],
   "check_page": "check-set8.html",
-  "old_words": []
+  "old_words": [],
+  "fix_2026-12-20": "Step labels \"Observe.\" and \"Predict.\" taken off the sentence cards (no labels as sentences): cards now \"Use a mirror to see which teeth you use.\" (mirror: restart \"then\", choppy 0:37-0:44) and \"Which teeth would you use to bite a piece of meat?\" (teeth · meat, 0:90-1:51). observe/predict stay as words; their \"In my reading\" clips are his label readings (0:34, 1:26). Say it calibration added for herbivores, carnivores, meat (nosay empty)."
  }
 }

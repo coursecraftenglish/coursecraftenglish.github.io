@@ -68,46 +68,15 @@
  "evidence": {
   "carnivores__noun": "a/set8_s6.mp3",
   "eat__verb": "a/set8_s2.mp3",
-  "plants__noun": "a/set8_s1.mp3",
+  "plants__noun": "a/set8_s3.mp3",
   "eats__verb": "a/set8_s3.mp3",
-  "animals__noun": "a/set8_s4.mp3",
+  "animals__noun": "a/set8_s8.mp3",
   "herbivore__noun": "a/set8_s3.mp3",
   "carnivore__noun": "a/set8_s5.mp3",
-  "herbivores__noun": "a/set8_w_herbivores.mp3"
+  "herbivores__noun": "a/set8_s7.mp3"
  },
- "nosay": [
-  "carnivores__noun",
-  "herbivores__noun",
-  "herbivore__noun"
- ],
+ "nosay": [],
  "sentences": [
-  {
-   "label": "plants",
-   "text": "Which animals eat plants?",
-   "words": [
-    "Which",
-    "animals",
-    "eat",
-    "plants?"
-   ],
-   "hl": [
-    [
-     3,
-     4,
-     6
-    ]
-   ],
-   "audio": "a/set8_m1.mp3",
-   "evidence": "a/set8_s1.mp3",
-   "evidence_span": [
-    6.37,
-    9.81
-   ],
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "plants__noun"
-   ]
-  },
   {
    "label": "eat",
    "text": "Animals eat food to get the energy they need to live.",
@@ -143,7 +112,34 @@
    ]
   },
   {
-   "label": "eats · herbivore",
+   "label": "herbivores",
+   "text": "Some animals are herbivores.",
+   "words": [
+    "Some",
+    "animals",
+    "are",
+    "herbivores."
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     10
+    ]
+   ],
+   "audio": "a/set8_m7.mp3",
+   "evidence": "a/set8_s7.mp3",
+   "evidence_span": [
+    22.77,
+    27.2
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "herbivores__noun"
+   ]
+  },
+  {
+   "label": "herbivore · eats · plants",
    "text": "A herbivore is an animal that only eats plants.",
    "words": [
     "A",
@@ -166,6 +162,11 @@
      1,
      4,
      9
+    ],
+    [
+     8,
+     4,
+     6
     ]
    ],
    "audio": "a/set8_m3.mp3",
@@ -177,17 +178,18 @@
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "eats__verb",
-    "herbivore__noun"
+    "herbivore__noun",
+    "plants__noun"
    ]
   },
   {
    "label": "animals",
-   "text": "Which animals eat meat?",
+   "text": "Some animals are carnivores.",
    "words": [
-    "Which",
+    "Some",
     "animals",
-    "eat",
-    "meat?"
+    "are",
+    "carnivores."
    ],
    "hl": [
     [
@@ -196,11 +198,11 @@
      6
     ]
    ],
-   "audio": "a/set8_m4.mp3",
-   "evidence": "a/set8_s4.mp3",
+   "audio": "a/set8_m8.mp3",
+   "evidence": "a/set8_s8.mp3",
    "evidence_span": [
-    39.99,
-    42.84
+    42.6,
+    56.5
    ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
@@ -275,6 +277,7 @@
   "candidates": 14,
   "sentence_only": [],
   "check_page": "check-set8.html",
-  "old_words": []
+  "old_words": [],
+  "fix_2026-12-20": "Question headings \"Which animals eat plants?\" / \"Which animals eat meat?\" taken off the sentence cards (no headings as sentences); replaced by \"Some animals are herbivores.\" (herbivores) and \"Some animals are carnivores.\" (her 7 s stop + restart, 0:43-0:56); plants moved to \"...only eats plants.\" Say it calibration added for carnivores, herbivores, herbivore (nosay empty)."
  }
 }
