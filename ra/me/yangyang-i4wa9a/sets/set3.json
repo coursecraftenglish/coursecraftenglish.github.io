@@ -75,7 +75,22 @@
   "compare__verb": "a/set3_w_compare.mp3",
   "bury__verb": "a/set3_w_bury.mp3",
   "read__verb": "a/set3_w_read.mp3",
-  "observe__verb": "a/set3_w_observe.mp3"
+  "observe__verb": "a/set3_w_observe.mp3",
+  "trees__noun": "a/set3_q_trees.mp3",
+  "record__verb": "a/set3_q_record.mp3",
+  "animals__noun": "a/set3_q_animals.mp3",
+  "move__verb": "a/set3_q_move.mp3",
+  "summarize__verb": "a/set3_q_summarize.mp3",
+  "different__adj": "a/set3_q_different.mp3",
+  "collage__noun": "a/set3_q_collage.mp3",
+  "makes__verb": "a/set3_q_makes.mp3",
+  "grows__verb": "a/set3_q_grows.mp3",
+  "parts__noun": "a/set3_q_parts.mp3",
+  "fruits__noun": "a/set3_q_fruits.mp3",
+  "plants__noun": "a/set3_q_plants.mp3",
+  "desert__noun": "a/set3_q_desert.mp3",
+  "near__prep": "a/set3_q_near.mp3",
+  "explore__verb": "a/set3_q_explore.mp3"
  },
  "nosay": [],
  "sentences": [

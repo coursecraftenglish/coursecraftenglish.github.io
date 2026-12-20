@@ -41,12 +41,12 @@
   "need__verb",
   "plant__noun",
   "infer__verb",
-  "help__verb",
   "air__noun",
   "grow__verb",
   "nutrients__noun",
   "different__adj",
-  "keeps__verb"
+  "keeps__verb",
+  "sort__verb"
  ],
  "sound": {
   "id": "r66-er",
@@ -74,7 +74,22 @@
   "plants__noun": "a/set1_s5.mp3",
   "car__noun": "a/set1_s6.mp3",
   "observe__verb": "a/set1_w_observe.mp3",
-  "clear__adj": "a/set1_w_clear.mp3"
+  "clear__adj": "a/set1_w_clear.mp3",
+  "sunlight__noun": "a/set1_q_sunlight.mp3",
+  "classify__verb": "a/set1_q_classify.mp3",
+  "use__verb": "a/set1_q_use.mp3",
+  "draw__verb": "a/set1_q_draw.mp3",
+  "explore__verb": "a/set1_q_explore.mp3",
+  "read__verb": "a/set1_q_read.mp3",
+  "need__verb": "a/set1_q_need.mp3",
+  "plant__noun": "a/set1_q_plant.mp3",
+  "infer__verb": "a/set1_q_infer.mp3",
+  "air__noun": "a/set1_q_air.mp3",
+  "grow__verb": "a/set1_q_grow.mp3",
+  "nutrients__noun": "a/set1_q_nutrients.mp3",
+  "different__adj": "a/set1_q_different.mp3",
+  "keeps__verb": "a/set1_q_keeps.mp3",
+  "sort__verb": "a/set1_q_sort.mp3"
  },
  "nosay": [],
  "sentences": [
