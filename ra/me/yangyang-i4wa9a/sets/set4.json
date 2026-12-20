@@ -77,9 +77,7 @@
   "classify__verb": "a/set4_w_classify.mp3",
   "investigate__verb": "a/set4_w_investigate.mp3"
  },
- "nosay": [
-  "bamboo__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "think",

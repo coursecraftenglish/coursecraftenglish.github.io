@@ -76,9 +76,7 @@
   "compare__verb": "a/set6_w_compare.mp3",
   "sort__verb": "a/set6_w_sort.mp3"
  },
- "nosay": [
-  "scales__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "groups",

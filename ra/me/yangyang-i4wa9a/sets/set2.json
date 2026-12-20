@@ -76,11 +76,7 @@
   "infer__verb": "a/set2_w_infer.mp3",
   "essential__adj": "a/set2_w_essential.mp3"
  },
- "nosay": [
-  "sunflower__noun",
-  "peas__noun",
-  "lens__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "parts",

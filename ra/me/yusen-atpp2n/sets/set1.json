@@ -75,13 +75,7 @@
   "wanted__verb": "a/set1_s4.mp3",
   "town__noun": "a/set1_w_town.mp3"
  },
- "nosay": [
-  "officials__noun",
-  "bats__noun",
-  "town__noun",
-  "provide__verb",
-  "bat__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "liked",

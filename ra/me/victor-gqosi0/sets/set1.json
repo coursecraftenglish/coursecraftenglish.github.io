@@ -68,12 +68,7 @@
   "snowy__adj": "a/set1_w_snowy.mp3",
   "chart__noun": "a/set1_w_chart.mp3"
  },
- "nosay": [
-  "footprints__noun",
-  "habitat__noun",
-  "grassy__adj",
-  "snowy__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "footprints",

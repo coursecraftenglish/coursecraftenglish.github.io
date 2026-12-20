@@ -75,10 +75,7 @@
   "observe__verb": "a/set7_w_observe.mp3",
   "math__noun": "a/set7_w_math.mp3"
  },
- "nosay": [
-  "crickets__noun",
-  "meet__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "crickets",

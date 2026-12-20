@@ -76,11 +76,7 @@
   "observe__verb": "a/set1_w_observe.mp3",
   "clear__adj": "a/set1_w_clear.mp3"
  },
- "nosay": [
-  "clear__adj",
-  "bin__noun",
-  "chapter__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "bin",

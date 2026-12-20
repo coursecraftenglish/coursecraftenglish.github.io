@@ -76,9 +76,7 @@
   "hop__verb": "a/set1_s3.mp3",
   "yelled__verb": "a/set1_w_yelled.mp3"
  },
- "nosay": [
-  "looked__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "told",

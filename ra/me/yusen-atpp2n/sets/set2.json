@@ -77,16 +77,7 @@
   "inspected__verb": "a/set2_w_inspected.mp3",
   "closet__noun": "a/set2_w_closet.mp3"
  },
- "nosay": [
-  "glad__adj",
-  "patch__noun",
-  "inspected__verb",
-  "shone__verb",
-  "grandmother__noun",
-  "stitches__noun",
-  "showed__verb",
-  "smiled__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "patch",

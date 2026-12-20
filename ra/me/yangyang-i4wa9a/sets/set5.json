@@ -75,10 +75,7 @@
   "help__verb": "a/set5_s5.mp3",
   "read__verb": "a/set5_w_read.mp3"
  },
- "nosay": [
-  "desert__noun",
-  "cents__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "place",
