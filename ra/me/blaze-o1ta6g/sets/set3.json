@@ -74,7 +74,22 @@
   "big__adj": "a/set3_s6.mp3",
   "ate__verb": "a/set3_s3.mp3",
   "dreamed__verb": "a/set3_w_dreamed.mp3",
-  "played__verb": "a/set3_w_played.mp3"
+  "played__verb": "a/set3_w_played.mp3",
+  "sort__verb": "a/set3_q_sort.mp3",
+  "little__adj": "a/set3_q_little.mp3",
+  "jam__noun": "a/set3_q_jam.mp3",
+  "energy__noun": "a/set3_q_energy.mp3",
+  "anytime__adv": "a/set3_q_anytime.mp3",
+  "war__noun": "a/set3_q_war.mp3",
+  "days__noun": "a/set3_q_days.mp3",
+  "flowers__noun": "a/set3_q_flowers.mp3",
+  "canary__noun": "a/set3_q_canary.mp3",
+  "thumb__noun": "a/set3_q_thumb.mp3",
+  "hard__adv": "a/set3_q_hard.mp3",
+  "giant__adj": "a/set3_q_giant.mp3",
+  "older__adj": "a/set3_q_older.mp3",
+  "hands__noun": "a/set3_q_hands.mp3",
+  "answer__noun": "a/set3_q_answer.mp3"
  },
  "nosay": [],
  "sentences": [

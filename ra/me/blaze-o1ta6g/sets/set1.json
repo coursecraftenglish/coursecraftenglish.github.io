@@ -42,11 +42,11 @@
   "without__prep",
   "village__noun",
   "giving__verb",
-  "school__fish_group",
-  "himself__pron",
+  "school__learning",
   "run__verb",
   "reading__verb",
-  "feeling__verb"
+  "feeling__verb",
+  "thought__verb"
  ],
  "sound": {
   "id": "past-ed",
@@ -73,7 +73,22 @@
   "hardworking__adj": "a/set1_s1.mp3",
   "educated__adj": "a/set1_s6.mp3",
   "pig__noun": "a/set1_w_pig.mp3",
-  "ignored__verb": "a/set1_w_ignored.mp3"
+  "ignored__verb": "a/set1_w_ignored.mp3",
+  "never__adv": "a/set1_q_never.mp3",
+  "read__verb": "a/set1_q_read.mp3",
+  "animals__noun": "a/set1_q_animals.mp3",
+  "farm__noun": "a/set1_q_farm.mp3",
+  "good__adj": "a/set1_q_good.mp3",
+  "treated__verb": "a/set1_q_treated.mp3",
+  "class__noun": "a/set1_q_class.mp3",
+  "without__prep": "a/set1_q_without.mp3",
+  "village__noun": "a/set1_q_village.mp3",
+  "giving__verb": "a/set1_q_giving.mp3",
+  "school__learning": "a/set1_q_school.mp3",
+  "run__verb": "a/set1_q_run.mp3",
+  "reading__verb": "a/set1_q_reading.mp3",
+  "feeling__verb": "a/set1_q_feeling.mp3",
+  "thought__verb": "a/set1_q_thought.mp3"
  },
  "nosay": [],
  "sentences": [

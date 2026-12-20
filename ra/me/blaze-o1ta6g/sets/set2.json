@@ -75,7 +75,22 @@
   "seed__noun": "a/set2_s1.mp3",
   "flowers__noun": "a/set2_s6.mp3",
   "drawings__noun": "a/set2_s2.mp3",
-  "plants__noun": "a/set2_w_plants.mp3"
+  "plants__noun": "a/set2_w_plants.mp3",
+  "observe__verb": "a/set2_q_observe.mp3",
+  "use__verb": "a/set2_q_use.mp3",
+  "lesson__noun": "a/set2_q_lesson.mp3",
+  "plant__noun": "a/set2_q_plant.mp3",
+  "cycle__noun": "a/set2_q_cycle.mp3",
+  "birds__noun": "a/set2_q_birds.mp3",
+  "lens__noun": "a/set2_q_lens.mp3",
+  "wet__adj": "a/set2_q_wet.mp3",
+  "seedling__noun": "a/set2_q_seedling.mp3",
+  "hand__noun": "a/set2_q_hand.mp3",
+  "fruit__noun": "a/set2_q_fruit.mp3",
+  "dry__adj": "a/set2_q_dry.mp3",
+  "communicate__verb": "a/set2_q_communicate.mp3",
+  "parts__noun": "a/set2_q_parts.mp3",
+  "feel__verb": "a/set2_q_feel.mp3"
  },
  "nosay": [],
  "sentences": [

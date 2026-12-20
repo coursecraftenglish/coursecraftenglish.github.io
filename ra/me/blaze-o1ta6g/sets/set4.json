@@ -32,21 +32,21 @@
   "chug__verb": "chug: 3/3 (par=\"charge\", ctc=\"judge\", zip=\"judge\"); RESTART; clip re-check missed it (21:11)"
  },
  "queue": [
-  "run__verb",
+  "run__noun",
   "boy__noun",
-  "another__det",
   "hopped__verb",
-  "come__verb",
   "boiled__verb",
   "face__noun",
-  "heat__noun",
-  "added__put_together",
-  "boiler__noun",
   "joy__noun",
   "rolled__verb",
   "work__verb",
   "letdown__noun",
-  "fire__noun"
+  "fire__noun",
+  "hands__noun",
+  "put__verb",
+  "stop__verb",
+  "told__verb",
+  "knew__verb"
  ],
  "sound": {
   "id": "final-s",
@@ -75,7 +75,22 @@
   "feeding__verb": "a/set4_s6.mp3",
   "fast__adj": "a/set4_s5.mp3",
   "needed__verb": "a/set4_w_needed.mp3",
-  "chug__verb": "a/set4_w_chug.mp3"
+  "chug__verb": "a/set4_w_chug.mp3",
+  "run__noun": "a/set4_q_run.mp3",
+  "boy__noun": "a/set4_q_boy.mp3",
+  "hopped__verb": "a/set4_q_hopped.mp3",
+  "boiled__verb": "a/set4_q_boiled.mp3",
+  "face__noun": "a/set4_q_face.mp3",
+  "joy__noun": "a/set4_q_joy.mp3",
+  "rolled__verb": "a/set4_q_rolled.mp3",
+  "work__verb": "a/set4_q_work.mp3",
+  "letdown__noun": "a/set4_q_letdown.mp3",
+  "fire__noun": "a/set4_q_fire.mp3",
+  "hands__noun": "a/set4_q_hands.mp3",
+  "put__verb": "a/set4_q_put.mp3",
+  "stop__verb": "a/set4_q_stop.mp3",
+  "told__verb": "a/set4_q_told.mp3",
+  "knew__verb": "a/set4_q_knew.mp3"
  },
  "nosay": [],
  "sentences": [
