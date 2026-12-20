@@ -70,7 +70,17 @@
   "new__adj": "a/set4_s4.mp3",
   "part__noun": "a/set4_s4.mp3",
   "drinks__noun": "a/set4_s6.mp3",
-  "bamboo__noun": "a/set4_s5.mp3"
+  "bamboo__noun": "a/set4_s5.mp3",
+  "seeds__noun": "a/set4_q_seeds.mp3",
+  "cycle__noun": "a/set4_q_cycle.mp3",
+  "seedling__noun": "a/set4_q_seedling.mp3",
+  "grow__verb": "a/set4_q_grow.mp3",
+  "seed__noun": "a/set4_q_seed.mp3",
+  "thing__noun": "a/set4_q_thing.mp3",
+  "nutrients__noun": "a/set4_q_nutrients.mp3",
+  "always__adv": "a/set4_q_always.mp3",
+  "plant__noun": "a/set4_q_plant.mp3",
+  "strong__adj": "a/set4_q_strong.mp3"
  },
  "nosay": [],
  "sentences": [

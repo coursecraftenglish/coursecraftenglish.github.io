@@ -70,7 +70,17 @@
   "help__verb": "a/set7_s5.mp3",
   "ears__noun": "a/set7_s2.mp3",
   "legs__noun": "a/set7_s3.mp3",
-  "fins__noun": "a/set7_s3.mp3"
+  "fins__noun": "a/set7_s3.mp3",
+  "eyes__noun": "a/set7_q_eyes.mp3",
+  "gills__noun": "a/set7_q_gills.mp3",
+  "parts__noun": "a/set7_q_parts.mp3",
+  "lesson__noun": "a/set7_q_lesson.mp3",
+  "living__adj": "a/set7_q_living.mp3",
+  "kinds__noun": "a/set7_q_kinds.mp3",
+  "needs__noun": "a/set7_q_needs.mp3",
+  "body__noun": "a/set7_q_body.mp3",
+  "lungs__noun": "a/set7_q_lungs.mp3",
+  "noses__noun": "a/set7_q_noses.mp3"
  },
  "nosay": [],
  "sentences": [

@@ -65,7 +65,12 @@
   "juicy__adj": "a/set3_s4.mp3",
   "plants__noun": "a/set3_s3.mp3",
   "new__adj": "a/set3_s6.mp3",
-  "places__noun": "a/set3_s6.mp3"
+  "places__noun": "a/set3_s6.mp3",
+  "came__verb": "a/set3_q_came.mp3",
+  "shapes__noun": "a/set3_q_shapes.mp3",
+  "need__verb": "a/set3_q_need.mp3",
+  "warm__adj": "a/set3_q_warm.mp3",
+  "place__noun": "a/set3_q_place.mp3"
  },
  "nosay": [],
  "sentences": [

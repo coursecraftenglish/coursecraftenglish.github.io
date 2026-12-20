@@ -73,7 +73,22 @@
   "space__noun": "a/set1_s5.mp3",
   "live__verb": "a/set1_s6.mp3",
   "infer__verb": "a/set1_w_infer.mp3",
-  "observe__verb": "a/set1_w_observe.mp3"
+  "observe__verb": "a/set1_w_observe.mp3",
+  "classify__verb": "a/set1_q_classify.mp3",
+  "living__adj": "a/set1_q_living.mp3",
+  "grow__verb": "a/set1_q_grow.mp3",
+  "food__noun": "a/set1_q_food.mp3",
+  "survive__verb": "a/set1_q_survive.mp3",
+  "put__verb": "a/set1_q_put.mp3",
+  "water__noun": "a/set1_q_water.mp3",
+  "plants__noun": "a/set1_q_plants.mp3",
+  "compare__verb": "a/set1_q_compare.mp3",
+  "know__verb": "a/set1_q_know.mp3",
+  "objects__noun": "a/set1_q_objects.mp3",
+  "thing__noun": "a/set1_q_thing.mp3",
+  "need__verb": "a/set1_q_need.mp3",
+  "things__noun": "a/set1_q_things.mp3",
+  "help__verb": "a/set1_q_help.mp3"
  },
  "nosay": [],
  "sentences": [

@@ -73,7 +73,22 @@
   "nests__noun": "a/set6_s1.mp3",
   "damp__adj": "a/set6_s3.mp3",
   "fins__noun": "a/set6_w_fins.mp3",
-  "legs__noun": "a/set6_w_legs.mp3"
+  "legs__noun": "a/set6_w_legs.mp3",
+  "gills__noun": "a/set6_q_gills.mp3",
+  "food__noun": "a/set6_q_food.mp3",
+  "reptiles__noun": "a/set6_q_reptiles.mp3",
+  "insects__noun": "a/set6_q_insects.mp3",
+  "many__adj": "a/set6_q_many.mp3",
+  "birds__noun": "a/set6_q_birds.mp3",
+  "help__verb": "a/set6_q_help.mp3",
+  "scales__noun": "a/set6_q_scales.mp3",
+  "land__noun": "a/set6_q_land.mp3",
+  "kinds__noun": "a/set6_q_kinds.mp3",
+  "mammals__noun": "a/set6_q_mammals.mp3",
+  "hair__noun": "a/set6_q_hair.mp3",
+  "fur__noun": "a/set6_q_fur.mp3",
+  "beaks__noun": "a/set6_q_beaks.mp3",
+  "covered__adj": "a/set6_q_covered.mp3"
  },
  "nosay": [],
  "sentences": [

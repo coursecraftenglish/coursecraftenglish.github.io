@@ -73,7 +73,22 @@
   "roots__noun": "a/set2_s1.mp3",
   "communicate__verb": "a/set2_w_communicate.mp3",
   "meet__verb": "a/set2_w_meet.mp3",
-  "remember__verb": "a/set2_w_remember.mp3"
+  "remember__verb": "a/set2_w_remember.mp3",
+  "describe__verb": "a/set2_q_describe.mp3",
+  "air__noun": "a/set2_q_air.mp3",
+  "quick__adj": "a/set2_q_quick.mp3",
+  "put__verb": "a/set2_q_put.mp3",
+  "ground__noun": "a/set2_q_ground.mp3",
+  "parts__noun": "a/set2_q_parts.mp3",
+  "food__noun": "a/set2_q_food.mp3",
+  "water__noun": "a/set2_q_water.mp3",
+  "write__verb": "a/set2_q_write.mp3",
+  "infer__verb": "a/set2_q_infer.mp3",
+  "strawberry__noun": "a/set2_q_strawberry.mp3",
+  "colored__adj": "a/set2_q_colored.mp3",
+  "tree__noun": "a/set2_q_tree.mp3",
+  "words__noun": "a/set2_q_words.mp3",
+  "observe__verb": "a/set2_q_observe.mp3"
  },
  "nosay": [],
  "sentences": [

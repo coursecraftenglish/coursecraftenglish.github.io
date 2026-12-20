@@ -33,20 +33,7 @@
  },
  "queue": [
   "food__noun",
-  "meat__noun",
-  "air__noun",
-  "breathe__verb",
-  "taken__verb",
-  "help__verb",
-  "ears__noun",
-  "legs__noun",
-  "fins__noun",
-  "eyes__noun",
-  "gills__noun",
-  "parts__noun",
-  "lesson__noun",
-  "living__adj",
-  "kinds__noun"
+  "meat__noun"
  ],
  "sound": {
   "id": "r73-or",
@@ -73,7 +60,9 @@
   "animals__noun": "a/set8_s8.mp3",
   "herbivore__noun": "a/set8_s3.mp3",
   "carnivore__noun": "a/set8_s5.mp3",
-  "herbivores__noun": "a/set8_s7.mp3"
+  "herbivores__noun": "a/set8_s7.mp3",
+  "food__noun": "a/set8_q_food.mp3",
+  "meat__noun": "a/set8_q_meat.mp3"
  },
  "nosay": [],
  "sentences": [
