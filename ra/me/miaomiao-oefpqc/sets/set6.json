@@ -5,457 +5,285 @@
  "date": "2026-11-21",
  "recording": "2026-11-21 Gary the Dreamer",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "mouth__noun",
-  "back__adv"
- ],
- "why": {
-  "mouth__noun": "mouth -> \"mouse\" (0:14, proven: 2 recognisers + clip re-check)",
-  "back__adv": "back -> \"bad\" (3:34, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": {
-  "id": "past-ed",
-  "row": 42,
-  "title": "Say the -ed at the end",
-  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
-  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
-  "audio": "../../_lib/sounds/past-ed.mp3",
-  "big": "-ed",
-  "words": [
-   "mouth__noun",
-   "back__adv"
-  ],
-  "why": "pattern consonant on 2 proven words: mouth, back"
- },
- "sentence": {
-  "text": "I liked dodge ball, kickball, and foursquare.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set6.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "I",
-    "liked",
-    "dodge",
-    "ball,",
-    "kickball,",
-    "and",
-    "foursquare."
-   ],
-   "ids": [
-    314,
-    8288,
-    24885,
-    2613,
-    11,
-    4829,
-    1894,
-    11,
-    290,
-    1440,
-    6616,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     5,
-     6,
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      314,
-      588,
-      24885,
-      2613,
-      11,
-      4829,
-      1894,
-      11,
-      290,
-      1440,
-      6616,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  }
- },
  "analysis": {
   "accuracy": 62.2,
   "wcpm": 47
  },
- "evidence": {
-  "mouth__noun": "a/set6_s1.mp3",
-  "back__adv": "a/set6_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "seeds__noun",
+  "pennies__noun",
+  "energy__noun",
+  "giant__adj",
+  "canary__noun",
+  "nowhere__adv",
+  "bigger__adj",
+  "favorite__adj"
+ ],
+ "why": {
+  "seeds__noun": "seeds: 3/3 (par=\"food\", ctc=\"fool\", zip=\"fool\"); RESTART (3:40)",
+  "pennies__noun": "pennies: 3/3 (par=\"do\", ctc=\"-\", zip=\"penis\"); RESTART (6:49)",
+  "energy__noun": "energy: 3/3 (par=\"an\", ctc=\"and\", zip=\"and\"); RESTART (1:56)",
+  "giant__adj": "giant: 3/3 (par=\"dirty\", ctc=\"the\", zip=\"de\"); RESTART (3:00)",
+  "canary__noun": "canary: 3/3 (par=\"tenth\", ctc=\"ten\", zip=\"temporary\") (1:00)",
+  "nowhere__adv": "nowhere: 1/3 (ctc=\"now\"); RESTART (0:24)",
+  "bigger__adj": "bigger: 3/3 (par=\"either\", ctc=\"be\", zip=\"be\") (0:47)",
+  "favorite__adj": "favorite: 3/3 (par=\"few\", ctc=\"favoite\", zip=\"favourite\"); HELP? quiet voice 188.1-188.2s (\"what\") (3:08)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "mouth",
-   "boots",
-   "snack",
-   "back",
-   "darrell"
+ "queue": [
+  "trees__noun",
+  "hands__noun",
+  "apple__noun",
+  "fell__verb",
+  "writing__verb",
+  "looking__verb",
+  "three__num",
+  "anytime__adv",
+  "lemon__noun",
+  "thumb__noun",
+  "played__verb",
+  "back__adv",
+  "went__verb",
+  "first__adj",
+  "name__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "trees__noun",
+   "hands__noun",
+   "toys__noun",
+   "words__noun",
+   "flowers__noun"
   ],
-  "dropped_candidates": [
-   "africa",
-   "alphabet",
-   "ammo",
-   "another",
-   "answer",
-   "ants",
-   "anytime",
-   "apple",
-   "april",
-   "army",
-   "author",
-   "backyard",
-   "bath",
-   "beans",
-   "bed",
-   "big",
-   "bigger",
-   "bird",
-   "blackie",
-   "blared",
-   "blasted",
-   "bloom",
-   "born",
-   "bought",
-   "brown",
-   "busy",
-   "butter",
-   "cage",
-   "canary",
-   "carefully",
-   "cat's",
-   "catch",
-   "chair",
-   "classroom",
-   "collected",
-   "colors",
-   "couldn't",
-   "counted",
-   "days",
-   "doing",
-   "dreamed",
-   "dreamer",
-   "energy",
-   "eyes",
-   "favorite",
-   "fell",
-   "felt",
-   "finger",
-   "fingers",
-   "flew",
-   "floor",
-   "flowers",
-   "fruit",
-   "fun",
-   "gary",
-   "giant",
-   "going",
-   "grade",
-   "grew",
-   "guess",
-   "guitars",
-   "hands",
-   "head",
-   "high",
-   "hurt",
-   "ideas",
-   "jam",
-   "jos",
-   "jumping",
-   "kids",
-   "kindergarten",
-   "lay",
-   "learned",
-   "left",
-   "lemon",
-   "letters",
-   "liked",
-   "looking",
-   "lot",
-   "lucky",
-   "maybe",
-   "men",
-   "month",
-   "mornings",
-   "music",
-   "neighbor",
-   "never",
-   "nowhere",
-   "oatmeal",
-   "old",
-   "open",
-   "orange",
-   "oranges",
-   "parents",
-   "peanut",
-   "pebbles",
-   "pennies",
-   "pepper",
-   "person's",
-   "picked",
-   "picture",
-   "pinto",
-   "placed",
-   "played",
-   "plum",
-   "plus",
-   "practiced",
-   "pronounce",
-   "put",
-   "rain",
-   "rains",
-   "read",
-   "reading",
-   "ready",
-   "really",
-   "recess",
-   "rocket",
-   "sammie",
-   "sandwich",
-   "sat",
-   "scared",
-   "scary",
-   "second",
-   "seeds",
-   "seek",
-   "seemed",
-   "shaker",
-   "shiny",
-   "sit",
-   "slide",
-   "slippery",
-   "sometimes",
-   "soto",
-   "spit",
-   "spoon",
-   "sprinkled",
-   "stayed",
-   "sticky",
-   "still",
-   "sugar",
-   "swings",
-   "tag",
-   "tell",
-   "through",
-   "thumb",
-   "time",
-   "tossed",
-   "toys",
-   "tree",
-   "trees",
-   "tub",
-   "ups",
-   "violins",
-   "watching",
-   "water",
-   "watermelon",
-   "whole",
-   "wiggled",
-   "window",
-   "words",
-   "world",
-   "wow",
-   "writing",
-   "years"
-  ],
-  "old_words": [
-   "sugar__noun",
-   "practiced__verb",
-   "pennies__noun",
-   "collected__verb",
-   "bigger__adj"
-  ],
-  "check_page": "check-set6.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 6 doubted words: trees, hands, toys, swings, words, flowers"
+ },
+ "sentence": null,
+ "evidence": {
+  "pennies__noun": "a/set6_s6.mp3",
+  "energy__noun": "a/set6_s3.mp3",
+  "giant__adj": "a/set6_s4.mp3",
+  "canary__noun": "a/set6_s2.mp3",
+  "bigger__adj": "a/set6_s1.mp3",
+  "favorite__adj": "a/set6_s5.mp3",
+  "seeds__noun": "a/set6_w_seeds.mp3",
+  "nowhere__adv": "a/set6_w_nowhere.mp3"
  },
  "nosay": [
-  "mouth__noun"
+  "energy__noun",
+  "canary__noun",
+  "nowhere__adv",
+  "favorite__adj"
  ],
  "sentences": [
   {
-   "label": "mouth",
-   "text": "Maybe this is why when I was three years old I liked to open my mouth and taste rain!",
+   "label": "bigger",
+   "text": "I had a canary just bigger than a big person's thumb.",
    "words": [
-    "Maybe",
-    "this",
-    "is",
-    "why",
-    "when",
     "I",
-    "was",
-    "three",
-    "years",
-    "old",
-    "I",
-    "liked",
-    "to",
-    "open",
-    "my",
-    "mouth",
-    "and",
-    "taste",
-    "rain!"
-   ],
-   "hl": [
-    [
-     15,
-     3,
-     5
-    ]
-   ],
-   "audio": "a/set6_m1.mp3",
-   "evidence": "a/set6_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "mouth__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "snack",
-   "text": "Anytime I was hungry for a snack, I just went outside and picked a fruit!",
-   "words": [
-    "Anytime",
-    "I",
-    "was",
-    "hungry",
-    "for",
+    "had",
     "a",
-    "snack,",
-    "I",
+    "canary",
     "just",
-    "went",
-    "outside",
-    "and",
-    "picked",
+    "bigger",
+    "than",
     "a",
-    "fruit!"
-   ],
-   "hl": [
-    [
-     6,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set6_m2.mp3",
-   "evidence": "a/set6_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "back",
-   "text": "He would spit some back at me.",
-   "words": [
-    "He",
-    "would",
-    "spit",
-    "some",
-    "back",
-    "at",
-    "me."
-   ],
-   "hl": [
-    [
-     4,
-     2,
-     4
-    ]
-   ],
-   "audio": "a/set6_m3.mp3",
-   "evidence": "a/set6_s3.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "back__adv"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "darrell",
-   "text": "I made my first friend, Darrell.",
-   "words": [
-    "I",
-    "made",
-    "my",
-    "first",
-    "friend,",
-    "Darrell."
+    "big",
+    "person's",
+    "thumb."
    ],
    "hl": [
     [
      5,
      0,
-     1
+     4
+    ]
+   ],
+   "audio": "a/set6_m1.mp3",
+   "evidence": "a/set6_s1.mp3",
+   "evidence_span": [
+    42.79,
+    50.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bigger__adj"
+   ]
+  },
+  {
+   "label": "canary",
+   "text": "So sorry, little canary, but I think it was me who left it open!",
+   "words": [
+    "So",
+    "sorry,",
+    "little",
+    "canary,",
+    "but",
+    "I",
+    "think",
+    "it",
+    "was",
+    "me",
+    "who",
+    "left",
+    "it",
+    "open!"
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set6_m2.mp3",
+   "evidence": "a/set6_s2.mp3",
+   "evidence_span": [
+    58.75,
+    68.4
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "canary__noun"
+   ]
+  },
+  {
+   "label": "energy",
+   "text": "The sugar was like rocket energy.",
+   "words": [
+    "The",
+    "sugar",
+    "was",
+    "like",
+    "rocket",
+    "energy."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set6_m3.mp3",
+   "evidence": "a/set6_s3.mp3",
+   "evidence_span": [
+    106.31,
+    117.35
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "energy__noun"
+   ]
+  },
+  {
+   "label": "giant",
+   "text": "It seemed like a giant pepper shaker had sprinkled me with dust!",
+   "words": [
+    "It",
+    "seemed",
+    "like",
+    "a",
+    "giant",
+    "pepper",
+    "shaker",
+    "had",
+    "sprinkled",
+    "me",
+    "with",
+    "dust!"
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     5
     ]
    ],
    "audio": "a/set6_m4.mp3",
    "evidence": "a/set6_s4.mp3",
+   "evidence_span": [
+    176.97,
+    187.72
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "giant__adj"
+   ]
+  },
+  {
+   "label": "favorite",
+   "text": "My favorite fruit was watermelon.",
+   "words": [
+    "My",
+    "favorite",
+    "fruit",
+    "was",
+    "watermelon."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set6_m5.mp3",
+   "evidence": "a/set6_s5.mp3",
+   "evidence_span": [
+    187.75,
+    191.64
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "favorite__adj"
+   ]
+  },
+  {
+   "label": "pennies",
+   "text": "I collected pennies, lots of pennies.",
+   "words": [
+    "I",
+    "collected",
+    "pennies,",
+    "lots",
+    "of",
+    "pennies."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     6
+    ]
+   ],
+   "audio": "a/set6_m6.mp3",
+   "evidence": "a/set6_s6.mp3",
+   "evidence_span": [
+    403.79,
+    413.3
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "pennies__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 179,
+  "sentence_only": [],
+  "check_page": "check-set6.html",
+  "old_words": [
+   "mouth__noun",
+   "back__adv"
+  ]
+ }
 }

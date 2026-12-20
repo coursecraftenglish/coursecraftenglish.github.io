@@ -5,443 +5,291 @@
  "date": "2026-11-20",
  "recording": "2026-11-20 How Plants Are Alike and Different",
  "lesson": "How Plants Are Alike and Different, Chapter 1 Lesson 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "plants__noun"
- ],
- "why": {
-  "plants__noun": "plants -> \"plan\" (3:58, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "This Joshua tree and other plants in very dry places have few or no leaves.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set5.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "This",
-    "Joshua",
-    "tree",
-    "and",
-    "other",
-    "plants",
-    "in",
-    "very",
-    "dry",
-    "places",
-    "have",
-    "few",
-    "or",
-    "no",
-    "leaves."
-   ],
-   "ids": [
-    770,
-    20700,
-    5509,
-    290,
-    584,
-    6134,
-    287,
-    845,
-    5894,
-    4113,
-    423,
-    1178,
-    393,
-    645,
-    5667,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 5,
-     "ids": [
-      770,
-      20700,
-      5509,
-      290,
-      584,
-      3352,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      770,
-      20700,
-      5509,
-      290,
-      584,
-      6134,
-      287,
-      845,
-      5894,
-      1295,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 14,
-     "ids": [
-      770,
-      20700,
-      5509,
-      290,
-      584,
-      6134,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      2666,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set5_ev_sentence.mp3",
-  "evidence_span": [
-   243.15,
-   247.29
-  ],
-  "evidence_heard": "this joshua two and other plants in very dry club have few observe two leaves"
- },
  "analysis": {
   "accuracy": 61.5,
   "wcpm": 36
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "roots__noun",
+  "damp__adj",
+  "traits__noun",
+  "survive__verb",
+  "spread__verb",
+  "same__adj",
+  "bag__noun",
+  "observe__verb"
+ ],
+ "why": {
+  "roots__noun": "roots: 3/3 (par=\"root\", ctc=\"routes\", zip=\"road\"); RESTART (0:51)",
+  "damp__adj": "damp: 3/3 (par=\"be\", ctc=\"me\", zip=\"be\"); RESTART; PAUSE 2.3s; HELP? quiet voice 24.7-24.8s (\"what\") (0:24)",
+  "traits__noun": "traits: 3/3 (par=\"trade\", ctc=\"trade\", zip=\"trade\") (2:45)",
+  "survive__verb": "survive: 3/3 (par=\"-\", ctc=\"-\", zip=\"how\"); HELP? quiet voice 200.3-200.4s (\"\") (3:20)",
+  "spread__verb": "spread: 3/3 (par=\"street\", ctc=\"an\", zip=\"in\"); RESTART (6:22)",
+  "same__adj": "same: 3/3 (par=\"sum\", ctc=\"some\", zip=\"some\") (2:24)",
+  "bag__noun": "bag: 3/3 (par=\"bed\", ctc=\"bad\", zip=\"bad\") (0:31)",
+  "observe__verb": "observe: 3/3 (par=\"other\", ctc=\"b\", zip=\"arthur\") (0:42)"
+ },
+ "queue": [
+  "plants__noun",
+  "plant__noun",
+  "think__verb",
+  "make__verb",
+  "essential__adj",
+  "put__verb",
+  "still__adj",
+  "grow__verb",
+  "act__do",
+  "change__verb",
+  "different__adj",
+  "people__noun",
+  "seeds__noun",
+  "draw__verb",
+  "parents__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "roots__noun",
+   "parents__noun",
+   "places__noun",
+   "stays__verb",
+   "flowers__noun"
+  ],
+  "why": "pattern -s on 15 doubted words: plants, roots, plant, act, forests, parents, places, towel, stays, flowers, ways, parent, homes, parts, leaves"
+ },
+ "sentence": null,
  "evidence": {
-  "plants__noun": "a/set5_s1.mp3"
+  "roots__noun": "a/set5_s3.mp3",
+  "damp__adj": "a/set5_s1.mp3",
+  "traits__noun": "a/set5_s4.mp3",
+  "survive__verb": "a/set5_s5.mp3",
+  "spread__verb": "a/set5_s6.mp3",
+  "bag__noun": "a/set5_s2.mp3",
+  "same__adj": "a/set5_w_same.mp3",
+  "observe__verb": "a/set5_w_observe.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "plants"
-  ],
-  "dropped_candidates": [
-   "act",
-   "animals",
-   "bag",
-   "banana",
-   "bean",
-   "board",
-   "bulletin",
-   "called",
-   "change",
-   "classify",
-   "conclusions",
-   "damp",
-   "dark",
-   "different",
-   "dogs",
-   "down",
-   "dry",
-   "during",
-   "flowers",
-   "forest",
-   "grow",
-   "grows",
-   "homes",
-   "investigate",
-   "joshua",
-   "kittens",
-   "large",
-   "leaves",
-   "light",
-   "live",
-   "lives",
-   "make",
-   "need",
-   "observe",
-   "offspring",
-   "parent",
-   "parents",
-   "part",
-   "parts",
-   "passed",
-   "petals",
-   "places",
-   "plant",
-   "puppies",
-   "put",
-   "roots",
-   "safe",
-   "same",
-   "seeds",
-   "shape",
-   "stay",
-   "stays",
-   "stems",
-   "store",
-   "survive",
-   "tape",
-   "thick",
-   "thing",
-   "think",
-   "towel",
-   "trait",
-   "traits",
-   "tree",
-   "turn",
-   "water",
-   "ways",
-   "weather",
-   "wet"
-  ],
-  "old_words": [
-   "traits__noun",
-   "different__adj",
-   "survive__verb",
-   "change__verb",
-   "plant__noun"
-  ],
-  "check_page": "check-set5.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "damp__adj",
+  "spread__verb",
+  "same__adj",
+  "bag__noun",
+  "parents__noun"
+ ],
  "sentences": [
   {
-   "label": "plants",
-   "text": "Other plants have few or no leaves.",
+   "label": "damp",
+   "text": "Put three bean seeds on a damp paper towel.",
    "words": [
-    "Other",
-    "plants",
-    "have",
-    "few",
-    "or",
-    "no",
-    "leaves."
+    "Put",
+    "three",
+    "bean",
+    "seeds",
+    "on",
+    "a",
+    "damp",
+    "paper",
+    "towel."
    ],
    "hl": [
     [
-     1,
-     4,
-     5
+     6,
+     0,
+     4
     ]
    ],
    "audio": "a/set5_m1.mp3",
    "evidence": "a/set5_s1.mp3",
+   "evidence_span": [
+    16.21,
+    27.88
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "plants__noun"
+    "damp__adj"
+   ]
+  },
+  {
+   "label": "bag",
+   "text": "Put them in the bag and tape it to a bulletin board.",
+   "words": [
+    "Put",
+    "them",
+    "in",
+    "the",
+    "bag",
+    "and",
+    "tape",
+    "it",
+    "to",
+    "a",
+    "bulletin",
+    "board."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set5_m2.mp3",
+   "evidence": "a/set5_s2.mp3",
+   "evidence_span": [
+    27.43,
+    39.08
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bag__noun"
+   ]
+  },
+  {
+   "label": "roots",
+   "text": "Which way did the roots grow?",
+   "words": [
+    "Which",
+    "way",
+    "did",
+    "the",
+    "roots",
+    "grow?"
+   ],
+   "hl": [
+    [
+     4,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set5_m3.mp3",
+   "evidence": "a/set5_s3.mp3",
+   "evidence_span": [
+    47.29,
+    53.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "roots__noun"
+   ]
+  },
+  {
+   "label": "traits",
+   "text": "Young plants will have many of the same traits as their parents.",
+   "words": [
+    "Young",
+    "plants",
+    "will",
+    "have",
+    "many",
+    "of",
+    "the",
+    "same",
+    "traits",
+    "as",
+    "their",
+    "parents."
+   ],
+   "hl": [
+    [
+     8,
+     3,
+     6
+    ]
+   ],
+   "audio": "a/set5_m4.mp3",
+   "evidence": "a/set5_s4.mp3",
+   "evidence_span": [
+    157.65,
+    169.27
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "traits__noun"
+   ]
+  },
+  {
+   "label": "survive",
+   "text": "How do plants survive in different places?",
+   "words": [
+    "How",
+    "do",
+    "plants",
+    "survive",
+    "in",
+    "different",
+    "places?"
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set5_m5.mp3",
+   "evidence": "a/set5_s5.mp3",
+   "evidence_span": [
+    200.19,
+    203.26
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "survive__verb"
+   ]
+  },
+  {
+   "label": "spread",
+   "text": "It first grew in Madagascar, and later people spread it around the world.",
+   "words": [
+    "It",
+    "first",
+    "grew",
+    "in",
+    "Madagascar,",
+    "and",
+    "later",
+    "people",
+    "spread",
+    "it",
+    "around",
+    "the",
+    "world."
+   ],
+   "hl": [
+    [
+     8,
+     1,
+     5
+    ]
+   ],
+   "audio": "a/set5_m6.mp3",
+   "evidence": "a/set5_s6.mp3",
+   "evidence_span": [
+    369.49,
+    386.62
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "spread__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 114,
+  "sentence_only": [],
+  "check_page": "check-set5.html",
+  "old_words": [
+   "plants__noun"
+  ]
+ }
 }

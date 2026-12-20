@@ -10,14 +10,15 @@
   "wcpm": 52
  },
  "made": "2026-12-20",
- "show": 6,
+ "show": 7,
  "words": [
   "living__adj",
   "breathe__verb",
   "grow__verb",
   "change__verb",
   "sometimes__adv",
-  "humans__noun"
+  "humans__noun",
+  "oxygen__noun"
  ],
  "why": {
   "living__adj": "living: 3/3 (par=\"l\", ctc=\"since\", zip=\"lying\"); PAUSE 1.5s; clip re-check missed it (0:35)",
@@ -25,7 +26,8 @@
   "grow__verb": "grow: 3/3 (par=\"draw\", ctc=\"dr\", zip=\"draw\"); clip re-check missed it (0:32)",
   "change__verb": "change: 3/3 (par=\"tense\", ctc=\"ten\", zip=\"attend\"); clip re-check missed it (0:04)",
   "sometimes__adv": "sometimes: 3/3 (par=\"something\", ctc=\"something\", zip=\"something\"); clip re-check missed it (0:04)",
-  "humans__noun": "humans: 3/3 (par=\"human\", ctc=\"human\", zip=\"human\"); clip re-check missed it (1:41)"
+  "humans__noun": "humans: 3/3 (par=\"human\", ctc=\"human\", zip=\"human\"); clip re-check missed it (1:41)",
+  "oxygen__noun": "oxygen: 3/3 (par=\"a\", ctc=\"asi\", zip=\"attest\"); RESTART; clip re-check missed it (1:36)"
  },
  "queue": [
   "plants__noun",
@@ -40,7 +42,8 @@
   "food__noun",
   "animals__noun",
   "watch__verb",
-  "called__verb"
+  "called__verb",
+  "bits__noun"
  ],
  "sound": {
   "id": "final-s",
@@ -53,10 +56,10 @@
   "words": [
    "plants__noun",
    "humans__noun",
+   "bits__noun",
    "things__noun",
    "sometimes__adv",
-   "animals__noun",
-   "parts__noun"
+   "animals__noun"
   ],
   "why": "pattern -s on 5 doubted words: breathe, plants, air, humans, bits"
  },
@@ -66,10 +69,14 @@
   "breathe__verb": "a/set2_s1.mp3",
   "grow__verb": "a/set2_s2.mp3",
   "humans__noun": "a/set2_s6.mp3",
+  "oxygen__noun": "a/set2_s5.mp3",
   "change__verb": "a/set2_w_change.mp3",
   "sometimes__adv": "a/set2_w_sometimes.mp3"
  },
- "nosay": [],
+ "nosay": [
+  "oxygen__noun",
+  "bits__noun"
+ ],
  "sentences": [
   {
    "label": "breathe",
@@ -246,7 +253,9 @@
     99.26
    ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": []
+   "keys": [
+    "oxygen__noun"
+   ]
   },
   {
    "label": "humans",
@@ -288,7 +297,6 @@
   "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
   "candidates": 29,
   "sentence_only": [
-   "oxygen",
    "minerals"
   ],
   "check_page": "check-set2.html",
