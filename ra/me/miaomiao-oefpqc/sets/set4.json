@@ -75,7 +75,22 @@
   "shells__noun": "a/set4_s5.mp3",
   "cycle__noun": "a/set4_s6.mp3",
   "wet__adj": "a/set4_w_wet.mp3",
-  "lens__noun": "a/set4_w_lens.mp3"
+  "lens__noun": "a/set4_w_lens.mp3",
+  "make__verb": "a/set4_q_make.mp3",
+  "makes__verb": "a/set4_q_makes.mp3",
+  "compare__verb": "a/set4_q_compare.mp3",
+  "come__verb": "a/set4_q_come.mp3",
+  "shows__verb": "a/set4_q_shows.mp3",
+  "begins__verb": "a/set4_q_begins.mp3",
+  "water__noun": "a/set4_q_water.mp3",
+  "seed__noun": "a/set4_q_seed.mp3",
+  "living__adj": "a/set4_q_living.mp3",
+  "plants__noun": "a/set4_q_plants.mp3",
+  "kinds__noun": "a/set4_q_kinds.mp3",
+  "fruits__noun": "a/set4_q_fruits.mp3",
+  "life__noun": "a/set4_q_life.mp3",
+  "move__verb": "a/set4_q_move.mp3",
+  "wind__noun": "a/set4_q_wind.mp3"
  },
  "nosay": [],
  "sentences": [

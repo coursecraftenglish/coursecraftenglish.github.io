@@ -75,7 +75,22 @@
   "dormouse__noun": "a/set10_s4.mp3",
   "against__prep": "a/set10_s3.mp3",
   "camouflage__noun": "a/set10_w_camouflage.mp3",
-  "color__noun": "a/set10_w_color.mp3"
+  "color__noun": "a/set10_w_color.mp3",
+  "hummingbird__noun": "a/set10_q_hummingbird.mp3",
+  "show__verb": "a/set10_q_show.mp3",
+  "essential__adj": "a/set10_q_essential.mp3",
+  "adaptation__noun": "a/set10_q_adaptation.mp3",
+  "fish__noun": "a/set10_q_fish.mp3",
+  "trees__noun": "a/set10_q_trees.mp3",
+  "environment__noun": "a/set10_q_environment.mp3",
+  "themselves__pron": "a/set10_q_themselves.mp3",
+  "animals__noun": "a/set10_q_animals.mp3",
+  "fraction__noun": "a/set10_q_fraction.mp3",
+  "helps__verb": "a/set10_q_helps.mp3",
+  "reach__noun": "a/set10_q_reach.mp3",
+  "parts__noun": "a/set10_q_parts.mp3",
+  "puppies__noun": "a/set10_q_puppies.mp3",
+  "third__noun": "a/set10_q_third.mp3"
  },
  "nosay": [],
  "sentences": [

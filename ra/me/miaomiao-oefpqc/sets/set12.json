@@ -32,7 +32,6 @@
   "bats__noun": "bats: 3/3 (par=\"bad\", ctc=\"bas\", zip=\"bad\"); clip re-check missed it (1:37)"
  },
  "queue": [
-  "bug__illness",
   "bugs__insect",
   "text__noun",
   "answers__noun",
@@ -46,7 +45,8 @@
   "came__verb",
   "town__noun",
   "departments__noun",
-  "sounds__noun"
+  "sounds__noun",
+  "liked__verb"
  ],
  "sound": {
   "id": "r04-hard-c",
@@ -73,7 +73,22 @@
   "officials__noun": "a/set12_s5.mp3",
   "solve__verb": "a/set12_s1.mp3",
   "bats__noun": "a/set12_s4.mp3",
-  "cost__verb": "a/set12_w_cost.mp3"
+  "cost__verb": "a/set12_w_cost.mp3",
+  "bugs__insect": "a/set12_q_bugs.mp3",
+  "text__noun": "a/set12_q_text.mp3",
+  "answers__noun": "a/set12_q_answers.mp3",
+  "essential__adj": "a/set12_q_essential.mp3",
+  "local__adj": "a/set12_q_local.mp3",
+  "city__noun": "a/set12_q_city.mp3",
+  "bat__noun": "a/set12_q_bat.mp3",
+  "services__noun": "a/set12_q_services.mp3",
+  "live__verb": "a/set12_q_live.mp3",
+  "plan__noun": "a/set12_q_plan.mp3",
+  "came__verb": "a/set12_q_came.mp3",
+  "town__noun": "a/set12_q_town.mp3",
+  "departments__noun": "a/set12_q_departments.mp3",
+  "sounds__noun": "a/set12_q_sounds.mp3",
+  "liked__verb": "a/set12_q_liked.mp3"
  },
  "nosay": [],
  "sentences": [

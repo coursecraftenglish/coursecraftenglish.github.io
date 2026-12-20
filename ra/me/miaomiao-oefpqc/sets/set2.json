@@ -71,7 +71,21 @@
   "humans__noun": "a/set2_s6.mp3",
   "oxygen__noun": "a/set2_s5.mp3",
   "change__verb": "a/set2_w_change.mp3",
-  "sometimes__adv": "a/set2_w_sometimes.mp3"
+  "sometimes__adv": "a/set2_w_sometimes.mp3",
+  "plants__noun": "a/set2_q_plants.mp3",
+  "things__noun": "a/set2_q_things.mp3",
+  "air__noun": "a/set2_q_air.mp3",
+  "need__verb": "a/set2_q_need.mp3",
+  "rock__noun": "a/set2_q_rock.mp3",
+  "soil__noun": "a/set2_q_soil.mp3",
+  "give__verb": "a/set2_q_give.mp3",
+  "live__verb": "a/set2_q_live.mp3",
+  "make__verb": "a/set2_q_make.mp3",
+  "food__noun": "a/set2_q_food.mp3",
+  "animals__noun": "a/set2_q_animals.mp3",
+  "watch__verb": "a/set2_q_watch.mp3",
+  "called__verb": "a/set2_q_called.mp3",
+  "bits__noun": "a/set2_q_bits.mp3"
  },
  "nosay": [],
  "sentences": [
