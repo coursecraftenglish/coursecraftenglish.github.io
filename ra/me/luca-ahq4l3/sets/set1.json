@@ -75,11 +75,7 @@
   "duck__noun": "a/set1_w_duck.mp3",
   "became__verb": "a/set1_w_became.mp3"
  },
- "nosay": [
-  "storytellers__noun",
-  "storybook__noun",
-  "tall__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "farm",

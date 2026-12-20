@@ -75,15 +75,7 @@
   "bats__noun": "a/set12_s4.mp3",
   "cost__verb": "a/set12_w_cost.mp3"
  },
- "nosay": [
-  "mayor__noun",
-  "government__noun",
-  "cost__verb",
-  "officials__noun",
-  "solve__verb",
-  "bats__noun",
-  "cooperation__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "solve",

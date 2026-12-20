@@ -77,11 +77,7 @@
   "investigate__verb": "a/set7_s4.mp3",
   "classify__verb": "a/set7_w_classify.mp3"
  },
- "nosay": [
-  "hand__noun",
-  "zebras__noun",
-  "bar__graph"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "hand",

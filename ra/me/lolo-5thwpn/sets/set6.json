@@ -75,9 +75,7 @@
   "fins__noun": "a/set6_w_fins.mp3",
   "legs__noun": "a/set6_w_legs.mp3"
  },
- "nosay": [
-  "damp__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "nests",

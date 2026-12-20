@@ -67,10 +67,7 @@
   "new__adj": "a/set3_s6.mp3",
   "places__noun": "a/set3_s6.mp3"
  },
- "nosay": [
-  "protected__verb",
-  "juicy__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "parts",

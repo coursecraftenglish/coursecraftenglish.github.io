@@ -77,11 +77,7 @@
   "communicate__verb": "a/set2_w_communicate.mp3",
   "essential__adj": "a/set2_w_essential.mp3"
  },
- "nosay": [
-  "sorted__verb",
-  "spread__verb",
-  "communicate__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "plant",

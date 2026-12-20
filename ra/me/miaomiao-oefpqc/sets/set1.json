@@ -75,10 +75,7 @@
   "books__noun": "a/set1_s5.mp3",
   "pig__noun": "a/set1_s4.mp3"
  },
- "nosay": [
-  "impressed__adj",
-  "dusty__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "cow",

@@ -74,10 +74,7 @@
   "breathe__verb": "a/set1_s6.mp3",
   "bits__noun": "a/set1_s4.mp3"
  },
- "nosay": [
-  "oxygen__noun",
-  "bits__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "living · things",

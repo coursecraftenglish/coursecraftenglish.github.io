@@ -77,13 +77,7 @@
   "dig__verb": "a/set11_s3.mp3",
   "wet__adj": "a/set11_s5.mp3"
  },
- "nosay": [
-  "habitat__noun",
-  "shelter__noun",
-  "rocky__adj",
-  "communicate__verb",
-  "footprints__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "survive",

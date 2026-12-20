@@ -77,10 +77,7 @@
   "wet__adj": "a/set4_w_wet.mp3",
   "lens__noun": "a/set4_w_lens.mp3"
  },
- "nosay": [
-  "pollen__noun",
-  "lens__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "seeds",

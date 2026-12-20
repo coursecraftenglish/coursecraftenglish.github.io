@@ -77,13 +77,7 @@
   "same__adj": "a/set5_w_same.mp3",
   "observe__verb": "a/set5_w_observe.mp3"
  },
- "nosay": [
-  "damp__adj",
-  "spread__verb",
-  "same__adj",
-  "bag__noun",
-  "parents__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "damp",

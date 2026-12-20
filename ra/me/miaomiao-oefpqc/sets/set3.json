@@ -77,9 +77,7 @@
   "called__verb": "a/set3_w_called.mp3",
   "special__adj": "a/set3_w_special.mp3"
  },
- "nosay": [
-  "precious__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "invited",

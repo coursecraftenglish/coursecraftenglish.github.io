@@ -76,10 +76,7 @@
   "amphibians__noun": "a/set6_w_amphibians.mp3",
   "porcupines__noun": "a/set6_w_porcupines.mp3"
  },
- "nosay": [
-  "covered__adj",
-  "salamanders__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "cut",

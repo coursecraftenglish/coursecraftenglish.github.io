@@ -77,10 +77,7 @@
   "water__noun": "a/set5_s2.mp3",
   "safe__adj": "a/set5_w_safe.mp3"
  },
- "nosay": [
-  "buy__verb",
-  "deserts__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "parts",

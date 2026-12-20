@@ -77,11 +77,7 @@
   "carved__verb": "a/set9_w_carved.mp3",
   "millions__num": "a/set9_w_millions.mp3"
  },
- "nosay": [
-  "slavery__noun",
-  "carefully__adv",
-  "carved__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "monument",

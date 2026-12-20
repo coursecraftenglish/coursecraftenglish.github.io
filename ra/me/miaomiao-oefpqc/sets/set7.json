@@ -77,10 +77,7 @@
   "backbones__noun": "a/set7_w_backbones.mp3",
   "mammals__noun": "a/set7_w_mammals.mp3"
  },
- "nosay": [
-  "shelter__noun",
-  "antennae__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "hatch",

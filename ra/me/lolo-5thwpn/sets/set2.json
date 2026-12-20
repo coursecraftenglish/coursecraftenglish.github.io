@@ -75,10 +75,7 @@
   "meet__verb": "a/set2_w_meet.mp3",
   "remember__verb": "a/set2_w_remember.mp3"
  },
- "nosay": [
-  "communicate__verb",
-  "meet__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "roots",

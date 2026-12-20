@@ -76,12 +76,7 @@
   "seeds__noun": "a/set6_w_seeds.mp3",
   "nowhere__adv": "a/set6_w_nowhere.mp3"
  },
- "nosay": [
-  "energy__noun",
-  "canary__noun",
-  "nowhere__adv",
-  "favorite__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "bigger",

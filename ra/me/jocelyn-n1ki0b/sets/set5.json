@@ -77,9 +77,7 @@
   "observe__verb": "a/set5_w_observe.mp3",
   "math__noun": "a/set5_w_math.mp3"
  },
- "nosay": [
-  "week__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "week",

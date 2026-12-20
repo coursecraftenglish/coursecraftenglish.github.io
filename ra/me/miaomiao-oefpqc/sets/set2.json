@@ -73,10 +73,7 @@
   "change__verb": "a/set2_w_change.mp3",
   "sometimes__adv": "a/set2_w_sometimes.mp3"
  },
- "nosay": [
-  "oxygen__noun",
-  "bits__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "breathe",

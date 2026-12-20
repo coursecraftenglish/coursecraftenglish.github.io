@@ -77,13 +77,7 @@
   "horses__noun": "a/set8_w_horses.mp3",
   "record__verb": "a/set8_w_record.mp3"
  },
- "nosay": [
-  "foods__noun",
-  "teeth__noun",
-  "horses__noun",
-  "record__verb",
-  "carnivore__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "kinds",

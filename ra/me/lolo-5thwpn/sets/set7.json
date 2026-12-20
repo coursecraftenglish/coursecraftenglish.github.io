@@ -72,9 +72,7 @@
   "legs__noun": "a/set7_s3.mp3",
   "fins__noun": "a/set7_s3.mp3"
  },
- "nosay": [
-  "taken__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "taken",

@@ -76,10 +76,7 @@
   "engine__noun": "a/set3_s6.mp3",
   "liked__verb": "a/set3_w_liked.mp3"
  },
- "nosay": [
-  "admire__verb",
-  "anytime__adv"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "anytime",

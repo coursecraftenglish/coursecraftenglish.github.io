@@ -76,14 +76,7 @@
   "bothering__verb": "a/set1_w_bothering.mp3",
   "walked__verb": "a/set1_w_walked.mp3"
  },
- "nosay": [
-  "bothering__verb",
-  "interrupted__verb",
-  "quite__adv",
-  "reading__verb",
-  "storybook__noun",
-  "impressed__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "ran",

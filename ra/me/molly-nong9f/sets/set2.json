@@ -77,13 +77,7 @@
   "disappointment__noun": "a/set2_w_disappointment.mp3",
   "watched__verb": "a/set2_w_watched.mp3"
  },
- "nosay": [
-  "etched__verb",
-  "storybook__noun",
-  "disappointment__noun",
-  "tomorrow__noun",
-  "precious__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "etched",

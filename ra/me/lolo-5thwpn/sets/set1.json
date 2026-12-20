@@ -75,9 +75,7 @@
   "infer__verb": "a/set1_w_infer.mp3",
   "observe__verb": "a/set1_w_observe.mp3"
  },
- "nosay": [
-  "space__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "read smoothly",

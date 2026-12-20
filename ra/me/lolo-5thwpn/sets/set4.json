@@ -72,12 +72,7 @@
   "drinks__noun": "a/set4_s6.mp3",
   "bamboo__noun": "a/set4_s5.mp3"
  },
- "nosay": [
-  "sprouts__verb",
-  "drinks__noun",
-  "bamboo__noun",
-  "dies__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "life",
