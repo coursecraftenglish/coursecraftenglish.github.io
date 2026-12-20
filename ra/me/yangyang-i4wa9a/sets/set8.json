@@ -1,0 +1,292 @@
+{
+ "id": "2026-12-20-how-animals-eat",
+ "title": "Chapter 3 Lesson 3 · How Animals Eat Food",
+ "book": "A Closer Look G1 (pgs. 102-107)",
+ "date": "2026-12-20",
+ "recording": "2026-12-20 ACL G1 Ch3 L3 How Animals Eat Food (pgs. 102-107)",
+ "lesson": "How Animals Eat Food, Chapter 3 Lesson 3",
+ "analysis": {
+  "accuracy": 57.9,
+  "wcpm": 37
+ },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "herbivore__noun",
+  "carnivore__noun",
+  "carnivores__noun",
+  "energy__noun",
+  "meat__noun",
+  "predict__verb",
+  "observe__verb",
+  "teeth__noun"
+ ],
+ "why": {
+  "herbivore__noun": "herbivore: 3/3 (par=\"herb\", ctc=\"her\", zip=\"hope\"); RESTART; clip re-check missed it (2:39)",
+  "carnivore__noun": "carnivore: 3/3 (par=\"of\", ctc=\"carlourvo\", zip=\"of\"); RESTART; clip re-check missed it (2:41)",
+  "carnivores__noun": "carnivores: 3/3 (par=\"-\", ctc=\"-\", zip=\"carnobal\"); clip re-check missed it (3:11)",
+  "energy__noun": "energy: 3/3 (par=\"enemy\", ctc=\"anmity\", zip=\"its\"); RESTART; clip re-check missed it (2:08)",
+  "meat__noun": "meat: 3/3 (par=\"wow\", ctc=\"me\", zip=\"milk\"); RESTART; clip re-check missed it (1:50)",
+  "predict__verb": "predict: 3/3 (par=\"explore\", ctc=\"jo\", zip=\"echlourmur\"); RESTART; clip re-check missed it (1:26)",
+  "observe__verb": "observe: 3/3 (par=\"one\", ctc=\"you\", zip=\"watches\"); RESTART; clip re-check missed it (0:34)",
+  "teeth__noun": "teeth: 3/3 (par=\"your\", ctc=\"dusity\", zip=\"-\"); clip re-check missed it (0:22)"
+ },
+ "queue": [
+  "animal__noun",
+  "learn__verb",
+  "link__noun",
+  "use__verb",
+  "herbivores__noun",
+  "tear__verb",
+  "different__adj",
+  "flat__adv",
+  "animals__noun",
+  "rabbit__noun",
+  "try__verb",
+  "record__verb",
+  "eat__verb",
+  "take__verb",
+  "kinds__noun"
+ ],
+ "sound": {
+  "id": "r73-or",
+  "row": 73,
+  "title": "or, like in for",
+  "how": "o and r together say or: for, sort, story, forest.",
+  "tip": "Round your lips, then pull your tongue back: or.",
+  "audio": "../../_lib/sounds/r73-or.mp3",
+  "big": "or",
+  "words": [
+   "herbivore__noun",
+   "carnivore__noun",
+   "carnivores__noun",
+   "herbivores__noun"
+  ],
+  "why": "pattern or on 4 doubted words: herbivore, carnivore, carnivores, herbivores (-s was the sound of sets 5-7, so it rotates)"
+ },
+ "sentence": null,
+ "evidence": {
+  "energy__noun": "a/set8_s3.mp3",
+  "meat__noun": "a/set8_s2.mp3",
+  "predict__verb": "a/set8_s2.mp3",
+  "observe__verb": "a/set8_s1.mp3",
+  "herbivore__noun": "a/set8_w_herbivore.mp3",
+  "carnivore__noun": "a/set8_w_carnivore.mp3",
+  "carnivores__noun": "a/set8_w_carnivores.mp3",
+  "teeth__noun": "a/set8_w_teeth.mp3"
+ },
+ "nosay": [
+  "herbivore__noun",
+  "carnivores__noun",
+  "energy__noun",
+  "meat__noun",
+  "teeth__noun",
+  "herbivores__noun"
+ ],
+ "sentences": [
+  {
+   "label": "observe",
+   "text": "Observe. Try each type of food.",
+   "words": [
+    "Observe.",
+    "Try",
+    "each",
+    "type",
+    "of",
+    "food."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set8_m1.mp3",
+   "evidence": "a/set8_s1.mp3",
+   "evidence_span": [
+    33.79,
+    37.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "observe__verb"
+   ]
+  },
+  {
+   "label": "predict · teeth · meat",
+   "text": "Predict. Which teeth would you use to bite a piece of meat?",
+   "words": [
+    "Predict.",
+    "Which",
+    "teeth",
+    "would",
+    "you",
+    "use",
+    "to",
+    "bite",
+    "a",
+    "piece",
+    "of",
+    "meat?"
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     7
+    ],
+    [
+     2,
+     0,
+     5
+    ],
+    [
+     11,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set8_m2.mp3",
+   "evidence": "a/set8_s2.mp3",
+   "evidence_span": [
+    83.81,
+    111.46
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "meat__noun",
+    "predict__verb"
+   ]
+  },
+  {
+   "label": "energy",
+   "text": "Animals eat food to get the energy they need to live.",
+   "words": [
+    "Animals",
+    "eat",
+    "food",
+    "to",
+    "get",
+    "the",
+    "energy",
+    "they",
+    "need",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set8_m3.mp3",
+   "evidence": "a/set8_s3.mp3",
+   "evidence_span": [
+    124.95,
+    131.46
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "energy__noun"
+   ]
+  },
+  {
+   "label": "herbivore",
+   "text": "A herbivore is an animal that only eats plants.",
+   "words": [
+    "A",
+    "herbivore",
+    "is",
+    "an",
+    "animal",
+    "that",
+    "only",
+    "eats",
+    "plants."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     9
+    ]
+   ],
+   "audio": "a/set8_m4.mp3",
+   "evidence": "a/set8_s4.mp3",
+   "evidence_span": [
+    137.57,
+    143.7
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  },
+  {
+   "label": "carnivore",
+   "text": "A carnivore is an animal that eats only other animals.",
+   "words": [
+    "A",
+    "carnivore",
+    "is",
+    "an",
+    "animal",
+    "that",
+    "eats",
+    "only",
+    "other",
+    "animals."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     9
+    ]
+   ],
+   "audio": "a/set8_m5.mp3",
+   "evidence": "a/set8_s5.mp3",
+   "evidence_span": [
+    192.35,
+    197.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  },
+  {
+   "label": "carnivores",
+   "text": "Tigers and sharks are both carnivores.",
+   "words": [
+    "Tigers",
+    "and",
+    "sharks",
+    "are",
+    "both",
+    "carnivores."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     10
+    ]
+   ],
+   "audio": "a/set8_m6.mp3",
+   "evidence": "a/set8_s6.mp3",
+   "evidence_span": [
+    222.89,
+    225.86
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 104,
+  "sentence_only": [],
+  "check_page": "check-set8.html",
+  "old_words": []
+ }
+}
