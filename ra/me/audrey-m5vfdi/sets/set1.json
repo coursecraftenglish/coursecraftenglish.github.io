@@ -75,11 +75,7 @@
   "tired__adj": "a/set1_s1.mp3",
   "pig__noun": "a/set1_s3.mp3"
  },
- "nosay": [
-  "ached__verb",
-  "rabbits__noun",
-  "tired__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "ached · money · tired",

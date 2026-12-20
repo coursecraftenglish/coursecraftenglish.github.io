@@ -71,14 +71,7 @@
   "wagon__noun": "a/set3_s2.mp3",
   "shone__verb": "a/set3_s3.mp3"
  },
- "nosay": [
-  "telling__verb",
-  "piled__verb",
-  "bundles__noun",
-  "drown__verb",
-  "wagon__noun",
-  "shone__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "telling",

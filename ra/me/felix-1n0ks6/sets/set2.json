@@ -74,13 +74,7 @@
   "carrot__noun": "a/set2_s6.mp3",
   "rains__verb": "a/set2_s1.mp3"
  },
- "nosay": [
-  "nowhere__adv",
-  "mouth__noun",
-  "canary__noun",
-  "carrot__noun",
-  "scared__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "rains",

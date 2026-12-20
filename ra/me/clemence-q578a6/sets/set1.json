@@ -77,12 +77,7 @@
   "emergencies__noun": "a/set1_s1.mp3",
   "awful__adj": "a/set1_w_awful.mp3"
  },
- "nosay": [
-  "awful__adj",
-  "emergencies__noun",
-  "ached__verb",
-  "tired__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "money · emergencies",

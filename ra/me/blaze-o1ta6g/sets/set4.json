@@ -77,13 +77,7 @@
   "needed__verb": "a/set4_w_needed.mp3",
   "chug__verb": "a/set4_w_chug.mp3"
  },
- "nosay": [
-  "grease__verb",
-  "feeding__verb",
-  "chug__verb",
-  "engines__noun",
-  "passengers__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "coal",

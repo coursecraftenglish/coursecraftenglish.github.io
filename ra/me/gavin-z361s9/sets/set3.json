@@ -77,9 +77,7 @@
   "worked__verb": "a/set3_s1.mp3",
   "begged__verb": "a/set3_w_begged.mp3"
  },
- "nosay": [
-  "care__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "worked",

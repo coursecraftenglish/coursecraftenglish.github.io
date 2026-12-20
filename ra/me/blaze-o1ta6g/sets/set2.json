@@ -77,9 +77,7 @@
   "drawings__noun": "a/set2_s2.mp3",
   "plants__noun": "a/set2_w_plants.mp3"
  },
- "nosay": [
-  "pollen__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "seed",

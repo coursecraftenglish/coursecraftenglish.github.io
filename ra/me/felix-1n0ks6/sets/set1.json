@@ -75,13 +75,7 @@
   "treated__verb": "a/set1_s5.mp3",
   "noise__noun": "a/set1_w_noise.mp3"
  },
- "nosay": [
-  "ached__verb",
-  "hardworking__adj",
-  "tall__adj",
-  "treated__verb",
-  "noise__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "ached",

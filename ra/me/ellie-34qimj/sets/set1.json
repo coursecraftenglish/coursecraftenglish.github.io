@@ -32,9 +32,7 @@
   "tall__adj": "a/set1_s3.mp3",
   "animals__noun": "a/set1_s1.mp3"
  },
- "nosay": [
-  "tall__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "animals",

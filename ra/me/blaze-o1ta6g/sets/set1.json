@@ -75,10 +75,7 @@
   "pig__noun": "a/set1_w_pig.mp3",
   "ignored__verb": "a/set1_w_ignored.mp3"
  },
- "nosay": [
-  "satisfied__adj",
-  "hardworking__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "hardworking",

@@ -76,10 +76,7 @@
   "larva__noun": "a/set1_w_larva.mp3",
   "adaptation__noun": "a/set1_w_adaptation.mp3"
  },
- "nosay": [
-  "moist__adj",
-  "alike__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "cycle · hatch",

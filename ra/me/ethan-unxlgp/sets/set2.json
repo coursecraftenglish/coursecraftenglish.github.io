@@ -76,10 +76,7 @@
   "meant__verb": "a/set2_w_meant.mp3",
   "today__noun": "a/set2_w_today.mp3"
  },
- "nosay": [
-  "storybook__noun",
-  "meant__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "rope",

@@ -76,11 +76,7 @@
   "used__verb": "a/set5_s6.mp3",
   "monument__noun": "a/set5_w_monument.mp3"
  },
- "nosay": [
-  "four__num",
-  "honors__verb",
-  "mouths__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "visit",

@@ -76,11 +76,7 @@
   "dreamed__verb": "a/set3_w_dreamed.mp3",
   "played__verb": "a/set3_w_played.mp3"
  },
- "nosay": [
-  "beans__noun",
-  "recess__noun",
-  "dreamed__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "sit",

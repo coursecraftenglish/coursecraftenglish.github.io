@@ -77,9 +77,7 @@
   "thick__adj": "a/set4_s4.mp3",
   "investigate__verb": "a/set4_w_investigate.mp3"
  },
- "nosay": [
-  "parents__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "paper",

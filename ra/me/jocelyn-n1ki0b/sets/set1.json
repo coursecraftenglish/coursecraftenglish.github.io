@@ -75,10 +75,7 @@
   "infer__verb": "a/set1_w_infer.mp3",
   "explore__verb": "a/set1_w_explore.mp3"
  },
- "nosay": [
-  "objects__noun",
-  "sunflowers__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "survive",

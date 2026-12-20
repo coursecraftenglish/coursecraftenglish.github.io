@@ -50,11 +50,7 @@
   "tricky__adj": "a/set2_s1.mp3",
   "boiling__adj": "a/set2_s3.mp3"
  },
- "nosay": [
-  "machinery__noun",
-  "boiling__adj",
-  "tricky__adj"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "tricky",

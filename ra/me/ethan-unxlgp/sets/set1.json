@@ -77,12 +77,7 @@
   "read__verb": "a/set1_w_read.mp3",
   "pig__noun": "a/set1_w_pig.mp3"
  },
- "nosay": [
-  "storybook__noun",
-  "travel__verb",
-  "tired__adj",
-  "ached__verb"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "duck",
