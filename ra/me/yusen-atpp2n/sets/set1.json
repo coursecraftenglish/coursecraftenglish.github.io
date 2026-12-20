@@ -32,7 +32,6 @@
   "wanted__verb": "wanted: 3/3 (par=\"want\", ctc=\"one\", zip=\"want\"); clip re-check missed it (1:46)"
  },
  "queue": [
-  "bug__illness",
   "solve__verb",
   "bat__noun",
   "bugs__insect",
@@ -41,12 +40,13 @@
   "local__adj",
   "worked__verb",
   "let__verb",
-  "people__noun",
   "ran__verb",
   "take__verb",
   "met__verb",
   "move__verb",
-  "many__adj"
+  "many__adj",
+  "services__noun",
+  "question__noun"
  ],
  "sound": {
   "id": "r01-short-a",
@@ -73,7 +73,22 @@
   "compare__verb": "a/set1_s6.mp3",
   "liked__verb": "a/set1_s1.mp3",
   "wanted__verb": "a/set1_s4.mp3",
-  "town__noun": "a/set1_w_town.mp3"
+  "town__noun": "a/set1_w_town.mp3",
+  "solve__verb": "a/set1_q_solve.mp3",
+  "bat__noun": "a/set1_q_bat.mp3",
+  "bugs__insect": "a/set1_q_bugs.mp3",
+  "other__det": "a/set1_q_other.mp3",
+  "city__noun": "a/set1_q_city.mp3",
+  "local__adj": "a/set1_q_local.mp3",
+  "worked__verb": "a/set1_q_worked.mp3",
+  "let__verb": "a/set1_q_let.mp3",
+  "ran__verb": "a/set1_q_ran.mp3",
+  "take__verb": "a/set1_q_take.mp3",
+  "met__verb": "a/set1_q_met.mp3",
+  "move__verb": "a/set1_q_move.mp3",
+  "many__adj": "a/set1_q_many.mp3",
+  "services__noun": "a/set1_q_services.mp3",
+  "question__noun": "a/set1_q_question.mp3"
  },
  "nosay": [],
  "sentences": [
