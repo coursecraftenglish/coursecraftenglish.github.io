@@ -32,9 +32,7 @@
   "bring__verb": "bring: 3/3 (par=\"resonate\", ctc=\"saer\", zip=\"janna\"); clip re-check missed it (?)"
  },
  "queue": [
-  "wanna__verb",
   "thinks__verb",
-  "down__adv",
   "chairs__noun",
   "games__noun",
   "ice__noun",
@@ -74,7 +72,20 @@
   "run__verb": "a/set2_s1.mp3",
   "toys__noun": "a/set2_s2.mp3",
   "bring__verb": "a/set2_s4.mp3",
-  "party__noun": "a/set2_w_party.mp3"
+  "party__noun": "a/set2_w_party.mp3",
+  "thinks__verb": "a/set2_q_thinks.mp3",
+  "chairs__noun": "a/set2_q_chairs.mp3",
+  "games__noun": "a/set2_q_games.mp3",
+  "ice__noun": "a/set2_q_ice.mp3",
+  "born__verb": "a/set2_q_born.mp3",
+  "invited__verb": "a/set2_q_invited.mp3",
+  "fair__adj": "a/set2_q_fair.mp3",
+  "ask__verb": "a/set2_q_ask.mp3",
+  "sound__noun": "a/set2_q_sound.mp3",
+  "falls__verb": "a/set2_q_falls.mp3",
+  "musical__adj": "a/set2_q_musical.mp3",
+  "cake__noun": "a/set2_q_cake.mp3",
+  "cream__noun": "a/set2_q_cream.mp3"
  },
  "nosay": [],
  "sentences": [

@@ -33,20 +33,20 @@
  },
  "queue": [
   "things__noun",
-  "leaves__go_away",
+  "leaves__plant",
   "house__noun",
   "take__verb",
   "gallon__noun",
-  "lot__noun",
   "climb__verb",
   "licked__verb",
   "nap__noun",
-  "pet__noun",
+  "pet__verb",
   "dogs__noun",
   "dog__noun",
   "excited__adj",
   "loved__verb",
-  "searched__verb"
+  "searched__verb",
+  "place__noun"
  ],
  "sound": {
   "id": "final-s",
@@ -75,7 +75,22 @@
   "became__verb": "a/set3_s6.mp3",
   "rangers__noun": "a/set3_s6.mp3",
   "worked__verb": "a/set3_s1.mp3",
-  "begged__verb": "a/set3_w_begged.mp3"
+  "begged__verb": "a/set3_w_begged.mp3",
+  "things__noun": "a/set3_q_things.mp3",
+  "leaves__plant": "a/set3_q_leaves.mp3",
+  "house__noun": "a/set3_q_house.mp3",
+  "take__verb": "a/set3_q_take.mp3",
+  "gallon__noun": "a/set3_q_gallon.mp3",
+  "climb__verb": "a/set3_q_climb.mp3",
+  "licked__verb": "a/set3_q_licked.mp3",
+  "nap__noun": "a/set3_q_nap.mp3",
+  "pet__verb": "a/set3_q_pet.mp3",
+  "dogs__noun": "a/set3_q_dogs.mp3",
+  "dog__noun": "a/set3_q_dog.mp3",
+  "excited__adj": "a/set3_q_excited.mp3",
+  "loved__verb": "a/set3_q_loved.mp3",
+  "searched__verb": "a/set3_q_searched.mp3",
+  "place__noun": "a/set3_q_place.mp3"
  },
  "nosay": [],
  "sentences": [

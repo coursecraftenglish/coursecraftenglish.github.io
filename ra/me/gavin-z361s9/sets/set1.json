@@ -73,7 +73,22 @@
   "mornings__noun": "a/set1_s6.mp3",
   "fell__verb": "a/set1_s4.mp3",
   "along__prep": "a/set1_s1.mp3",
-  "saved__keep_safe": "a/set1_w_saved.mp3"
+  "saved__keep_safe": "a/set1_w_saved.mp3",
+  "tie__verb": "a/set1_q_tie.mp3",
+  "friend__noun": "a/set1_q_friend.mp3",
+  "foot__noun": "a/set1_q_foot.mp3",
+  "bouquet__noun": "a/set1_q_bouquet.mp3",
+  "funny__adj": "a/set1_q_funny.mp3",
+  "help__verb": "a/set1_q_help.mp3",
+  "back__adv": "a/set1_q_back.mp3",
+  "scaring__verb": "a/set1_q_scaring.mp3",
+  "hurt__verb": "a/set1_q_hurt.mp3",
+  "stick__noun": "a/set1_q_stick.mp3",
+  "whispered__verb": "a/set1_q_whispered.mp3",
+  "cry__noun": "a/set1_q_cry.mp3",
+  "prickly__adj": "a/set1_q_prickly.mp3",
+  "rescue__verb": "a/set1_q_rescue.mp3",
+  "tight__adj": "a/set1_q_tight.mp3"
  },
  "nosay": [],
  "sentences": [
