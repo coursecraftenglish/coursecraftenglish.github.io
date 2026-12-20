@@ -5,22 +5,157 @@
  "date": "2026-11-28",
  "recording": "2026-11-28 Animal Groups",
  "lesson": "Animal Groups, Chapter 2 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 57.2,
+  "wcpm": 39
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "bluebird__noun"
+  "backbones__noun",
+  "mammals__noun",
+  "shelter__noun",
+  "insects__noun",
+  "hatch__verb",
+  "classify__verb",
+  "enemies__noun",
+  "antennae__noun"
  ],
  "why": {
-  "bluebird__noun": "bluebird -> \"blue\" (4:01, proven: 2 recognisers + clip re-check)"
+  "backbones__noun": "backbones: 3/3 (par=\"bad\", ctc=\"best\", zip=\"both\"); RESTART; clip re-check missed it (3:24)",
+  "mammals__noun": "mammals: 3/3 (par=\"a\", ctc=\"at\", zip=\"memoral\"); RESTART; clip re-check missed it (3:40)",
+  "shelter__noun": "shelter: 3/3 (par=\"some\", ctc=\"so\", zip=\"so\"); RESTART; clip re-check missed it (3:00)",
+  "insects__noun": "insects: 3/3 (par=\"inside\", ctc=\"inside\", zip=\"inside\"); clip re-check missed it (6:20)",
+  "hatch__verb": "hatch: 3/3 (par=\"hands\", ctc=\"had\", zip=\"heads\"); clip re-check missed it (0:52)",
+  "classify__verb": "classify: 3/3 (par=\"of\", ctc=\"say\", zip=\"cousin\"); PAUSE 2.1s; clip re-check missed it (3:17)",
+  "enemies__noun": "enemies: 3/3 (par=\"in\", ctc=\"in\", zip=\"in\"); RESTART; clip re-check missed it (7:29)",
+  "antennae__noun": "antennae: 3/3 (par=\"antenna\", ctc=\"entainna\", zip=\"carved\"); PAUSE 1.2s; clip re-check missed it (6:12)"
  },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Scientists classify animals into two main groups.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set7.mp3",
-  "source": "remy tts",
-  "check": {
+ "queue": [
+  "animals__noun",
+  "mammal__noun",
+  "helps__verb",
+  "think__verb",
+  "lives__noun",
+  "explore__verb",
+  "makes__verb",
+  "help__verb",
+  "birds__noun",
+  "adaptation__noun",
+  "animal__noun",
+  "insect__noun",
+  "outer__adj",
+  "shell__noun",
+  "stage__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "backbones__noun",
+   "animals__noun",
+   "helps__verb",
+   "mammals__noun",
+   "birds__noun",
+   "kinds__noun"
+  ],
+  "why": "pattern -s on 12 doubted words: backbones, animals, helps, mammals, help, birds, animal, life, kinds, thing, acts, parts"
+ },
+ "sentence": null,
+ "evidence": {
+  "shelter__noun": "a/set7_s2.mp3",
+  "insects__noun": "a/set7_s5.mp3",
+  "hatch__verb": "a/set7_s1.mp3",
+  "classify__verb": "a/set7_s3.mp3",
+  "enemies__noun": "a/set7_s6.mp3",
+  "antennae__noun": "a/set7_s4.mp3",
+  "backbones__noun": "a/set7_w_backbones.mp3",
+  "mammals__noun": "a/set7_w_mammals.mp3"
+ },
+ "nosay": [
+  "shelter__noun",
+  "antennae__noun"
+ ],
+ "sentences": [
+  {
+   "label": "hatch",
+   "text": "The stage in the life cycle of some animals after they hatch from eggs.",
+   "words": [
+    "The",
+    "stage",
+    "in",
+    "the",
+    "life",
+    "cycle",
+    "of",
+    "some",
+    "animals",
+    "after",
+    "they",
+    "hatch",
+    "from",
+    "eggs."
+   ],
+   "hl": [
+    [
+     11,
+     2,
+     5
+    ]
+   ],
+   "audio": "a/set7_m1.mp3",
+   "evidence": "a/set7_s1.mp3",
+   "evidence_span": [
+    41.85,
+    54.96
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hatch__verb"
+   ]
+  },
+  {
+   "label": "shelter",
+   "text": "All animals need food, water, air, shelter, and space to live.",
+   "words": [
+    "All",
+    "animals",
+    "need",
+    "food,",
+    "water,",
+    "air,",
+    "shelter,",
+    "and",
+    "space",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set7_m2.mp3",
+   "evidence": "a/set7_s2.mp3",
+   "evidence_span": [
+    173.89,
+    184.42
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "shelter__noun"
+   ]
+  },
+  {
+   "label": "classify",
+   "text": "Scientists classify animals into two main groups.",
    "words": [
     "Scientists",
     "classify",
@@ -30,294 +165,133 @@
     "main",
     "groups."
    ],
-   "ids": [
-    23782,
-    36509,
-    4695,
-    656,
-    734,
-    1388,
-    2628,
-    13
-   ],
-   "wm": [
+   "hl": [
     [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
+     1,
+     0,
+     8
     ]
    ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      3783,
-      36509,
-      4695,
-      656,
-      734,
-      1388,
-      2628,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      23782,
-      36509,
-      4695,
-      656,
-      734,
-      1388,
-      1448,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    }
+   "audio": "a/set7_m3.mp3",
+   "evidence": "a/set7_s3.mp3",
+   "evidence_span": [
+    194.39,
+    202.28
    ],
-   "ok": -2.5
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "classify__verb"
+   ]
   },
-  "evidence": "a/set7_ev_sentence.mp3",
-  "evidence_span": [
-   194.49,
-   202.03
-  ],
-  "evidence_heard": "science of animal into two my group"
- },
- "analysis": {
-  "accuracy": 57.2,
-  "wcpm": 39
- },
- "evidence": {
-  "bluebird__noun": "a/set7_s1.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "bluebird"
-  ],
-  "dropped_candidates": [
-   "acts",
-   "adaptation",
-   "alike",
-   "alive",
-   "alligator",
-   "alligators",
-   "amphibian",
-   "amphibians",
-   "animal",
-   "animals",
-   "antennae",
-   "backbones",
-   "beak",
-   "beetle",
-   "begin",
-   "big",
-   "birds",
-   "body",
-   "breathe",
-   "butterflies",
-   "change",
-   "classify",
-   "climb",
-   "collage",
-   "compare",
-   "covering",
-   "coverings",
-   "cycle",
-   "cycles",
-   "dies",
-   "different",
-   "eggs",
-   "enemies",
-   "essential",
-   "explore",
-   "feathers",
-   "feeds",
-   "feel",
-   "female",
-   "fins",
-   "fish",
-   "fur",
-   "gills",
-   "group",
-   "groups",
-   "grow",
-   "grows",
-   "hair",
-   "hard",
-   "hatch",
-   "help",
-   "helps",
-   "idea",
-   "insect",
-   "insects",
-   "jellyfish",
-   "keep",
-   "kinds",
-   "lab",
-   "land",
-   "larva",
-   "legs",
-   "life",
-   "link",
-   "lion",
-   "lions",
-   "live",
-   "lives",
-   "lungs",
-   "main",
-   "makes",
-   "mammal",
-   "mammals",
-   "meet",
-   "milk",
-   "model",
-   "moist",
-   "need",
-   "needs",
-   "outer",
-   "partner's",
-   "parts",
-   "pictures",
-   "places",
-   "protect",
-   "put",
-   "question",
-   "quick",
-   "reptile",
-   "rough",
-   "safe",
-   "salamander",
-   "salmon",
-   "scientists",
-   "shell",
-   "shelter",
-   "show",
-   "skin",
-   "smell",
-   "smooth",
-   "snakes",
-   "social",
-   "stage",
-   "studies",
-   "talk",
-   "taste",
-   "thing",
-   "think",
-   "thousands",
-   "through",
-   "uses",
-   "vocabulary",
-   "water",
-   "wings",
-   "without",
-   "wonder",
-   "write",
-   "young"
-  ],
-  "old_words": [
-   "backbones__noun",
-   "mammal__noun",
-   "amphibian__noun",
-   "coverings__noun",
-   "insect__noun"
-  ],
-  "check_page": "check-set7.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [
-  "bluebird__noun"
- ],
- "sentences": [
   {
-   "label": "bluebird",
-   "text": "This is a bluebird.",
+   "label": "antennae",
+   "text": "An insect is an animal with six legs, antennae, and a hard, outer shell.",
    "words": [
-    "This",
+    "An",
+    "insect",
     "is",
+    "an",
+    "animal",
+    "with",
+    "six",
+    "legs,",
+    "antennae,",
+    "and",
     "a",
-    "bluebird."
+    "hard,",
+    "outer",
+    "shell."
+   ],
+   "hl": [
+    [
+     8,
+     7,
+     8
+    ]
+   ],
+   "audio": "a/set7_m4.mp3",
+   "evidence": "a/set7_s4.mp3",
+   "evidence_span": [
+    365.19,
+    378.78
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "antennae__noun"
+   ]
+  },
+  {
+   "label": "insects",
+   "text": "The antenna helps insects feel, taste, and smell.",
+   "words": [
+    "The",
+    "antenna",
+    "helps",
+    "insects",
+    "feel,",
+    "taste,",
+    "and",
+    "smell."
    ],
    "hl": [
     [
      3,
-     4,
-     5
+     3,
+     7
     ]
    ],
-   "audio": "a/set7_m1.mp3",
-   "evidence": "a/set7_s1.mp3",
+   "audio": "a/set7_m5.mp3",
+   "evidence": "a/set7_s5.mp3",
+   "evidence_span": [
+    378.57,
+    386.7
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "bluebird__noun"
+    "insects__noun"
+   ]
+  },
+  {
+   "label": "enemies",
+   "text": "It uses its wings to fly away from its enemies.",
+   "words": [
+    "It",
+    "uses",
+    "its",
+    "wings",
+    "to",
+    "fly",
+    "away",
+    "from",
+    "its",
+    "enemies."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     9,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set7_m6.mp3",
+   "evidence": "a/set7_s6.mp3",
+   "evidence_span": [
+    442.21,
+    450.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "enemies__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 157,
+  "sentence_only": [],
+  "check_page": "check-set7.html",
+  "old_words": [
+   "bluebird__noun"
+  ]
+ }
 }

@@ -5,484 +5,109 @@
  "date": "2026-11-06",
  "recording": "2026-11-06 What Living Things Need",
  "lesson": "What Living Things Need, Chapter 1 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "living__adj",
-  "plants__noun"
- ],
- "why": {
-  "living__adj": "living -> \"leaving\" (2:22, proven: 2 recognisers + clip re-check)",
-  "plants__noun": "plants -> \"planned\" (2:40, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Like all living things, plants need air, water, and space to live and grow.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Like",
-    "all",
-    "living",
-    "things,",
-    "plants",
-    "need",
-    "air,",
-    "water,",
-    "and",
-    "space",
-    "to",
-    "live",
-    "and",
-    "grow."
-   ],
-   "ids": [
-    4525,
-    477,
-    2877,
-    1243,
-    11,
-    6134,
-    761,
-    1633,
-    11,
-    1660,
-    11,
-    290,
-    2272,
-    284,
-    2107,
-    290,
-    1663,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9,
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15
-    ],
-    [
-     16,
-     17
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      1657,
-      477,
-      2877,
-      1243,
-      11,
-      6134,
-      761,
-      1633,
-      11,
-      1660,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      4525,
-      477,
-      4305,
-      1243,
-      11,
-      6134,
-      761,
-      1633,
-      11,
-      1660,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      4525,
-      477,
-      2877,
-      1702,
-      11,
-      6134,
-      761,
-      1633,
-      11,
-      1660,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 13,
-     "ids": [
-      4525,
-      477,
-      2877,
-      1243,
-      11,
-      6134,
-      761,
-      1633,
-      11,
-      1660,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      3197,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   165.01,
-   178.11
-  ],
-  "evidence_heard": "light all l lying plant need ears water and space to give and draw"
- },
  "analysis": {
   "accuracy": 69,
   "wcpm": 52
  },
- "evidence": {
-  "living__adj": "a/set2_s1.mp3",
-  "plants__noun": "a/set2_s2.mp3"
+ "made": "2026-12-20",
+ "show": 6,
+ "words": [
+  "living__adj",
+  "breathe__verb",
+  "grow__verb",
+  "change__verb",
+  "sometimes__adv",
+  "humans__noun"
+ ],
+ "why": {
+  "living__adj": "living: 3/3 (par=\"l\", ctc=\"since\", zip=\"lying\"); PAUSE 1.5s; clip re-check missed it (0:35)",
+  "breathe__verb": "breathe: 3/3 (par=\"breathes\", ctc=\"breeze\", zip=\"breeze\"); PAUSE 1.0s; clip re-check missed it (0:15)",
+  "grow__verb": "grow: 3/3 (par=\"draw\", ctc=\"dr\", zip=\"draw\"); clip re-check missed it (0:32)",
+  "change__verb": "change: 3/3 (par=\"tense\", ctc=\"ten\", zip=\"attend\"); clip re-check missed it (0:04)",
+  "sometimes__adv": "sometimes: 3/3 (par=\"something\", ctc=\"something\", zip=\"something\"); clip re-check missed it (0:04)",
+  "humans__noun": "humans: 3/3 (par=\"human\", ctc=\"human\", zip=\"human\"); clip re-check missed it (1:41)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "living",
-   "plants"
+ "queue": [
+  "plants__noun",
+  "things__noun",
+  "air__noun",
+  "need__verb",
+  "rock__noun",
+  "soil__noun",
+  "give__verb",
+  "live__verb",
+  "make__verb",
+  "food__noun",
+  "animals__noun",
+  "watch__verb",
+  "called__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "humans__noun",
+   "things__noun",
+   "sometimes__adv",
+   "animals__noun",
+   "parts__noun"
   ],
-  "dropped_candidates": [
-   "air",
-   "animals",
-   "bits",
-   "breathe",
-   "called",
-   "change",
-   "gas",
-   "give",
-   "grow",
-   "humans",
-   "like",
-   "live",
-   "make",
-   "minerals",
-   "need",
-   "oxygen",
-   "rock",
-   "soil",
-   "sometimes",
-   "things",
-   "watch"
-  ],
-  "old_words": [
-   "grow__verb",
-   "like__prep",
-   "give__verb",
-   "change__verb",
-   "sometimes__adv"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 5 doubted words: breathe, plants, air, humans, bits"
+ },
+ "sentence": null,
+ "evidence": {
+  "living__adj": "a/set2_s3.mp3",
+  "breathe__verb": "a/set2_s1.mp3",
+  "grow__verb": "a/set2_s2.mp3",
+  "humans__noun": "a/set2_s6.mp3",
+  "change__verb": "a/set2_w_change.mp3",
+  "sometimes__adv": "a/set2_w_sometimes.mp3"
  },
  "nosay": [],
  "sentences": [
   {
-   "label": "living",
-   "text": "Sometimes it is easy to tell when something is living.",
+   "label": "breathe",
+   "text": "You can see animals move, breathe air, eat food, and drink water.",
    "words": [
-    "Sometimes",
-    "it",
-    "is",
-    "easy",
-    "to",
-    "tell",
-    "when",
-    "something",
-    "is",
-    "living."
+    "You",
+    "can",
+    "see",
+    "animals",
+    "move,",
+    "breathe",
+    "air,",
+    "eat",
+    "food,",
+    "and",
+    "drink",
+    "water."
    ],
    "hl": [
     [
-     9,
-     1,
-     2
+     5,
+     6,
+     7
     ]
    ],
    "audio": "a/set2_m1.mp3",
    "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    10.93,
+    20.0
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "living__adj"
-   ],
-   "audio_src": "tts remy"
+    "breathe__verb"
+   ]
   },
   {
-   "label": "plants",
+   "label": "grow",
    "text": "You have to watch plants over time to see them change and grow.",
    "words": [
     "You",
@@ -501,18 +126,175 @@
    ],
    "hl": [
     [
-     4,
-     4,
-     5
+     12,
+     0,
+     4
     ]
    ],
    "audio": "a/set2_m2.mp3",
    "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    26.51,
+    33.25
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "plants__noun"
+    "grow__verb"
+   ]
+  },
+  {
+   "label": "living",
+   "text": "Like all living things, plants need air, water, and space to live and grow.",
+   "words": [
+    "Like",
+    "all",
+    "living",
+    "things,",
+    "plants",
+    "need",
+    "air,",
+    "water,",
+    "and",
+    "space",
+    "to",
+    "live",
+    "and",
+    "grow."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     2,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    33.11,
+    46.15
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "living__adj"
+   ]
+  },
+  {
+   "label": "minerals",
+   "text": "Minerals are bits of rock and soil that help plants and animals grow.",
+   "words": [
+    "Minerals",
+    "are",
+    "bits",
+    "of",
+    "rock",
+    "and",
+    "soil",
+    "that",
+    "help",
+    "plants",
+    "and",
+    "animals",
+    "grow."
+   ],
+   "hl": [
+    [
+     0,
+     5,
+     7
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    76.69,
+    88.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  },
+  {
+   "label": "oxygen",
+   "text": "When plants make food, they give off a gas called oxygen into the air.",
+   "words": [
+    "When",
+    "plants",
+    "make",
+    "food,",
+    "they",
+    "give",
+    "off",
+    "a",
+    "gas",
+    "called",
+    "oxygen",
+    "into",
+    "the",
+    "air."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    88.77,
+    99.26
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": []
+  },
+  {
+   "label": "humans",
+   "text": "Oxygen is what humans and other animals breathe in order to live.",
+   "words": [
+    "Oxygen",
+    "is",
+    "what",
+    "humans",
+    "and",
+    "other",
+    "animals",
+    "breathe",
+    "in",
+    "order",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     3,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    98.81,
+    107.34
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "humans__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 29,
+  "sentence_only": [
+   "oxygen",
+   "minerals"
+  ],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "living__adj",
+   "plants__noun"
+  ]
+ }
 }

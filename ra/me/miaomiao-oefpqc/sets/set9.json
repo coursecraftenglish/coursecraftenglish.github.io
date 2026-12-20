@@ -5,576 +5,281 @@
  "date": "2026-12-06",
  "recording": "2026-12-06 A Mountain of History (pgs. 94-97)",
  "lesson": "A Mountain of History, Reading 5",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "help__verb"
- ],
- "why": {
-  "help__verb": "help -> \"harp\" (0:04, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "For this reason, the monument includes a Native American Heritage Village.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set9.mp3",
-  "source": "narration mountain-454289",
-  "check": {
-   "words": [
-    "For",
-    "this",
-    "reason,",
-    "the",
-    "monument",
-    "includes",
-    "a",
-    "Native",
-    "American",
-    "Heritage",
-    "Village."
-   ],
-   "ids": [
-    1114,
-    428,
-    1738,
-    11,
-    262,
-    17757,
-    3407,
-    257,
-    12547,
-    1605,
-    18518,
-    14812,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ]
-   ],
-   "rv": [
-    {
-     "i": 3,
-     "ids": [
-      1114,
-      428,
-      1738,
-      11,
-      511,
-      17757,
-      3407,
-      257,
-      12547,
-      1605,
-      18518,
-      14812,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      1114,
-      428,
-      1738,
-      11,
-      26684,
-      17757,
-      3407,
-      257,
-      12547,
-      1605,
-      18518,
-      14812,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      1114,
-      428,
-      1738,
-      11,
-      36264,
-      17757,
-      3407,
-      257,
-      12547,
-      1605,
-      18518,
-      14812,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      1114,
-      428,
-      1738,
-      11,
-      262,
-      8598,
-      3407,
-      257,
-      12547,
-      1605,
-      18518,
-      14812,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      1114,
-      428,
-      1738,
-      11,
-      262,
-      8598,
-      3407,
-      257,
-      12547,
-      1605,
-      18518,
-      14812,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      1114,
-      428,
-      1738,
-      11,
-      262,
-      1227,
-      3407,
-      257,
-      12547,
-      1605,
-      18518,
-      14812,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set9_ev_sentence.mp3",
-  "evidence_span": [
-   250.03,
-   258.47
-  ],
-  "evidence_heard": "for this reason the monuments include a native america her they"
- },
  "analysis": {
   "accuracy": 64.2,
   "wcpm": 51
  },
- "evidence": {
-  "help__verb": "a/set9_s1.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "monument__noun",
+  "slavery__noun",
+  "visitors__noun",
+  "carefully__adv",
+  "symbols__noun",
+  "carved__verb",
+  "millions__num",
+  "presidents__noun"
+ ],
+ "why": {
+  "monument__noun": "monument: 3/3 (par=\"tenson\", ctc=\"tenson\", zip=\"tenson\"); RESTART; clip re-check missed it (1:13)",
+  "slavery__noun": "slavery: 3/3 (par=\"it\", ctc=\"it\", zip=\"its\"); RESTART; clip re-check missed it (1:39)",
+  "visitors__noun": "visitors: 3/3 (par=\"was\", ctc=\"was\", zip=\"the\"); RESTART; clip re-check missed it (4:37)",
+  "carefully__adv": "carefully: 3/3 (par=\"tap\", ctc=\"have\", zip=\"have\"); RESTART; clip re-check missed it (2:58)",
+  "symbols__noun": "symbols: 3/3 (par=\"simple\", ctc=\"somemple\", zip=\"sample\"); clip re-check missed it (1:20)",
+  "carved__verb": "carved: 3/3 (par=\"tariffed\", ctc=\"toough\", zip=\"carried\"); clip re-check missed it (0:49)",
+  "millions__num": "millions: 3/3 (par=\"many\", ctc=\"many\", zip=\"many\"); clip re-check missed it (0:28)",
+  "presidents__noun": "presidents: 3/3 (par=\"-\", ctc=\"president\", zip=\"a\"); clip re-check missed it (1:18)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "help"
-  ],
-  "dropped_candidates": [
-   "abraham",
-   "ago",
-   "american",
-   "americans",
-   "answer",
-   "artist",
-   "ask",
-   "big",
-   "birth",
-   "black",
-   "carefully",
-   "carve",
-   "carved",
-   "carving",
-   "clues",
-   "cost",
-   "country",
-   "country's",
-   "creating",
-   "dakota",
-   "designed",
-   "discover",
-   "dollars",
-   "dynamite",
-   "eighty",
-   "ended",
-   "essential",
-   "faces",
-   "facts",
-   "feet",
-   "find",
-   "floor",
-   "george",
-   "gives",
-   "grow",
-   "guide",
-   "heads",
-   "heritage",
-   "hills",
-   "history",
-   "includes",
-   "jefferson",
-   "job",
-   "kept",
-   "landmarks",
-   "led",
-   "life",
-   "lincoln",
-   "long",
-   "memorial",
-   "millions",
-   "models",
-   "monument",
-   "mount",
-   "mountain",
-   "nation",
-   "national",
-   "native",
-   "noses",
-   "park",
-   "parks",
-   "presidents",
-   "qualities",
-   "question",
-   "questions",
-   "rangers",
-   "read",
-   "reminds",
-   "reread",
-   "rock",
-   "roosevelt",
-   "rushmore",
-   "saved",
-   "sculpture",
-   "sixty",
-   "slavery",
-   "south",
-   "studio",
-   "symbol",
-   "symbols",
-   "talk",
-   "tall",
-   "teaches",
-   "theodore",
-   "think",
-   "tools",
-   "traces",
-   "village",
-   "visit",
-   "visitors",
-   "war",
-   "washington",
-   "wide",
-   "worked",
-   "workers"
-  ],
-  "old_words": [
+ "queue": [
+  "ask__verb",
+  "essential__adj",
+  "led__verb",
+  "four__num",
+  "ago__adv",
+  "faces__noun",
+  "visit__verb",
+  "big__adj",
+  "workers__noun",
+  "landmarks__noun",
+  "heads__noun",
+  "landmark__noun",
+  "qualities__noun",
+  "ended__verb",
+  "grow__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
    "presidents__noun",
    "faces__noun",
-   "visitors__noun",
-   "workers__noun",
-   "symbols__noun"
+   "symbols__noun",
+   "landmarks__noun",
+   "heads__noun",
+   "noses__noun"
   ],
-  "check_page": "check-set9.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 9 doubted words: monument, presidents, faces, symbols, landmarks, heads, noses, includes, dollars"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "monument__noun": "a/set9_s1.mp3",
+  "slavery__noun": "a/set9_s4.mp3",
+  "visitors__noun": "a/set9_s6.mp3",
+  "carefully__adv": "a/set9_s5.mp3",
+  "symbols__noun": "a/set9_s3.mp3",
+  "presidents__noun": "a/set9_s2.mp3",
+  "carved__verb": "a/set9_w_carved.mp3",
+  "millions__num": "a/set9_w_millions.mp3"
+ },
+ "nosay": [
+  "slavery__noun",
+  "carefully__adv",
+  "carved__verb"
+ ],
  "sentences": [
   {
-   "label": "help",
-   "text": "How do landmarks help us understand our country's story?",
+   "label": "monument",
+   "text": "An artist named Gutzon Borglum designed the monument about eighty years ago.",
    "words": [
-    "How",
-    "do",
-    "landmarks",
-    "help",
-    "us",
-    "understand",
-    "our",
-    "country's",
-    "story?"
+    "An",
+    "artist",
+    "named",
+    "Gutzon",
+    "Borglum",
+    "designed",
+    "the",
+    "monument",
+    "about",
+    "eighty",
+    "years",
+    "ago."
    ],
    "hl": [
     [
-     3,
-     1,
-     2
+     7,
+     2,
+     8
     ]
    ],
    "audio": "a/set9_m1.mp3",
    "evidence": "a/set9_s1.mp3",
+   "evidence_span": [
+    66.13,
+    76.21
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "help__verb"
+    "monument__noun"
+   ]
+  },
+  {
+   "label": "presidents",
+   "text": "He chose the four presidents.",
+   "words": [
+    "He",
+    "chose",
+    "the",
+    "four",
+    "presidents."
+   ],
+   "hl": [
+    [
+     4,
+     9,
+     10
+    ]
+   ],
+   "audio": "a/set9_m2.mp3",
+   "evidence": "a/set9_s2.mp3",
+   "evidence_span": [
+    75.97,
+    79.25
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "presidents__noun"
+   ]
+  },
+  {
+   "label": "symbols",
+   "text": "They were symbols of our country's best qualities.",
+   "words": [
+    "They",
+    "were",
+    "symbols",
+    "of",
+    "our",
+    "country's",
+    "best",
+    "qualities."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set9_m3.mp3",
+   "evidence": "a/set9_s3.mp3",
+   "evidence_span": [
+    79.01,
+    88.6
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "symbols__noun"
+   ]
+  },
+  {
+   "label": "slavery",
+   "text": "Abraham Lincoln ended slavery.",
+   "words": [
+    "Abraham",
+    "Lincoln",
+    "ended",
+    "slavery."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set9_m4.mp3",
+   "evidence": "a/set9_s4.mp3",
+   "evidence_span": [
+    94.63,
+    100.48
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "slavery__noun"
+   ]
+  },
+  {
+   "label": "carefully",
+   "text": "The workers used dynamite to carefully blast away the rock.",
+   "words": [
+    "The",
+    "workers",
+    "used",
+    "dynamite",
+    "to",
+    "carefully",
+    "blast",
+    "away",
+    "the",
+    "rock."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     9
+    ]
+   ],
+   "audio": "a/set9_m5.mp3",
+   "evidence": "a/set9_s5.mp3",
+   "evidence_span": [
+    174.53,
+    181.22
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carefully__adv"
+   ]
+  },
+  {
+   "label": "visitors",
+   "text": "It teaches visitors even more about Mount Rushmore and our country's history.",
+   "words": [
+    "It",
+    "teaches",
+    "visitors",
+    "even",
+    "more",
+    "about",
+    "Mount",
+    "Rushmore",
+    "and",
+    "our",
+    "country's",
+    "history."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     8
+    ]
+   ],
+   "audio": "a/set9_m6.mp3",
+   "evidence": "a/set9_s6.mp3",
+   "evidence_span": [
+    275.95,
+    285.2
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "visitors__noun"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 123,
+  "sentence_only": [],
+  "check_page": "check-set9.html",
+  "old_words": [
+   "help__verb"
+  ]
+ }
 }

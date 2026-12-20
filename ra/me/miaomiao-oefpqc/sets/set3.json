@@ -5,762 +5,284 @@
  "date": "2026-11-12",
  "recording": "2026-11-12 Yoon and the Jade Bracelet (part 1)",
  "lesson": "Yoon and the Jade Bracelet (part 1), Reading 2",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "jump__verb",
-  "ran__verb",
-  "jade__noun",
-  "lunchtime__noun",
-  "bracelet__noun"
- ],
- "why": {
-  "jade__noun": "jade -> \"date\" (4:37, proven: 2 recognisers + clip re-check)",
-  "bracelet__noun": "bracelet -> \"braced\" (8:29, proven: 2 recognisers + clip re-check)",
-  "jump__verb": "jump -> \"dumpy\" (0:24, proven: 2 recognisers + clip re-check)",
-  "lunchtime__noun": "lunchtime -> \"time\" (5:45, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set3.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "So",
-    "tell",
-    "me",
-    "about",
-    "the",
-    "inside",
-    "of",
-    "this",
-    "bracelet,",
-    "she",
-    "asked",
-    "the",
-    "older",
-    "girl."
-   ],
-   "ids": [
-    1406,
-    1560,
-    502,
-    546,
-    262,
-    2641,
-    286,
-    428,
-    42893,
-    11,
-    673,
-    1965,
-    262,
-    4697,
-    2576,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8,
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 8,
-     "ids": [
-      1406,
-      1560,
-      502,
-      546,
-      262,
-      2641,
-      286,
-      428,
-      865,
-      23253,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      1406,
-      1560,
-      502,
-      546,
-      262,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      766,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 10,
-     "ids": [
-      1406,
-      1560,
-      502,
-      546,
-      262,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1265,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  }
- },
  "analysis": {
   "accuracy": 72,
   "wcpm": 53
  },
- "evidence": {
-  "jump__verb": "a/set3_s1.mp3",
-  "ran__verb": "a/set3_s2.mp3",
-  "bracelet__noun": "a/set3_s3.mp3",
-  "jade__noun": "a/set3_s4.mp3",
-  "lunchtime__noun": "a/set3_s6.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "invited__verb",
+  "birthday__noun",
+  "called__verb",
+  "precious__adj",
+  "rope__noun",
+  "jump__verb",
+  "special__adj",
+  "pictures__noun"
+ ],
+ "why": {
+  "invited__verb": "invited: 3/3 (par=\"right\", ctc=\"you\", zip=\"zis\"); RESTART; PAUSE 1.2s; HELP? quiet voice 57.6-57.8s (\"think\"); clip re-check missed it (1:03)",
+  "birthday__noun": "birthday: 3/3 (par=\"first\", ctc=\"first\", zip=\"wait\"); RESTART; PAUSE 2.1s; clip re-check missed it (8:28)",
+  "called__verb": "called: 3/3 (par=\"burnt\", ctc=\"lute\", zip=\"third\"); RESTART; clip re-check missed it (1:10)",
+  "precious__adj": "precious: 3/3 (par=\"that's\", ctc=\"that's\", zip=\"futher\"); PAUSE 8.6s; clip re-check missed it (5:32)",
+  "rope__noun": "rope: 3/3 (par=\"dump\", ctc=\"downfi\", zip=\"dumb\"); clip re-check missed it (2:44)",
+  "jump__verb": "jump: 2/3 (ctc=\"damp\", zip=\"dumb\"); RESTART; clip re-check missed it (7:37)",
+  "special__adj": "special: 1/3 (zip=\"by\"); RESTART; clip re-check missed it (0:21)",
+  "pictures__noun": "pictures: 3/3 (par=\"peters\", ctc=\"pater\", zip=\"pater\"); clip re-check missed it (2:19)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "yoon",
-   "jade",
-   "bracelet",
-   "jump",
-   "school",
-   "ran",
-   "heavens",
-   "lunchtime",
-   "end",
-   "sent"
+ "queue": [
+  "girl__noun",
+  "boy__noun",
+  "older__adj",
+  "friends__noun",
+  "share__verb",
+  "far__adj",
+  "school__fish_group",
+  "symbols__noun",
+  "good__adj",
+  "luck__noun",
+  "wanted__verb",
+  "ran__verb",
+  "give__verb",
+  "watched__verb",
+  "new__adj"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "wanted__verb",
+   "turned__verb",
+   "jumped__verb",
+   "longed__verb",
+   "answered__verb",
+   "waited__verb"
   ],
-  "dropped_candidates": [
-   "america",
-   "another",
-   "answered",
-   "away",
-   "awhile",
-   "back",
-   "bell",
-   "belongs",
-   "birthday",
-   "bothering",
-   "box",
-   "boy",
-   "bring",
-   "called",
-   "cat",
-   "check",
-   "children",
-   "class",
-   "classroom",
-   "color",
-   "colorful",
-   "cool",
-   "country",
-   "daughter",
-   "desk",
-   "disappointment",
-   "etched",
-   "excitedly",
-   "far",
-   "flat",
-   "freckle",
-   "friends",
-   "gasped",
-   "gathered",
-   "gave",
-   "gem",
-   "girl",
-   "girls",
-   "give",
-   "given",
-   "giving",
-   "good",
-   "grabbed",
-   "grew",
-   "hands",
-   "happiness",
-   "head",
-   "held",
-   "hiding",
-   "invited",
-   "jumped",
-   "jumping",
-   "korea",
-   "korean",
-   "laid",
-   "laughed",
-   "left",
-   "let",
-   "little",
-   "longed",
-   "lose",
-   "luck",
-   "lunch",
-   "meant",
-   "mine",
-   "morning",
-   "mother",
-   "mother's",
-   "new",
-   "older",
-   "pale",
-   "past",
-   "pictures",
-   "plus",
-   "ponytail",
-   "precious",
-   "pushed",
-   "quickly",
-   "reached",
-   "reading",
-   "rolled",
-   "rope",
-   "ropes",
-   "rushing",
-   "sang",
-   "sat",
-   "settled",
-   "shame",
-   "share",
-   "sharing",
-   "shining",
-   "show",
-   "showed",
-   "shrugged",
-   "silly",
-   "sing",
-   "singing",
-   "sleeve",
-   "slipped",
-   "smiling",
-   "smoothness",
-   "songs",
-   "soon",
-   "speak",
-   "spell",
-   "storybook",
-   "symbols",
-   "teary",
-   "thank",
-   "thin",
-   "things",
-   "tied",
-   "tiger",
-   "tired",
-   "tomorrow",
-   "tongue",
-   "tricked",
-   "trickster",
-   "tried",
-   "truth",
-   "tugging",
-   "turned",
-   "waited",
-   "wanted",
-   "watched",
-   "wear",
-   "wearing",
-   "wisdom",
-   "worry",
-   "wrapped",
-   "wrist",
-   "yard",
-   "yesterday",
-   "yet"
-  ],
-  "old_words": [
-   "watched__verb",
-   "friends__noun",
-   "bracelet__noun",
-   "jump__verb",
-   "songs__noun"
-  ],
-  "check_page": "check-set3.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -ed on 9 doubted words: wanted, mother, end, turned, jumped, longed, answered, waited, tired"
+ },
+ "sentence": null,
+ "evidence": {
+  "invited__verb": "a/set3_s1.mp3",
+  "birthday__noun": "a/set3_s6.mp3",
+  "precious__adj": "a/set3_s4.mp3",
+  "rope__noun": "a/set3_s3.mp3",
+  "jump__verb": "a/set3_s5.mp3",
+  "pictures__noun": "a/set3_s2.mp3",
+  "called__verb": "a/set3_w_called.mp3",
+  "special__adj": "a/set3_w_special.mp3"
  },
  "nosay": [
-  "lunchtime__noun"
+  "precious__adj"
  ],
  "sentences": [
   {
-   "label": "jump",
-   "text": "I was hoping for a very special present a jump rope.",
+   "label": "invited",
+   "text": "I had not been invited yet.",
    "words": [
     "I",
-    "was",
-    "hoping",
+    "had",
+    "not",
+    "been",
+    "invited",
+    "yet."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     7
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    52.17,
+    64.7
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "invited__verb"
+   ]
+  },
+  {
+   "label": "pictures",
+   "text": "\"The pictures are colorful,\" I said.",
+   "words": [
+    "\"The",
+    "pictures",
+    "are",
+    "colorful,\"",
+    "I",
+    "said."
+   ],
+   "hl": [
+    [
+     1,
+     1,
+     7
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    138.71,
+    144.12
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "pictures__noun"
+   ]
+  },
+  {
+   "label": "rope",
+   "text": "I liked the book, but my heart still longed for a jump rope.",
+   "words": [
+    "I",
+    "liked",
+    "the",
+    "book,",
+    "but",
+    "my",
+    "heart",
+    "still",
+    "longed",
     "for",
-    "a",
-    "very",
-    "special",
-    "present",
     "a",
     "jump",
     "rope."
    ],
    "hl": [
     [
-     9,
+     12,
      0,
-     1
-    ]
-   ],
-   "audio": "a/set3_m1.mp3",
-   "evidence": "a/set3_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "jump__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "ran",
-   "text": "I clapped my hands and ran to her.",
-   "words": [
-    "I",
-    "clapped",
-    "my",
-    "hands",
-    "and",
-    "ran",
-    "to",
-    "her."
-   ],
-   "hl": [
-    [
-     5,
-     1,
-     2
-    ]
-   ],
-   "audio": "a/set3_m2.mp3",
-   "evidence": "a/set3_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "ran__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "bracelet",
-   "text": "Inside was a pale green bracelet.",
-   "words": [
-    "Inside",
-    "was",
-    "a",
-    "pale",
-    "green",
-    "bracelet."
-   ],
-   "hl": [
-    [
-     5,
-     5,
-     6
+     4
     ]
    ],
    "audio": "a/set3_m3.mp3",
    "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    153.89,
+    164.98
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "bracelet__noun"
-   ],
-   "audio_src": "tts remy"
+    "rope__noun"
+   ]
   },
   {
-   "label": "jade",
-   "text": "Then she told me the story of jade.",
+   "label": "precious",
+   "text": "A precious gem for a precious daughter.\"",
    "words": [
-    "Then",
-    "she",
-    "told",
-    "me",
-    "the",
-    "story",
-    "of",
-    "jade."
-   ],
-   "hl": [
-    [
-     7,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set3_m4.mp3",
-   "evidence": "a/set3_s4.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "jade__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "heavens",
-   "text": "\"Jade is a stone from the earth, but it is called the gem of the heavens.",
-   "words": [
-    "\"Jade",
-    "is",
-    "a",
-    "stone",
-    "from",
-    "the",
-    "earth,",
-    "but",
-    "it",
-    "is",
-    "called",
-    "the",
+    "A",
+    "precious",
     "gem",
-    "of",
-    "the",
-    "heavens."
-   ],
-   "hl": [
-    [
-     15,
-     1,
-     3
-    ]
-   ],
-   "audio": "a/set3_m5.mp3",
-   "evidence": "a/set3_s5.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "lunchtime",
-   "text": "At lunchtime the next day at school, I sat at the end of the table.",
-   "words": [
-    "At",
-    "lunchtime",
-    "the",
-    "next",
-    "day",
-    "at",
-    "school,",
-    "I",
-    "sat",
-    "at",
-    "the",
-    "end",
-    "of",
-    "the",
-    "table."
-   ],
-   "hl": [
-    [
-     1,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set3_m6.mp3",
-   "evidence": "a/set3_s6.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "lunchtime__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "end",
-   "text": "Then she gave me the other end to turn, turn.",
-   "words": [
-    "Then",
-    "she",
-    "gave",
-    "me",
-    "the",
-    "other",
-    "end",
-    "to",
-    "turn,",
-    "turn."
-   ],
-   "hl": [
-    [
-     6,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set3_m7.mp3",
-   "evidence": "a/set3_s7.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "school",
-   "text": "When I got home from school, I went straight to my room.",
-   "words": [
-    "When",
-    "I",
-    "got",
-    "home",
-    "from",
-    "school,",
-    "I",
-    "went",
-    "straight",
-    "to",
-    "my",
-    "room."
+    "for",
+    "a",
+    "precious",
+    "daughter.\""
    ],
    "hl": [
     [
      5,
-     1,
-     3
+     0,
+     8
     ]
    ],
-   "audio": "a/set3_m8.mp3",
-   "evidence": "a/set3_s8.mp3",
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    318.37,
+    333.99
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "precious__adj"
+   ]
   },
   {
-   "label": "sent",
-   "text": "I told my teacher about the older girl, and she sent for her.",
+   "label": "jump",
+   "text": "I had learned the rope part very well, but I really wanted to learn the jump part.",
    "words": [
     "I",
-    "told",
-    "my",
-    "teacher",
-    "about",
+    "had",
+    "learned",
     "the",
-    "older",
-    "girl,",
-    "and",
-    "she",
-    "sent",
-    "for",
-    "her."
+    "rope",
+    "part",
+    "very",
+    "well,",
+    "but",
+    "I",
+    "really",
+    "wanted",
+    "to",
+    "learn",
+    "the",
+    "jump",
+    "part."
    ],
    "hl": [
     [
-     10,
-     2,
-     3
+     15,
+     3,
+     4
     ]
    ],
-   "audio": "a/set3_m9.mp3",
-   "evidence": "a/set3_s9.mp3",
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    446.09,
+    458.86
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "jump__verb"
+   ]
+  },
+  {
+   "label": "birthday",
+   "text": "My birthday bracelet?",
+   "words": [
+    "My",
+    "birthday",
+    "bracelet?"
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     8
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "evidence_span": [
+    504.73,
+    510.3
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birthday__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 201,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": [
+   "jump__verb",
+   "ran__verb",
+   "jade__noun",
+   "lunchtime__noun",
+   "bracelet__noun"
+  ]
+ }
 }

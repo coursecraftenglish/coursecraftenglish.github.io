@@ -5,170 +5,192 @@
  "date": "2026-12-16",
  "recording": "2026-12-16 Places to Live (ACL G2 Ch3 L1, pgs. 88-93)",
  "lesson": "Places to Live, Chapter 3 Lesson 1",
- "made": "2026-12-16",
- "show": 5,
- "words": [
-  "cold__adj",
-  "habitat__noun",
-  "rocky__adj"
- ],
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Plants that live in very wet places can get rid of extra water.",
-  "page": 93,
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "evidence": "a/set11_ev_sentence.mp3",
-  "evidence_span": [
-   176.81,
-   184.51
-  ],
-  "evidence_heard": "plant that live in very white plastic can get rid of extra water",
-  "audio": "a/set11_sentence.mp3"
- },
  "analysis": {
   "accuracy": 74.1,
   "wcpm": 76
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "habitat__noun",
+  "shelter__noun",
+  "rocky__adj",
+  "communicate__verb",
+  "survive__verb",
+  "write__verb",
+  "dig__verb",
+  "wet__adj"
+ ],
  "why": {
-  "habitat__noun": "habitat -> \"habit\" (proven 4 times: 2:07, 2:14, 2:17, 3:44; habitat/habitats heard as habit/habits 14 times in the recording)",
-  "cold__adj": "cold -> \"told\" (1:44, proven: 2 recognisers + clip re-check)",
-  "rocky__adj": "rocky -> \"rotty\" (2:51, proven: 2 recognisers + clip re-check)"
+  "habitat__noun": "habitat: 3/3 (par=\"habit\", ctc=\"-\", zip=\"habit\"); clip re-check missed it (2:07)",
+  "shelter__noun": "shelter: 3/3 (par=\"beside\", ctc=\"her\", zip=\"beset\"); RESTART; clip re-check missed it (2:28)",
+  "rocky__adj": "rocky: 3/3 (par=\"r\", ctc=\"rodty\", zip=\"raw\"); RESTART; clip re-check missed it (2:51)",
+  "communicate__verb": "communicate: 3/3 (par=\"the\", ctc=\"the\", zip=\"coming\"); RESTART; clip re-check missed it (3:19)",
+  "survive__verb": "survive: 3/3 (par=\"arrive\", ctc=\"arrive\", zip=\"arrive\"); clip re-check missed it (0:56)",
+  "write__verb": "write: 3/3 (par=\"rice\", ctc=\"ri\", zip=\"the\"); RESTART; clip re-check missed it (3:16)",
+  "dig__verb": "dig: 3/3 (par=\"dead\", ctc=\"that\", zip=\"they\"); clip re-check missed it (2:21)",
+  "wet__adj": "wet: 3/3 (par=\"white\", ctc=\"white\", zip=\"white\"); clip re-check missed it (3:00)"
  },
+ "queue": [
+  "quick__adj",
+  "plants__noun",
+  "places__noun",
+  "animal__noun",
+  "lives__noun",
+  "kinds__noun",
+  "footprints__noun",
+  "made__verb",
+  "chart__noun",
+  "show__verb",
+  "soil__noun",
+  "insects__noun",
+  "make__verb",
+  "homes__noun",
+  "under__prep"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "places__noun",
+   "lives__noun",
+   "kinds__noun",
+   "footprints__noun",
+   "homes__noun"
+  ],
+  "why": "pattern -s on 11 doubted words: habitats, plants, places, animal, lives, kinds, footprints, homes, picture, animals, others"
+ },
+ "sentence": null,
  "evidence": {
-  "cold__adj": "a/set11_s1.mp3",
   "habitat__noun": "a/set11_s2.mp3",
-  "rocky__adj": "a/set11_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "habitat",
-   "cold",
-   "rocky"
-  ],
-  "dropped_candidates": [
-   "animal",
-   "animals",
-   "chart",
-   "communicate",
-   "diagram",
-   "different",
-   "dig",
-   "draw",
-   "dry",
-   "essential",
-   "extra",
-   "feet",
-   "footprints",
-   "grassy",
-   "habitats",
-   "homes",
-   "hot",
-   "insects",
-   "kinds",
-   "lab",
-   "live",
-   "lives",
-   "living",
-   "moles",
-   "need",
-   "others",
-   "picture",
-   "pictures",
-   "places",
-   "plant",
-   "plants",
-   "point",
-   "question",
-   "quick",
-   "rain",
-   "read",
-   "rid",
-   "shape",
-   "share",
-   "shelter",
-   "show",
-   "soil",
-   "squirrel",
-   "store",
-   "summarize",
-   "survive",
-   "talk",
-   "things",
-   "think",
-   "tunnels",
-   "under",
-   "use",
-   "visit",
-   "vocabulary",
-   "wet",
-   "write"
-  ],
-  "old_words": [],
-  "check_page": "check-set11.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "shelter__noun": "a/set11_s3.mp3",
+  "rocky__adj": "a/set11_s4.mp3",
+  "communicate__verb": "a/set11_s6.mp3",
+  "survive__verb": "a/set11_s1.mp3",
+  "write__verb": "a/set11_s6.mp3",
+  "dig__verb": "a/set11_s3.mp3",
+  "wet__adj": "a/set11_s5.mp3"
  },
  "nosay": [
   "habitat__noun",
-  "rocky__adj"
+  "shelter__noun",
+  "rocky__adj",
+  "communicate__verb",
+  "footprints__noun"
  ],
  "sentences": [
   {
-   "label": "cold",
-   "text": "Some places are windy and others are cold.",
+   "label": "survive",
+   "text": "How do plants and animals survive in their habitats?",
    "words": [
-    "Some",
-    "places",
-    "are",
-    "windy",
+    "How",
+    "do",
+    "plants",
     "and",
-    "others",
-    "are",
-    "cold."
+    "animals",
+    "survive",
+    "in",
+    "their",
+    "habitats?"
    ],
    "hl": [
     [
-     7,
+     5,
      0,
-     1
+     4
     ]
    ],
    "audio": "a/set11_m1.mp3",
    "evidence": "a/set11_s1.mp3",
+   "evidence_span": [
+    52.97,
+    59.66
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "cold__adj"
+    "survive__verb"
    ]
   },
   {
    "label": "habitat",
-   "text": "Some animals eat other animals that live in the same habitat.",
+   "text": "Animals use the plants living in their habitat for food.",
    "words": [
-    "Some",
-    "animals",
-    "eat",
-    "other",
-    "animals",
-    "that",
-    "live",
-    "in",
+    "Animals",
+    "use",
     "the",
-    "same",
-    "habitat."
+    "plants",
+    "living",
+    "in",
+    "their",
+    "habitat",
+    "for",
+    "food."
    ],
    "hl": [
     [
-     10,
+     7,
      5,
      7
     ]
    ],
    "audio": "a/set11_m2.mp3",
    "evidence": "a/set11_s2.mp3",
+   "evidence_span": [
+    124.09,
+    129.7
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "habitat__noun"
+   ]
+  },
+  {
+   "label": "shelter · dig",
+   "text": "Animals such as moles dig tunnels in the soil to find food and shelter.",
+   "words": [
+    "Animals",
+    "such",
+    "as",
+    "moles",
+    "dig",
+    "tunnels",
+    "in",
+    "the",
+    "soil",
+    "to",
+    "find",
+    "food",
+    "and",
+    "shelter."
+   ],
+   "hl": [
+    [
+     13,
+     0,
+     5
+    ],
+    [
+     4,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set11_m3.mp3",
+   "evidence": "a/set11_s3.mp3",
+   "evidence_span": [
+    139.41,
+    148.84
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "shelter__noun",
+    "dig__verb"
    ]
   },
   {
@@ -196,12 +218,101 @@
      4
     ]
    ],
-   "audio": "a/set11_m3.mp3",
-   "evidence": "a/set11_s3.mp3",
+   "audio": "a/set11_m4.mp3",
+   "evidence": "a/set11_s4.mp3",
+   "evidence_span": [
+    164.87,
+    172.79
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "rocky__adj"
    ]
+  },
+  {
+   "label": "wet",
+   "text": "Plants that live in very wet places can get rid of extra water.",
+   "words": [
+    "Plants",
+    "that",
+    "live",
+    "in",
+    "very",
+    "wet",
+    "places",
+    "can",
+    "get",
+    "rid",
+    "of",
+    "extra",
+    "water."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set11_m5.mp3",
+   "evidence": "a/set11_s5.mp3",
+   "evidence_span": [
+    176.79,
+    184.63
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "wet__adj"
+   ]
+  },
+  {
+   "label": "communicate · write",
+   "text": "Draw and write to communicate what could live there.",
+   "words": [
+    "Draw",
+    "and",
+    "write",
+    "to",
+    "communicate",
+    "what",
+    "could",
+    "live",
+    "there."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     11
+    ],
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set11_m6.mp3",
+   "evidence": "a/set11_s6.mp3",
+   "evidence_span": [
+    195.63,
+    201.48
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "communicate__verb",
+    "write__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 79,
+  "sentence_only": [],
+  "check_page": "check-set11.html",
+  "old_words": [
+   "cold__adj",
+   "habitat__noun",
+   "rocky__adj"
+  ]
+ }
 }
