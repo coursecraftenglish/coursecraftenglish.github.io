@@ -73,7 +73,22 @@
   "help__verb": "a/set7_s3.mp3",
   "meet__verb": "a/set7_s6.mp3",
   "observe__verb": "a/set7_w_observe.mp3",
-  "math__noun": "a/set7_w_math.mp3"
+  "math__noun": "a/set7_w_math.mp3",
+  "classify__verb": "a/set7_q_classify.mp3",
+  "information__noun": "a/set7_q_information.mp3",
+  "food__noun": "a/set7_q_food.mp3",
+  "cat__noun": "a/set7_q_cat.mp3",
+  "needs__noun": "a/set7_q_needs.mp3",
+  "likes__verb": "a/set7_q_likes.mp3",
+  "lens__noun": "a/set7_q_lens.mp3",
+  "read__verb": "a/set7_q_read.mp3",
+  "fish__noun": "a/set7_q_fish.mp3",
+  "living__adj": "a/set7_q_living.mp3",
+  "bear__noun": "a/set7_q_bear.mp3",
+  "catch__verb": "a/set7_q_catch.mp3",
+  "dolphins__noun": "a/set7_q_dolphins.mp3",
+  "hand__noun": "a/set7_q_hand.mp3",
+  "find__verb": "a/set7_q_find.mp3"
  },
  "nosay": [],
  "sentences": [

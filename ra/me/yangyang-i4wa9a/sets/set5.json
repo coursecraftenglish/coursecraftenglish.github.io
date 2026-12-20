@@ -32,11 +32,9 @@
   "help__verb": "help: 3/3 (par=\"how\", ctc=\"how\", zip=\"part\"); HELP: quiet voice 420.6-420.8s says \"help how b\"; clip re-check missed it (7:00)"
  },
  "queue": [
-  "survive__verb",
   "thick__adj",
   "water__noun",
   "writing__verb",
-  "jasmine__name",
   "classify__verb",
   "coins__noun",
   "inquiry__noun",
@@ -44,9 +42,11 @@
   "wanted__verb",
   "essential__adj",
   "parts__noun",
-  "leaves__go_away",
   "buy__verb",
-  "explore__verb"
+  "explore__verb",
+  "record__verb",
+  "wet__adj",
+  "extra__adj"
  ],
  "sound": {
   "id": "final-s",
@@ -73,7 +73,22 @@
   "forest__noun": "a/set5_s4.mp3",
   "desert__noun": "a/set5_s2.mp3",
   "help__verb": "a/set5_s5.mp3",
-  "read__verb": "a/set5_w_read.mp3"
+  "read__verb": "a/set5_w_read.mp3",
+  "thick__adj": "a/set5_q_thick.mp3",
+  "water__noun": "a/set5_q_water.mp3",
+  "writing__verb": "a/set5_q_writing.mp3",
+  "classify__verb": "a/set5_q_classify.mp3",
+  "coins__noun": "a/set5_q_coins.mp3",
+  "inquiry__noun": "a/set5_q_inquiry.mp3",
+  "labeled__adj": "a/set5_q_labeled.mp3",
+  "wanted__verb": "a/set5_q_wanted.mp3",
+  "essential__adj": "a/set5_q_essential.mp3",
+  "parts__noun": "a/set5_q_parts.mp3",
+  "buy__verb": "a/set5_q_buy.mp3",
+  "explore__verb": "a/set5_q_explore.mp3",
+  "record__verb": "a/set5_q_record.mp3",
+  "wet__adj": "a/set5_q_wet.mp3",
+  "extra__adj": "a/set5_q_extra.mp3"
  },
  "nosay": [],
  "sentences": [

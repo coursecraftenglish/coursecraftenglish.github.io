@@ -75,7 +75,22 @@
   "seedling__noun": "a/set4_s4.mp3",
   "becomes__verb": "a/set4_s3.mp3",
   "classify__verb": "a/set4_w_classify.mp3",
-  "investigate__verb": "a/set4_w_investigate.mp3"
+  "investigate__verb": "a/set4_w_investigate.mp3",
+  "plant__noun": "a/set4_q_plant.mp3",
+  "homes__noun": "a/set4_q_homes.mp3",
+  "place__noun": "a/set4_q_place.mp3",
+  "fact__noun": "a/set4_q_fact.mp3",
+  "people__noun": "a/set4_q_people.mp3",
+  "put__verb": "a/set4_q_put.mp3",
+  "nutrients__noun": "a/set4_q_nutrients.mp3",
+  "fruits__noun": "a/set4_q_fruits.mp3",
+  "many__adj": "a/set4_q_many.mp3",
+  "things__noun": "a/set4_q_things.mp3",
+  "write__verb": "a/set4_q_write.mp3",
+  "summarize__verb": "a/set4_q_summarize.mp3",
+  "record__verb": "a/set4_q_record.mp3",
+  "read__verb": "a/set4_q_read.mp3",
+  "adult__noun": "a/set4_q_adult.mp3"
  },
  "nosay": [],
  "sentences": [

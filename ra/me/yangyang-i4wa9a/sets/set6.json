@@ -74,7 +74,22 @@
   "groups__noun": "a/set6_s1.mp3",
   "gills__noun": "a/set6_s5.mp3",
   "compare__verb": "a/set6_w_compare.mp3",
-  "sort__verb": "a/set6_w_sort.mp3"
+  "sort__verb": "a/set6_w_sort.mp3",
+  "amphibian__noun": "a/set6_q_amphibian.mp3",
+  "mammals__noun": "a/set6_q_mammals.mp3",
+  "giraffes__noun": "a/set6_q_giraffes.mp3",
+  "lay__verb": "a/set6_q_lay.mp3",
+  "spider__noun": "a/set6_q_spider.mp3",
+  "essential__adj": "a/set6_q_essential.mp3",
+  "peacocks__noun": "a/set6_q_peacocks.mp3",
+  "porcupines__noun": "a/set6_q_porcupines.mp3",
+  "colorful__adj": "a/set6_q_colorful.mp3",
+  "alligator__noun": "a/set6_q_alligator.mp3",
+  "ant__noun": "a/set6_q_ant.mp3",
+  "insects__noun": "a/set6_q_insects.mp3",
+  "different__adj": "a/set6_q_different.mp3",
+  "fish__noun": "a/set6_q_fish.mp3",
+  "fly__verb": "a/set6_q_fly.mp3"
  },
  "nosay": [],
  "sentences": [

@@ -39,14 +39,14 @@
   "herbivores__noun",
   "tear__verb",
   "different__adj",
-  "flat__adv",
   "animals__noun",
   "rabbit__noun",
   "try__verb",
   "record__verb",
   "eat__verb",
   "take__verb",
-  "kinds__noun"
+  "kinds__noun",
+  "bite__verb"
  ],
  "sound": {
   "id": "r73-or",
@@ -73,7 +73,22 @@
   "herbivore__noun": "a/set8_w_herbivore.mp3",
   "carnivore__noun": "a/set8_w_carnivore.mp3",
   "carnivores__noun": "a/set8_w_carnivores.mp3",
-  "teeth__noun": "a/set8_w_teeth.mp3"
+  "teeth__noun": "a/set8_w_teeth.mp3",
+  "animal__noun": "a/set8_q_animal.mp3",
+  "learn__verb": "a/set8_q_learn.mp3",
+  "link__noun": "a/set8_q_link.mp3",
+  "use__verb": "a/set8_q_use.mp3",
+  "herbivores__noun": "a/set8_q_herbivores.mp3",
+  "tear__verb": "a/set8_q_tear.mp3",
+  "different__adj": "a/set8_q_different.mp3",
+  "animals__noun": "a/set8_q_animals.mp3",
+  "rabbit__noun": "a/set8_q_rabbit.mp3",
+  "try__verb": "a/set8_q_try.mp3",
+  "record__verb": "a/set8_q_record.mp3",
+  "eat__verb": "a/set8_q_eat.mp3",
+  "take__verb": "a/set8_q_take.mp3",
+  "kinds__noun": "a/set8_q_kinds.mp3",
+  "bite__verb": "a/set8_q_bite.mp3"
  },
  "nosay": [],
  "sentences": [
