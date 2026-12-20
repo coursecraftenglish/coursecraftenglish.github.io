@@ -40,13 +40,13 @@
   "things__noun",
   "bat__noun",
   "man__noun",
-  "bug__illness",
   "departments__noun",
   "sounds__noun",
   "liked__verb",
   "cost__verb",
   "wanted__verb",
-  "vote__verb"
+  "vote__verb",
+  "solve__verb"
  ],
  "sound": {
   "id": "final-s",
@@ -75,7 +75,22 @@
   "government__noun": "a/set1_s3.mp3",
   "successful__adj": "a/set1_s6.mp3",
   "worked__verb": "a/set1_s1.mp3",
-  "celebrated__verb": "a/set1_w_celebrated.mp3"
+  "celebrated__verb": "a/set1_w_celebrated.mp3",
+  "services__noun": "a/set1_q_services.mp3",
+  "community__noun": "a/set1_q_community.mp3",
+  "willing__adj": "a/set1_q_willing.mp3",
+  "provide__verb": "a/set1_q_provide.mp3",
+  "voters__noun": "a/set1_q_voters.mp3",
+  "things__noun": "a/set1_q_things.mp3",
+  "bat__noun": "a/set1_q_bat.mp3",
+  "man__noun": "a/set1_q_man.mp3",
+  "departments__noun": "a/set1_q_departments.mp3",
+  "sounds__noun": "a/set1_q_sounds.mp3",
+  "liked__verb": "a/set1_q_liked.mp3",
+  "cost__verb": "a/set1_q_cost.mp3",
+  "wanted__verb": "a/set1_q_wanted.mp3",
+  "vote__verb": "a/set1_q_vote.mp3",
+  "solve__verb": "a/set1_q_solve.mp3"
  },
  "nosay": [],
  "sentences": [
