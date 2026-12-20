@@ -1,0 +1,30 @@
+{
+ "key": "noise__noun",
+ "word": "noise",
+ "exact_form": "noise",
+ "headword": "noise",
+ "part_of_speech": "noun",
+ "definition": "a loud sound that is not nice to hear",
+ "example": "The drums made a lot of noise.",
+ "sense_note": "Meaning: a loud sound that is not nice to hear",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 1
+ },
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), 2026-12-20, Felix practice page",
+  "checked": "2026-12-20 (one subject, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}
