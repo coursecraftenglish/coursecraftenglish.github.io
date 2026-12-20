@@ -32,7 +32,7 @@
   "became__verb": "became: 3/3 (par=\"should\", ctc=\"-\", zip=\"-\"); RESTART; clip re-check missed it (3:05)"
  },
  "queue": [
-  "long__adj",
+  "long__time",
   "animals__noun",
   "cow__noun",
   "books__noun",
@@ -73,7 +73,22 @@
   "farm__noun": "a/set1_s1.mp3",
   "tall__adj": "a/set1_s5.mp3",
   "duck__noun": "a/set1_w_duck.mp3",
-  "became__verb": "a/set1_w_became.mp3"
+  "became__verb": "a/set1_w_became.mp3",
+  "long__time": "a/set1_q_long.mp3",
+  "animals__noun": "a/set1_q_animals.mp3",
+  "cow__noun": "a/set1_q_cow.mp3",
+  "books__noun": "a/set1_q_books.mp3",
+  "read__verb": "a/set1_q_read.mp3",
+  "educated__adj": "a/set1_q_educated.mp3",
+  "left__adj": "a/set1_q_left.mp3",
+  "picnic__noun": "a/set1_q_picnic.mp3",
+  "little__adj": "a/set1_q_little.mp3",
+  "took__verb": "a/set1_q_took.mp3",
+  "dangerous__adj": "a/set1_q_dangerous.mp3",
+  "went__verb": "a/set1_q_went.mp3",
+  "soon__adv": "a/set1_q_soon.mp3",
+  "opened__verb": "a/set1_q_opened.mp3",
+  "fence__noun": "a/set1_q_fence.mp3"
  },
  "nosay": [],
  "sentences": [
