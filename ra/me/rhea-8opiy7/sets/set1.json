@@ -72,7 +72,19 @@
   "plants__noun": "a/set1_s3.mp3",
   "grow__verb": "a/set1_s4.mp3",
   "breathe__verb": "a/set1_s6.mp3",
-  "bits__noun": "a/set1_s4.mp3"
+  "bits__noun": "a/set1_s4.mp3",
+  "change__verb": "a/set1_q_change.mp3",
+  "easy__adj": "a/set1_q_easy.mp3",
+  "need__verb": "a/set1_q_need.mp3",
+  "help__verb": "a/set1_q_help.mp3",
+  "move__verb": "a/set1_q_move.mp3",
+  "parts__noun": "a/set1_q_parts.mp3",
+  "sunlight__noun": "a/set1_q_sunlight.mp3",
+  "air__noun": "a/set1_q_air.mp3",
+  "give__verb": "a/set1_q_give.mp3",
+  "called__verb": "a/set1_q_called.mp3",
+  "humans__noun": "a/set1_q_humans.mp3",
+  "live__verb": "a/set1_q_live.mp3"
  },
  "nosay": [],
  "sentences": [
