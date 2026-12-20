@@ -1,0 +1,280 @@
+{
+ "id": "2026-12-20-how-animals-eat",
+ "title": "Chapter 3 Lesson 3 · How Animals Eat Food",
+ "book": "A Closer Look G1 (pgs. 104-107)",
+ "date": "2026-12-20",
+ "recording": "2026-12-20 ACL G1 Ch3 L3 How Animals Eat Food",
+ "lesson": "How Animals Eat Food, Chapter 3 Lesson 3",
+ "analysis": {
+  "accuracy": 84.2,
+  "wcpm": 52
+ },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "carnivores__noun",
+  "eat__verb",
+  "plants__noun",
+  "herbivores__noun",
+  "eats__verb",
+  "animals__noun",
+  "herbivore__noun",
+  "carnivore__noun"
+ ],
+ "why": {
+  "carnivores__noun": "carnivores: 3/3 (par=\"kind\", ctc=\"kindous\", zip=\"kindworms\"); RESTART; clip re-check missed it (1:14)",
+  "eat__verb": "eat: 2/3 (ctc=\"with\", zip=\"need\"); RESTART; clip re-check missed it (0:10)",
+  "plants__noun": "plants: 2/3 (ctc=\"planat\", zip=\"plant\"); clip re-check missed it (0:08)",
+  "herbivores__noun": "herbivores: 2/3 (ctc=\"herbs\", zip=\"her\"); clip re-check missed it (0:25)",
+  "eats__verb": "eats: 2/3 (ctc=\"its\", zip=\"its\"); clip re-check missed it (0:31)",
+  "animals__noun": "animals: 2/3 (ctc=\"ans\", zip=\"enems\"); clip re-check missed it (0:40)",
+  "herbivore__noun": "herbivore: 2/3 (ctc=\"herby\", zip=\"of\"); clip re-check missed it (0:27)",
+  "carnivore__noun": "carnivore: 2/3 (ctc=\"carn\", zip=\"karnword\"); clip re-check missed it (0:56)"
+ },
+ "queue": [
+  "food__noun",
+  "meat__noun",
+  "air__noun",
+  "breathe__verb",
+  "taken__verb",
+  "help__verb",
+  "ears__noun",
+  "legs__noun",
+  "fins__noun",
+  "eyes__noun",
+  "gills__noun",
+  "parts__noun",
+  "lesson__noun",
+  "living__adj",
+  "kinds__noun"
+ ],
+ "sound": {
+  "id": "r73-or",
+  "row": 73,
+  "title": "or, like in for",
+  "how": "o and r together say or: for, sort, story, forest.",
+  "tip": "Round your lips, then pull your tongue back: or.",
+  "audio": "../../_lib/sounds/r73-or.mp3",
+  "big": "or",
+  "words": [
+   "carnivores__noun",
+   "herbivores__noun",
+   "herbivore__noun",
+   "carnivore__noun"
+  ],
+  "why": "pattern or on 3 doubted words: carnivores, herbivores, herbivore"
+ },
+ "sentence": null,
+ "evidence": {
+  "carnivores__noun": "a/set8_s6.mp3",
+  "eat__verb": "a/set8_s2.mp3",
+  "plants__noun": "a/set8_s1.mp3",
+  "eats__verb": "a/set8_s3.mp3",
+  "animals__noun": "a/set8_s4.mp3",
+  "herbivore__noun": "a/set8_s3.mp3",
+  "carnivore__noun": "a/set8_s5.mp3",
+  "herbivores__noun": "a/set8_w_herbivores.mp3"
+ },
+ "nosay": [
+  "carnivores__noun",
+  "herbivores__noun",
+  "herbivore__noun"
+ ],
+ "sentences": [
+  {
+   "label": "plants",
+   "text": "Which animals eat plants?",
+   "words": [
+    "Which",
+    "animals",
+    "eat",
+    "plants?"
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set8_m1.mp3",
+   "evidence": "a/set8_s1.mp3",
+   "evidence_span": [
+    6.37,
+    9.81
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ]
+  },
+  {
+   "label": "eat",
+   "text": "Animals eat food to get the energy they need to live.",
+   "words": [
+    "Animals",
+    "eat",
+    "food",
+    "to",
+    "get",
+    "the",
+    "energy",
+    "they",
+    "need",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set8_m2.mp3",
+   "evidence": "a/set8_s2.mp3",
+   "evidence_span": [
+    9.57,
+    18.66
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "eat__verb"
+   ]
+  },
+  {
+   "label": "eats · herbivore",
+   "text": "A herbivore is an animal that only eats plants.",
+   "words": [
+    "A",
+    "herbivore",
+    "is",
+    "an",
+    "animal",
+    "that",
+    "only",
+    "eats",
+    "plants."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     2
+    ],
+    [
+     1,
+     4,
+     9
+    ]
+   ],
+   "audio": "a/set8_m3.mp3",
+   "evidence": "a/set8_s3.mp3",
+   "evidence_span": [
+    27.03,
+    32.92
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "eats__verb",
+    "herbivore__noun"
+   ]
+  },
+  {
+   "label": "animals",
+   "text": "Which animals eat meat?",
+   "words": [
+    "Which",
+    "animals",
+    "eat",
+    "meat?"
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     6
+    ]
+   ],
+   "audio": "a/set8_m4.mp3",
+   "evidence": "a/set8_s4.mp3",
+   "evidence_span": [
+    39.99,
+    42.84
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "animals__noun"
+   ]
+  },
+  {
+   "label": "carnivore",
+   "text": "A carnivore is an animal that eats only other animals.",
+   "words": [
+    "A",
+    "carnivore",
+    "is",
+    "an",
+    "animal",
+    "that",
+    "eats",
+    "only",
+    "other",
+    "animals."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     9
+    ]
+   ],
+   "audio": "a/set8_m5.mp3",
+   "evidence": "a/set8_s5.mp3",
+   "evidence_span": [
+    56.25,
+    62.62
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carnivore__noun"
+   ]
+  },
+  {
+   "label": "carnivores",
+   "text": "Tigers and sharks are both carnivores.",
+   "words": [
+    "Tigers",
+    "and",
+    "sharks",
+    "are",
+    "both",
+    "carnivores."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     10
+    ]
+   ],
+   "audio": "a/set8_m6.mp3",
+   "evidence": "a/set8_s6.mp3",
+   "evidence_span": [
+    70.85,
+    75.46
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carnivores__noun"
+   ]
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 14,
+  "sentence_only": [],
+  "check_page": "check-set8.html",
+  "old_words": []
+ }
+}
