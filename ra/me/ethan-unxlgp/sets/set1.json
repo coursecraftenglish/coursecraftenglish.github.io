@@ -32,7 +32,7 @@
   "pig__noun": "pig: 3/3 (par=\"big\", ctc=\"big\", zip=\"-\"); clip re-check missed it (2:22)"
  },
  "queue": [
-  "long__adj",
+  "long__time",
   "storytellers__noun",
   "farm__noun",
   "tall__adj",
@@ -75,7 +75,22 @@
   "travel__verb": "a/set1_s6.mp3",
   "animals__noun": "a/set1_s3.mp3",
   "read__verb": "a/set1_w_read.mp3",
-  "pig__noun": "a/set1_w_pig.mp3"
+  "pig__noun": "a/set1_w_pig.mp3",
+  "long__time": "a/set1_q_long.mp3",
+  "storytellers__noun": "a/set1_q_storytellers.mp3",
+  "farm__noun": "a/set1_q_farm.mp3",
+  "tall__adj": "a/set1_q_tall.mp3",
+  "strange__adj": "a/set1_q_strange.mp3",
+  "satisfied__adj": "a/set1_q_satisfied.mp3",
+  "run__verb": "a/set1_q_run.mp3",
+  "cow__noun": "a/set1_q_cow.mp3",
+  "stop__verb": "a/set1_q_stop.mp3",
+  "soon__adv": "a/set1_q_soon.mp3",
+  "days__noun": "a/set1_q_days.mp3",
+  "sun__noun": "a/set1_q_sun.mp3",
+  "leaped__verb": "a/set1_q_leaped.mp3",
+  "howl__noun": "a/set1_q_howl.mp3",
+  "growled__verb": "a/set1_q_growled.mp3"
  },
  "nosay": [],
  "sentences": [

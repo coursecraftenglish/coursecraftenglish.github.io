@@ -74,7 +74,22 @@
   "visit__verb": "a/set5_s1.mp3",
   "national__adj": "a/set5_s3.mp3",
   "used__verb": "a/set5_s6.mp3",
-  "monument__noun": "a/set5_w_monument.mp3"
+  "monument__noun": "a/set5_w_monument.mp3",
+  "tells__verb": "a/set5_q_tells.mp3",
+  "heads__noun": "a/set5_q_heads.mp3",
+  "named__adj": "a/set5_q_named.mp3",
+  "designed__verb": "a/set5_q_designed.mp3",
+  "led__verb": "a/set5_q_led.mp3",
+  "ended__verb": "a/set5_q_ended.mp3",
+  "carving__verb": "a/set5_q_carving.mp3",
+  "models__noun": "a/set5_q_models.mp3",
+  "away__adv": "a/set5_q_away.mp3",
+  "eleven__num": "a/set5_q_eleven.mp3",
+  "feet__noun": "a/set5_q_feet.mp3",
+  "wide__adj": "a/set5_q_wide.mp3",
+  "life__noun": "a/set5_q_life.mp3",
+  "honors__verb": "a/set5_q_honors.mp3",
+  "big__adj": "a/set5_q_big.mp3"
  },
  "nosay": [],
  "sentences": [

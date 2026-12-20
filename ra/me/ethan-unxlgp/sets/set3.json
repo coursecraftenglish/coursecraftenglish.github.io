@@ -44,9 +44,9 @@
   "use__verb",
   "uses__verb",
   "other__det",
-  "stick__noun",
   "shell__noun",
-  "parts__noun"
+  "parts__noun",
+  "warm__adj"
  ],
  "sound": {
   "id": "final-s",
@@ -75,7 +75,22 @@
   "plant__noun": "a/set3_s4.mp3",
   "seedling__noun": "a/set3_s6.mp3",
   "ripe__adj": "a/set3_s3.mp3",
-  "pollen__noun": "a/set3_w_pollen.mp3"
+  "pollen__noun": "a/set3_w_pollen.mp3",
+  "part__noun": "a/set3_q_part.mp3",
+  "dry__adj": "a/set3_q_dry.mp3",
+  "lens__noun": "a/set3_q_lens.mp3",
+  "wet__adj": "a/set3_q_wet.mp3",
+  "fruit__noun": "a/set3_q_fruit.mp3",
+  "coats__noun": "a/set3_q_coats.mp3",
+  "hard__adv": "a/set3_q_hard.mp3",
+  "adult__noun": "a/set3_q_adult.mp3",
+  "feel__verb": "a/set3_q_feel.mp3",
+  "use__verb": "a/set3_q_use.mp3",
+  "uses__verb": "a/set3_q_uses.mp3",
+  "other__det": "a/set3_q_other.mp3",
+  "shell__noun": "a/set3_q_shell.mp3",
+  "parts__noun": "a/set3_q_parts.mp3",
+  "warm__adj": "a/set3_q_warm.mp3"
  },
  "nosay": [],
  "sentences": [

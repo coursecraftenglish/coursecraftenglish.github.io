@@ -74,7 +74,22 @@
   "rope__noun": "a/set2_s1.mp3",
   "asked__verb": "a/set2_s5.mp3",
   "meant__verb": "a/set2_w_meant.mp3",
-  "today__noun": "a/set2_w_today.mp3"
+  "today__noun": "a/set2_w_today.mp3",
+  "girl__noun": "a/set2_q_girl.mp3",
+  "smiled__verb": "a/set2_q_smiled.mp3",
+  "fit__verb": "a/set2_q_fit.mp3",
+  "thin__adj": "a/set2_q_thin.mp3",
+  "own__adj": "a/set2_q_own.mp3",
+  "other__det": "a/set2_q_other.mp3",
+  "jump__verb": "a/set2_q_jump.mp3",
+  "wanted__verb": "a/set2_q_wanted.mp3",
+  "mother__noun": "a/set2_q_mother.mp3",
+  "liked__verb": "a/set2_q_liked.mp3",
+  "wearing__verb": "a/set2_q_wearing.mp3",
+  "look__verb": "a/set2_q_look.mp3",
+  "take__verb": "a/set2_q_take.mp3",
+  "came__verb": "a/set2_q_came.mp3",
+  "watched__verb": "a/set2_q_watched.mp3"
  },
  "nosay": [],
  "sentences": [
