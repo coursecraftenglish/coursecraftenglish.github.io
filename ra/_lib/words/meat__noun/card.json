@@ -1,0 +1,21 @@
+{
+ "key": "meat__noun",
+ "word": "meat",
+ "exact_form": "meat",
+ "headword": "meat",
+ "part_of_speech": "noun",
+ "definition": "food that comes from an animal",
+ "example": "My dad cooks meat for dinner.",
+ "sense_note": "Meaning: food that comes from an animal",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along animalseat-62a03a pics (Nano Banana Pro), promoted to the library 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along animalseat-62a03a word clip (Remy), promoted 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

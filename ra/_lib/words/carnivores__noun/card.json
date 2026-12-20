@@ -1,0 +1,21 @@
+{
+ "key": "carnivores__noun",
+ "word": "carnivores",
+ "exact_form": "carnivores",
+ "headword": "carnivore",
+ "part_of_speech": "noun",
+ "definition": "animals that eat only other animals",
+ "example": "Tigers and wolves are carnivores.",
+ "sense_note": "Meaning: animals that eat only other animals",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along animalseat-62a03a pics (Nano Banana Pro), promoted to the library 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along animalseat-62a03a word clip (Remy), promoted 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,21 @@
+{
+ "key": "herbivores__noun",
+ "word": "herbivores",
+ "exact_form": "herbivores",
+ "headword": "herbivore",
+ "part_of_speech": "noun",
+ "definition": "animals that only eat plants",
+ "example": "Cows and horses are herbivores.",
+ "sense_note": "Meaning: animals that only eat plants",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along animalseat-62a03a pics (Nano Banana Pro), promoted to the library 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along animalseat-62a03a word clip (Remy), promoted 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}
