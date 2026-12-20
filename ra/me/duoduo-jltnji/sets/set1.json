@@ -77,16 +77,7 @@
   "worked__verb": "a/set1_s1.mp3",
   "celebrated__verb": "a/set1_w_celebrated.mp3"
  },
- "nosay": [
-  "bats__noun",
-  "officials__noun",
-  "involved__adj",
-  "government__noun",
-  "successful__adj",
-  "celebrated__verb",
-  "services__noun",
-  "departments__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "worked",
