@@ -1,0 +1,30 @@
+{
+ "key": "admire__verb",
+ "word": "admire",
+ "exact_form": "admire",
+ "headword": "admire",
+ "part_of_speech": "verb",
+ "definition": "to like and respect someone or something very much",
+ "example": "I admire my brave uncle.",
+ "sense_note": "Meaning: to like and respect someone or something very much",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 1
+ },
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), 2026-12-20, group C practice pages",
+  "checked": "2026-12-20 (one subject, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

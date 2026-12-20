@@ -1,0 +1,30 @@
+{
+ "key": "beans__noun",
+ "word": "beans",
+ "exact_form": "beans",
+ "headword": "bean",
+ "part_of_speech": "noun",
+ "definition": "seeds you can eat that grow in long pods",
+ "example": "My mom cooked beans and rice.",
+ "sense_note": "Meaning: seeds you can eat that grow in long pods",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 1
+ },
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), 2026-12-20, group C practice pages",
+  "checked": "2026-12-20 (one subject, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

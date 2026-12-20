@@ -4,21 +4,27 @@
  "exact_form": "quite",
  "headword": "quite",
  "part_of_speech": "adverb",
- "definition": "very, or a little",
- "example": "It is quite cold today.",
- "sense_note": "Little word: definition written for the library (no site had a card for it).",
- "tier": "little",
+ "definition": "very, or more than a little",
+ "example": "The giraffe is quite tall.",
+ "sense_note": "Meaning: very, or more than a little",
+ "tier": "content",
  "frequency": {
-  "sites": 1,
+  "sites": 0,
   "tokens": 1
  },
- "rank": 2490,
  "source_sites": [
-  "sophiarainbow-2e4f17"
+  "practice-pages"
  ],
  "other_definitions": [],
- "definition_source": "written for the library, Dec 10 2026 (no site had a card)",
- "picture": null,
- "clip": null,
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), 2026-12-20, group C practice pages",
+  "checked": "2026-12-20 (one subject, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
  "say": null
 }

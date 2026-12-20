@@ -1,0 +1,30 @@
+{
+ "key": "bothering__verb",
+ "word": "bothering",
+ "exact_form": "bothering",
+ "headword": "bother",
+ "part_of_speech": "verb",
+ "definition": "annoying someone so they cannot be calm",
+ "example": "The fly kept bothering me while I read.",
+ "sense_note": "Meaning: annoying someone so they cannot be calm",
+ "tier": "content",
+ "frequency": {
+  "sites": 0,
+  "tokens": 1
+ },
+ "source_sites": [
+  "practice-pages"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro + Unlimited (Higgsfield website), 2026-12-20, group C practice pages",
+  "checked": "2026-12-20 (one subject, no text)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}
