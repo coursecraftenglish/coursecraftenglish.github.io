@@ -74,7 +74,22 @@
   "bags__noun": "a/set4_s2.mp3",
   "warm__adj": "a/set4_s3.mp3",
   "put__verb": "a/set4_s1.mp3",
-  "summarize__verb": "a/set4_w_summarize.mp3"
+  "summarize__verb": "a/set4_w_summarize.mp3",
+  "investigate__verb": "a/set4_q_investigate.mp3",
+  "sprouts__verb": "a/set4_q_sprouts.mp3",
+  "leaf__noun": "a/set4_q_leaf.mp3",
+  "essential__adj": "a/set4_q_essential.mp3",
+  "plants__noun": "a/set4_q_plants.mp3",
+  "happens__verb": "a/set4_q_happens.mp3",
+  "drinks__noun": "a/set4_q_drinks.mp3",
+  "seed__noun": "a/set4_q_seed.mp3",
+  "fact__noun": "a/set4_q_fact.mp3",
+  "grow__verb": "a/set4_q_grow.mp3",
+  "bamboo__noun": "a/set4_q_bamboo.mp3",
+  "becomes__verb": "a/set4_q_becomes.mp3",
+  "dry__adj": "a/set4_q_dry.mp3",
+  "beans__noun": "a/set4_q_beans.mp3",
+  "describe__verb": "a/set4_q_describe.mp3"
  },
  "nosay": [],
  "sentences": [

@@ -74,7 +74,22 @@
   "chart__noun": "a/set3_s3.mp3",
   "plant__noun": "a/set3_s4.mp3",
   "seedling__noun": "a/set3_w_seedling.mp3",
-  "essential__adj": "a/set3_w_essential.mp3"
+  "essential__adj": "a/set3_w_essential.mp3",
+  "parts__noun": "a/set3_q_parts.mp3",
+  "seed__noun": "a/set3_q_seed.mp3",
+  "read__verb": "a/set3_q_read.mp3",
+  "wind__noun": "a/set3_q_wind.mp3",
+  "record__verb": "a/set3_q_record.mp3",
+  "flowers__noun": "a/set3_q_flowers.mp3",
+  "think__verb": "a/set3_q_think.mp3",
+  "part__noun": "a/set3_q_part.mp3",
+  "always__adv": "a/set3_q_always.mp3",
+  "summarize__verb": "a/set3_q_summarize.mp3",
+  "places__noun": "a/set3_q_places.mp3",
+  "lesson__noun": "a/set3_q_lesson.mp3",
+  "eat__verb": "a/set3_q_eat.mp3",
+  "fruit__noun": "a/set3_q_fruit.mp3",
+  "many__adj": "a/set3_q_many.mp3"
  },
  "nosay": [],
  "sentences": [

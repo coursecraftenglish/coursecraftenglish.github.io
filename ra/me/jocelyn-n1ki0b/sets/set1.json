@@ -46,7 +46,7 @@
   "parts__noun",
   "read__verb",
   "helps__verb",
-  "last__before_now"
+  "own__adj"
  ],
  "sound": {
   "id": "final-s",
@@ -73,7 +73,22 @@
   "enough__adv": "a/set1_s4.mp3",
   "living__adj": "a/set1_w_living.mp3",
   "infer__verb": "a/set1_w_infer.mp3",
-  "explore__verb": "a/set1_w_explore.mp3"
+  "explore__verb": "a/set1_w_explore.mp3",
+  "bin__noun": "a/set1_q_bin.mp3",
+  "essential__adj": "a/set1_q_essential.mp3",
+  "plant__noun": "a/set1_q_plant.mp3",
+  "classify__verb": "a/set1_q_classify.mp3",
+  "food__noun": "a/set1_q_food.mp3",
+  "thing__noun": "a/set1_q_thing.mp3",
+  "find__verb": "a/set1_q_find.mp3",
+  "main__adj": "a/set1_q_main.mp3",
+  "plants__noun": "a/set1_q_plants.mp3",
+  "inside__adv": "a/set1_q_inside.mp3",
+  "different__adj": "a/set1_q_different.mp3",
+  "parts__noun": "a/set1_q_parts.mp3",
+  "read__verb": "a/set1_q_read.mp3",
+  "helps__verb": "a/set1_q_helps.mp3",
+  "own__adj": "a/set1_q_own.mp3"
  },
  "nosay": [],
  "sentences": [
