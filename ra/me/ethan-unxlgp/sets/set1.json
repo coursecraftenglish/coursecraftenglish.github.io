@@ -3,23 +3,51 @@
  "title": "Reading 1 · Wolf!",
  "book": "Wonders G3 Anthology",
  "date": "2026-10-29",
- "recording": "",
+ "recording": "Ethan_1_0.opus",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 80.9,
+  "wcpm": 64
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "kept__verb",
-  "soon__adv",
+  "walked__verb",
+  "storybook__noun",
   "duck__noun",
-  "practiced__verb"
+  "lives__noun",
+  "travel__verb",
+  "animals__noun",
+  "read__verb",
+  "pig__noun"
  ],
  "why": {
-  "kept__verb": "kept -> \"car\" (0:19, proven: 2 recognisers + clip re-check)",
-  "duck__noun": "duck -> \"dog\" (4:46, proven: 2 recognisers + clip re-check)",
-  "soon__adv": "soon -> \"so\" (4:10, proven: 2 recognisers + clip re-check)",
-  "practiced__verb": "practiced -> \"packed\" (5:26, proven: 2 recognisers + clip re-check)"
+  "walked__verb": "walked: 3/3 (par=\"walk\", ctc=\"w\", zip=\"walk\"); RESTART; clip re-check missed it (5:38)",
+  "storybook__noun": "storybook: 3/3 (par=\"story\", ctc=\"story\", zip=\"story\"); RESTART; clip re-check missed it (6:50)",
+  "duck__noun": "duck: 3/3 (par=\"dog\", ctc=\"the\", zip=\"two\"); clip re-check missed it (0:37)",
+  "lives__noun": "lives: 2/3 (ctc=\"for\", zip=\"lots\"); RESTART; clip re-check missed it (1:41)",
+  "travel__verb": "travel: 2/3 (par=\"grab\", ctc=\"click\"); RESTART; HELP? quiet voice 545.6-545.7s (\"click\"); clip re-check missed it (9:07)",
+  "animals__noun": "animals: 3/3 (par=\"-\", ctc=\"and\", zip=\"animosed\"); PAUSE 4.4s (3:02)",
+  "read__verb": "read: 3/3 (par=\"feed\", ctc=\"un\", zip=\"and\"); clip re-check missed it (0:53)",
+  "pig__noun": "pig: 3/3 (par=\"big\", ctc=\"big\", zip=\"-\"); clip re-check missed it (2:22)"
  },
- "queue": [],
+ "queue": [
+  "long__adj",
+  "storytellers__noun",
+  "farm__noun",
+  "tall__adj",
+  "strange__adj",
+  "satisfied__adj",
+  "run__verb",
+  "cow__noun",
+  "stop__verb",
+  "soon__adv",
+  "days__noun",
+  "sun__noun",
+  "leaped__verb",
+  "howl__noun",
+  "growled__verb"
+ ],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -29,1423 +57,265 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "i_ll__contr",
-   "i_m__contr",
-   "soon__adv"
+   "walked__verb",
+   "used__verb",
+   "jumped__verb",
+   "wandered__verb",
+   "tired__adj",
+   "ached__verb"
   ],
-  "why": "pattern dropped-sound+consonant on 3 proven words: i'll, i'm, soon"
+  "why": "pattern -ed on 4 doubted words: walked, used, jumped, remarked"
  },
- "sentence": {
-  "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "You've",
-    "got",
-    "a",
-    "long",
-    "way",
-    "to",
-    "go,",
-    "said",
-    "the",
-    "duck,",
-    "without",
-    "even",
-    "bothering",
-    "to",
-    "look",
-    "up."
-   ],
-   "ids": [
-    921,
-    1053,
-    1392,
-    257,
-    890,
-    835,
-    284,
-    467,
-    11,
-    531,
-    262,
-    22045,
-    11,
-    1231,
-    772,
-    41656,
-    284,
-    804,
-    510,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15
-    ],
-    [
-     16
-    ],
-    [
-     17
-    ],
-    [
-     18,
-     19
-    ]
-   ],
-   "rv": [
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      26684,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      957,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      921,
-      1053,
-      1392,
-      318,
-      890,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      921,
-      1053,
-      1392,
-      257,
-      2376,
-      835,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      921,
-      1053,
-      1392,
-      257,
-      890,
-      26684,
-      284,
-      467,
-      11,
-      531,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      921,
-      1053,
-      1392,
-      257,
-      890,
-      835,
-      284,
-      467,
-      11,
-      26684,
-      262,
-      22045,
-      11,
-      1231,
-      772,
-      41656,
-      284,
-      804,
-      510,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18,
-       19
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   280.97,
-   291.33
-  ],
-  "evidence_heard": "you got a long way to go said the dog without even bothering to look up"
- },
- "analysis": {
-  "accuracy": 80.9,
-  "wcpm": 64
- },
+ "sentence": null,
  "evidence": {
-  "kept__verb": "a/set1_s1.mp3",
-  "soon__adv": "a/set1_s2.mp3",
-  "duck__noun": "a/set1_s3.mp3",
-  "practiced__verb": "a/set1_s4.mp3"
+  "walked__verb": "a/set1_s4.mp3",
+  "storybook__noun": "a/set1_s5.mp3",
+  "duck__noun": "a/set1_s1.mp3",
+  "lives__noun": "a/set1_s2.mp3",
+  "travel__verb": "a/set1_s6.mp3",
+  "animals__noun": "a/set1_s3.mp3",
+  "read__verb": "a/set1_w_read.mp3",
+  "pig__noun": "a/set1_w_pig.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "kept",
-   "i'll",
-   "duck",
-   "i'm",
-   "soon",
-   "practiced",
-   "wasn't"
-  ],
-  "dropped_candidates": [
-   "admire",
-   "animals",
-   "asked",
-   "become",
-   "between",
-   "bookshop",
-   "budge",
-   "can't",
-   "chickens",
-   "cow",
-   "days",
-   "didn't",
-   "ding",
-   "don't",
-   "educated",
-   "farm",
-   "fence",
-   "find",
-   "gate",
-   "genie",
-   "grass",
-   "growled",
-   "hardworking",
-   "howl",
-   "ignore",
-   "ignored",
-   "jumped",
-   "knocked",
-   "leaped",
-   "legs",
-   "line",
-   "lives",
-   "long",
-   "master",
-   "need",
-   "next",
-   "opened",
-   "own",
-   "picnic",
-   "pig",
-   "pigs",
-   "pirate",
-   "rabbits",
-   "ran",
-   "rang",
-   "read",
-   "remarked",
-   "repeated",
-   "run",
-   "satisfied",
-   "show",
-   "stop",
-   "stopping",
-   "story",
-   "storybook",
-   "storytellers",
-   "stretched",
-   "style",
-   "suddenly",
-   "sun",
-   "swashbuckling",
-   "tail",
-   "tall",
-   "thought",
-   "travel",
-   "tucked",
-   "used",
-   "walked",
-   "way",
-   "what's",
-   "without",
-   "wolf",
-   "write",
-   "you've"
-  ],
-  "old_words": [
-   "duck__noun",
-   "pig__noun",
-   "farm__noun",
-   "days__noun",
-   "used__verb"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "storybook__noun",
+  "travel__verb",
+  "tired__adj",
+  "ached__verb"
+ ],
  "sentences": [
   {
-   "label": "kept",
-   "text": "He was tired and hungry, his feet ached, and he had only a little money that he kept for emergencies.",
+   "label": "duck",
+   "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
    "words": [
-    "He",
-    "was",
-    "tired",
-    "and",
-    "hungry,",
-    "his",
-    "feet",
-    "ached,",
-    "and",
+    "As",
     "he",
-    "had",
-    "only",
+    "peered",
+    "over",
+    "the",
+    "farm",
+    "fence,",
+    "he",
+    "saw",
     "a",
-    "little",
-    "money",
-    "that",
-    "he",
-    "kept",
-    "for",
-    "emergencies."
+    "pig,",
+    "a",
+    "duck,",
+    "and",
+    "a",
+    "cow",
+    "reading",
+    "in",
+    "the",
+    "sun."
    ],
    "hl": [
     [
-     17,
-     1,
-     2
+     12,
+     0,
+     4
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    33.11,
+    41.4
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "kept__verb"
-   ],
-   "audio_src": "tts remy"
+    "duck__noun"
+   ]
   },
   {
-   "label": "soon",
-   "text": "Soon he became the best in the class.",
+   "label": "lives",
+   "text": "Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
    "words": [
-    "Soon",
-    "he",
-    "became",
+    "Chickens",
+    "and",
+    "rabbits",
+    "ran",
+    "for",
+    "their",
+    "lives,",
+    "but",
     "the",
-    "best",
-    "in",
+    "duck,",
     "the",
-    "class."
+    "pig,",
+    "and",
+    "the",
+    "cow",
+    "didn't",
+    "budge."
    ],
    "hl": [
     [
-     0,
-     1,
+     6,
+     2,
      3
     ]
    ],
    "audio": "a/set1_m2.mp3",
    "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    98.13,
+    110.68
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "soon__adv"
-   ],
-   "audio_src": "tts remy"
+    "lives__noun"
+   ]
   },
   {
-   "label": "duck",
-   "text": "\"You've got a long way to go,\" said the duck, without even bothering to look up.",
+   "label": "animals",
+   "text": "\"Educated animals... educated animals!\" the wolf repeated to himself.",
    "words": [
-    "\"You've",
-    "got",
-    "a",
-    "long",
-    "way",
-    "to",
-    "go,\"",
-    "said",
+    "\"Educated",
+    "animals...",
+    "educated",
+    "animals!\"",
     "the",
-    "duck,",
-    "without",
-    "even",
-    "bothering",
+    "wolf",
+    "repeated",
     "to",
-    "look",
-    "up."
+    "himself."
    ],
    "hl": [
     [
-     9,
-     1,
-     2
+     3,
+     2,
+     7
     ]
    ],
-   "audio": "a/set1.mp3",
+   "audio": "a/set1_m3.mp3",
    "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    177.07,
+    189.92
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "duck__noun"
-   ],
-   "check": {
-    "words": [
-     "You've",
-     "got",
-     "a",
-     "long",
-     "way",
-     "to",
-     "go,",
-     "said",
-     "the",
-     "duck,",
-     "without",
-     "even",
-     "bothering",
-     "to",
-     "look",
-     "up."
-    ],
-    "ids": [
-     921,
-     1053,
-     1392,
-     257,
-     890,
-     835,
-     284,
-     467,
-     11,
-     531,
-     262,
-     22045,
-     11,
-     1231,
-     772,
-     41656,
-     284,
-     804,
-     510,
-     13
-    ],
-    "wm": [
-     [
-      0,
-      1
-     ],
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      4
-     ],
-     [
-      5
-     ],
-     [
-      6
-     ],
-     [
-      7,
-      8
-     ],
-     [
-      9
-     ],
-     [
-      10
-     ],
-     [
-      11,
-      12
-     ],
-     [
-      13
-     ],
-     [
-      14
-     ],
-     [
-      15
-     ],
-     [
-      16
-     ],
-     [
-      17
-     ],
-     [
-      18,
-      19
-     ]
-    ],
-    "rv": [
-     {
-      "i": 2,
-      "ids": [
-       921,
-       1053,
-       1392,
-       26684,
-       890,
-       835,
-       284,
-       467,
-       11,
-       531,
-       262,
-       22045,
-       11,
-       1231,
-       772,
-       41656,
-       284,
-       804,
-       510,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        9
-       ],
-       [
-        10
-       ],
-       [
-        11,
-        12
-       ],
-       [
-        13
-       ],
-       [
-        14
-       ],
-       [
-        15
-       ],
-       [
-        16
-       ],
-       [
-        17
-       ],
-       [
-        18,
-        19
-       ]
-      ]
-     },
-     {
-      "i": 2,
-      "ids": [
-       921,
-       1053,
-       1392,
-       957,
-       890,
-       835,
-       284,
-       467,
-       11,
-       531,
-       262,
-       22045,
-       11,
-       1231,
-       772,
-       41656,
-       284,
-       804,
-       510,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        9
-       ],
-       [
-        10
-       ],
-       [
-        11,
-        12
-       ],
-       [
-        13
-       ],
-       [
-        14
-       ],
-       [
-        15
-       ],
-       [
-        16
-       ],
-       [
-        17
-       ],
-       [
-        18,
-        19
-       ]
-      ]
-     },
-     {
-      "i": 2,
-      "ids": [
-       921,
-       1053,
-       1392,
-       318,
-       890,
-       835,
-       284,
-       467,
-       11,
-       531,
-       262,
-       22045,
-       11,
-       1231,
-       772,
-       41656,
-       284,
-       804,
-       510,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        9
-       ],
-       [
-        10
-       ],
-       [
-        11,
-        12
-       ],
-       [
-        13
-       ],
-       [
-        14
-       ],
-       [
-        15
-       ],
-       [
-        16
-       ],
-       [
-        17
-       ],
-       [
-        18,
-        19
-       ]
-      ]
-     },
-     {
-      "i": 3,
-      "ids": [
-       921,
-       1053,
-       1392,
-       257,
-       2376,
-       835,
-       284,
-       467,
-       11,
-       531,
-       262,
-       22045,
-       11,
-       1231,
-       772,
-       41656,
-       284,
-       804,
-       510,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        9
-       ],
-       [
-        10
-       ],
-       [
-        11,
-        12
-       ],
-       [
-        13
-       ],
-       [
-        14
-       ],
-       [
-        15
-       ],
-       [
-        16
-       ],
-       [
-        17
-       ],
-       [
-        18,
-        19
-       ]
-      ]
-     },
-     {
-      "i": 4,
-      "ids": [
-       921,
-       1053,
-       1392,
-       257,
-       890,
-       26684,
-       284,
-       467,
-       11,
-       531,
-       262,
-       22045,
-       11,
-       1231,
-       772,
-       41656,
-       284,
-       804,
-       510,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        9
-       ],
-       [
-        10
-       ],
-       [
-        11,
-        12
-       ],
-       [
-        13
-       ],
-       [
-        14
-       ],
-       [
-        15
-       ],
-       [
-        16
-       ],
-       [
-        17
-       ],
-       [
-        18,
-        19
-       ]
-      ]
-     },
-     {
-      "i": 7,
-      "ids": [
-       921,
-       1053,
-       1392,
-       257,
-       890,
-       835,
-       284,
-       467,
-       11,
-       26684,
-       262,
-       22045,
-       11,
-       1231,
-       772,
-       41656,
-       284,
-       804,
-       510,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        9
-       ],
-       [
-        10
-       ],
-       [
-        11,
-        12
-       ],
-       [
-        13
-       ],
-       [
-        14
-       ],
-       [
-        15
-       ],
-       [
-        16
-       ],
-       [
-        17
-       ],
-       [
-        18,
-        19
-       ]
-      ]
-     }
-    ],
-    "ok": -2.5
-   }
+    "animals__noun"
+   ]
   },
   {
-   "label": "practiced",
-   "text": "He studied long and hard, reading lots of dusty old books, and he practiced and practiced until he could read without stopping.",
+   "label": "walked",
+   "text": "The wolf walked up to the farm gate and knocked.",
    "words": [
-    "He",
-    "studied",
-    "long",
+    "The",
+    "wolf",
+    "walked",
+    "up",
+    "to",
+    "the",
+    "farm",
+    "gate",
     "and",
-    "hard,",
-    "reading",
-    "lots",
-    "of",
-    "dusty",
-    "old",
-    "books,",
-    "and",
-    "he",
-    "practiced",
-    "and",
-    "practiced",
-    "until",
-    "he",
-    "could",
-    "read",
-    "without",
-    "stopping."
+    "knocked."
    ],
    "hl": [
     [
-     15,
-     1,
-     2
+     2,
+     4,
+     6
     ]
    ],
    "audio": "a/set1_m4.mp3",
    "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    336.31,
+    342.84
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "practiced__verb"
+    "walked__verb"
+   ]
+  },
+  {
+   "label": "storybook",
+   "text": "He counted the little money he had left, went to the bookshop, and bought a splendid new storybook.",
+   "words": [
+    "He",
+    "counted",
+    "the",
+    "little",
+    "money",
+    "he",
+    "had",
+    "left,",
+    "went",
+    "to",
+    "the",
+    "bookshop,",
+    "and",
+    "bought",
+    "a",
+    "splendid",
+    "new",
+    "storybook."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     17,
+     5,
+     9
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    401.39,
+    411.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "storybook__noun"
+   ]
+  },
+  {
+   "label": "travel",
+   "text": "\"We could travel around the world,\" added the duck.",
+   "words": [
+    "\"We",
+    "could",
+    "travel",
+    "around",
+    "the",
+    "world,\"",
+    "added",
+    "the",
+    "duck."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    544.41,
+    553.77
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "travel__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 137,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "kept__verb",
+   "soon__adv",
+   "duck__noun",
+   "practiced__verb"
+  ]
+ }
 }

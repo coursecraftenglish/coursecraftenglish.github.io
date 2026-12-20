@@ -3,698 +3,296 @@
  "title": "Chapter 1 Lesson 3 · How Plants Are Alike and Different",
  "book": "A Closer Look G2 (pgs. 39-43)",
  "date": "2026-11-15",
- "recording": "",
+ "recording": "Ethan_4_0",
  "lesson": "How Plants Are Alike and Different, Chapter 1 Lesson 3",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 69.9,
+  "wcpm": 50
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "roots__noun",
   "plants__noun",
-  "stay__verb"
+  "make__verb",
+  "food__noun",
+  "parents__noun",
+  "investigate__verb",
+  "dark__adj",
+  "paper__noun",
+  "thick__adj"
  ],
  "why": {
-  "roots__noun": "roots -> \"rules\" (1:03, proven: 2 recognisers + clip re-check)",
-  "plants__noun": "plants -> \"parents\" (1:36, proven: 2 recognisers + clip re-check)",
-  "stay__verb": "stay -> \"say\" (3:37, proven: 2 recognisers + clip re-check)"
+  "plants__noun": "plants: 3/3 (par=\"-\", ctc=\"plases\", zip=\"places\"); PAUSE 2.2s; clip re-check missed it (3:25)",
+  "make__verb": "make: 3/3 (par=\"away\", ctc=\"way\", zip=\"walter\"); RESTART; clip re-check missed it (2:44)",
+  "food__noun": "food: 3/3 (par=\"a\", ctc=\"check\", zip=\"youth\"); RESTART; clip re-check missed it (2:46)",
+  "parents__noun": "parents: 2/3 (ctc=\"pa\", zip=\"parlour\"); RESTART; clip re-check missed it (1:14)",
+  "investigate__verb": "investigate: 2/3 (ctc=\"as\", zip=\"this\"); fixed it: \"in\"; RESTART; clip re-check missed it (0:59)",
+  "dark__adj": "dark: 2/3 (ctc=\"six\", zip=\"it\"); RESTART; clip re-check missed it (3:32)",
+  "paper__noun": "paper: 3/3 (par=\"-\", ctc=\"at\", zip=\"if\"); PAUSE 2.0s; clip re-check missed it (0:16)",
+  "thick__adj": "thick: 3/3 (par=\"stamps\", ctc=\"stands\", zip=\"none\"); PAUSE 1.5s; clip re-check missed it (3:19)"
  },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "This Joshua tree and other plants in very dry places have few or no leaves.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set4.mp3",
-  "source": "remy tts",
-  "check": {
+ "queue": [
+  "tree__noun",
+  "roots__noun",
+  "parts__noun",
+  "seeds__noun",
+  "wet__adj",
+  "act__do",
+  "plant__noun",
+  "leaves__go_away",
+  "still__adj",
+  "put__verb",
+  "damp__adj",
+  "part__noun",
+  "grows__verb",
+  "stays__verb",
+  "draw__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "parts__noun",
+   "leaves__go_away",
+   "flowers__noun",
+   "animals__noun",
+   "places__noun"
+  ],
+  "why": "pattern -s on 8 doubted words: plants, parent, parts, leaves, flowers, animals, petals, places"
+ },
+ "sentence": null,
+ "evidence": {
+  "plants__noun": "a/set4_s5.mp3",
+  "make__verb": "a/set4_s3.mp3",
+  "food__noun": "a/set4_s3.mp3",
+  "parents__noun": "a/set4_s2.mp3",
+  "dark__adj": "a/set4_s6.mp3",
+  "paper__noun": "a/set4_s1.mp3",
+  "thick__adj": "a/set4_s4.mp3",
+  "investigate__verb": "a/set4_w_investigate.mp3"
+ },
+ "nosay": [
+  "parents__noun"
+ ],
+ "sentences": [
+  {
+   "label": "paper",
+   "text": "Put three bean seeds on a damp paper towel.",
+   "words": [
+    "Put",
+    "three",
+    "bean",
+    "seeds",
+    "on",
+    "a",
+    "damp",
+    "paper",
+    "towel."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set4_m1.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "evidence_span": [
+    10.45,
+    18.8
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "paper__noun"
+   ]
+  },
+  {
+   "label": "parents",
+   "text": "How are plants like their parents?",
+   "words": [
+    "How",
+    "are",
+    "plants",
+    "like",
+    "their",
+    "parents?"
+   ],
+   "hl": [
+    [
+     5,
+     2,
+     7
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "evidence_span": [
+    66.45,
+    76.32
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "parents__noun"
+   ]
+  },
+  {
+   "label": "make · food",
+   "text": "Plant parts may look different in different places, but the parts still help make food.",
+   "words": [
+    "Plant",
+    "parts",
+    "may",
+    "look",
+    "different",
+    "in",
+    "different",
+    "places,",
+    "but",
+    "the",
+    "parts",
+    "still",
+    "help",
+    "make",
+    "food."
+   ],
+   "hl": [
+    [
+     13,
+     0,
+     4
+    ],
+    [
+     14,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "evidence_span": [
+    153.53,
+    166.62
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "make__verb",
+    "food__noun"
+   ]
+  },
+  {
+   "label": "thick",
+   "text": "These plants store water in thick stems.",
+   "words": [
+    "These",
+    "plants",
+    "store",
+    "water",
+    "in",
+    "thick",
+    "stems."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set4_m4.mp3",
+   "evidence": "a/set4_s4.mp3",
+   "evidence_span": [
+    194.31,
+    201.7
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "thick__adj"
+   ]
+  },
+  {
+   "label": "plants",
+   "text": "This banana tree and other plants in very wet places have large leaves.",
    "words": [
     "This",
-    "Joshua",
+    "banana",
     "tree",
     "and",
     "other",
     "plants",
     "in",
     "very",
-    "dry",
+    "wet",
     "places",
     "have",
-    "few",
-    "or",
-    "no",
+    "large",
     "leaves."
    ],
-   "ids": [
-    770,
-    20700,
-    5509,
-    290,
-    584,
-    6134,
-    287,
-    845,
-    5894,
-    4113,
-    423,
-    1178,
-    393,
-    645,
-    5667,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      262,
-      20700,
-      5509,
-      290,
-      584,
-      6134,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      770,
-      17379,
-      5509,
-      290,
-      584,
-      6134,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      770,
-      20700,
-      262,
-      290,
-      584,
-      6134,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      770,
-      20700,
-      5509,
-      290,
-      262,
-      6134,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      770,
-      20700,
-      5509,
-      290,
-      584,
-      3397,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      770,
-      20700,
-      5509,
-      290,
-      584,
-      3352,
-      287,
-      845,
-      5894,
-      4113,
-      423,
-      1178,
-      393,
-      645,
-      5667,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set4_ev_sentence.mp3",
-  "evidence_span": [
-   185.85,
-   194.51
-  ],
-  "evidence_heard": "this jar tree and other plant is very glad places have two or no leaves"
- },
- "analysis": {
-  "accuracy": 69.9,
-  "wcpm": 50
- },
- "evidence": {
-  "roots__noun": "a/set4_s1.mp3",
-  "plants__noun": "a/set4_s2.mp3",
-  "stay__verb": "a/set4_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "roots",
-   "plants",
-   "stay"
-  ],
-  "dropped_candidates": [
-   "act",
-   "animals",
-   "bag",
-   "banana",
-   "bean",
-   "board",
-   "bulletin",
-   "change",
-   "classify",
-   "conclusions",
-   "damp",
-   "dark",
-   "different",
-   "dogs",
-   "down",
-   "draw",
-   "dry",
-   "during",
-   "flowers",
-   "food",
-   "forest",
-   "grow",
-   "grows",
-   "happened",
-   "investigate",
-   "joshua",
-   "leaves",
-   "light",
-   "little",
-   "paper",
-   "parent",
-   "parents",
-   "part",
-   "parts",
-   "passed",
-   "places",
-   "plant",
-   "put",
-   "seeds",
-   "stays",
-   "stems",
-   "store",
-   "survive",
-   "tape",
-   "thick",
-   "towel",
-   "trait",
-   "tree",
-   "water",
-   "way",
-   "wet"
-  ],
-  "old_words": [
-   "plants__noun",
-   "parts__noun",
-   "places__noun",
-   "classify__verb",
-   "flowers__noun"
-  ],
-  "check_page": "check-set4.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [
-  {
-   "label": "roots",
-   "text": "What happens to the roots if left in the dark?",
-   "words": [
-    "What",
-    "happens",
-    "to",
-    "the",
-    "roots",
-    "if",
-    "left",
-    "in",
-    "the",
-    "dark?"
-   ],
    "hl": [
     [
-     4,
+     5,
      3,
-     4
+     5
     ]
    ],
-   "audio": "a/set4_m1.mp3",
-   "evidence": "a/set4_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "roots__noun"
+   "audio": "a/set4_m5.mp3",
+   "evidence": "a/set4_s5.mp3",
+   "evidence_span": [
+    202.05,
+    208.82
    ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "plants",
-   "text": "Plants do the same thing.",
-   "words": [
-    "Plants",
-    "do",
-    "the",
-    "same",
-    "thing."
-   ],
-   "hl": [
-    [
-     0,
-     1,
-     2
-    ]
-   ],
-   "audio": "a/set4_m2.mp3",
-   "evidence": "a/set4_s2.mp3",
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "plants__noun"
-   ],
-   "audio_src": "tts remy"
+   ]
   },
   {
-   "label": "stay",
-   "text": "Plants can change to stay safe too.",
+   "label": "dark",
+   "text": "They get light in the thick, dark forest.",
    "words": [
-    "Plants",
-    "can",
-    "change",
-    "to",
-    "stay",
-    "safe",
-    "too."
+    "They",
+    "get",
+    "light",
+    "in",
+    "the",
+    "thick,",
+    "dark",
+    "forest."
    ],
    "hl": [
     [
-     4,
-     1,
-     2
+     6,
+     0,
+     4
     ]
    ],
-   "audio": "a/set4_m3.mp3",
-   "evidence": "a/set4_s3.mp3",
+   "audio": "a/set4_m6.mp3",
+   "evidence": "a/set4_s6.mp3",
+   "evidence_span": [
+    209.01,
+    216.27
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "stay__verb"
-   ],
-   "audio_src": "tts remy"
+    "dark__adj"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 83,
+  "sentence_only": [],
+  "check_page": "check-set4.html",
+  "old_words": [
+   "roots__noun",
+   "plants__noun",
+   "stay__verb"
+  ]
+ }
 }

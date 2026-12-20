@@ -3,28 +3,180 @@
  "title": "Chapter 1 Lesson 2 · Plants Make New Plants",
  "book": "A Closer Look G2 (pgs. 28-32)",
  "date": "2026-11-10",
- "recording": "",
+ "recording": "Blaze_2_0",
  "lesson": "Plants Make New Plants, Chapter 1 Lesson 2",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 73.7,
+  "wcpm": 30
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "think__verb",
-  "wet__adj",
-  "seeds__noun"
+  "pollen__noun",
+  "compare__verb",
+  "seeds__noun",
+  "drink__verb",
+  "seed__noun",
+  "flowers__noun",
+  "plants__noun",
+  "drawings__noun"
  ],
  "why": {
-  "think__verb": "think -> \"sing\" (0:26, proven: 2 recognisers + clip re-check)",
-  "seeds__noun": "seeds -> \"see\" (6:40, proven: 2 recognisers + clip re-check)",
-  "wet__adj": "wet -> \"when\" (2:11, proven: 2 recognisers + clip re-check)"
+  "pollen__noun": "pollen: 3/3 (par=\"poila\", ctc=\"poilet\", zip=\"poilet\"); RESTART; clip re-check missed it (4:41)",
+  "compare__verb": "compare: skipped 2/3 (ctc=\"-\", zip=\"-\"); RESTART; HELP: quiet voice 197.3-197.7s says \"here come on here come\"; clip re-check missed it (3:18)",
+  "seeds__noun": "seeds: 3/3 (par=\"seed\", ctc=\"seed\", zip=\"seed\"); HELP: quiet voice 323.8-324.1s says \"perfect his seat\"; clip re-check missed it (5:23)",
+  "drink__verb": "drink: 3/3 (par=\"mean\", ctc=\"mean\", zip=\"mean\"); RESTART; PAUSE 1.5s; HELP? quiet voice 352.8-353.1s (\"yeah stiff\"); clip re-check missed it (5:54)",
+  "seed__noun": "seed: 3/3 (par=\"seeds\", ctc=\"seeds\", zip=\"-\"); HELP: quiet voice 131.7-132.1s says \"let's see and see\"; clip re-check missed it (2:11)",
+  "flowers__noun": "flowers: 3/3 (par=\"plants\", ctc=\"time\", zip=\"pluck\"); RESTART (5:57)",
+  "plants__noun": "plants: 2/3 (ctc=\"plans\", zip=\"plant\"); clip re-check missed it (3:47)",
+  "drawings__noun": "drawings: 3/3 (par=\"draws\", ctc=\"back\", zip=\"fool\"); RESTART; HELP? quiet voice 178.2-178.6s (\"look\"); clip re-check missed it (3:00)"
  },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
+ "queue": [
+  "observe__verb",
+  "use__verb",
+  "lesson__noun",
+  "plant__noun",
+  "cycle__noun",
+  "birds__noun",
+  "lens__noun",
+  "wet__adj",
+  "seedling__noun",
+  "hand__noun",
+  "fruit__noun",
+  "dry__adj",
+  "communicate__verb",
+  "parts__noun",
+  "feel__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "flowers__noun",
+   "plants__noun",
+   "drawings__noun",
+   "parts__noun",
+   "fruits__noun",
+   "protects__verb"
+  ],
+  "why": "pattern -s on 10 doubted words: flowers, plants, drawings, plant, parts, feel, fingernail, fruits, protects, grows"
+ },
+ "sentence": null,
+ "evidence": {
+  "pollen__noun": "a/set2_s4.mp3",
+  "compare__verb": "a/set2_s3.mp3",
+  "seeds__noun": "a/set2_s5.mp3",
+  "drink__verb": "a/set2_s6.mp3",
+  "seed__noun": "a/set2_s1.mp3",
+  "flowers__noun": "a/set2_s6.mp3",
+  "drawings__noun": "a/set2_s2.mp3",
+  "plants__noun": "a/set2_w_plants.mp3"
+ },
+ "nosay": [
+  "pollen__noun"
+ ],
+ "sentences": [
+  {
+   "label": "seed",
+   "text": "Use your fingernail to open the wet seed.",
+   "words": [
+    "Use",
+    "your",
+    "fingernail",
+    "to",
+    "open",
+    "the",
+    "wet",
+    "seed."
+   ],
+   "hl": [
+    [
+     7,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    122.41,
+    132.99
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seed__noun"
+   ]
+  },
+  {
+   "label": "drawings",
+   "text": "Compare your two drawings.",
+   "words": [
+    "Compare",
+    "your",
+    "two",
+    "drawings."
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    174.65,
+    181.61
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "drawings__noun"
+   ]
+  },
+  {
+   "label": "compare",
+   "text": "Look at other wet and dry seeds to see how they compare.",
+   "words": [
+    "Look",
+    "at",
+    "other",
+    "wet",
+    "and",
+    "dry",
+    "seeds",
+    "to",
+    "see",
+    "how",
+    "they",
+    "compare."
+   ],
+   "hl": [
+    [
+     11,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    189.93,
+    199.34
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "compare__verb"
+   ]
+  },
+  {
+   "label": "pollen",
+   "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
    "words": [
     "Pollen",
     "is",
@@ -39,564 +191,109 @@
     "make",
     "seeds."
    ],
-   "ids": [
-    12868,
-    268,
-    318,
-    257,
-    23408,
-    11913,
-    2641,
-    262,
-    15061,
-    326,
-    5419,
-    787,
-    11904,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      745,
-      259,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      745,
-      346,
-      259,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      7633,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      1176,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      745,
-      268,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      279,
-      2518,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   281.35,
-   294.65
-  ],
-  "evidence_heard": "poilin is a keep pounder is the flower that help make seed"
- },
- "analysis": {
-  "accuracy": 73.7,
-  "wcpm": 30
- },
- "evidence": {
-  "think__verb": "a/set2_s1.mp3",
-  "wet__adj": "a/set2_s2.mp3",
-  "seeds__noun": "a/set2_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "think",
-   "seeds",
-   "wet"
-  ],
-  "dropped_candidates": [
-   "bean",
-   "birds",
-   "compare",
-   "cycle",
-   "draw",
-   "drawings",
-   "drink",
-   "dry",
-   "feel",
-   "fingernail",
-   "flowers",
-   "fruit",
-   "fruits",
-   "grows",
-   "hummingbirds",
-   "inside",
-   "lens",
-   "lesson",
-   "lima",
-   "needed",
-   "observe",
-   "parts",
-   "plant",
-   "plants",
-   "pollen",
-   "powder",
-   "protects",
-   "seed",
-   "sticky"
-  ],
-  "old_words": [
-   "seeds__noun",
-   "parts__noun",
-   "plants__noun",
-   "observe__verb"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [
-  {
-   "label": "think",
-   "text": "Where do you think the seeds in this plant are?",
-   "words": [
-    "Where",
-    "do",
-    "you",
-    "think",
-    "the",
-    "seeds",
-    "in",
-    "this",
-    "plant",
-    "are?"
-   ],
    "hl": [
     [
-     3,
      0,
-     2
-    ]
-   ],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "think__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "wet",
-   "text": "Use your fingernail to open the wet seed.",
-   "words": [
-    "Use",
-    "your",
-    "fingernail",
-    "to",
-    "open",
-    "the",
-    "wet",
-    "seed."
-   ],
-   "hl": [
-    [
-     6,
      2,
-     3
+     6
     ]
    ],
-   "audio": "a/set2_m2.mp3",
-   "evidence": "a/set2_s2.mp3",
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    278.69,
+    294.9
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "wet__adj"
-   ],
-   "audio_src": "tts remy"
+    "pollen__noun"
+   ]
   },
   {
    "label": "seeds",
-   "text": "How do seeds look?",
+   "text": "This part of the flower grows into a fruit with seeds.",
    "words": [
-    "How",
-    "do",
-    "seeds",
-    "look?"
+    "This",
+    "part",
+    "of",
+    "the",
+    "flower",
+    "grows",
+    "into",
+    "a",
+    "fruit",
+    "with",
+    "seeds."
    ],
    "hl": [
     [
-     2,
-     3,
-     4
+     10,
+     4,
+     5
     ]
    ],
-   "audio": "a/set2_m3.mp3",
-   "evidence": "a/set2_s3.mp3",
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    310.85,
+    324.88
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "seeds__noun"
+   ]
+  },
+  {
+   "label": "drink · flowers",
+   "text": "Hummingbirds drink nectar from flowers and move pollen from plant to plant.",
+   "words": [
+    "Hummingbirds",
+    "drink",
+    "nectar",
+    "from",
+    "flowers",
+    "and",
+    "move",
+    "pollen",
+    "from",
+    "plant",
+    "to",
+    "plant."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     1,
+     0,
+     5
+    ],
+    [
+     4,
+     6,
+     7
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    347.54,
+    362.62
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "drink__verb",
+    "flowers__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 64,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "think__verb",
+   "wet__adj",
+   "seeds__noun"
+  ]
+ }
 }

@@ -3,612 +3,126 @@
  "title": "Chapter 1 Lesson 2 · Plants Make New Plants",
  "book": "A Closer Look G2 (pgs. 28-35)",
  "date": "2026-11-07",
- "recording": "",
+ "recording": "Ethan_3_0 + Ethan_3_1",
  "lesson": "Plants Make New Plants, Chapter 1 Lesson 2",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "plant__noun",
-  "light__noun",
-  "seeds__noun",
-  "seed__noun"
- ],
- "why": {
-  "seed__noun": "seed -> \"sea\" (7:50, proven: 2 recognisers + clip re-check)",
-  "seeds__noun": "seeds -> \"seas\" (6:31, proven: 2 recognisers + clip re-check)",
-  "plant__noun": "plant -> \"plans\" (6:17, proven: 2 recognisers + clip re-check)",
-  "light__noun": "light -> \"like\" (6:23, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": {
-  "id": "r25-d",
-  "row": 25,
-  "title": "The d sound",
-  "how": "Say the d clearly, even at the end: food, day, cold, told.",
-  "tip": "Tap your tongue tip behind your top teeth with your voice on: d.",
-  "audio": "../../_lib/sounds/r25-d.mp3",
-  "big": "d",
-  "words": [
-   "seed__noun",
-   "seeds__noun"
-  ],
-  "why": "pattern dropped-sound on 2 proven words: seed, seeds"
- },
- "sentence": {
-  "text": "Pollen is a sticky powder inside the flower that helps make seeds.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set3.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Pollen",
-    "is",
-    "a",
-    "sticky",
-    "powder",
-    "inside",
-    "the",
-    "flower",
-    "that",
-    "helps",
-    "make",
-    "seeds."
-   ],
-   "ids": [
-    12868,
-    268,
-    318,
-    257,
-    23408,
-    11913,
-    2641,
-    262,
-    15061,
-    326,
-    5419,
-    787,
-    11904,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      9568,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9563,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      47725,
-      268,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      2927,
-      273,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      6340,
-      454,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      6340,
-      454,
-      318,
-      257,
-      23408,
-      11913,
-      2641,
-      262,
-      15061,
-      326,
-      5419,
-      787,
-      11904,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set3_ev_sentence.mp3",
-  "evidence_span": [
-   122.73,
-   128.99
-  ],
-  "evidence_heard": "bottomless is a sticky powder inside the flowur that help makes seed"
- },
  "analysis": {
   "accuracy": 77.6,
   "wcpm": 60
  },
- "evidence": {
-  "plant__noun": "a/set3_s1.mp3",
-  "light__noun": "a/set3_s2.mp3",
-  "seeds__noun": "a/set3_s3.mp3",
-  "seed__noun": "a/set3_s4.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "seeds__noun",
+  "seed__noun",
+  "place__noun",
+  "inside__adv",
+  "plant__noun",
+  "seedling__noun",
+  "pollen__noun",
+  "ripe__adj"
+ ],
+ "why": {
+  "seeds__noun": "seeds: 3/3 (par=\"seed\", ctc=\"see\", zip=\"seed\"); RESTART; PAUSE 1.8s; clip re-check missed it (2:28)",
+  "seed__noun": "seed: 3/3 (par=\"sleeve\", ctc=\"s\", zip=\"sweep\"); clip re-check missed it (0:23)",
+  "place__noun": "place: 2/3 (ctc=\"s\", zip=\"zest\"); fixed it: \"plant\"; RESTART; PAUSE 1.3s; clip re-check missed it (4:39)",
+  "inside__adv": "inside: 2/3 (ctc=\"right\", zip=\"-\"); RESTART; clip re-check missed it (3:56)",
+  "plant__noun": "plant: 3/3 (par=\"-\", ctc=\"my\", zip=\"i\"); PAUSE 1.4s; clip re-check missed it (3:55)",
+  "seedling__noun": "seedling: 2/3 (ctc=\"see\", zip=\"see\"); clip re-check missed it (6:49)",
+  "pollen__noun": "pollen: 1/3 (ctc=\"cattle\"); RESTART; clip re-check missed it (2:19)",
+  "ripe__adj": "ripe: 3/3 (par=\"ripped\", ctc=\"ripp\", zip=\"rich\"); PAUSE 1.7s; clip re-check missed it (3:28)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "seed",
-   "seeds",
-   "plant",
-   "light",
-   "cones"
-  ],
-  "dropped_candidates": [
-   "adult",
-   "anise",
-   "bean",
-   "bees",
-   "birds",
-   "cantaloupe",
-   "coat",
-   "coats",
-   "diagram",
-   "drawings",
-   "dry",
-   "essential",
-   "feel",
-   "fingernail",
-   "flower",
-   "food",
-   "fruit",
-   "fruits",
-   "grows",
-   "hand",
-   "hard",
-   "hummingbirds",
-   "inside",
-   "lab",
-   "learn",
-   "lens",
-   "lima",
-   "makes",
-   "move",
-   "moved",
-   "nectar",
-   "need",
-   "new",
-   "observe",
-   "part",
-   "parts",
-   "peanuts",
-   "place",
-   "plants",
-   "pollen",
-   "predict",
-   "protects",
-   "question",
-   "read",
-   "redwood",
-   "ride",
-   "ripe",
-   "same",
-   "seedling",
-   "shaped",
-   "shapes",
-   "sizes",
-   "sprouts",
-   "stick",
-   "tiny",
-   "together",
-   "use",
-   "uses",
-   "warm",
-   "wet",
-   "wind"
-  ],
-  "old_words": [
+ "queue": [
+  "part__noun",
+  "dry__adj",
+  "lens__noun",
+  "wet__adj",
+  "fruit__noun",
+  "coats__noun",
+  "hard__adv",
+  "adult__noun",
+  "feel__verb",
+  "use__verb",
+  "uses__verb",
+  "other__det",
+  "stick__noun",
+  "shell__noun",
+  "parts__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "lens__noun",
+   "drawings__noun",
    "seeds__noun",
-   "parts__noun",
-   "wet__adj",
-   "uses__verb"
+   "fruits__noun",
+   "flowers__noun"
   ],
-  "check_page": "check-set3.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 10 doubted words: plant, peanut, fruit, sizes, other, pine, flower, peanuts, hand, make"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "seeds__noun": "a/set3_s2.mp3",
+  "seed__noun": "a/set3_s1.mp3",
+  "place__noun": "a/set3_s5.mp3",
+  "inside__adv": "a/set3_s4.mp3",
+  "plant__noun": "a/set3_s4.mp3",
+  "seedling__noun": "a/set3_s6.mp3",
+  "ripe__adj": "a/set3_s3.mp3",
+  "pollen__noun": "a/set3_w_pollen.mp3"
+ },
+ "nosay": [
+  "pollen__noun",
+  "lens__noun"
+ ],
  "sentences": [
   {
-   "label": "plant",
-   "text": "The plant life cycle begins with a seed.",
+   "label": "seed",
+   "text": "Draw what you think is inside the seed.",
    "words": [
-    "The",
-    "plant",
-    "life",
-    "cycle",
-    "begins",
-    "with",
-    "a",
+    "Draw",
+    "what",
+    "you",
+    "think",
+    "is",
+    "inside",
+    "the",
     "seed."
    ],
    "hl": [
     [
-     1,
-     4,
-     5
+     7,
+     0,
+     4
     ]
    ],
    "audio": "a/set3_m1.mp3",
    "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    19.99,
+    25.16
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "plant__noun"
-   ],
-   "audio_src": "tts remy"
+    "seed__noun"
+   ]
   },
   {
-   "label": "light",
-   "text": "Seeds need a warm place, light, water, and food in order to grow.",
+   "label": "seeds",
+   "text": "It is needed to make seeds.",
    "words": [
-    "Seeds",
-    "need",
-    "a",
-    "warm",
-    "place,",
-    "light,",
-    "water,",
-    "and",
-    "food",
-    "in",
-    "order",
+    "It",
+    "is",
+    "needed",
     "to",
-    "grow."
+    "make",
+    "seeds."
    ],
    "hl": [
     [
@@ -619,26 +133,28 @@
    ],
    "audio": "a/set3_m2.mp3",
    "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    143.67,
+    149.72
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "light__noun"
-   ],
-   "audio_src": "tts remy"
+    "seeds__noun"
+   ]
   },
   {
-   "label": "seeds",
-   "text": "Adult pine trees make seeds in cones instead of flowers.",
+   "label": "ripe",
+   "text": "When the fruit is ripe, it can be picked.",
    "words": [
-    "Adult",
-    "pine",
-    "trees",
-    "make",
-    "seeds",
-    "in",
-    "cones",
-    "instead",
-    "of",
-    "flowers."
+    "When",
+    "the",
+    "fruit",
+    "is",
+    "ripe,",
+    "it",
+    "can",
+    "be",
+    "picked."
    ],
    "hl": [
     [
@@ -649,66 +165,134 @@
    ],
    "audio": "a/set3_m3.mp3",
    "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    203.17,
+    212.34
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "seeds__noun"
-   ],
-   "audio_src": "tts remy"
+    "ripe__adj"
+   ]
   },
   {
-   "label": "seed",
-   "text": "What will a pine seed grow into?",
+   "label": "inside · plant",
+   "text": "A seed has a very small new plant inside.",
    "words": [
-    "What",
-    "will",
-    "a",
-    "pine",
+    "A",
     "seed",
-    "grow",
-    "into?"
+    "has",
+    "a",
+    "very",
+    "small",
+    "new",
+    "plant",
+    "inside."
    ],
    "hl": [
     [
-     4,
-     3,
-     4
+     8,
+     2,
+     6
+    ],
+    [
+     7,
+     0,
+     5
     ]
    ],
    "audio": "a/set3_m4.mp3",
    "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    230.51,
+    237.64
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "seed__noun"
-   ],
-   "audio_src": "tts remy"
+    "inside__adv",
+    "plant__noun"
+   ]
   },
   {
-   "label": "cones",
-   "text": "Redwood trees take more than two years to make cones.",
+   "label": "place",
+   "text": "Other seeds stick to the fur of animals and get a ride to a new place.",
    "words": [
-    "Redwood",
-    "trees",
-    "take",
-    "more",
-    "than",
-    "two",
-    "years",
+    "Other",
+    "seeds",
+    "stick",
     "to",
-    "make",
-    "cones."
+    "the",
+    "fur",
+    "of",
+    "animals",
+    "and",
+    "get",
+    "a",
+    "ride",
+    "to",
+    "a",
+    "new",
+    "place."
    ],
    "hl": [
     [
-     9,
+     15,
      0,
-     1
+     5
     ]
    ],
    "audio": "a/set3_m5.mp3",
    "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    266.73,
+    280.54
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "place__noun"
+   ]
+  },
+  {
+   "label": "seedling",
+   "text": "The seedling grows into an adult pine tree.",
+   "words": [
+    "The",
+    "seedling",
+    "grows",
+    "into",
+    "an",
+    "adult",
+    "pine",
+    "tree."
+   ],
+   "hl": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "evidence_span": [
+    408.76,
+    416.09
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seedling__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 95,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": [
+   "plant__noun",
+   "light__noun",
+   "seeds__noun",
+   "seed__noun"
+  ]
+ }
 }

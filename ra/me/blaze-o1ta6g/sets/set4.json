@@ -3,830 +3,222 @@
  "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
  "book": "Wonders G3 Anthology (pgs. 74-87)",
  "date": "2026-11-20",
- "recording": "",
+ "recording": "Blaze_4_0.opus",
  "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
- "made": "2026-12-13",
- "show": 6,
- "words": [
-  "crackling__verb",
-  "design__verb",
-  "steam__noun",
-  "hot__adj",
-  "laughed__verb",
-  "another__det"
- ],
- "why": {
-  "steam__noun": "steam -> \"stream\" (7:35, proven: 2 recognisers + clip re-check)",
-  "crackling__verb": "crackling -> \"cracking\" (3:40, proven: 2 recognisers + clip re-check)",
-  "design__verb": "design -> \"decide\" (6:32, proven: 2 recognisers + clip re-check)",
-  "hot__adj": "hot -> \"hard\" (8:00, proven: 2 recognisers + clip re-check)",
-  "laughed__verb": "laughed -> \"left\" (14:54, proven: 2 recognisers + clip re-check)",
-  "another__det": "another -> \"and\" (22:09, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Could he invent an oil cup that oiled the engine while the train was running?",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set4.mp3",
-  "source": "narration allaboard-190c13",
-  "check": {
-   "words": [
-    "Could",
-    "he",
-    "invent",
-    "an",
-    "oil",
-    "cup",
-    "that",
-    "oiled",
-    "the",
-    "engine",
-    "while",
-    "the",
-    "train",
-    "was",
-    "running?"
-   ],
-   "ids": [
-    10347,
-    339,
-    8067,
-    281,
-    3056,
-    6508,
-    326,
-    3056,
-    276,
-    262,
-    3113,
-    981,
-    262,
-    4512,
-    373,
-    2491,
-    30
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15,
-     16
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      1234,
-      339,
-      8067,
-      281,
-      3056,
-      6508,
-      326,
-      3056,
-      276,
-      262,
-      3113,
-      981,
-      262,
-      4512,
-      373,
-      2491,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      10347,
-      26684,
-      8067,
-      281,
-      3056,
-      6508,
-      326,
-      3056,
-      276,
-      262,
-      3113,
-      981,
-      262,
-      4512,
-      373,
-      2491,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      10347,
-      281,
-      8067,
-      281,
-      3056,
-      6508,
-      326,
-      3056,
-      276,
-      262,
-      3113,
-      981,
-      262,
-      4512,
-      373,
-      2491,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      10347,
-      734,
-      8067,
-      281,
-      3056,
-      6508,
-      326,
-      3056,
-      276,
-      262,
-      3113,
-      981,
-      262,
-      4512,
-      373,
-      2491,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      10347,
-      339,
-      287,
-      281,
-      3056,
-      6508,
-      326,
-      3056,
-      276,
-      262,
-      3113,
-      981,
-      262,
-      4512,
-      373,
-      2491,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      10347,
-      339,
-      8067,
-      290,
-      3056,
-      6508,
-      326,
-      3056,
-      276,
-      262,
-      3113,
-      981,
-      262,
-      4512,
-      373,
-      2491,
-      30
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set4_ev_sentence.mp3",
-  "evidence_span": [
-   984.33,
-   1035.41
-  ],
-  "evidence_heard": "put an in the audio cough that and de engine while the tree was running"
- },
  "analysis": {
   "accuracy": 57.2,
   "wcpm": 21
  },
- "evidence": {
-  "crackling__verb": "a/set4_s1.mp3",
-  "design__verb": "a/set4_s2.mp3",
-  "steam__noun": "a/set4_s3.mp3",
-  "hot__adj": "a/set4_s4.mp3",
-  "laughed__verb": "a/set4_s5.mp3",
-  "another__det": "a/set4_s6.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "coal__noun",
+  "grease__verb",
+  "locomotive__noun",
+  "train__noun",
+  "feeding__verb",
+  "needed__verb",
+  "fast__adj",
+  "chug__verb"
+ ],
+ "why": {
+  "coal__noun": "coal: 3/3 (par=\"gotta\", ctc=\"car\", zip=\"-\"); RESTART; HELP: quiet voice 346.6-347.1s says \"come on copper\"; clip re-check missed it (5:47)",
+  "grease__verb": "grease: 3/3 (par=\"you\", ctc=\"greasy\", zip=\"greasy\"); RESTART; clip re-check missed it (10:22)",
+  "locomotive__noun": "locomotive: 3/3 (par=\"she\", ctc=\"cli\", zip=\"he\"); RESTART; PAUSE 1.9s; clip re-check missed it (7:11)",
+  "train__noun": "train: 2/3 (par=\"tree\", zip=\"tree\"); RESTART; HELP? quiet voice 614.8-615.0s (\"five thought\"); clip re-check missed it (10:15)",
+  "feeding__verb": "feeding: 3/3 (par=\"feet\", ctc=\"fe\", zip=\"parts\"); RESTART; HELP? quiet voice 918.5-918.8s (\"for buster\"); clip re-check missed it (15:19)",
+  "needed__verb": "needed: 3/3 (par=\"means\", ctc=\"a\", zip=\"smell\"); PAUSE 1.6s; HELP: quiet voice 1141.3-1141.4s says \"okay it's\"; clip re-check missed it (19:02)",
+  "fast__adj": "fast: 2/3 (ctc=\"f\", zip=\"fresh\"); RESTART; HELP: quiet voice 683.0-683.3s says \"as if fresh\"; clip re-check missed it (11:23)",
+  "chug__verb": "chug: 3/3 (par=\"charge\", ctc=\"judge\", zip=\"judge\"); RESTART; clip re-check missed it (21:11)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "steam",
-   "crackling",
-   "design",
-   "hot",
-   "laughed",
-   "another"
+ "queue": [
+  "run__verb",
+  "boy__noun",
+  "another__det",
+  "hopped__verb",
+  "come__verb",
+  "boiled__verb",
+  "face__noun",
+  "heat__noun",
+  "added__put_together",
+  "boiler__noun",
+  "joy__noun",
+  "rolled__verb",
+  "work__verb",
+  "letdown__noun",
+  "fire__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "hands__noun",
+   "engines__noun",
+   "wheels__noun",
+   "passengers__noun",
+   "brothers__noun",
+   "sisters__noun"
   ],
-  "dropped_candidates": [
-   "aboard",
-   "added",
-   "agreed",
-   "ain't",
-   "along",
-   "applied",
-   "ate",
-   "attached",
-   "bail",
-   "bearings",
-   "billowed",
-   "black",
-   "boiled",
-   "boiler",
-   "boiling",
-   "boss",
-   "boy",
-   "boys",
-   "breathing",
-   "brothers",
-   "buggy",
-   "called",
-   "canada",
-   "central",
-   "chug",
-   "chugged",
-   "cinders",
-   "clambered",
-   "clothes",
-   "coal",
-   "conductor",
-   "crawled",
-   "crossed",
-   "cup",
-   "dirty",
-   "down",
-   "drawing",
-   "drawings",
-   "drip",
-   "drips",
-   "eleven",
-   "elijah",
-   "engine",
-   "engineer",
-   "everyone",
-   "exciting",
-   "farms",
-   "fast",
-   "father",
-   "feeding",
-   "feet",
-   "finally",
-   "finished",
-   "fire",
-   "grass",
-   "grease",
-   "greased",
-   "grimy",
-   "gruffly",
-   "hands",
-   "hard",
-   "hated",
-   "he'll",
-   "heading",
-   "heat",
-   "hole",
-   "hopped",
-   "horse",
-   "hour",
-   "huffed",
-   "hurt",
-   "invent",
-   "invention",
-   "it's",
-   "joy",
-   "jumped",
-   "kalamazoo",
-   "kept",
-   "knew",
-   "letdown",
-   "lived",
-   "locomotive",
-   "looking",
-   "machinery",
-   "machines",
-   "mccoy",
-   "mechanical",
-   "metal",
-   "michigan",
-   "mind",
-   "model",
-   "monkey",
-   "monster",
-   "mowing",
-   "needed",
-   "night",
-   "often",
-   "oil",
-   "oiled",
-   "oiling",
-   "ontario",
-   "paid",
-   "parts",
-   "passengers",
-   "passing",
-   "patent",
-   "pennies",
-   "penny",
-   "pig",
-   "places",
-   "poured",
-   "protect",
-   "puffed",
-   "put",
-   "railroad",
-   "raw",
-   "ready",
-   "replied",
-   "rolled",
-   "rumbled",
-   "run",
-   "safer",
-   "saved",
-   "scooped",
-   "scotland",
-   "send",
-   "shovel",
-   "sisters",
-   "sixteen",
-   "slave",
-   "smallest",
-   "smelled",
-   "smoke",
-   "soot",
-   "sparked",
-   "spitting",
-   "stack",
-   "stayed",
-   "stop",
-   "stopped",
-   "surprisingly",
-   "sweat",
-   "takes",
-   "talk",
-   "talked",
-   "tall",
-   "tanked",
-   "that's",
-   "there's",
-   "thought",
-   "tinkering",
-   "told",
-   "train",
-   "train's",
-   "try",
-   "underground",
-   "waited",
-   "waiting",
-   "wanted",
-   "watched",
-   "wheels",
-   "wondered",
-   "work",
-   "worked",
-   "years"
-  ],
-  "old_words": [
-   "steam__noun",
-   "needed__verb",
-   "places__noun",
-   "parts__noun",
-   "engine__noun"
-  ],
-  "check_page": "check-set4.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 11 doubted words: work, hands, oil, engines, wheels, passengers, brothers, sisters, monster, places, pig"
+ },
+ "sentence": null,
+ "evidence": {
+  "coal__noun": "a/set4_s1.mp3",
+  "grease__verb": "a/set4_s4.mp3",
+  "locomotive__noun": "a/set4_s2.mp3",
+  "train__noun": "a/set4_s3.mp3",
+  "feeding__verb": "a/set4_s6.mp3",
+  "fast__adj": "a/set4_s5.mp3",
+  "needed__verb": "a/set4_w_needed.mp3",
+  "chug__verb": "a/set4_w_chug.mp3"
  },
  "nosay": [
-  "crackling__verb",
-  "design__verb",
-  "hot__adj"
+  "grease__verb",
+  "feeding__verb",
+  "chug__verb",
+  "engines__noun",
+  "passengers__noun"
  ],
  "sentences": [
   {
-   "label": "crackling",
-   "text": "His mind was crackling with ideas.",
+   "label": "coal",
+   "text": "“You shovel coal into the firebox,” replied the boss, slowly.",
    "words": [
-    "His",
-    "mind",
-    "was",
-    "crackling",
-    "with",
-    "ideas."
+    "“You",
+    "shovel",
+    "coal",
+    "into",
+    "the",
+    "firebox,”",
+    "replied",
+    "the",
+    "boss,",
+    "slowly."
    ],
    "hl": [
     [
-     3,
-     5,
-     6
+     2,
+     0,
+     4
     ]
    ],
    "audio": "a/set4_m1.mp3",
    "evidence": "a/set4_s1.mp3",
+   "evidence_span": [
+    341.47,
+    353.88
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "crackling__verb"
+    "coal__noun"
    ]
   },
   {
-   "label": "design",
-   "text": "He knew how to design them.",
+   "label": "locomotive",
+   "text": "The steam locomotive was exciting.",
    "words": [
-    "He",
-    "knew",
-    "how",
-    "to",
-    "design",
-    "them."
+    "The",
+    "steam",
+    "locomotive",
+    "was",
+    "exciting."
    ],
    "hl": [
     [
-     4,
      2,
-     3
+     0,
+     10
     ]
    ],
    "audio": "a/set4_m2.mp3",
    "evidence": "a/set4_s2.mp3",
+   "evidence_span": [
+    422.51,
+    439.9
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "design__verb"
+    "locomotive__noun"
    ]
   },
   {
-   "label": "steam",
-   "text": "When it had a head of steam, it was faster than a horse and buggy!",
+   "label": "train",
+   "text": "A boy was under the train.",
    "words": [
-    "When",
-    "it",
-    "had",
-    "a",
-    "head",
-    "of",
-    "steam,",
-    "it",
+    "A",
+    "boy",
     "was",
-    "faster",
-    "than",
-    "a",
-    "horse",
-    "and",
-    "buggy!"
+    "under",
+    "the",
+    "train."
+   ],
+   "hl": [
+    [
+     5,
+     2,
+     5
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "evidence_span": [
+    604.43,
+    616.12
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "train__noun"
+   ]
+  },
+  {
+   "label": "grease",
+   "text": "“That’s your grease monkey,” said the boss.",
+   "words": [
+    "“That’s",
+    "your",
+    "grease",
+    "monkey,”",
+    "said",
+    "the",
+    "boss."
+   ],
+   "hl": [
+    [
+     2,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set4_m4.mp3",
+   "evidence": "a/set4_s4.mp3",
+   "evidence_span": [
+    619.19,
+    627.64
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "grease__verb"
+   ]
+  },
+  {
+   "label": "fast",
+   "text": "Elijah baled in the coal as fast as he could.",
+   "words": [
+    "Elijah",
+    "baled",
+    "in",
+    "the",
+    "coal",
+    "as",
+    "fast",
+    "as",
+    "he",
+    "could."
    ],
    "hl": [
     [
@@ -835,87 +227,68 @@
      4
     ]
    ],
-   "audio": "a/set4_m3.mp3",
-   "evidence": "a/set4_s3.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "steam__noun"
-   ]
-  },
-  {
-   "label": "hot",
-   "text": "Feeding coal into the firebox was hot, hard work.",
-   "words": [
-    "Feeding",
-    "coal",
-    "into",
-    "the",
-    "firebox",
-    "was",
-    "hot,",
-    "hard",
-    "work."
-   ],
-   "hl": [
-    [
-     6,
-     2,
-     3
-    ]
-   ],
-   "audio": "a/set4_m4.mp3",
-   "evidence": "a/set4_s4.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "hot__adj"
-   ]
-  },
-  {
-   "label": "laughed",
-   "text": "They laughed.",
-   "words": [
-    "They",
-    "laughed."
-   ],
-   "hl": [
-    [
-     1,
-     1,
-     3
-    ]
-   ],
    "audio": "a/set4_m5.mp3",
    "evidence": "a/set4_s5.mp3",
+   "evidence_span": [
+    676.37,
+    688.64
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "laughed__verb"
+    "fast__adj"
    ]
   },
   {
-   "label": "another",
-   "text": "It chugged along for another half hour.",
+   "label": "feeding",
+   "text": "Elijah didn’t know which part he hated more—feeding the firebox or oiling the engine.",
    "words": [
-    "It",
-    "chugged",
-    "along",
-    "for",
-    "another",
-    "half",
-    "hour."
+    "Elijah",
+    "didn’t",
+    "know",
+    "which",
+    "part",
+    "he",
+    "hated",
+    "more—",
+    "feeding",
+    "the",
+    "firebox",
+    "or",
+    "oiling",
+    "the",
+    "engine."
    ],
    "hl": [
     [
-     4,
-     2,
-     3
+     8,
+     3,
+     7
     ]
    ],
    "audio": "a/set4_m6.mp3",
    "evidence": "a/set4_s6.mp3",
+   "evidence_span": [
+    911.19,
+    926.36
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "another__det"
+    "feeding__verb"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 260,
+  "sentence_only": [],
+  "check_page": "check-set4.html",
+  "old_words": [
+   "crackling__verb",
+   "design__verb",
+   "steam__noun",
+   "hot__adj",
+   "laughed__verb",
+   "another__det"
+  ]
+ }
 }

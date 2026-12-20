@@ -3,24 +3,89 @@
  "title": "Reading 4 · All Aboard! Elijah McCoy's Steam Engine",
  "book": "Wonders G3 Anthology (p. 81)",
  "date": "2026-11-22",
- "recording": "",
+ "recording": "Ellie_2_0",
  "lesson": "All Aboard! Elijah McCoy's Steam Engine, Reading 4",
- "made": "2026-12-13",
+ "analysis": {
+  "accuracy": 90.7,
+  "wcpm": 61
+ },
+ "made": "2026-12-20",
  "show": 5,
  "words": [
-  "boiler__noun"
+  "machinery__noun",
+  "boiled__verb",
+  "boiling__adj",
+  "boiler__noun",
+  "tricky__adj"
  ],
  "why": {
-  "boiler__noun": "boiler -> \"bowler\" (0:37, proven: 2 recognisers + clip re-check)"
+  "machinery__noun": "machinery: PAUSE 1.8s; HELP: quiet voice 30.6-31.5s says \"machine eh monsieur\" (0:32)",
+  "boiled__verb": "boiled: 3/3 (par=\"-\", ctc=\"bowed\", zip=\"boulded\"); clip re-check missed it (?)",
+  "boiling__adj": "boiling: 3/3 (par=\"-\", ctc=\"bowing\", zip=\"bowled\"); clip re-check missed it (?)",
+  "boiler__noun": "boiler: 3/3 (par=\"bowler\", ctc=\"bowler\", zip=\"bowler\"); clip re-check missed it (0:37)",
+  "tricky__adj": "tricky: 2/3 (ctc=\"sicky\", zip=\"sicky\"); clip re-check missed it (0:12)"
  },
  "queue": [],
- "sound": null,
- "sentence": {
-  "text": "The fire boiled the water.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "narration allaboard-190c13",
-  "check": {
+ "sound": {
+  "id": "r80-oi",
+  "row": 80,
+  "title": "oi, like in coin",
+  "how": "o and i together say oy: soil, coins, oil, boiler.",
+  "tip": "Round your lips, then smile: o-ee, oy.",
+  "audio": "../../_lib/sounds/r80-oi.mp3",
+  "big": "oi",
+  "words": [
+   "boiled__verb",
+   "boiling__adj",
+   "boiler__noun",
+   "soil__noun"
+  ],
+  "why": "pattern oi on 3 doubted words: boiled, boiling, boiler"
+ },
+ "sentence": null,
+ "evidence": {
+  "machinery__noun": "a/set2_s4.mp3",
+  "boiled__verb": "a/set2_s2.mp3",
+  "boiler__noun": "a/set2_s5.mp3",
+  "tricky__adj": "a/set2_s1.mp3",
+  "boiling__adj": "a/set2_s3.mp3"
+ },
+ "nosay": [
+  "machinery__noun",
+  "boiling__adj",
+  "tricky__adj"
+ ],
+ "sentences": [
+  {
+   "label": "tricky",
+   "text": "It was also tricky.",
+   "words": [
+    "It",
+    "was",
+    "also",
+    "tricky."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    10.93,
+    13.46
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tricky__adj"
+   ]
+  },
+  {
+   "label": "boiled",
+   "text": "The fire boiled the water.",
    "words": [
     "The",
     "fire",
@@ -28,99 +93,77 @@
     "the",
     "water."
    ],
-   "ids": [
-    383,
-    2046,
-    29939,
-    262,
-    1660,
-    13
-   ],
-   "wm": [
+   "hl": [
     [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4,
-     5
+     2,
+     2,
+     4
     ]
    ],
-   "rv": [
-    {
-     "i": 2,
-     "ids": [
-      383,
-      2046,
-      35737,
-      262,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4,
-       5
-      ]
-     ]
-    }
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    13.41,
+    15.84
    ],
-   "ok": -2.5
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "boiled__verb"
+   ]
   },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   13.51,
-   14.89
-  ],
-  "evidence_heard": "the firebox boiled the water"
- },
- "analysis": {
-  "accuracy": 90.7,
-  "wcpm": 61
- },
- "evidence": {
-  "boiler__noun": "a/set2_s1.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "boiler",
-   "wasn't"
-  ],
-  "dropped_candidates": [
-   "boiled",
-   "boiling",
-   "duck",
-   "tricky"
-  ],
-  "old_words": [
-   "boiler__noun"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [
+  {
+   "label": "boiling",
+   "text": "The boiling water made steam.",
+   "words": [
+    "The",
+    "boiling",
+    "water",
+    "made",
+    "steam."
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": null,
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "boiling__adj"
+   ]
+  },
+  {
+   "label": "machinery",
+   "text": "The steam worked the machinery.",
+   "words": [
+    "The",
+    "steam",
+    "worked",
+    "the",
+    "machinery."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     9
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    26.71,
+    33.88
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "machinery__noun"
+   ]
+  },
   {
    "label": "boiler",
    "text": "If the fire got too hot, the boiler might explode.",
@@ -139,16 +182,53 @@
    "hl": [
     [
      7,
-     1,
+     2,
      3
     ]
    ],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    33.85,
+    40.46
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "boiler__noun"
    ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "If it wasn't hot enough, the train wouldn't move.",
+   "words": [
+    "If",
+    "it",
+    "wasn't",
+    "hot",
+    "enough,",
+    "the",
+    "train",
+    "wouldn't",
+    "move."
+   ],
+   "hl": [],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    41.69,
+    48.41
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 8,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "boiler__noun"
+  ]
+ }
 }

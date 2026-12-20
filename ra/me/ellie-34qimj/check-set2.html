@@ -1,39 +1,63 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Check · Ellie · set 2</title>
-<style>*{box-sizing:border-box}body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:720px;margin:0 auto;padding:12px 12px 120px;background:#f6f3ee;color:#222}
-h1{font-size:20px;margin:6px 0}h2{font-size:16px;margin:20px 0 6px;color:#555}.top{font-size:14px;color:#444;margin:0 0 6px}
-.c{background:#fff;border:1px solid #e4dccd;border-radius:14px;padding:10px;margin:8px 0}.c.d{background:#fcfbf9}
-.r{display:flex;gap:10px;align-items:center}.pl{flex:none;width:52px;height:52px;border-radius:50%;border:none;background:#2f7de1;color:#fff;font-size:22px}.pl.on{background:#f39c12}.pl.no{background:#ccc;display:flex;align-items:center;justify-content:center}
-.t{flex:1;min-width:0}.w{font-size:21px;font-weight:700}.h{font-size:14px;color:#555}.x{color:#c0392b}.q{font-size:13.5px;color:#666;margin-top:2px}
-.b.ok{background:#d8f5e1;color:#1e7a3c}.b{font-size:11px;font-weight:600;background:#fff0c2;color:#8a6d00;padding:2px 7px;border-radius:9px;vertical-align:middle}
-.v{display:flex;gap:8px;margin-top:8px}.v button{flex:1;padding:10px;border-radius:11px;border:1px solid #ccc;background:#fff;font-size:15px}
-.v button.sel[data-v=keep],.v button.sel[data-v=add]{background:#27ae60;color:#fff;border-color:#27ae60}.v button.sel[data-v=remove],.v button.sel[data-v=out]{background:#7f8c8d;color:#fff;border-color:#7f8c8d}
-details{margin-top:6px}summary{font-size:12.5px;color:#888}.s{font-size:12px;color:#555}
-.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #ddd;padding:8px 12px;display:flex;gap:8px;align-items:center}
-.bar textarea{flex:1;height:52px;font-size:12px;border-radius:8px;border:1px solid #ccc;padding:5px}.bar button{padding:12px 16px;border-radius:11px;border:none;background:#222;color:#fff;font-size:15px}</style></head><body>
-<h1>Check · Ellie · set 2</h1><p class="top"><b>Reading 4 · All Aboard! Elijah McCoy&#x27;s Steam Engine</b><br>Each sentence: ▶ (blue) = the child’s own reading, ▶ (purple) = the model. Tap ▶ to hear Ellie’s own reading of each word. Keep or remove each word, then tap Copy and paste the line in the Claude chat.</p>
-<h2>On the page (1 sentence; words: boiler)</h2><div class="c k" data-w="boiler"><div class="w">boiler</div><div class="q" style="font-size:16px;color:#222;margin:4px 0">If the fire got too hot, the b<u class="x">oi</u>ler might explode.</div>
-<div class="r"><button class="pl" data-src="a/set2_s1.mp3">▶</button><div class="h">own reading</div>
-<button class="pl" style="background:#7a5af8" data-src="a/set2_m1.mp3">▶</button><div class="h">model</div></div>
-<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button></div></div>
-<h2>Removed, not proven (4)</h2><div class="c d" data-w="duck"><div class="r"><span class="pl no">–</span><div class="t"><div class="w">duck <span class="b">was on the page</span></div>
-<div class="h">book <b>duck</b> · heard <b class="x">duck</b></div><div class="q">not in this reading (carried over from an earlier set)</div></div></div>
-<div class="v"><button data-v="add">+ Add back</button><button data-v="out">Leave out</button></div></div><div class="c d" data-w="boiled"><div class="r"><span class="pl no">–</span><div class="t"><div class="w">boiled</div>
-<div class="h">book <b>boiled</b> · heard <b class="x">bowed</b></div><div class="q">no timing</div></div></div>
-<div class="v"><button data-v="add">+ Add back</button><button data-v="out">Leave out</button></div></div><div class="c d" data-w="boiling"><div class="r"><span class="pl no">–</span><div class="t"><div class="w">boiling</div>
-<div class="h">book <b>boiling</b> · heard <b class="x">bowling</b></div><div class="q">no timing</div></div></div>
-<div class="v"><button data-v="add">+ Add back</button><button data-v="out">Leave out</button></div></div><div class="c d" data-w="tricky"><div class="r"><button class="pl" data-src="a/set2_cands.mp3" data-a="0.0" data-b="2.5">▶</button><div class="t"><div class="w">tricky</div>
-<div class="h">book <b>tricky</b> · heard <b class="x">sicky</b> · 0:12</div><div class="q">clip re-check heard the book word; clip re-check did not hear the slip</div></div></div>
-<div class="v"><button data-v="add">+ Add back</button><button data-v="out">Leave out</button></div></div>
-<div class="bar"><textarea id="out" readonly></textarea><button id="cp">Copy</button></div>
-<audio id="au" preload="none"></audio>
-<script>const K='chk-Ellie-2';let V={};try{V=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
-const au=document.getElementById('au');let stopAt=null,cur=null;
-au.addEventListener('timeupdate',()=>{if(stopAt!=null&&au.currentTime>=stopAt){au.pause();stopAt=null}});au.addEventListener('pause',()=>{if(cur)cur.classList.remove('on')});
-document.querySelectorAll('button.pl').forEach(b=>b.onclick=()=>{if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');const src=b.dataset.src,a=b.dataset.a;
- const go=()=>{if(a!=null){au.currentTime=+a;stopAt=+b.dataset.b}else stopAt=null;au.play().catch(()=>{})};
- if(au.getAttribute('src')!==src){au.setAttribute('src',src);au.load();au.addEventListener('loadedmetadata',go,{once:true})}else go()});
-function draw(){document.querySelectorAll('.c[data-w]').forEach(c=>{const v=V[c.dataset.w];c.querySelectorAll('.v button').forEach(b=>b.classList.toggle('sel',b.dataset.v===v))});
- document.getElementById('out').value='Ellie set 2 check: '+(Object.keys(V).map(w=>w+'='+V[w]).join('; ')||'(nothing marked yet)')}
-document.querySelectorAll('.c[data-w]').forEach(c=>c.querySelectorAll('.v button').forEach(b=>b.onclick=()=>{V[c.dataset.w]=b.dataset.v;try{localStorage.setItem(K,JSON.stringify(V))}catch(e){}draw()}));
-document.getElementById('cp').onclick=()=>{const t=document.getElementById('out');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand('copy')}};draw();</script></body></html>
+<meta name="robots" content="noindex,nofollow"><title>Check - Ellie set 2</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:780px;margin:0 auto;padding:14px;background:#faf7f2;color:#222}
+h1{font-size:20px}h2{font-size:17px;margin-top:22px}.c{background:#fff;border:1px solid #e6dccb;border-radius:12px;padding:9px 12px;margin:8px 0}
+.c.on{border-color:#2b7;background:#f3fff7}.w{font-weight:600;font-size:16px}small{color:#777;font-weight:400}.q{font-size:17px;margin:6px 0;line-height:1.5}
+u.x{color:#d22;text-decoration-thickness:2px}.s{font-size:12.5px;color:#555;margin-top:3px}.h{font-size:12px;color:#666;margin:0 10px 0 4px}
+.r{display:flex;align-items:center;flex-wrap:wrap;gap:2px}button.pl{width:38px;height:38px;border-radius:50%;border:0;background:#2a7ae2;color:#fff;font-size:15px}button.pl.m{background:#7a5af8}
+button.pl.c2{width:32px;height:32px;font-size:13px}.b{font-size:11.5px;background:#fde6c4;color:#8a5300;padding:1px 6px;border-radius:8px;font-weight:400}
+.v{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.v button{padding:7px 10px;border-radius:10px;border:1px solid #ccc;background:#fff;font-size:13.5px}
+.v button.sel{background:#2b7;color:#fff;border-color:#2b7}.v input{flex:1;min-width:110px;padding:7px;border-radius:10px;border:1px solid #ccc}
+#out{width:100%;height:110px;font-size:12px}.top{font-size:13.5px;color:#444}li{margin:4px 0;font-size:14px}</style></head><body>
+<h1>Teacher check: Ellie · set 2 · Reading 4 · All Aboard! Elijah McCoy&#x27;s Steam Engine</h1>
+<p class="top">Rule (Omar, Dec 20, 2026): <b>if in doubt, it's in.</b> A word is a candidate when 3/3 or 2/3 recognisers heard something else, he restarted or fixed it,
+paused over 1 s before it, or a quiet second voice (a parent) said it first. Up to 8 words + 1 sound + 4-6 sentences go on the page; the rest is the queue.
+▶ blue = Ellie's own reading, ▶ purple = the model. Your verdict wins: tap, then copy the summary at the bottom into the Claude chat.</p>
+<h2>Sentences on the page (6)</h2><div class="c" data-w="sentence 1: tricky"><div class="w">1 · tricky</div>
+<div class="q">It was also <u class="x">tr</u>icky.</div><div class="r"><button class="pl" data-src="a/set2_s1.mp3">▶</button><span class="h">Ellie&#39;s reading</span>
+<button class="pl m" data-src="a/set2_m1.mp3">▶</button><span class="h">model</span></div>
+<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button><input placeholder="note"></div></div><div class="c" data-w="sentence 2: boiled"><div class="w">2 · boiled</div>
+<div class="q">The fire bo<u class="x">il</u>ed the water.</div><div class="r"><button class="pl" data-src="a/set2_s2.mp3">▶</button><span class="h">Ellie&#39;s reading</span>
+<button class="pl m" data-src="a/set2_m2.mp3">▶</button><span class="h">model</span></div>
+<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button><input placeholder="note"></div></div><div class="c" data-w="sentence 3: boiling"><div class="w">3 · boiling</div>
+<div class="q">The bo<u class="x">il</u>ing water made steam.</div><div class="r">
+<button class="pl m" data-src="a/set2_m3.mp3">▶</button><span class="h">model</span></div>
+<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button><input placeholder="note"></div></div><div class="c" data-w="sentence 4: machinery"><div class="w">4 · machinery</div>
+<div class="q">The steam worked the <u class="x">machinery</u>.</div><div class="r"><button class="pl" data-src="a/set2_s4.mp3">▶</button><span class="h">Ellie&#39;s reading</span>
+<button class="pl m" data-src="a/set2_m4.mp3">▶</button><span class="h">model</span></div>
+<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button><input placeholder="note"></div></div><div class="c" data-w="sentence 5: boiler"><div class="w">5 · boiler</div>
+<div class="q">If the fire got too hot, the bo<u class="x">i</u>ler might explode.</div><div class="r"><button class="pl" data-src="a/set2_s5.mp3">▶</button><span class="h">Ellie&#39;s reading</span>
+<button class="pl m" data-src="a/set2_m5.mp3">▶</button><span class="h">model</span></div>
+<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button><input placeholder="note"></div></div><div class="c" data-w="sentence 6: read smoothly"><div class="w">6 · read smoothly</div>
+<div class="q">If it wasn&#x27;t hot enough, the train wouldn&#x27;t move.</div><div class="r"><button class="pl" data-src="a/set2_s6.mp3">▶</button><span class="h">Ellie&#39;s reading</span>
+<button class="pl m" data-src="a/set2_m6.mp3">▶</button><span class="h">model</span></div>
+<div class="v"><button data-v="keep">✓ Keep</button><button data-v="remove">✗ Remove</button><input placeholder="note"></div></div>
+<h2>Words on the page (5)</h2><ul><li><b>machinery</b> (card: machinery__noun) · heard “-” · 0:32 · PAUSE 1.8s; HELP: quiet voice 30.6-31.5s says &quot;machine eh monsieur&quot;</li><li><b>boiled</b> (card: boiled__verb) · heard “bowed” · ? · 3/3 (par=&quot;-&quot;, ctc=&quot;bowed&quot;, zip=&quot;boulded&quot;); clip re-check missed it (2/3)</li><li><b>boiling</b> (card: boiling__adj) · heard “bowing” · ? · 3/3 (par=&quot;-&quot;, ctc=&quot;bowing&quot;, zip=&quot;bowled&quot;); clip re-check missed it (2/3)</li><li><b>boiler</b> (card: boiler__noun) · heard “bowler” · 0:37 · 3/3 (par=&quot;bowler&quot;, ctc=&quot;bowler&quot;, zip=&quot;bowler&quot;); clip re-check missed it (3/3)</li><li><b>tricky</b> (card: tricky__adj) · heard “sicky” · 0:12 · 2/3 (ctc=&quot;sicky&quot;, zip=&quot;sicky&quot;); clip re-check missed it (2/3)</li></ul><p><b>Sound:</b> oi · oi, like in coin — pattern oi on 3 doubted words: boiled, boiling, boiler; practice words: boiled, boiling, boiler, soil</p>
+<h2>Every candidate (8), strongest first</h2><div class="c k" data-w="the"><div class="w"><button class="pl c2" data-a="0.0" data-b="5.96">▶</button> the <small>score 5.75 · not a practice word: small word</small></div>
+<div class="s">heard “-” at 0:30 · RESTART (said &quot;to&quot; at 29.1s); HELP: quiet voice 29.6-30.0s says &quot;okay the&quot; · clip: “worked the machinery.” · 2 times</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k on" data-w="machinery"><div class="w"><button class="pl c2" data-a="6.36" data-b="11.46">▶</button> machinery <small>score 4.0 · ON THE PAGE</small></div>
+<div class="s">heard “-” at 0:32 · PAUSE 1.8s; HELP: quiet voice 30.6-31.5s says &quot;machine eh monsieur&quot; · clip: “the machinery. If the”</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k on" data-w="boiled"><div class="w"><span class="h">no timing</span> boiled <small>score 3.5 · ON THE PAGE</small></div>
+<div class="s">heard “bowed” at ? · 3/3 (par=&quot;-&quot;, ctc=&quot;bowed&quot;, zip=&quot;boulded&quot;); clip re-check missed it (2/3)</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k on" data-w="boiling"><div class="w"><span class="h">no timing</span> boiling <small>score 3.5 · ON THE PAGE</small></div>
+<div class="s">heard “bowing” at ? · 3/3 (par=&quot;-&quot;, ctc=&quot;bowing&quot;, zip=&quot;bowled&quot;); clip re-check missed it (2/3)</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k on" data-w="boiler"><div class="w"><button class="pl c2" data-a="11.86" data-b="16.06">▶</button> boiler <small>score 3.5 · ON THE PAGE</small></div>
+<div class="s">heard “bowler” at 0:37 · 3/3 (par=&quot;bowler&quot;, ctc=&quot;bowler&quot;, zip=&quot;bowler&quot;); clip re-check missed it (3/3) · clip: “hot, the boiler might explode.”</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k" data-w="wasn&#x27;t"><div class="w"><button class="pl c2" data-a="16.46" data-b="20.26">▶</button> wasn&#x27;t <small>score 3.5 · not a practice word: contraction/possessive</small></div>
+<div class="s">heard “was” at 0:43 · 3/3 (par=&quot;was&quot;, ctc=&quot;was&quot;, zip=&quot;was&quot;); clip re-check missed it (3/3) · clip: “If it wasn&#x27;t hot enough,”</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k" data-w="if"><div class="w"><button class="pl c2" data-a="20.66" data-b="22.7">▶</button> if <small>score 3.0 · not a practice word: small word</small></div>
+<div class="s">heard “-” at 0:42 · HELP: quiet voice 40.7-41.6s says &quot;it&quot; · clip: “If it wasn&#x27;t”</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div><div class="c k on" data-w="tricky"><div class="w"><button class="pl c2" data-a="23.1" data-b="26.82">▶</button> tricky <small>score 2.5 · ON THE PAGE</small></div>
+<div class="s">heard “sicky” at 0:12 · 2/3 (ctc=&quot;sicky&quot;, zip=&quot;sicky&quot;); clip re-check missed it (2/3) · clip: “was also tricky. The fire”</div>
+<div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div>
+<h2>Summary</h2><textarea id="out" readonly></textarea><button onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('out').value)">Copy</button>
+<audio id="au" preload="none"></audio><audio id="ca" preload="auto" src="a/set2_cands.mp3"></audio>
+<script>const au=document.getElementById('au'),ca=document.getElementById('ca');let stopAt=null;
+document.querySelectorAll('button.pl').forEach(b=>b.onclick=()=>{au.pause();ca.pause();if(b.dataset.src){au.src=b.dataset.src;au.play()}else{ca.currentTime=+b.dataset.a;stopAt=+b.dataset.b;ca.play()}});
+ca.ontimeupdate=()=>{if(stopAt!=null&&ca.currentTime>=stopAt){ca.pause();stopAt=null}};
+const K='chk14-Ellie-2';let V={};try{V=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function draw(){document.querySelectorAll('.c[data-w]').forEach(c=>{const w=c.dataset.w,v=V[w]||{};c.querySelectorAll('.v button').forEach(b=>b.classList.toggle('sel',b.dataset.v===v.v));const i=c.querySelector('input');if(i&&i.value!==(v.n||''))i.value=v.n||''});
+document.getElementById('out').value='Ellie set 2 check: '+Object.keys(V).map(w=>w+'='+(V[w].v||'?')+(V[w].n?' ('+V[w].n+')':'')).join('; ')}
+document.querySelectorAll('.c[data-w]').forEach(c=>{const w=c.dataset.w;c.querySelectorAll('.v button').forEach(b=>b.onclick=()=>{V[w]=V[w]||{};V[w].v=b.dataset.v;save()});
+const i=c.querySelector('input');if(i)i.oninput=()=>{V[w]=V[w]||{};V[w].n=i.value;save()}});
+function save(){try{localStorage.setItem(K,JSON.stringify(V))}catch(e){}draw()}draw();</script></body></html>

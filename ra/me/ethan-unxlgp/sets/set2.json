@@ -3,25 +3,51 @@
  "title": "Reading 2 · Yoon and the Jade Bracelet",
  "book": "Wonders G3 Anthology",
  "date": "2026-11-05",
- "recording": "",
+ "recording": "Ethan_2_0.opus",
  "lesson": "Yoon and the Jade Bracelet, Reading 2",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 80.8,
+  "wcpm": 76
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
+  "storybook__noun",
+  "older__adj",
+  "teacher__noun",
+  "meant__verb",
+  "wrapped__verb",
   "rope__noun",
   "asked__verb",
-  "sharing__verb",
-  "older__adj",
-  "heavy__adj"
+  "today__noun"
  ],
  "why": {
-  "rope__noun": "rope -> \"row\" (5:15, proven: 2 recognisers + clip re-check)",
-  "older__adj": "older -> \"old\" (7:43, proven: 2 recognisers + clip re-check)",
-  "asked__verb": "asked -> \"said\" (6:00, proven: 2 recognisers + clip re-check)",
-  "sharing__verb": "sharing -> \"sherry\" (7:36, proven: 2 recognisers + clip re-check)",
-  "heavy__adj": "heavy -> \"heavier\" (9:37, proven: 2 recognisers + clip re-check)"
+  "storybook__noun": "storybook: 3/3 (par=\"story\", ctc=\"sorible\", zip=\"story\"); RESTART; clip re-check missed it (10:12)",
+  "older__adj": "older: 3/3 (par=\"old\", ctc=\"old\", zip=\"old\"); clip re-check missed it (7:43)",
+  "teacher__noun": "teacher: 3/3 (par=\"you\", ctc=\"teachers\", zip=\"teach\"); RESTART; clip re-check missed it (11:49)",
+  "meant__verb": "meant: 3/3 (par=\"me\", ctc=\"when\", zip=\"green\"); RESTART; clip re-check missed it (3:37)",
+  "wrapped__verb": "wrapped: 3/3 (par=\"rat\", ctc=\"right\", zip=\"right\"); RESTART; clip re-check missed it (1:36)",
+  "rope__noun": "rope: 3/3 (par=\"world\", ctc=\"ro\", zip=\"walk\"); clip re-check missed it (0:47)",
+  "asked__verb": "asked: 3/3 (par=\"said\", ctc=\"-\", zip=\"-\"); HELP? quiet voice 638.5-638.6s (\"you he said\"); clip re-check missed it (10:38)",
+  "today__noun": "today: 3/3 (par=\"a\", ctc=\"aday\", zip=\"but\"); RESTART; clip re-check missed it (6:44)"
  },
- "queue": [],
+ "queue": [
+  "girl__noun",
+  "smiled__verb",
+  "fit__verb",
+  "thin__adj",
+  "own__adj",
+  "other__det",
+  "jump__verb",
+  "wanted__verb",
+  "mother__noun",
+  "liked__verb",
+  "wearing__verb",
+  "look__verb",
+  "take__verb",
+  "came__verb",
+  "watched__verb"
+ ],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -31,656 +57,28 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "rope__noun",
-   "older__adj"
+   "wanted__verb",
+   "liked__verb",
+   "turned__verb",
+   "longed__verb",
+   "gathered__verb"
   ],
-  "why": "pattern dropped-sound on 4 proven words: yoon, rope, older, worried"
+  "why": "pattern -ed on 9 doubted words: tricked, wanted, liked, look, turned, longed, gathered, freckle, add"
  },
- "sentence": {
-  "text": "“So tell me about the inside of this bracelet,” she asked the older girl.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "So",
-    "tell",
-    "me",
-    "about",
-    "the",
-    "inside",
-    "of",
-    "this",
-    "bracelet,",
-    "she",
-    "asked",
-    "the",
-    "older",
-    "girl."
-   ],
-   "ids": [
-    1406,
-    1560,
-    502,
-    546,
-    262,
-    2641,
-    286,
-    428,
-    42893,
-    11,
-    673,
-    1965,
-    262,
-    4697,
-    2576,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8,
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      26684,
-      1560,
-      502,
-      546,
-      262,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1406,
-      1560,
-      616,
-      546,
-      262,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      1406,
-      1560,
-      616,
-      546,
-      262,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      1406,
-      1560,
-      502,
-      546,
-      257,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      1406,
-      1560,
-      502,
-      546,
-      257,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      1406,
-      1560,
-      502,
-      546,
-      640,
-      2641,
-      286,
-      428,
-      42893,
-      11,
-      673,
-      1965,
-      262,
-      4697,
-      2576,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   738.11,
-   744.53
-  ],
-  "evidence_heard": "so tell me about the sech of this basket she ask the older girl"
- },
- "analysis": {
-  "accuracy": 80.8,
-  "wcpm": 76
- },
+ "sentence": null,
  "evidence": {
+  "storybook__noun": "a/set2_s4.mp3",
+  "older__adj": "a/set2_s3.mp3",
+  "teacher__noun": "a/set2_s6.mp3",
+  "wrapped__verb": "a/set2_s2.mp3",
   "rope__noun": "a/set2_s1.mp3",
-  "asked__verb": "a/set2_s2.mp3",
-  "sharing__verb": "a/set2_s3.mp3",
-  "older__adj": "a/set2_s4.mp3",
-  "heavy__adj": "a/set2_s5.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "yoon",
-   "rope",
-   "older",
-   "asked",
-   "sharing",
-   "heavy",
-   "worried"
-  ],
-  "dropped_candidates": [
-   "add",
-   "aha",
-   "another",
-   "arm",
-   "awhile",
-   "bed",
-   "belongs",
-   "birthday",
-   "book",
-   "bracelet",
-   "cat",
-   "check",
-   "class",
-   "classroom",
-   "color",
-   "daughter",
-   "ear",
-   "end",
-   "etched",
-   "eyes",
-   "fit",
-   "fool",
-   "found",
-   "freckle",
-   "friends",
-   "gasped",
-   "gathered",
-   "gem",
-   "girl",
-   "girl's",
-   "green",
-   "grew",
-   "hand",
-   "happen",
-   "held",
-   "helen",
-   "hoping",
-   "inside",
-   "instead",
-   "jade",
-   "jump",
-   "korean",
-   "later",
-   "laughed",
-   "liked",
-   "longed",
-   "meant",
-   "mine",
-   "morning",
-   "mother",
-   "now",
-   "oh",
-   "own",
-   "part",
-   "past",
-   "perfectly",
-   "pest",
-   "ponytail",
-   "present",
-   "pushed",
-   "ran",
-   "rang",
-   "reached",
-   "repeated",
-   "sang",
-   "sat",
-   "says",
-   "school",
-   "sent",
-   "shining",
-   "show",
-   "shrugged",
-   "silly",
-   "singing",
-   "slid",
-   "slipped",
-   "slower",
-   "smiled",
-   "smiling",
-   "smooth",
-   "songs",
-   "story",
-   "storybook",
-   "symbol",
-   "symbols",
-   "teacher",
-   "teacher's",
-   "teary",
-   "thin",
-   "today",
-   "tricked",
-   "trickster",
-   "tried",
-   "true",
-   "tugging",
-   "turn",
-   "turned",
-   "waited",
-   "wanted",
-   "watched",
-   "wearing",
-   "whispered",
-   "wisdom",
-   "wise",
-   "wish",
-   "wishes",
-   "worry",
-   "wrapped",
-   "wrong",
-   "yard"
-  ],
-  "old_words": [
-   "bracelet__noun",
-   "rope__noun",
-   "asked__verb",
-   "jade__noun",
-   "older__adj"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "asked__verb": "a/set2_s5.mp3",
+  "meant__verb": "a/set2_w_meant.mp3",
+  "today__noun": "a/set2_w_today.mp3"
  },
  "nosay": [
-  "heavy__adj"
+  "storybook__noun",
+  "meant__verb"
  ],
  "sentences": [
   {
@@ -703,74 +101,53 @@
     [
      10,
      2,
-     3
+     4
     ]
    ],
    "audio": "a/set2_m1.mp3",
    "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    42.31,
+    47.72
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "rope__noun"
-   ],
-   "audio_src": "tts remy"
+   ]
   },
   {
-   "label": "asked",
-   "text": "“Well ... then how can we be friends?” the older girl asked.",
+   "label": "wrapped",
+   "text": "She handed me something thin and flat wrapped in pretty paper.",
    "words": [
-    "“Well ...",
-    "then",
-    "how",
-    "can",
-    "we",
-    "be",
-    "friends?”",
-    "the",
-    "older",
-    "girl",
-    "asked."
+    "She",
+    "handed",
+    "me",
+    "something",
+    "thin",
+    "and",
+    "flat",
+    "wrapped",
+    "in",
+    "pretty",
+    "paper."
    ],
    "hl": [
     [
-     10,
+     7,
      0,
-     1
+     7
     ]
    ],
    "audio": "a/set2_m2.mp3",
    "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    89.97,
+    99.43
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "asked__verb"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "sharing",
-   "text": "But sharing it did not seem right.",
-   "words": [
-    "But",
-    "sharing",
-    "it",
-    "did",
-    "not",
-    "seem",
-    "right."
-   ],
-   "hl": [
-    [
-     1,
-     4,
-     5
-    ]
-   ],
-   "audio": "a/set2_m3.mp3",
-   "evidence": "a/set2_s3.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "sharing__verb"
-   ],
-   "audio_src": "tts remy"
+    "wrapped__verb"
+   ]
   },
   {
    "label": "older",
@@ -800,68 +177,134 @@
      5
     ]
    ],
-   "audio": "a/set2_m4.mp3",
-   "evidence": "a/set2_s4.mp3",
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    461.97,
+    471.72
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "older__adj"
-   ],
-   "audio_src": "tts remy"
+   ]
   },
   {
-   "label": "heavy",
-   "text": "All morning my heart was heavy with worry.",
+   "label": "storybook",
+   "text": "I was just like the silly girl in my storybook.",
    "words": [
-    "All",
-    "morning",
-    "my",
-    "heart",
+    "I",
     "was",
-    "heavy",
-    "with",
-    "worry."
+    "just",
+    "like",
+    "the",
+    "silly",
+    "girl",
+    "in",
+    "my",
+    "storybook."
    ],
    "hl": [
     [
+     9,
      5,
-     4,
+     9
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    608.65,
+    612.86
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "storybook__noun"
+   ]
+  },
+  {
+   "label": "asked",
+   "text": "“Do you have something that belongs to Yoon?” my teacher asked her.",
+   "words": [
+    "“Do",
+    "you",
+    "have",
+    "something",
+    "that",
+    "belongs",
+    "to",
+    "Yoon?”",
+    "my",
+    "teacher",
+    "asked",
+    "her."
+   ],
+   "hl": [
+    [
+     10,
+     0,
      5
     ]
    ],
    "audio": "a/set2_m5.mp3",
    "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    634.77,
+    640.21
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "heavy__adj"
-   ],
-   "audio_src": "tts remy"
+    "asked__verb"
+   ]
   },
   {
-   "label": "worried",
-   "text": "I worried I would never get my bracelet back.",
+   "label": "teacher",
+   "text": "“Now you tell me about this bracelet,” my teacher said to the older girl.",
    "words": [
-    "I",
-    "worried",
-    "I",
-    "would",
-    "never",
-    "get",
+    "“Now",
+    "you",
+    "tell",
+    "me",
+    "about",
+    "this",
+    "bracelet,”",
     "my",
-    "bracelet",
-    "back."
+    "teacher",
+    "said",
+    "to",
+    "the",
+    "older",
+    "girl."
    ],
    "hl": [
     [
-     1,
+     8,
      6,
      7
     ]
    ],
    "audio": "a/set2_m6.mp3",
    "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    705.57,
+    712.07
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "teacher__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 185,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "rope__noun",
+   "asked__verb",
+   "sharing__verb",
+   "older__adj",
+   "heavy__adj"
+  ]
+ }
 }
