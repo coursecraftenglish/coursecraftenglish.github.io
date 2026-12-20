@@ -1,0 +1,21 @@
+{
+ "key": "protected__verb",
+ "word": "protected",
+ "exact_form": "protected",
+ "headword": "protect",
+ "part_of_speech": "verb",
+ "definition": "kept safe from harm",
+ "example": "The baby bird is protected by its mother.",
+ "sense_note": "Meaning: kept safe from harm",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

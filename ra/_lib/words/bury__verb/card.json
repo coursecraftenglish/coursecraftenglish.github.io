@@ -1,0 +1,21 @@
+{
+ "key": "bury__verb",
+ "word": "bury",
+ "exact_form": "bury",
+ "headword": "bury",
+ "part_of_speech": "verb",
+ "definition": "to put something under the ground",
+ "example": "The squirrel likes to bury nuts.",
+ "sense_note": "Meaning: to put something under the ground",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

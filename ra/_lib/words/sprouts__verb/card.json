@@ -1,0 +1,21 @@
+{
+ "key": "sprouts__verb",
+ "word": "sprouts",
+ "exact_form": "sprouts",
+ "headword": "sprout",
+ "part_of_speech": "verb",
+ "definition": "starts to grow out of a seed",
+ "example": "The seed sprouts in the wet soil.",
+ "sense_note": "Meaning: starts to grow out of a seed",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

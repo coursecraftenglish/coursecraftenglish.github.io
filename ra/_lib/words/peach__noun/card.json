@@ -1,0 +1,21 @@
+{
+ "key": "peach__noun",
+ "word": "peach",
+ "exact_form": "peach",
+ "headword": "peach",
+ "part_of_speech": "noun",
+ "definition": "a soft, sweet, round fruit with fuzzy skin",
+ "example": "The peach is soft and juicy.",
+ "sense_note": "Meaning: a soft, sweet, round fruit with fuzzy skin",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

@@ -1,0 +1,21 @@
+{
+ "key": "peas__noun",
+ "word": "peas",
+ "exact_form": "peas",
+ "headword": "pea",
+ "part_of_speech": "noun",
+ "definition": "small round green seeds you can eat",
+ "example": "I eat peas with my dinner.",
+ "sense_note": "Meaning: small round green seeds you can eat",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}

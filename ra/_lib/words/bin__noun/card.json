@@ -1,0 +1,21 @@
+{
+ "key": "bin__noun",
+ "word": "bin",
+ "exact_form": "bin",
+ "headword": "bin",
+ "part_of_speech": "noun",
+ "definition": "a big box to keep things in",
+ "example": "Put the toys in the bin.",
+ "sense_note": "Meaning: a big box to keep things in",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "Nano Banana Pro (Higgsfield, Unlimited), 2026-12-20"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "Remy (ElevenLabs, text2speech_v2), 2026-12-20, checked by Parakeet",
+  "voice": "Remy"
+ },
+ "say": null
+}
