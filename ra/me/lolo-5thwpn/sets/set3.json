@@ -3,378 +3,276 @@
  "title": "Chapter 2 Lesson 1 · Flowers, Fruits, and Seeds",
  "book": "A Closer Look G1 (pgs. 54-57)",
  "date": "2026-11-13",
- "recording": "",
+ "recording": "2026-11-13 ACL G1 reading",
  "lesson": "Flowers, Fruits, and Seeds, Chapter 2 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "seeds__noun"
- ],
- "why": {
-  "seeds__noun": "seeds -> \"see\" (1:26, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Seeds have parts to help them grow.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set3.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Seeds",
-    "have",
-    "parts",
-    "to",
-    "help",
-    "them",
-    "grow."
-   ],
-   "ids": [
-    41833,
-    423,
-    3354,
-    284,
-    1037,
-    606,
-    1663,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      9403,
-      423,
-      3354,
-      284,
-      1037,
-      606,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9403,
-      423,
-      3354,
-      284,
-      1037,
-      606,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9403,
-      423,
-      3354,
-      284,
-      1037,
-      606,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9403,
-      423,
-      3354,
-      284,
-      1037,
-      606,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9403,
-      423,
-      3354,
-      284,
-      1037,
-      606,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      9403,
-      423,
-      3354,
-      284,
-      1037,
-      606,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set3_ev_sentence.mp3",
-  "evidence_span": [
-   80.11,
-   85.49
-  ],
-  "evidence_heard": "seed help part to help them grow"
- },
  "analysis": {
   "accuracy": 84.6,
   "wcpm": 64
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "protected__verb",
+  "wind__noun",
+  "parts__noun",
+  "different__adj",
+  "juicy__adj",
+  "plants__noun",
+  "new__adj",
+  "places__noun"
+ ],
+ "why": {
+  "protected__verb": "protected: 2/3 (ctc=\"protecting\", zip=\"protecting\"); RESTART; clip re-check missed it (0:33)",
+  "wind__noun": "wind: 2/3 (ctc=\"my\", zip=\"my\"); RESTART; clip re-check missed it (1:42)",
+  "parts__noun": "parts: 2/3 (ctc=\"part\", zip=\"part\"); clip re-check missed it (0:09)",
+  "different__adj": "different: RESTART (0:13)",
+  "juicy__adj": "juicy: fixed it: \"juices\"; RESTART (0:50)",
+  "plants__noun": "plants: 2/3 (ctc=\"ct\", zip=\"plant\"); clip re-check missed it (0:40)",
+  "new__adj": "new: RESTART (1:59)",
+  "places__noun": "places: RESTART (2:00)"
+ },
+ "queue": [
+  "came__verb",
+  "shapes__noun",
+  "need__verb",
+  "warm__adj",
+  "place__noun"
+ ],
+ "sound": {
+  "id": "r84-silent-e",
+  "row": 84,
+  "title": "Silent e: the vowel says its name",
+  "how": "A silent e at the end makes the vowel say its name: hop, hope; tap, tape.",
+  "tip": "The e makes no sound. Say the long vowel: m-ay-k, make.",
+  "audio": "../../_lib/sounds/r84-silent-e.mp3",
+  "big": "e",
+  "words": [
+   "came__verb",
+   "shapes__noun",
+   "made__verb",
+   "makes__verb",
+   "sometimes__adv",
+   "place__noun"
+  ],
+  "why": "pattern e on 3 doubted words: sizes, came, shapes"
+ },
+ "sentence": null,
  "evidence": {
-  "seeds__noun": "a/set3_s1.mp3"
+  "protected__verb": "a/set3_s3.mp3",
+  "wind__noun": "a/set3_s5.mp3",
+  "parts__noun": "a/set3_s1.mp3",
+  "different__adj": "a/set3_s2.mp3",
+  "juicy__adj": "a/set3_s4.mp3",
+  "plants__noun": "a/set3_s3.mp3",
+  "new__adj": "a/set3_s6.mp3",
+  "places__noun": "a/set3_s6.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "seeds"
-  ],
-  "dropped_candidates": [
-   "air",
-   "colored",
-   "fruits",
-   "infer",
-   "national",
-   "need",
-   "observe",
-   "parts",
-   "place",
-   "plants",
-   "protected",
-   "roots",
-   "shapes",
-   "sizes",
-   "strawberry",
-   "thick",
-   "thin",
-   "warm",
-   "water",
-   "wind",
-   "words"
-  ],
-  "old_words": [
-   "seeds__noun",
-   "fruits__noun"
-  ],
-  "check_page": "check-set3.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "protected__verb",
+  "juicy__adj"
+ ],
  "sentences": [
   {
-   "label": "seeds",
-   "text": "Seeds do not always grow in the same place as the plant they came from.",
+   "label": "parts",
+   "text": "Living things are made of parts.",
    "words": [
-    "Seeds",
-    "do",
-    "not",
-    "always",
-    "grow",
-    "in",
-    "the",
-    "same",
-    "place",
-    "as",
-    "the",
-    "plant",
-    "they",
-    "came",
-    "from."
+    "Living",
+    "things",
+    "are",
+    "made",
+    "of",
+    "parts."
    ],
    "hl": [
     [
-     0,
-     3,
-     4
+     5,
+     4,
+     5
     ]
    ],
    "audio": "a/set3_m1.mp3",
    "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    7.41,
+    10.74
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "seeds__noun"
+    "parts__noun"
+   ]
+  },
+  {
+   "label": "different",
+   "text": "Plants have different parts.",
+   "words": [
+    "Plants",
+    "have",
+    "different",
+    "parts."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     2,
+     8,
+     9
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    10.29,
+    15.33
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "different__adj"
+   ]
+  },
+  {
+   "label": "protected · plants",
+   "text": "Seeds are protected by the fruit of some plants.",
+   "words": [
+    "Seeds",
+    "are",
+    "protected",
+    "by",
+    "the",
+    "fruit",
+    "of",
+    "some",
+    "plants."
+   ],
+   "hl": [
+    [
+     2,
+     7,
+     9
+    ],
+    [
+     8,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    30.47,
+    41.48
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "protected__verb",
+    "plants__noun"
+   ]
+  },
+  {
+   "label": "juicy",
+   "text": "Fruits can be juicy and good to eat.",
+   "words": [
+    "Fruits",
+    "can",
+    "be",
+    "juicy",
+    "and",
+    "good",
+    "to",
+    "eat."
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    47.13,
+    54.3
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "juicy__adj"
+   ]
+  },
+  {
+   "label": "wind",
+   "text": "Wind can move seeds to a new place.",
+   "words": [
+    "Wind",
+    "can",
+    "move",
+    "seeds",
+    "to",
+    "a",
+    "new",
+    "place."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    98.62,
+    107.52
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "wind__noun"
+   ]
+  },
+  {
+   "label": "new · places",
+   "text": "These seeds will grow plants in new places.",
+   "words": [
+    "These",
+    "seeds",
+    "will",
+    "grow",
+    "plants",
+    "in",
+    "new",
+    "places."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     3
+    ],
+    [
+     7,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "evidence_span": [
+    111.15,
+    121.84
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "new__adj",
+    "places__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 25,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": [
+   "seeds__noun"
+  ]
+ }
 }

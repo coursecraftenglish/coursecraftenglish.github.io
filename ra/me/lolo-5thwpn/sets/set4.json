@@ -3,522 +3,308 @@
  "title": "Chapter 2 Lesson 2 · How Plants Grow and Change",
  "book": "A Closer Look G1 (pgs. 60-65)",
  "date": "2026-11-21",
- "recording": "",
+ "recording": "2026-11-21 ACL G1 reading",
  "lesson": "How Plants Grow and Change, Chapter 2 Lesson 2",
- "made": "2026-12-13",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "The new plant will make more seeds and the life cycle goes on.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set4.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "The",
-    "new",
-    "plant",
-    "will",
-    "make",
-    "more",
-    "seeds",
-    "and",
-    "the",
-    "life",
-    "cycle",
-    "goes",
-    "on."
-   ],
-   "ids": [
-    383,
-    649,
-    4618,
-    481,
-    787,
-    517,
-    11904,
-    290,
-    262,
-    1204,
-    6772,
-    2925,
-    319,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      484,
-      649,
-      4618,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      383,
-      649,
-      4618,
-      481,
-      787,
-      517,
-      8632,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      383,
-      649,
-      4618,
-      481,
-      787,
-      517,
-      336,
-      1453,
-      303,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      383,
-      649,
-      4618,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      484,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      383,
-      649,
-      4618,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      3160,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 10,
-     "ids": [
-      383,
-      649,
-      4618,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      269,
-      5427,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set4_ev_sentence.mp3",
-  "evidence_span": [
-   74.21,
-   82.15
-  ],
-  "evidence_heard": "the new plant will make more seed and the life ccles goes out"
- },
  "analysis": {
   "accuracy": 88.6,
   "wcpm": 56
  },
- "evidence": {},
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [],
-  "dropped_candidates": [
-   "air",
-   "bamboo",
-   "colored",
-   "cut",
-   "cycle",
-   "cycles",
-   "fruits",
-   "giant",
-   "grow",
-   "infer",
-   "life",
-   "nutrients",
-   "observe",
-   "parent",
-   "parts",
-   "plants",
-   "roots",
-   "seed",
-   "seedling",
-   "seeds",
-   "sprouts",
-   "strawberry",
-   "strong",
-   "thick",
-   "thin",
-   "thing",
-   "water",
-   "words"
-  ],
-  "old_words": [
-   "cut__verb",
-   "giant__adj"
-  ],
-  "check_page": "check-set4.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "sprouts__verb",
+  "living__adj",
+  "life__noun",
+  "cut__verb",
+  "new__adj",
+  "part__noun",
+  "drinks__noun",
+  "bamboo__noun"
+ ],
+ "why": {
+  "sprouts__verb": "sprouts: 2/3 (ctc=\"spraw\", zip=\"sprung\"); RESTART; clip re-check missed it (0:50)",
+  "living__adj": "living: RESTART; PAUSE 3.0s (0:32)",
+  "life__noun": "life: 2/3 (ctc=\"lives\", zip=\"life's\"); PAUSE 1.4s; clip re-check missed it (0:18)",
+  "cut__verb": "cut: 3/3 (par=\"catch\", ctc=\"catch\", zip=\"catch\"); clip re-check missed it (1:43)",
+  "new__adj": "new: RESTART; PAUSE 1.1s (1:49)",
+  "part__noun": "part: HELP: quiet voice 104.5-104.6s says \"of kind oh god\" (1:44)",
+  "drinks__noun": "drinks: RESTART (2:44)",
+  "bamboo__noun": "bamboo: 2/3 (ctc=\"vambo\", zip=\"straw\"); clip re-check missed it (2:23)"
  },
- "nosay": [],
- "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below.",
- "sentences": []
+ "queue": [
+  "seeds__noun",
+  "cycle__noun",
+  "seedling__noun",
+  "grow__verb",
+  "seed__noun",
+  "thing__noun",
+  "nutrients__noun",
+  "always__adv",
+  "plant__noun",
+  "strong__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "seeds__noun",
+   "shows__verb",
+   "grows__verb",
+   "lives__noun",
+   "dies__verb"
+  ],
+  "why": "pattern -s on 3 doubted words: life, drinks, grow"
+ },
+ "sentence": null,
+ "evidence": {
+  "sprouts__verb": "a/set4_s3.mp3",
+  "living__adj": "a/set4_s2.mp3",
+  "life__noun": "a/set4_s1.mp3",
+  "cut__verb": "a/set4_s4.mp3",
+  "new__adj": "a/set4_s4.mp3",
+  "part__noun": "a/set4_s4.mp3",
+  "drinks__noun": "a/set4_s6.mp3",
+  "bamboo__noun": "a/set4_s5.mp3"
+ },
+ "nosay": [
+  "sprouts__verb",
+  "drinks__noun",
+  "bamboo__noun",
+  "dies__verb"
+ ],
+ "sentences": [
+  {
+   "label": "life",
+   "text": "Some plants' life cycles begin with a seed.",
+   "words": [
+    "Some",
+    "plants'",
+    "life",
+    "cycles",
+    "begin",
+    "with",
+    "a",
+    "seed."
+   ],
+   "hl": [
+    [
+     2,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set4_m1.mp3",
+   "evidence": "a/set4_s1.mp3",
+   "evidence_span": [
+    15.25,
+    25.14
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "life__noun"
+   ]
+  },
+  {
+   "label": "living",
+   "text": "A life cycle shows how a living thing grows, lives, and dies.",
+   "words": [
+    "A",
+    "life",
+    "cycle",
+    "shows",
+    "how",
+    "a",
+    "living",
+    "thing",
+    "grows,",
+    "lives,",
+    "and",
+    "dies."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "evidence_span": [
+    25.19,
+    37.8
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "living__adj"
+   ]
+  },
+  {
+   "label": "sprouts",
+   "text": "The seed sprouts and becomes a young plant that is called a seedling.",
+   "words": [
+    "The",
+    "seed",
+    "sprouts",
+    "and",
+    "becomes",
+    "a",
+    "young",
+    "plant",
+    "that",
+    "is",
+    "called",
+    "a",
+    "seedling."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     7
+    ]
+   ],
+   "audio": "a/set4_m3.mp3",
+   "evidence": "a/set4_s3.mp3",
+   "evidence_span": [
+    47.51,
+    59.26
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sprouts__verb"
+   ]
+  },
+  {
+   "label": "cut · new · part",
+   "text": "Sometimes when you cut a part of a plant, a new plant will grow from that plant part.",
+   "words": [
+    "Sometimes",
+    "when",
+    "you",
+    "cut",
+    "a",
+    "part",
+    "of",
+    "a",
+    "plant,",
+    "a",
+    "new",
+    "plant",
+    "will",
+    "grow",
+    "from",
+    "that",
+    "plant",
+    "part."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     3
+    ],
+    [
+     10,
+     0,
+     3
+    ],
+    [
+     5,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set4_m4.mp3",
+   "evidence": "a/set4_s4.mp3",
+   "evidence_span": [
+    100.37,
+    114.54
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "cut__verb",
+    "new__adj",
+    "part__noun"
+   ]
+  },
+  {
+   "label": "bamboo",
+   "text": "Bamboo can be used to make many things.",
+   "words": [
+    "Bamboo",
+    "can",
+    "be",
+    "used",
+    "to",
+    "make",
+    "many",
+    "things."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set4_m5.mp3",
+   "evidence": "a/set4_s5.mp3",
+   "evidence_span": [
+    142.87,
+    147.75
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bamboo__noun"
+   ]
+  },
+  {
+   "label": "drinks",
+   "text": "Bamboo can even be used to make sweet treats and drinks.",
+   "words": [
+    "Bamboo",
+    "can",
+    "even",
+    "be",
+    "used",
+    "to",
+    "make",
+    "sweet",
+    "treats",
+    "and",
+    "drinks."
+   ],
+   "hl": [
+    [
+     10,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set4_m6.mp3",
+   "evidence": "a/set4_s6.mp3",
+   "evidence_span": [
+    155.71,
+    165.92
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "drinks__noun"
+   ]
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 30,
+  "sentence_only": [],
+  "check_page": "check-set4.html",
+  "old_words": []
+ }
 }

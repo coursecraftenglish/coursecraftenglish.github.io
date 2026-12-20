@@ -5,481 +5,171 @@
  "date": "2026-11-08",
  "recording": " + part 3 (pp.40-41, analysed 2026-12-12)",
  "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "roots__noun",
-  "thick__adj",
-  "tree__noun"
- ],
- "why": {
-  "tree__noun": "tree -> \"tray\" (17:12, proven: 2 recognisers + clip re-check)",
-  "roots__noun": "roots -> \"right\" (6:03, proven: 2 recognisers + clip re-check)",
-  "thick__adj": "thick -> \"sick\" (16:59, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Draw a picture of the plant and its parts.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Draw",
-    "a",
-    "picture",
-    "of",
-    "the",
-    "plant",
-    "and",
-    "its",
-    "parts."
-   ],
-   "ids": [
-    15315,
-    257,
-    4286,
-    286,
-    262,
-    4618,
-    290,
-    663,
-    3354,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8,
-     9
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      530,
-      4286,
-      286,
-      262,
-      4618,
-      290,
-      663,
-      3354,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      290,
-      4286,
-      286,
-      262,
-      4618,
-      290,
-      663,
-      3354,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      262,
-      4286,
-      286,
-      262,
-      4618,
-      290,
-      663,
-      3354,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      262,
-      4286,
-      286,
-      262,
-      4618,
-      290,
-      663,
-      3354,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      15315,
-      257,
-      4273,
-      377,
-      286,
-      262,
-      4618,
-      290,
-      663,
-      3354,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      15315,
-      257,
-      4286,
-      745,
-      262,
-      4618,
-      290,
-      663,
-      3354,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   78.83,
-   84.77
-  ],
-  "evidence_heard": "draw a picture of the flat and its part"
- },
  "analysis": {
   "accuracy": 80.1,
   "wcpm": 36
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "parts__noun",
+  "plant__noun",
+  "sunflower__noun",
+  "tree__noun",
+  "roots__noun",
+  "infer__verb",
+  "essential__adj",
+  "peas__noun"
+ ],
+ "why": {
+  "parts__noun": "parts: 3/3 (par=\"one\", ctc=\"i\", zip=\"lace\"); RESTART; HELP? quiet voice 156.4-156.7s (\"sp\"); clip re-check missed it (2:37)",
+  "plant__noun": "plant: 2/3 (ctc=\"what\", zip=\"what\"); RESTART; clip re-check missed it (4:21)",
+  "sunflower__noun": "sunflower: 3/3 (par=\"mmhmm\", ctc=\"surp\", zip=\"things\"); RESTART; PAUSE 3.2s; HELP? quiet voice 574.1-574.4s (\"thanks kings young\"); clip re-check missed it (9:38)",
+  "tree__noun": "tree: 3/3 (par=\"don't\", ctc=\"with\", zip=\"irvous\"); RESTART; PAUSE 1.4s; HELP? quiet voice 458.0-458.4s (\"okay i thank you\"); clip re-check missed it (7:40)",
+  "roots__noun": "roots: 3/3 (par=\"lion\", ctc=\"lindy\", zip=\"blindy\"); RESTART; HELP? quiet voice 363.1-363.4s (\"right fright\"); clip re-check missed it (6:03)",
+  "infer__verb": "infer: 3/3 (par=\"for\", ctc=\"fire\", zip=\"infale\"); RESTART; HELP? quiet voice 90.9-91.1s (\"so four\"); clip re-check missed it (1:34)",
+  "essential__adj": "essential: 3/3 (par=\"read\", ctc=\"wait\", zip=\"weed\"); RESTART; HELP? quiet voice 967.6-968.0s (\"france\"); clip re-check missed it (16:12)",
+  "peas__noun": "peas: 3/3 (par=\"corn\", ctc=\"coin\", zip=\"now\"); RESTART; clip re-check missed it (9:42)"
+ },
+ "queue": [
+  "sunlight__noun",
+  "summarize__verb",
+  "ate__verb",
+  "classify__verb",
+  "read__verb",
+  "record__verb",
+  "eat__verb",
+  "observe__verb",
+  "stems__noun",
+  "leaves__go_away",
+  "find__verb",
+  "think__verb",
+  "kinds__noun",
+  "vocabulary__noun",
+  "different__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "parts__noun",
+   "grass__noun",
+   "types__noun",
+   "lens__noun",
+   "stems__noun"
+  ],
+  "why": "pattern -s on 6 doubted words: parts, plant, lengths, grass, holds, types"
+ },
+ "sentence": null,
  "evidence": {
-  "roots__noun": "a/set2_s1.mp3",
-  "thick__adj": "a/set2_s2.mp3",
-  "tree__noun": "a/set2_s2.mp3"
+  "parts__noun": "a/set2_s1.mp3",
+  "plant__noun": "a/set2_s2.mp3",
+  "sunflower__noun": "a/set2_s6.mp3",
+  "tree__noun": "a/set2_s5.mp3",
+  "roots__noun": "a/set2_s4.mp3",
+  "peas__noun": "a/set2_s6.mp3",
+  "infer__verb": "a/set2_w_infer.mp3",
+  "essential__adj": "a/set2_w_essential.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "wonder",
-   "tree",
-   "roots",
-   "thick"
-  ],
-  "dropped_candidates": [
-   "art",
-   "ate",
-   "beans",
-   "bryce",
-   "california's",
-   "canyon",
-   "celery",
-   "classify",
-   "classmates",
-   "collage",
-   "colored",
-   "colorful",
-   "compare",
-   "crayons",
-   "describe",
-   "different",
-   "eat",
-   "essential",
-   "explore",
-   "fall",
-   "find",
-   "flowers",
-   "food",
-   "glory",
-   "graph",
-   "grass",
-   "help",
-   "holds",
-   "important",
-   "infer",
-   "inquiry",
-   "kernels",
-   "lab",
-   "learn",
-   "leaves",
-   "lengths",
-   "lens",
-   "lesson",
-   "lettuce",
-   "link",
-   "math",
-   "measure",
-   "meet",
-   "michael",
-   "michael's",
-   "named",
-   "need",
-   "number",
-   "nutrients",
-   "observe",
-   "paper",
-   "parts",
-   "peas",
-   "photo",
-   "picture",
-   "plant",
-   "plants",
-   "put",
-   "question",
-   "quick",
-   "read",
-   "record",
-   "science",
-   "seed",
-   "seeds",
-   "sentence",
-   "sherman",
-   "space",
-   "stem",
-   "stems",
-   "strawberry",
-   "summarize",
-   "sunflower",
-   "sunlight",
-   "talk",
-   "tall",
-   "thin",
-   "think",
-   "together",
-   "trees",
-   "trunk",
-   "types",
-   "use",
-   "utah",
-   "vocabulary",
-   "words",
-   "write",
-   "writing"
-  ],
-  "old_words": [
-   "roots__noun",
-   "question__noun",
-   "essential__adj",
-   "compare__verb",
-   "seeds__noun"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "sunflower__noun",
+  "peas__noun",
+  "lens__noun"
+ ],
  "sentences": [
+  {
+   "label": "parts",
+   "text": "Plants have parts to help them get what they need.",
+   "words": [
+    "Plants",
+    "have",
+    "parts",
+    "to",
+    "help",
+    "them",
+    "get",
+    "what",
+    "they",
+    "need."
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    151.06,
+    161.96
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "parts__noun"
+   ]
+  },
+  {
+   "label": "plant",
+   "text": "What do plant parts do?",
+   "words": [
+    "What",
+    "do",
+    "plant",
+    "parts",
+    "do?"
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    258.19,
+    263.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plant__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Plants have roots that take in water and nutrients from the soil.",
+   "words": [
+    "Plants",
+    "have",
+    "roots",
+    "that",
+    "take",
+    "in",
+    "water",
+    "and",
+    "nutrients",
+    "from",
+    "the",
+    "soil."
+   ],
+   "hl": [],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    315.3,
+    327.8
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
   {
    "label": "roots",
    "text": "Roots close to the surface of the ground.",
@@ -496,53 +186,109 @@
    "hl": [
     [
      0,
-     1,
-     3
+     0,
+     5
     ]
    ],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    359.14,
+    369.8
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "roots__noun"
-   ],
-   "audio_src": "tts remy"
+   ]
   },
   {
-   "label": "thick · tree",
-   "text": "The thick stem of a tree is called a trunk.",
+   "label": "tree",
+   "text": "A tree named General Sherman in California's Sequoia National Park is said to be the tallest tree in the world.",
    "words": [
-    "The",
-    "thick",
-    "stem",
-    "of",
-    "a",
+    "A",
     "tree",
+    "named",
+    "General",
+    "Sherman",
+    "in",
+    "California's",
+    "Sequoia",
+    "National",
+    "Park",
     "is",
-    "called",
-    "a",
-    "trunk."
+    "said",
+    "to",
+    "be",
+    "the",
+    "tallest",
+    "tree",
+    "in",
+    "the",
+    "world."
    ],
    "hl": [
     [
      1,
      0,
-     2
+     4
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    450.96,
+    484.81
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tree__noun"
+   ]
+  },
+  {
+   "label": "sunflower · peas",
+   "text": "Beans, sunflower seeds, corn kernels, peas.",
+   "words": [
+    "Beans,",
+    "sunflower",
+    "seeds,",
+    "corn",
+    "kernels,",
+    "peas."
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     9
     ],
     [
      5,
      2,
-     4
+     3
     ]
    ],
-   "audio": "a/set2_m2.mp3",
-   "evidence": "a/set2_s2.mp3",
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    573.67,
+    583.8
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "thick__adj",
-    "tree__noun"
-   ],
-   "audio_src": "tts remy"
+    "sunflower__noun",
+    "peas__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 163,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "roots__noun",
+   "thick__adj",
+   "tree__noun"
+  ]
+ }
 }

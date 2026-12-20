@@ -3,557 +3,266 @@
  "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
  "book": "A Closer Look G1 (pgs. 86-93)",
  "date": "2026-12-06",
- "recording": "",
+ "recording": "Yangyang_1206",
  "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "birds__noun"
- ],
- "why": {
-  "birds__noun": "birds -> \"but\" (6:43, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Amphibians are animals that live on land and in water.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set6.mp3",
-  "source": "narration allkindsanimals-8bc3e1",
-  "check": {
-   "words": [
-    "Amphibians",
-    "are",
-    "animals",
-    "that",
-    "live",
-    "on",
-    "land",
-    "and",
-    "in",
-    "water."
-   ],
-   "ids": [
-    40185,
-    571,
-    1547,
-    389,
-    4695,
-    326,
-    2107,
-    319,
-    1956,
-    290,
-    287,
-    1660,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1,
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      290,
-      389,
-      4695,
-      326,
-      2107,
-      319,
-      1956,
-      290,
-      287,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      4915,
-      43256,
-      389,
-      4695,
-      326,
-      2107,
-      319,
-      1956,
-      290,
-      287,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      4915,
-      2473,
-      594,
-      389,
-      4695,
-      326,
-      2107,
-      319,
-      1956,
-      290,
-      287,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      4915,
-      46844,
-      389,
-      4695,
-      326,
-      2107,
-      319,
-      1956,
-      290,
-      287,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      38255,
-      699,
-      389,
-      4695,
-      326,
-      2107,
-      319,
-      1956,
-      290,
-      287,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      38255,
-      699,
-      389,
-      4695,
-      326,
-      2107,
-      319,
-      1956,
-      290,
-      287,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set6_ev_sentence.mp3",
-  "evidence_span": [
-   515.55,
-   522.53
-  ],
-  "evidence_heard": "ambabies babine animal that live on alone and in water"
- },
  "analysis": {
   "accuracy": 60.4,
   "wcpm": 29
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "birds__noun",
+  "reptiles__noun",
+  "compare__verb",
+  "amphibians__noun",
+  "fins__noun",
+  "groups__noun",
+  "gills__noun",
+  "sort__verb"
+ ],
+ "why": {
+  "birds__noun": "birds: 3/3 (par=\"bones\", ctc=\"-\", zip=\"-\"); RESTART; clip re-check missed it (4:00)",
+  "reptiles__noun": "reptiles: 2/3 (ctc=\"malls\", zip=\"malls\"); fixed it: \"reptile\"; RESTART; PAUSE 5.7s; clip re-check missed it (5:06)",
+  "compare__verb": "compare: 2/3 (ctc=\"compele\", zip=\"compound\"); clip re-check missed it (8:26)",
+  "amphibians__noun": "amphibians: 3/3 (par=\"amphibious\", ctc=\"and\", zip=\"frocer\"); RESTART; clip re-check missed it (5:59)",
+  "fins__noun": "fins: 3/3 (par=\"read\", ctc=\"and\", zip=\"finished\"); RESTART; clip re-check missed it (7:01)",
+  "groups__noun": "groups: 3/3 (par=\"are\", ctc=\"are\", zip=\"a\"); RESTART; clip re-check missed it (1:13)",
+  "gills__noun": "gills: 3/3 (par=\"tails\", ctc=\"feellls\", zip=\"offic\"); RESTART; clip re-check missed it (6:42)",
+  "sort__verb": "sort: 3/3 (par=\"to\", ctc=\"classifiedy\", zip=\"to\"); RESTART; clip re-check missed it (1:00)"
+ },
+ "queue": [
+  "amphibian__noun",
+  "mammals__noun",
+  "giraffes__noun",
+  "lay__verb",
+  "spider__noun",
+  "essential__adj",
+  "peacocks__noun",
+  "porcupines__noun",
+  "colorful__adj",
+  "alligator__noun",
+  "ant__noun",
+  "insects__noun",
+  "different__adj",
+  "fish__noun",
+  "fly__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "groups__noun",
+   "nests__noun",
+   "eggs__noun",
+   "parts__noun",
+   "scales__noun"
+  ],
+  "why": "pattern -s on 6 doubted words: groups, nests, eggs, frog, parts, scales"
+ },
+ "sentence": null,
  "evidence": {
-  "birds__noun": "a/set6_s1.mp3"
+  "birds__noun": "a/set6_s2.mp3",
+  "reptiles__noun": "a/set6_s3.mp3",
+  "amphibians__noun": "a/set6_s4.mp3",
+  "fins__noun": "a/set6_s6.mp3",
+  "groups__noun": "a/set6_s1.mp3",
+  "gills__noun": "a/set6_s5.mp3",
+  "compare__verb": "a/set6_w_compare.mp3",
+  "sort__verb": "a/set6_w_sort.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "birds"
-  ],
-  "dropped_candidates": [
-   "adults",
-   "alligator",
-   "alligators",
-   "amphibian",
-   "amphibians",
-   "animal",
-   "animals",
-   "ant",
-   "ants",
-   "art",
-   "bats",
-   "bird",
-   "birth",
-   "breathe",
-   "bright",
-   "colorful",
-   "compare",
-   "contrast",
-   "describe",
-   "diagram",
-   "different",
-   "dry",
-   "ducks",
-   "eat",
-   "eggs",
-   "essential",
-   "explore",
-   "feathers",
-   "fins",
-   "fish",
-   "fly",
-   "frog",
-   "frogs",
-   "fur",
-   "gills",
-   "giraffes",
-   "groups",
-   "guess",
-   "hair",
-   "hatch",
-   "hop",
-   "insect",
-   "insects",
-   "keep",
-   "kinds",
-   "lab",
-   "land",
-   "lay",
-   "learn",
-   "lens",
-   "lesson",
-   "link",
-   "live",
-   "magazines",
-   "male",
-   "mammal",
-   "mammals",
-   "need",
-   "nests",
-   "partner",
-   "parts",
-   "peacocks",
-   "pictures",
-   "porcupines",
-   "question",
-   "quick",
-   "read",
-   "reptile",
-   "reptiles",
-   "safe",
-   "salamander",
-   "salamanders",
-   "scales",
-   "scissors",
-   "shells",
-   "smooth",
-   "snakes",
-   "sort",
-   "spider",
-   "spiders",
-   "swim",
-   "talk",
-   "things",
-   "think",
-   "together",
-   "turtle",
-   "turtles",
-   "types",
-   "under",
-   "vocabulary",
-   "water",
-   "wings",
-   "wonder",
-   "write"
-  ],
-  "old_words": [
-   "amphibians__noun",
-   "animals__noun",
-   "birds__noun",
-   "compare__verb",
-   "fins__noun"
-  ],
-  "check_page": "check-set6.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "scales__noun"
+ ],
  "sentences": [
   {
-   "label": "birds",
-   "text": "Birds also have beaks to help them eat food and carry things to their nests.",
+   "label": "groups",
+   "text": "Are your groups the same as your classmates?",
    "words": [
-    "Birds",
-    "also",
-    "have",
-    "beaks",
-    "to",
-    "help",
-    "them",
-    "eat",
-    "food",
-    "and",
-    "carry",
-    "things",
-    "to",
-    "their",
-    "nests."
+    "Are",
+    "your",
+    "groups",
+    "the",
+    "same",
+    "as",
+    "your",
+    "classmates?"
    ],
    "hl": [
     [
-     0,
-     1,
-     3
+     2,
+     5,
+     6
     ]
    ],
    "audio": "a/set6_m1.mp3",
    "evidence": "a/set6_s1.mp3",
+   "evidence_span": [
+    70.89,
+    80.88
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "groups__noun"
+   ]
+  },
+  {
+   "label": "birds",
+   "text": "How are mammals and birds different?",
+   "words": [
+    "How",
+    "are",
+    "mammals",
+    "and",
+    "birds",
+    "different?"
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set6_m2.mp3",
+   "evidence": "a/set6_s2.mp3",
+   "evidence_span": [
+    232.87,
+    244.68
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "birds__noun"
+   ]
+  },
+  {
+   "label": "reptiles",
+   "text": "What are reptiles and amphibians?",
+   "words": [
+    "What",
+    "are",
+    "reptiles",
+    "and",
+    "amphibians?"
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     2,
+     1,
+     7
+    ]
+   ],
+   "audio": "a/set6_m3.mp3",
+   "evidence": "a/set6_s3.mp3",
+   "evidence_span": [
+    296.14,
+    308.02
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "reptiles__noun"
+   ]
+  },
+  {
+   "label": "amphibians",
+   "text": "Salamanders and frogs are amphibians.",
+   "words": [
+    "Salamanders",
+    "and",
+    "frogs",
+    "are",
+    "amphibians."
+   ],
+   "hl": [
+    [
+     4,
+     7,
+     9
+    ]
+   ],
+   "audio": "a/set6_m4.mp3",
+   "evidence": "a/set6_s4.mp3",
+   "evidence_span": [
+    357.13,
+    361.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "amphibians__noun"
+   ]
+  },
+  {
+   "label": "gills",
+   "text": "Fish also have gills that help them breathe.",
+   "words": [
+    "Fish",
+    "also",
+    "have",
+    "gills",
+    "that",
+    "help",
+    "them",
+    "breathe."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set6_m5.mp3",
+   "evidence": "a/set6_s5.mp3",
+   "evidence_span": [
+    401.15,
+    405.6
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "gills__noun"
+   ]
+  },
+  {
+   "label": "fins",
+   "text": "Why do fish have fins?",
+   "words": [
+    "Why",
+    "do",
+    "fish",
+    "have",
+    "fins?"
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set6_m6.mp3",
+   "evidence": "a/set6_s6.mp3",
+   "evidence_span": [
+    415.52,
+    422.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "fins__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 141,
+  "sentence_only": [],
+  "check_page": "check-set6.html",
+  "old_words": [
+   "birds__noun"
+  ]
+ }
 }

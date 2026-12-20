@@ -3,28 +3,195 @@
  "title": "Chapter 1 Lesson 1 · Learning About Living Things",
  "book": "A Closer Look G1 (pgs. 23-26)",
  "date": "2026-10-27",
- "recording": "",
+ "recording": "2026-10-27 ACL G1 reading",
  "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 82.9,
+  "wcpm": 44
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "living__adj",
-  "compare__verb",
-  "need__verb"
+  "air__noun",
+  "nutrients__noun",
+  "infer__verb",
+  "sort__verb",
+  "observe__verb",
+  "sunlight__noun",
+  "space__noun",
+  "live__verb"
  ],
  "why": {
-  "living__adj": "living -> \"leaving\" (0:02, proven: 2 recognisers + clip re-check)",
-  "compare__verb": "compare -> \"come\" (0:07, proven: 2 recognisers + clip re-check)",
-  "need__verb": "need -> \"made\" (1:27, proven: 2 recognisers + clip re-check)"
+  "air__noun": "air: 3/3 (par=\"the\", ctc=\"ear\", zip=\"the\"); RESTART; PAUSE 1.8s; HELP? quiet voice 120.8-121.1s (\"post\"); clip re-check missed it (2:02)",
+  "nutrients__noun": "nutrients: 3/3 (par=\"new\", ctc=\"her\", zip=\"her\"); RESTART; PAUSE 1.3s; clip re-check missed it (2:24)",
+  "infer__verb": "infer: 3/3 (par=\"in\", ctc=\"inf\", zip=\"in\"); RESTART; clip re-check missed it (0:42)",
+  "sort__verb": "sort: 3/3 (par=\"classify\", ctc=\"not\", zip=\"classify\"); RESTART; clip re-check missed it (1:02)",
+  "observe__verb": "observe: 2/3 (ctc=\"of\", zip=\"orp\"); RESTART; HELP? quiet voice 33.5-33.7s (\"so sir\"); clip re-check missed it (0:38)",
+  "sunlight__noun": "sunlight: 2/3 (ctc=\"no\", zip=\"no\"); RESTART; PAUSE 1.5s (2:28)",
+  "space__noun": "space: 2/3 (ctc=\"and\", zip=\"placed\"); RESTART; clip re-check missed it (2:32)",
+  "live__verb": "live: 2/3 (ctc=\"leave\", zip=\"leave\"); RESTART; clip re-check missed it (2:57)"
  },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Plants need air, water, nutrients, sunlight, and space to live and grow.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
+ "queue": [
+  "classify__verb",
+  "living__adj",
+  "grow__verb",
+  "food__noun",
+  "survive__verb",
+  "put__verb",
+  "water__noun",
+  "plants__noun",
+  "compare__verb",
+  "know__verb",
+  "objects__noun",
+  "thing__noun",
+  "need__verb",
+  "things__noun",
+  "help__verb"
+ ],
+ "sound": {
+  "id": "r66-er",
+  "row": 66,
+  "title": "er, like in her",
+  "how": "e and r together say er: water, mother, never, paper.",
+  "tip": "Pull your tongue back and growl a little: er.",
+  "audio": "../../_lib/sounds/r66-er.mp3",
+  "big": "er",
+  "words": [
+   "infer__verb",
+   "observe__verb",
+   "water__noun",
+   "different__adj"
+  ],
+  "why": "pattern er on 3 doubted words: infer, observe, water"
+ },
+ "sentence": null,
+ "evidence": {
+  "air__noun": "a/set1_s4.mp3",
+  "nutrients__noun": "a/set1_s5.mp3",
+  "sort__verb": "a/set1_s2.mp3",
+  "sunlight__noun": "a/set1_s5.mp3",
+  "space__noun": "a/set1_s5.mp3",
+  "live__verb": "a/set1_s6.mp3",
+  "infer__verb": "a/set1_w_infer.mp3",
+  "observe__verb": "a/set1_w_observe.mp3"
+ },
+ "nosay": [
+  "space__noun"
+ ],
+ "sentences": [
+  {
+   "label": "read smoothly",
+   "text": "How do you know if something is living or nonliving?",
+   "words": [
+    "How",
+    "do",
+    "you",
+    "know",
+    "if",
+    "something",
+    "is",
+    "living",
+    "or",
+    "nonliving?"
+   ],
+   "hl": [],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    42.95,
+    54.14
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "sort",
+   "text": "Sort living and nonliving objects.",
+   "words": [
+    "Sort",
+    "living",
+    "and",
+    "nonliving",
+    "objects."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    61.71,
+    67.68
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sort__verb"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Living things need food, water, and air to live.",
+   "words": [
+    "Living",
+    "things",
+    "need",
+    "food,",
+    "water,",
+    "and",
+    "air",
+    "to",
+    "live."
+   ],
+   "hl": [],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    86.17,
+    93.28
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "air",
+   "text": "They do not need food, water, or air to survive.",
+   "words": [
+    "They",
+    "do",
+    "not",
+    "need",
+    "food,",
+    "water,",
+    "or",
+    "air",
+    "to",
+    "survive."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    112.67,
+    125.84
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "air__noun"
+   ]
+  },
+  {
+   "label": "nutrients · sunlight · space",
+   "text": "Plants need air, water, nutrients, sunlight, and space to live and grow.",
    "words": [
     "Plants",
     "need",
@@ -39,589 +206,79 @@
     "and",
     "grow."
    ],
-   "ids": [
-    39269,
-    761,
-    1633,
-    11,
-    1660,
-    11,
-    20901,
-    11,
-    19606,
-    11,
-    290,
-    2272,
-    284,
-    2107,
-    290,
-    1663,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2,
-     3
-    ],
+   "hl": [
     [
      4,
-     5
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     8,
+     0,
      9
     ],
     [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15,
-     16
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      4618,
-      761,
-      1633,
-      11,
-      1660,
-      11,
-      20901,
-      11,
-      19606,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      4618,
-      761,
-      1633,
-      11,
-      1660,
-      11,
-      20901,
-      11,
-      19606,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      39269,
-      925,
-      1633,
-      11,
-      1660,
-      11,
-      20901,
-      11,
-      19606,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      39269,
-      761,
-      1027,
-      11,
-      1660,
-      11,
-      20901,
-      11,
-      19606,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      39269,
-      761,
-      1027,
-      11,
-      1660,
-      11,
-      20901,
-      11,
-      19606,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      39269,
-      761,
-      1027,
-      11,
-      1660,
-      11,
-      20901,
-      11,
-      19606,
-      11,
-      290,
-      2272,
-      284,
-      2107,
-      290,
-      1663,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   139.65,
-   155.99
-  ],
-  "evidence_heard": "plant need ear her new slight and spce to live and to"
- },
- "analysis": {
-  "accuracy": 82.9,
-  "wcpm": 44
- },
- "evidence": {
-  "living__adj": "a/set1_s1.mp3",
-  "compare__verb": "a/set1_s2.mp3",
-  "need__verb": "a/set1_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "living",
-   "compare",
-   "need"
-  ],
-  "dropped_candidates": [
-   "air",
-   "food",
-   "help",
-   "infer",
-   "live",
-   "nutrients",
-   "objects",
-   "observe",
-   "plants",
-   "rock",
-   "sort",
-   "space",
-   "sunlight",
-   "survive",
-   "thing",
-   "things",
-   "water"
-  ],
-  "old_words": [
-   "infer__verb",
-   "air__noun",
-   "sort__verb",
-   "nutrients__noun"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [
-  {
-   "label": "living",
-   "text": "What is living and nonliving?",
-   "words": [
-    "What",
-    "is",
-    "living",
-    "and",
-    "nonliving?"
-   ],
-   "hl": [
-    [
-     2,
+     5,
      1,
-     2
-    ]
-   ],
-   "audio": "a/set1_m1.mp3",
-   "evidence": "a/set1_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "living__adj"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "compare",
-   "text": "Compare.",
-   "words": [
-    "Compare."
-   ],
-   "hl": [
+     3
+    ],
     [
+     7,
      0,
-     3,
-     4
+     5
     ]
    ],
-   "audio": "a/set1_m2.mp3",
-   "evidence": "a/set1_s2.mp3",
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    139.55,
+    156.24
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "compare__verb"
-   ],
-   "audio_src": "tts remy"
+    "nutrients__noun",
+    "sunlight__noun",
+    "space__noun"
+   ]
   },
   {
-   "label": "need",
-   "text": "Living things need food, water, and air to live.",
+   "label": "live",
+   "text": "Plants grow where they get what they need to live.",
    "words": [
-    "Living",
-    "things",
+    "Plants",
+    "grow",
+    "where",
+    "they",
+    "get",
+    "what",
+    "they",
     "need",
-    "food,",
-    "water,",
-    "and",
-    "air",
     "to",
     "live."
    ],
    "hl": [
     [
-     2,
-     0,
-     1
+     9,
+     1,
+     2
     ]
    ],
-   "audio": "a/set1_m3.mp3",
-   "evidence": "a/set1_s3.mp3",
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    168.45,
+    178.26
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "need__verb"
-   ],
-   "audio_src": "tts remy"
+    "live__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 34,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "living__adj",
+   "compare__verb",
+   "need__verb"
+  ]
+ }
 }

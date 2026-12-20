@@ -3,654 +3,289 @@
  "title": "Chapter 2 Lesson 2 · How Plants Grow and Change",
  "book": "A Closer Look G1 (pgs. 58-65)",
  "date": "2026-11-22",
- "recording": "",
+ "recording": "2026-11-22 ACL G1 reading",
  "lesson": "How Plants Grow and Change, Chapter 2 Lesson 2",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "seeds__noun",
-  "plant__noun",
-  "summarize__verb"
- ],
- "why": {
-  "seeds__noun": "seeds -> \"did\" (1:40, proven: 2 recognisers + clip re-check)",
-  "plant__noun": "plant -> \"hand\" (3:48, proven: 2 recognisers + clip re-check)",
-  "summarize__verb": "summarize -> \"summer\" (11:43, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "The new plant will make more seeds and the life cycle goes on.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set4.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "The",
-    "new",
-    "plant",
-    "will",
-    "make",
-    "more",
-    "seeds",
-    "and",
-    "the",
-    "life",
-    "cycle",
-    "goes",
-    "on."
-   ],
-   "ids": [
-    383,
-    649,
-    4618,
-    481,
-    787,
-    517,
-    11904,
-    290,
-    262,
-    1204,
-    6772,
-    2925,
-    319,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      383,
-      466,
-      4618,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      383,
-      26684,
-      4618,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      383,
-      649,
-      6134,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      383,
-      649,
-      407,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      383,
-      649,
-      460,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      383,
-      649,
-      379,
-      481,
-      787,
-      517,
-      11904,
-      290,
-      262,
-      1204,
-      6772,
-      2925,
-      319,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set4_ev_sentence.mp3",
-  "evidence_span": [
-   233.09,
-   239.99
-  ],
-  "evidence_heard": "the new plant will make more seed and the life faggle goes on"
- },
  "analysis": {
   "accuracy": 72.8,
   "wcpm": 26
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "bamboo__noun",
+  "seeds__noun",
+  "classify__verb",
+  "climb__verb",
+  "think__verb",
+  "seedling__noun",
+  "investigate__verb",
+  "becomes__verb"
+ ],
+ "why": {
+  "bamboo__noun": "bamboo: 3/3 (par=\"bamboos\", ctc=\"babons\", zip=\"babbons\"); RESTART; clip re-check missed it (9:20)",
+  "seeds__noun": "seeds: 3/3 (par=\"you\", ctc=\"you\", zip=\"you\"); RESTART; clip re-check missed it (1:48)",
+  "classify__verb": "classify: 3/3 (par=\"two\", ctc=\"up\", zip=\"to\"); RESTART; HELP? quiet voice 41.4-41.8s (\"ris\"); clip re-check missed it (0:45)",
+  "climb__verb": "climb: 3/3 (par=\"25\", ctc=\"-\", zip=\"-\"); RESTART; PAUSE 1.6s; clip re-check missed it (10:52)",
+  "think__verb": "think: 1/3 (zip=\"united\"); RESTART; HELP? quiet voice 6.6-6.8s (\"yeah it\"); clip re-check missed it (0:07)",
+  "seedling__noun": "seedling: 2/3 (ctc=\"seeing\", zip=\"sea\"); RESTART; clip re-check missed it (3:40)",
+  "investigate__verb": "investigate: 3/3 (par=\"four\", ctc=\"more\", zip=\"yester\"); RESTART; clip re-check missed it (1:35)",
+  "becomes__verb": "becomes: 3/3 (par=\"b\", ctc=\"at\", zip=\"-\"); RESTART; clip re-check missed it (3:15)"
+ },
+ "queue": [
+  "plant__noun",
+  "homes__noun",
+  "place__noun",
+  "fact__noun",
+  "people__noun",
+  "put__verb",
+  "nutrients__noun",
+  "fruits__noun",
+  "many__adj",
+  "things__noun",
+  "write__verb",
+  "summarize__verb",
+  "record__verb",
+  "read__verb",
+  "adult__noun"
+ ],
+ "sound": {
+  "id": "r84-silent-e",
+  "row": 84,
+  "title": "Silent e: the vowel says its name",
+  "how": "A silent e at the end makes the vowel say its name: hop, hope; tap, tape.",
+  "tip": "The e makes no sound. Say the long vowel: m-ay-k, make.",
+  "audio": "../../_lib/sounds/r84-silent-e.mp3",
+  "big": "e",
+  "words": [
+   "investigate__verb",
+   "homes__noun",
+   "place__noun",
+   "write__verb",
+   "summarize__verb",
+   "use__verb"
+  ],
+  "why": "pattern e on 7 doubted words: investigate, homes, place, write, summarize, use, five"
+ },
+ "sentence": null,
  "evidence": {
-  "seeds__noun": "a/set4_s1.mp3",
-  "plant__noun": "a/set4_s2.mp3",
-  "summarize__verb": "a/set4_s3.mp3"
+  "bamboo__noun": "a/set4_s5.mp3",
+  "seeds__noun": "a/set4_s2.mp3",
+  "climb__verb": "a/set4_s6.mp3",
+  "think__verb": "a/set4_s1.mp3",
+  "seedling__noun": "a/set4_s4.mp3",
+  "becomes__verb": "a/set4_s3.mp3",
+  "classify__verb": "a/set4_w_classify.mp3",
+  "investigate__verb": "a/set4_w_investigate.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "seeds",
-   "plant",
-   "summarize"
-  ],
-  "dropped_candidates": [
-   "bag",
-   "bags",
-   "bamboo",
-   "bean",
-   "beans",
-   "becomes",
-   "begin",
-   "buildings",
-   "change",
-   "classify",
-   "climb",
-   "coleus",
-   "cut",
-   "cycle",
-   "diagram",
-   "drinks",
-   "eighteen",
-   "fact",
-   "feet",
-   "fix",
-   "floors",
-   "fruits",
-   "giraffe",
-   "grow",
-   "happens",
-   "homes",
-   "investigate",
-   "lab",
-   "leaf",
-   "learn",
-   "lesson",
-   "life",
-   "light",
-   "link",
-   "need",
-   "new",
-   "nutrients",
-   "outside",
-   "paper",
-   "part",
-   "people",
-   "place",
-   "plants",
-   "put",
-   "quick",
-   "read",
-   "record",
-   "roots",
-   "seed",
-   "seedling",
-   "sometimes",
-   "sprout",
-   "sprouting",
-   "sprouts",
-   "talk",
-   "things",
-   "think",
-   "towel",
-   "towels",
-   "treats",
-   "used",
-   "vocabulary",
-   "water",
-   "wet",
-   "write"
-  ],
-  "old_words": [
-   "seeds__noun",
-   "classify__verb",
-   "happens__verb",
-   "investigate__verb"
-  ],
-  "check_page": "check-set4.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "bamboo__noun"
+ ],
  "sentences": [
   {
-   "label": "seeds",
-   "text": "What will happen if you water both seeds but only one seed has light?",
+   "label": "think",
+   "text": "What do you think these plants need to grow?",
    "words": [
     "What",
-    "will",
-    "happen",
-    "if",
+    "do",
     "you",
-    "water",
-    "both",
-    "seeds",
-    "but",
-    "only",
-    "one",
-    "seed",
-    "has",
-    "light?"
+    "think",
+    "these",
+    "plants",
+    "need",
+    "to",
+    "grow?"
    ],
    "hl": [
     [
-     7,
-     0,
-     2
+     3,
+     2,
+     5
     ]
    ],
    "audio": "a/set4_m1.mp3",
    "evidence": "a/set4_s1.mp3",
+   "evidence_span": [
+    5.45,
+    10.02
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "think__verb"
+   ]
+  },
+  {
+   "label": "seeds",
+   "text": "Seeds, paper towels, water, plastic bags.",
+   "words": [
+    "Seeds,",
+    "paper",
+    "towels,",
+    "water,",
+    "plastic",
+    "bags."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set4_m2.mp3",
+   "evidence": "a/set4_s2.mp3",
+   "evidence_span": [
+    104.46,
+    117.06
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "seeds__noun"
-   ],
-   "audio_src": "tts remy"
+   ]
   },
   {
-   "label": "plant",
-   "text": "It looks like the plant it came from.",
+   "label": "becomes",
+   "text": "The seed sprouts and becomes a young plant that is called a seedling.",
    "words": [
-    "It",
-    "looks",
-    "like",
-    "the",
+    "The",
+    "seed",
+    "sprouts",
+    "and",
+    "becomes",
+    "a",
+    "young",
     "plant",
-    "it",
-    "came",
-    "from."
+    "that",
+    "is",
+    "called",
+    "a",
+    "seedling."
    ],
    "hl": [
     [
      4,
      0,
-     1
-    ]
-   ],
-   "audio": "a/set4_m2.mp3",
-   "evidence": "a/set4_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "plant__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "summarize",
-   "text": "Summarize.",
-   "words": [
-    "Summarize."
-   ],
-   "hl": [
-    [
-     0,
-     6,
-     7
+     2
     ]
    ],
    "audio": "a/set4_m3.mp3",
    "evidence": "a/set4_s3.mp3",
+   "evidence_span": [
+    190.59,
+    199.52
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "summarize__verb"
+    "becomes__verb"
+   ]
+  },
+  {
+   "label": "seedling",
+   "text": "Soon the seedling grows and becomes an adult plant.",
+   "words": [
+    "Soon",
+    "the",
+    "seedling",
+    "grows",
+    "and",
+    "becomes",
+    "an",
+    "adult",
+    "plant."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set4_m4.mp3",
+   "evidence": "a/set4_s4.mp3",
+   "evidence_span": [
+    217.07,
+    226.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "seedling__noun"
+   ]
+  },
+  {
+   "label": "bamboo",
+   "text": "Sometimes people use bamboo to make floors and roofs for their homes.",
+   "words": [
+    "Sometimes",
+    "people",
+    "use",
+    "bamboo",
+    "to",
+    "make",
+    "floors",
+    "and",
+    "roofs",
+    "for",
+    "their",
+    "homes."
+   ],
+   "hl": [
+    [
+     3,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set4_m5.mp3",
+   "evidence": "a/set4_s5.mp3",
+   "evidence_span": [
+    554.62,
+    567.0
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bamboo__noun"
+   ]
+  },
+  {
+   "label": "climb",
+   "text": "People can climb on bamboo to fix buildings.",
+   "words": [
+    "People",
+    "can",
+    "climb",
+    "on",
+    "bamboo",
+    "to",
+    "fix",
+    "buildings."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set4_m6.mp3",
+   "evidence": "a/set4_s6.mp3",
+   "evidence_span": [
+    642.46,
+    661.7
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "climb__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 113,
+  "sentence_only": [],
+  "check_page": "check-set4.html",
+  "old_words": [
+   "seeds__noun",
+   "plant__noun",
+   "summarize__verb"
+  ]
+ }
 }

@@ -3,669 +3,278 @@
  "title": "Chapter 3 Lesson 2 · What Animals Need to Live",
  "book": "A Closer Look G1 (pgs. 94-101)",
  "date": "2026-12-13",
- "recording": "",
+ "recording": "2026-12-13 ACL G1 reading",
  "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
- "made": "2026-12-14",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Animals tell others where food is by moving their bodies, making sounds, or leaving smells.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set7.mp3",
-  "source": "narration animalneeds-3ef9c9",
-  "check": {
-   "words": [
-    "Animals",
-    "tell",
-    "others",
-    "where",
-    "food",
-    "is",
-    "by",
-    "moving",
-    "their",
-    "bodies,",
-    "making",
-    "sounds,",
-    "or",
-    "leaving",
-    "smells."
-   ],
-   "ids": [
-    25390,
-    1560,
-    1854,
-    810,
-    2057,
-    318,
-    416,
-    3867,
-    511,
-    5920,
-    11,
-    1642,
-    5238,
-    11,
-    393,
-    4305,
-    25760,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15
-    ],
-    [
-     16,
-     17
-    ]
-   ],
-   "rv": [
-    {
-     "i": 6,
-     "ids": [
-      25390,
-      1560,
-      1854,
-      810,
-      2057,
-      318,
-      9642,
-      5165,
-      3867,
-      511,
-      5920,
-      11,
-      1642,
-      5238,
-      11,
-      393,
-      4305,
-      25760,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17,
-       18
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      25390,
-      1560,
-      1854,
-      810,
-      2057,
-      318,
-      416,
-      655,
-      511,
-      5920,
-      11,
-      1642,
-      5238,
-      11,
-      393,
-      4305,
-      25760,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      25390,
-      1560,
-      1854,
-      810,
-      2057,
-      318,
-      416,
-      3867,
-      284,
-      5920,
-      11,
-      1642,
-      5238,
-      11,
-      393,
-      4305,
-      25760,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      25390,
-      1560,
-      1854,
-      810,
-      2057,
-      318,
-      416,
-      3867,
-      511,
-      5770,
-      11,
-      1642,
-      5238,
-      11,
-      393,
-      4305,
-      25760,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 11,
-     "ids": [
-      25390,
-      1560,
-      1854,
-      810,
-      2057,
-      318,
-      416,
-      3867,
-      511,
-      5920,
-      11,
-      1642,
-      2128,
-      11,
-      393,
-      4305,
-      25760,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 14,
-     "ids": [
-      25390,
-      1560,
-      1854,
-      810,
-      2057,
-      318,
-      416,
-      3867,
-      511,
-      5920,
-      11,
-      1642,
-      5238,
-      11,
-      393,
-      4305,
-      21845,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set7_ev_sentence.mp3",
-  "evidence_span": [
-   276.87,
-   292.33
-  ],
-  "evidence_heard": "animal tell other where food is unloving just to god making sound or ley smiles"
- },
  "analysis": {
   "accuracy": 63.7,
   "wcpm": 39
  },
- "evidence": {},
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [],
-  "dropped_candidates": [
-   "activity",
-   "air",
-   "amphibians",
-   "animal",
-   "animals",
-   "bar",
-   "beaks",
-   "bear",
-   "birds",
-   "bodies",
-   "body",
-   "breathe",
-   "cares",
-   "cat",
-   "catch",
-   "class",
-   "class's",
-   "classify",
-   "claws",
-   "compare",
-   "crickets",
-   "danger",
-   "different",
-   "dolphins",
-   "ears",
-   "eats",
-   "essential",
-   "explore",
-   "eyes",
-   "favorite",
-   "feathers",
-   "find",
-   "fins",
-   "fish",
-   "fly",
-   "food",
-   "friends",
-   "gills",
-   "graph",
-   "groups",
-   "hand",
-   "health",
-   "help",
-   "home",
-   "information",
-   "kinds",
-   "lab",
-   "land",
-   "learn",
-   "leaving",
-   "lens",
-   "likes",
-   "link",
-   "live",
-   "living",
-   "lungs",
-   "mammals",
-   "math",
-   "meet",
-   "meeting",
-   "moving",
-   "need",
-   "needs",
-   "nests",
-   "noses",
-   "observe",
-   "organize",
-   "parts",
-   "pets",
-   "photo",
-   "place",
-   "plant",
-   "quick",
-   "raccoons",
-   "read",
-   "same",
-   "science",
-   "sharp",
-   "smells",
-   "sounds",
-   "story",
-   "talk",
-   "tell",
-   "things",
-   "think",
-   "wings",
-   "wonder",
-   "write",
-   "writing",
-   "zebras"
-  ],
-  "old_words": [
-   "needs__noun",
-   "kinds__noun",
-   "compare__verb",
-   "birds__noun",
-   "smells__noun"
-  ],
-  "check_page": "check-set7.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "crickets__noun",
+  "water__noun",
+  "animals__noun",
+  "observe__verb",
+  "math__noun",
+  "body__noun",
+  "help__verb",
+  "meet__verb"
+ ],
+ "why": {
+  "crickets__noun": "crickets: 3/3 (par=\"crackets\", ctc=\"crackets\", zip=\"crackits\"); PAUSE 1.2s; clip re-check missed it (1:14)",
+  "water__noun": "water: 1/3 (par=\"lungs\"); PAUSE 1.3s; clip re-check missed it (5:08)",
+  "animals__noun": "animals: 3/3 (par=\"them\", ctc=\"-\", zip=\"-\"); HELP? quiet voice 239.0-239.1s (\"like but\"); clip re-check missed it (3:58)",
+  "observe__verb": "observe: 3/3 (par=\"terrible\", ctc=\"the\", zip=\"the\"); RESTART; clip re-check missed it (1:11)",
+  "math__noun": "math: 3/3 (par=\"the\", ctc=\"no\", zip=\"look\"); RESTART; clip re-check missed it (7:16)",
+  "body__noun": "body: 3/3 (par=\"-\", ctc=\"whiley\", zip=\"while\"); RESTART; clip re-check missed it (5:47)",
+  "help__verb": "help: 2/3 (ctc=\"have\", zip=\"have\"); RESTART; clip re-check missed it (4:20)",
+  "meet__verb": "meet: 3/3 (par=\"-\", ctc=\"their\", zip=\"-\"); RESTART (5:58)"
  },
- "nosay": [],
- "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below.",
- "sentences": []
+ "queue": [
+  "classify__verb",
+  "information__noun",
+  "food__noun",
+  "cat__noun",
+  "needs__noun",
+  "likes__verb",
+  "lens__noun",
+  "read__verb",
+  "fish__noun",
+  "living__adj",
+  "bear__noun",
+  "catch__verb",
+  "dolphins__noun",
+  "hand__noun",
+  "find__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "kinds__noun",
+   "class__noun",
+   "sounds__noun",
+   "mammals__noun"
+  ],
+  "why": "pattern -s on 7 doubted words: cat, animal, kinds, dog, class, sounds, mammals"
+ },
+ "sentence": null,
+ "evidence": {
+  "crickets__noun": "a/set7_s1.mp3",
+  "water__noun": "a/set7_s4.mp3",
+  "animals__noun": "a/set7_s2.mp3",
+  "body__noun": "a/set7_s5.mp3",
+  "help__verb": "a/set7_s3.mp3",
+  "meet__verb": "a/set7_s6.mp3",
+  "observe__verb": "a/set7_w_observe.mp3",
+  "math__noun": "a/set7_w_math.mp3"
+ },
+ "nosay": [
+  "crickets__noun",
+  "meet__verb"
+ ],
+ "sentences": [
+  {
+   "label": "crickets",
+   "text": "Look at the crickets with a hand lens.",
+   "words": [
+    "Look",
+    "at",
+    "the",
+    "crickets",
+    "with",
+    "a",
+    "hand",
+    "lens."
+   ],
+   "hl": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set7_m1.mp3",
+   "evidence": "a/set7_s1.mp3",
+   "evidence_span": [
+    71.83,
+    79.3
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "crickets__noun"
+   ]
+  },
+  {
+   "label": "animals",
+   "text": "Eyes, ears, and noses also tell animals of danger.",
+   "words": [
+    "Eyes,",
+    "ears,",
+    "and",
+    "noses",
+    "also",
+    "tell",
+    "animals",
+    "of",
+    "danger."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set7_m2.mp3",
+   "evidence": "a/set7_s2.mp3",
+   "evidence_span": [
+    236.71,
+    240.39
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "animals__noun"
+   ]
+  },
+  {
+   "label": "help",
+   "text": "Strong legs help mountain lions move fast to get food.",
+   "words": [
+    "Strong",
+    "legs",
+    "help",
+    "mountain",
+    "lions",
+    "move",
+    "fast",
+    "to",
+    "get",
+    "food."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set7_m3.mp3",
+   "evidence": "a/set7_s3.mp3",
+   "evidence_span": [
+    255.32,
+    264.27
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "help__verb"
+   ]
+  },
+  {
+   "label": "water",
+   "text": "Gills help fish breathe under water.",
+   "words": [
+    "Gills",
+    "help",
+    "fish",
+    "breathe",
+    "under",
+    "water."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set7_m4.mp3",
+   "evidence": "a/set7_s4.mp3",
+   "evidence_span": [
+    300.43,
+    308.77
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "water__noun"
+   ]
+  },
+  {
+   "label": "body",
+   "text": "How do body parts help birds and fish meet their needs?",
+   "words": [
+    "How",
+    "do",
+    "body",
+    "parts",
+    "help",
+    "birds",
+    "and",
+    "fish",
+    "meet",
+    "their",
+    "needs?"
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set7_m5.mp3",
+   "evidence": "a/set7_s5.mp3",
+   "evidence_span": [
+    345.47,
+    354.37
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "body__noun"
+   ]
+  },
+  {
+   "label": "meet",
+   "text": "How can an animal meet its needs?",
+   "words": [
+    "How",
+    "can",
+    "an",
+    "animal",
+    "meet",
+    "its",
+    "needs?"
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set7_m6.mp3",
+   "evidence": "a/set7_s6.mp3",
+   "evidence_span": [
+    355.15,
+    359.13
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "meet__verb"
+   ]
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 141,
+  "sentence_only": [],
+  "check_page": "check-set7.html",
+  "old_words": []
+ }
 }

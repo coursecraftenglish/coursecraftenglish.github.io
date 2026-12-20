@@ -3,20 +3,122 @@
  "title": "Chapter 2 Lesson 3 · Plants Live in Many Places",
  "book": "A Closer Look G1 (pgs. 66-73)",
  "date": "2026-11-28",
- "recording": "",
+ "recording": "2026-11-28 ACL G1 reading",
  "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Extra water falls off these leaves so that plants do not get too much water.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set5.mp3",
-  "source": "narration plantsplaces-624ed6",
-  "check": {
+ "analysis": {
+  "accuracy": 82.6,
+  "wcpm": 47
+ },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "buy__verb",
+  "extra__adj",
+  "plants__noun",
+  "near__prep",
+  "coins__noun",
+  "parts__noun",
+  "water__noun",
+  "safe__adj"
+ ],
+ "why": {
+  "buy__verb": "buy: 3/3 (par=\"learn\", ctc=\"on\", zip=\"won\"); RESTART; HELP? quiet voice 211.5-211.7s (\"oh ja\"); clip re-check missed it (3:32)",
+  "extra__adj": "extra: 3/3 (par=\"as\", ctc=\"as\", zip=\"est\"); RESTART; clip re-check missed it (1:12)",
+  "plants__noun": "plants: 1/3 (ctc=\"clams\"); RESTART; clip re-check missed it (1:41)",
+  "near__prep": "near: RESTART; PAUSE 3.0s (1:58)",
+  "coins__noun": "coins: 3/3 (par=\"choice\", ctc=\"ten\", zip=\"choice\"); clip re-check missed it (3:18)",
+  "parts__noun": "parts: 3/3 (par=\"pots\", ctc=\"much\", zip=\"odds\"); clip re-check missed it (0:44)",
+  "water__noun": "water: 2/3 (ctc=\"tryy\", zip=\"try\"); PAUSE 2.5s; clip re-check missed it (1:15)",
+  "safe__adj": "safe: RESTART; PAUSE 2.2s (2:20)"
+ },
+ "queue": [
+  "roots__noun",
+  "lime__noun",
+  "forest__noun",
+  "market__noun",
+  "lemon__noun",
+  "live__verb",
+  "anywhere__adv",
+  "falls__verb",
+  "leaves__go_away",
+  "grow__verb",
+  "ground__noun",
+  "surface__noun",
+  "helps__verb",
+  "frozen__adj",
+  "soil__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "deserts__noun",
+   "parts__noun",
+   "leaves__plant",
+   "falls__verb",
+   "groups__noun"
+  ],
+  "why": "pattern -s on 3 doubted words: plants, soil, pointy"
+ },
+ "sentence": null,
+ "evidence": {
+  "buy__verb": "a/set5_s6.mp3",
+  "extra__adj": "a/set5_s2.mp3",
+  "plants__noun": "a/set5_s3.mp3",
+  "near__prep": "a/set5_s4.mp3",
+  "coins__noun": "a/set5_s5.mp3",
+  "parts__noun": "a/set5_s1.mp3",
+  "water__noun": "a/set5_s2.mp3",
+  "safe__adj": "a/set5_w_safe.mp3"
+ },
+ "nosay": [
+  "buy__verb",
+  "deserts__noun"
+ ],
+ "sentences": [
+  {
+   "label": "parts",
+   "text": "Plants have parts that help them store water in the desert.",
+   "words": [
+    "Plants",
+    "have",
+    "parts",
+    "that",
+    "help",
+    "them",
+    "store",
+    "water",
+    "in",
+    "the",
+    "desert."
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set5_m1.mp3",
+   "evidence": "a/set5_s1.mp3",
+   "evidence_span": [
+    42.71,
+    51.48
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "parts__noun"
+   ]
+  },
+  {
+   "label": "extra · water",
+   "text": "Extra water falls off these leaves so that plants do not get too much water.",
    "words": [
     "Extra",
     "water",
@@ -34,549 +136,158 @@
     "much",
     "water."
    ],
-   "ids": [
-    17221,
-    1660,
-    8953,
-    572,
-    777,
-    5667,
-    523,
-    326,
-    6134,
-    466,
-    407,
-    651,
-    1165,
-    881,
-    1660,
-    13
-   ],
-   "wm": [
+   "hl": [
     [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
+     0,
+     0,
      5
     ],
     [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
+     1,
+     0,
+     5
     ]
    ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      5894,
-      1660,
-      8953,
-      572,
-      777,
-      5667,
-      523,
-      326,
-      6134,
-      466,
-      407,
-      651,
-      1165,
-      881,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      17221,
-      644,
-      8953,
-      572,
-      777,
-      5667,
-      523,
-      326,
-      6134,
-      466,
-      407,
-      651,
-      1165,
-      881,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      17221,
-      1660,
-      329,
-      572,
-      777,
-      5667,
-      523,
-      326,
-      6134,
-      466,
-      407,
-      651,
-      1165,
-      881,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      17221,
-      1660,
-      8953,
-      286,
-      777,
-      5667,
-      523,
-      326,
-      6134,
-      466,
-      407,
-      651,
-      1165,
-      881,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      17221,
-      1660,
-      8953,
-      572,
-      428,
-      5667,
-      523,
-      326,
-      6134,
-      466,
-      407,
-      651,
-      1165,
-      881,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      17221,
-      1660,
-      8953,
-      572,
-      777,
-      10303,
-      523,
-      326,
-      6134,
-      466,
-      407,
-      651,
-      1165,
-      881,
-      1660,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
+   "audio": "a/set5_m2.mp3",
+   "evidence": "a/set5_s2.mp3",
+   "evidence_span": [
+    70.33,
+    87.26
    ],
-   "ok": -2.5
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "extra__adj",
+    "water__noun"
+   ]
   },
-  "evidence": "a/set5_ev_sentence.mp3",
-  "evidence_span": [
-   72.43,
-   87.01
-  ],
-  "evidence_heard": "dry what fall of these lift so that cla do not gets too much water"
- },
- "analysis": {
-  "accuracy": 82.6,
-  "wcpm": 47
- },
- "evidence": {},
+  {
+   "label": "plants",
+   "text": "Some plants live in the Arctic.",
+   "words": [
+    "Some",
+    "plants",
+    "live",
+    "in",
+    "the",
+    "Arctic."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set5_m3.mp3",
+   "evidence": "a/set5_s3.mp3",
+   "evidence_span": [
+    96.6,
+    105.42
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ]
+  },
+  {
+   "label": "near",
+   "text": "The Arctic is an icy and cold place near the North Pole.",
+   "words": [
+    "The",
+    "Arctic",
+    "is",
+    "an",
+    "icy",
+    "and",
+    "cold",
+    "place",
+    "near",
+    "the",
+    "North",
+    "Pole."
+   ],
+   "hl": [
+    [
+     8,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set5_m4.mp3",
+   "evidence": "a/set5_s4.mp3",
+   "evidence_span": [
+    105.61,
+    120.46
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "near__prep"
+   ]
+  },
+  {
+   "label": "coins",
+   "text": "She had these coins.",
+   "words": [
+    "She",
+    "had",
+    "these",
+    "coins."
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set5_m5.mp3",
+   "evidence": "a/set5_s5.mp3",
+   "evidence_span": [
+    197.15,
+    200.08
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "coins__noun"
+   ]
+  },
+  {
+   "label": "buy",
+   "text": "Can Jasmine buy a lemon and a lime?",
+   "words": [
+    "Can",
+    "Jasmine",
+    "buy",
+    "a",
+    "lemon",
+    "and",
+    "a",
+    "lime?"
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set5_m6.mp3",
+   "evidence": "a/set5_s6.mp3",
+   "evidence_span": [
+    210.13,
+    218.1
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "buy__verb"
+   ]
+  }
+ ],
  "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [],
-  "dropped_candidates": [
-   "air",
-   "anywhere",
-   "arctic",
-   "buy",
-   "coins",
-   "cut",
-   "earth",
-   "extra",
-   "falls",
-   "forest",
-   "frozen",
-   "fruits",
-   "giant",
-   "ground",
-   "grow",
-   "helps",
-   "infer",
-   "jasmine",
-   "leaves",
-   "lime",
-   "live",
-   "north",
-   "observe",
-   "parts",
-   "plants",
-   "rain",
-   "roots",
-   "seeds",
-   "soil",
-   "thick",
-   "water",
-   "words"
-  ],
-  "old_words": [
-   "coins__noun",
-   "rain__noun",
-   "forest__noun",
-   "extra__adj"
-  ],
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 44,
+  "sentence_only": [],
   "check_page": "check-set5.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below.",
- "sentences": []
+  "old_words": []
+ }
 }

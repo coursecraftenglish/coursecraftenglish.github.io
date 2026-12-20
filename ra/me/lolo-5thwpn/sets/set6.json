@@ -3,407 +3,184 @@
  "title": "Chapter 3 Lesson 1 · All Kinds of Animals",
  "book": "A Closer Look G1 (pgs. 88-93)",
  "date": "2026-12-02",
- "recording": "",
+ "recording": "2026-12-02 Lolo reading",
  "lesson": "All Kinds of Animals, Chapter 3 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "hair__noun",
-  "birds__noun",
-  "alligators__noun",
-  "eggs__noun",
-  "scales__noun"
- ],
- "why": {
-  "hair__noun": "hair -> \"here\" (0:12, proven: 2 recognisers + clip re-check)",
-  "birds__noun": "birds -> \"but\" (0:21, proven: 2 recognisers + clip re-check)",
-  "eggs__noun": "eggs -> \"x\" (2:09, proven: 2 recognisers + clip re-check)",
-  "scales__noun": "scales -> \"skills\" (3:13, proven: 2 recognisers + clip re-check)",
-  "alligators__noun": "alligators -> \"avigators\" (1:28, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Reptiles are animals that have dry skin covered with scales.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set6.mp3",
-  "source": "narration allkindsanimals-8bc3e1",
-  "check": {
-   "words": [
-    "Reptiles",
-    "are",
-    "animals",
-    "that",
-    "have",
-    "dry",
-    "skin",
-    "covered",
-    "with",
-    "scales."
-   ],
-   "ids": [
-    44319,
-    2915,
-    389,
-    4695,
-    326,
-    423,
-    5894,
-    4168,
-    5017,
-    351,
-    16252,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 2,
-     "ids": [
-      44319,
-      2915,
-      389,
-      287,
-      326,
-      423,
-      5894,
-      4168,
-      5017,
-      351,
-      16252,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      44319,
-      2915,
-      389,
-      4695,
-      326,
-      423,
-      5894,
-      4168,
-      16396,
-      351,
-      16252,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      44319,
-      2915,
-      389,
-      4695,
-      326,
-      423,
-      5894,
-      4168,
-      5017,
-      351,
-      4678,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set6_ev_sentence.mp3",
-  "evidence_span": [
-   61.55,
-   69.73
-  ],
-  "evidence_heard": "redcas are animals that have dry skin coloed with skills"
- },
  "analysis": {
   "accuracy": 90.4,
   "wcpm": 42
  },
- "evidence": {
-  "hair__noun": "a/set6_s1.mp3",
-  "birds__noun": "a/set6_s2.mp3",
-  "alligators__noun": "a/set6_s3.mp3",
-  "eggs__noun": "a/set6_s4.mp3",
-  "scales__noun": "a/set6_s5.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "fins__noun",
+  "animals__noun",
+  "amphibians__noun",
+  "legs__noun",
+  "usually__adv",
+  "frogs__noun",
+  "nests__noun",
+  "damp__adj"
+ ],
+ "why": {
+  "fins__noun": "fins: 3/3 (par=\"things\", ctc=\"things\", zip=\"things\"); HELP: quiet voice 196.6-196.8s says \"figure faint\"; clip re-check missed it (3:16)",
+  "animals__noun": "animals: 3/3 (par=\"in\", ctc=\"inmost\", zip=\"inmost\"); RESTART; clip re-check missed it (3:31)",
+  "amphibians__noun": "amphibians: 2/3 (ctc=\"yes\", zip=\"yes\"); RESTART; clip re-check missed it (1:36)",
+  "legs__noun": "legs: 2/3 (ctc=\"this\", zip=\"flex\"); RESTART; clip re-check missed it (3:56)",
+  "usually__adv": "usually: 2/3 (ctc=\"it\", zip=\"and\"); PAUSE 9.0s; HELP? quiet voice 119.1-119.3s (\"yeah i\"); clip re-check missed it (2:05)",
+  "frogs__noun": "frogs: RESTART; PAUSE 2.5s (2:40)",
+  "nests__noun": "nests: 3/3 (par=\"nest\", ctc=\"last\", zip=\"nest\"); clip re-check missed it (0:47)",
+  "damp__adj": "damp: 3/3 (par=\"tongued\", ctc=\"asmoo\", zip=\"half\"); clip re-check missed it (1:53)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "hair",
-   "birds",
-   "eggs",
-   "scales",
-   "alligators"
-  ],
-  "dropped_candidates": [
-   "adults",
-   "amphibians",
-   "animals",
-   "beaks",
-   "breathe",
-   "coins",
-   "covered",
-   "cut",
-   "damp",
-   "eat",
-   "extra",
-   "fins",
-   "food",
-   "forest",
-   "fruits",
-   "giant",
-   "gills",
-   "help",
-   "insects",
-   "kinds",
-   "land",
-   "lay",
-   "legs",
-   "lime",
-   "live",
-   "mammals",
-   "move",
-   "nests",
-   "parts",
-   "rain",
-   "reptiles",
-   "roots",
-   "seeds",
-   "shells",
-   "soil",
-   "usually",
-   "water",
-   "words"
-  ],
-  "old_words": [
-   "amphibians__noun",
-   "animals__noun",
-   "legs__noun",
+ "queue": [
+  "gills__noun",
+  "food__noun",
+  "reptiles__noun",
+  "insects__noun",
+  "many__adj",
+  "birds__noun",
+  "help__verb",
+  "scales__noun",
+  "land__noun",
+  "kinds__noun",
+  "mammals__noun",
+  "hair__noun",
+  "fur__noun",
+  "beaks__noun",
+  "covered__adj"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
    "nests__noun",
-   "fins__noun"
+   "insects__noun",
+   "birds__noun",
+   "kinds__noun"
   ],
-  "check_page": "check-set6.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 5 doubted words: nests, insects, birds, help, kinds"
+ },
+ "sentence": null,
+ "evidence": {
+  "animals__noun": "a/set6_s6.mp3",
+  "amphibians__noun": "a/set6_s2.mp3",
+  "usually__adv": "a/set6_s4.mp3",
+  "frogs__noun": "a/set6_s5.mp3",
+  "nests__noun": "a/set6_s1.mp3",
+  "damp__adj": "a/set6_s3.mp3",
+  "fins__noun": "a/set6_w_fins.mp3",
+  "legs__noun": "a/set6_w_legs.mp3"
  },
  "nosay": [
-  "hair__noun",
-  "alligators__noun",
-  "scales__noun"
+  "damp__adj"
  ],
  "sentences": [
   {
-   "label": "hair",
-   "text": "Mammals are animals with hair or fur.",
+   "label": "nests",
+   "text": "Birds also have beaks to help them eat food and carry things to their nests.",
    "words": [
-    "Mammals",
-    "are",
-    "animals",
-    "with",
-    "hair",
-    "or",
-    "fur."
+    "Birds",
+    "also",
+    "have",
+    "beaks",
+    "to",
+    "help",
+    "them",
+    "eat",
+    "food",
+    "and",
+    "carry",
+    "things",
+    "to",
+    "their",
+    "nests."
    ],
    "hl": [
     [
+     14,
      4,
-     1,
-     3
+     5
     ]
    ],
    "audio": "a/set6_m1.mp3",
    "evidence": "a/set6_s1.mp3",
+   "evidence_span": [
+    35.11,
+    48.44
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "hair__noun"
-   ],
-   "audio_src": "tts remy"
+    "nests__noun"
+   ]
   },
   {
-   "label": "birds",
-   "text": "Birds are animals that have feathers.",
+   "label": "amphibians",
+   "text": "Amphibians are animals that live on land and in water.",
    "words": [
-    "Birds",
+    "Amphibians",
     "are",
     "animals",
     "that",
-    "have",
-    "feathers."
+    "live",
+    "on",
+    "land",
+    "and",
+    "in",
+    "water."
    ],
    "hl": [
     [
      0,
-     1,
-     3
+     0,
+     10
     ]
    ],
    "audio": "a/set6_m2.mp3",
    "evidence": "a/set6_s2.mp3",
+   "evidence_span": [
+    92.66,
+    105.08
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "birds__noun"
-   ],
-   "audio_src": "tts remy"
+    "amphibians__noun"
+   ]
   },
   {
-   "label": "alligators",
-   "text": "Snakes, turtles, and alligators are reptiles.",
+   "label": "damp",
+   "text": "Most amphibians have smooth, damp skin.",
    "words": [
-    "Snakes,",
-    "turtles,",
-    "and",
-    "alligators",
-    "are",
-    "reptiles."
+    "Most",
+    "amphibians",
+    "have",
+    "smooth,",
+    "damp",
+    "skin."
    ],
-   "hl": [],
+   "hl": [
+    [
+     4,
+     0,
+     4
+    ]
+   ],
    "audio": "a/set6_m3.mp3",
    "evidence": "a/set6_s3.mp3",
+   "evidence_span": [
+    105.43,
+    115.42
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "alligators__noun"
-   ],
-   "audio_src": "tts remy"
+    "damp__adj"
+   ]
   },
   {
-   "label": "eggs",
+   "label": "usually",
    "text": "Amphibians usually hatch from eggs in water.",
    "words": [
     "Amphibians",
@@ -416,42 +193,96 @@
    ],
    "hl": [
     [
-     4,
-     2,
-     3
+     1,
+     0,
+     7
     ]
    ],
    "audio": "a/set6_m4.mp3",
    "evidence": "a/set6_s4.mp3",
+   "evidence_span": [
+    115.69,
+    133.1
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "eggs__noun"
-   ],
-   "audio_src": "tts remy"
+    "usually__adv"
+   ]
   },
   {
-   "label": "scales",
-   "text": "Most fish have scales.",
+   "label": "frogs",
+   "text": "Salamanders and frogs are amphibians.",
    "words": [
-    "Most",
-    "fish",
-    "have",
-    "scales."
+    "Salamanders",
+    "and",
+    "frogs",
+    "are",
+    "amphibians."
    ],
    "hl": [
     [
-     3,
      2,
-     3
+     3,
+     5
     ]
    ],
    "audio": "a/set6_m5.mp3",
    "evidence": "a/set6_s5.mp3",
+   "evidence_span": [
+    148.6,
+    166.52
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "scales__noun"
+    "frogs__noun"
+   ]
+  },
+  {
+   "label": "animals",
+   "text": "Insects are animals that have three body parts and six legs.",
+   "words": [
+    "Insects",
+    "are",
+    "animals",
+    "that",
+    "have",
+    "three",
+    "body",
+    "parts",
+    "and",
+    "six",
+    "legs."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     2,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set6_m6.mp3",
+   "evidence": "a/set6_s6.mp3",
+   "evidence_span": [
+    207.57,
+    218.76
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "animals__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 46,
+  "sentence_only": [],
+  "check_page": "check-set6.html",
+  "old_words": [
+   "hair__noun",
+   "birds__noun",
+   "alligators__noun",
+   "eggs__noun",
+   "scales__noun"
+  ]
+ }
 }

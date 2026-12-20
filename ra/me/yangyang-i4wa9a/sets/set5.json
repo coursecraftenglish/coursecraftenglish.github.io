@@ -3,434 +3,301 @@
  "title": "Chapter 2 Lesson 3 · Plants Live in Many Places",
  "book": "A Closer Look G1 (pgs. 66-73)",
  "date": "2026-11-29",
- "recording": "",
+ "recording": "Yangyang_1129",
  "lesson": "Plants Live in Many Places, Chapter 2 Lesson 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "water__noun"
- ],
- "why": {
-  "water__noun": "water -> \"what\" (0:49, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Other plants live in the rain forest.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set5.mp3",
-  "source": "narration plantsplaces-624ed6",
-  "check": {
-   "words": [
-    "Other",
-    "plants",
-    "live",
-    "in",
-    "the",
-    "rain",
-    "forest."
-   ],
-   "ids": [
-    3819,
-    6134,
-    2107,
-    287,
-    262,
-    6290,
-    8222,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      3819,
-      6941,
-      2107,
-      287,
-      262,
-      6290,
-      8222,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      3819,
-      4618,
-      2107,
-      287,
-      262,
-      6290,
-      8222,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      3819,
-      45288,
-      2107,
-      287,
-      262,
-      6290,
-      8222,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      3819,
-      4590,
-      2107,
-      287,
-      262,
-      6290,
-      8222,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      3819,
-      1410,
-      2022,
-      276,
-      2107,
-      287,
-      262,
-      6290,
-      8222,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1,
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8,
-       9
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      3819,
-      326,
-      2107,
-      287,
-      262,
-      6290,
-      8222,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set5_ev_sentence.mp3",
-  "evidence_span": [
-   197.35,
-   200.77
-  ],
-  "evidence_heard": "a plant live in the rain rainforest"
- },
  "analysis": {
   "accuracy": 65.9,
   "wcpm": 29
  },
- "evidence": {
-  "water__noun": "a/set5_s1.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "plants__noun",
+  "place__noun",
+  "rain__noun",
+  "know__verb",
+  "read__verb",
+  "forest__noun",
+  "desert__noun",
+  "help__verb"
+ ],
+ "why": {
+  "plants__noun": "plants: 3/3 (par=\"many\", ctc=\"many\", zip=\"many\"); RESTART; clip re-check missed it (2:22)",
+  "place__noun": "place: 3/3 (par=\"ways\", ctc=\"six\", zip=\"sixty\"); RESTART; PAUSE 1.5s; HELP? quiet voice 22.6-23.0s (\"yeah he said\"); clip re-check missed it (0:25)",
+  "rain__noun": "rain: 3/3 (par=\"melts\", ctc=\"put\", zip=\"land\"); RESTART; PAUSE 5.0s; clip re-check missed it (5:05)",
+  "know__verb": "know: 3/3 (par=\"two\", ctc=\"-\", zip=\"see\"); RESTART; PAUSE 4.9s; clip re-check missed it (10:53)",
+  "read__verb": "read: 3/3 (par=\"step\", ctc=\"step\", zip=\"steppe\"); RESTART; HELP? quiet voice 113.4-113.8s (\"yeah poor\"); clip re-check missed it (1:57)",
+  "forest__noun": "forest: 3/3 (par=\"small\", ctc=\"the\", zip=\"here\"); RESTART; clip re-check missed it (5:08)",
+  "desert__noun": "desert: 3/3 (par=\"deserts\", ctc=\"deserts\", zip=\"deserts\"); RESTART; clip re-check missed it (2:20)",
+  "help__verb": "help: 3/3 (par=\"how\", ctc=\"how\", zip=\"part\"); HELP: quiet voice 420.6-420.8s says \"help how b\"; clip re-check missed it (7:00)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "water"
-  ],
-  "dropped_candidates": [
-   "anywhere",
-   "arctic",
-   "arizona",
-   "buy",
-   "cents",
-   "classify",
-   "coins",
-   "cold",
-   "count",
-   "day",
-   "desert",
-   "deserts",
-   "draw",
-   "dry",
-   "earth",
-   "explore",
-   "extra",
-   "falls",
-   "flowers",
-   "forest",
-   "freezer",
-   "fruit",
-   "garden",
-   "grow",
-   "happens",
-   "help",
-   "hot",
-   "icy",
-   "inquiry",
-   "jasmine",
-   "know",
-   "lab",
-   "labeled",
-   "learn",
-   "leaves",
-   "lesson",
-   "lime",
-   "live",
-   "math",
-   "melts",
-   "north",
-   "observe",
-   "parts",
-   "place",
-   "places",
-   "plant",
-   "plant's",
-   "plants",
-   "pointy",
-   "pole",
-   "predict",
-   "put",
-   "quick",
-   "rain",
-   "read",
-   "record",
-   "safe",
-   "sale",
-   "science",
-   "shape",
-   "small",
-   "snow",
-   "social",
-   "spiny",
-   "store",
-   "studies",
-   "sunny",
-   "surface",
-   "survive",
-   "tell",
-   "thick",
-   "think",
-   "use",
-   "wet",
-   "where",
-   "wind",
-   "worth",
-   "write",
-   "writing"
-  ],
-  "old_words": [
+ "queue": [
+  "survive__verb",
+  "thick__adj",
+  "water__noun",
+  "writing__verb",
+  "jasmine__name",
+  "classify__verb",
+  "coins__noun",
+  "inquiry__noun",
+  "labeled__adj",
+  "wanted__verb",
+  "essential__adj",
+  "parts__noun",
+  "leaves__go_away",
+  "buy__verb",
+  "explore__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
    "plants__noun",
-   "rain__noun",
-   "forest__noun",
-   "live__verb",
-   "leaves__plant"
+   "leaves__plant",
+   "falls__verb",
+   "cents__noun"
   ],
-  "check_page": "check-set5.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 6 doubted words: plants, desert, help, leaves, falls, cents"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "plants__noun": "a/set5_s2.mp3",
+  "place__noun": "a/set5_s1.mp3",
+  "rain__noun": "a/set5_s4.mp3",
+  "know__verb": "a/set5_s6.mp3",
+  "forest__noun": "a/set5_s4.mp3",
+  "desert__noun": "a/set5_s2.mp3",
+  "help__verb": "a/set5_s5.mp3",
+  "read__verb": "a/set5_w_read.mp3"
+ },
+ "nosay": [
+  "desert__noun",
+  "cents__noun"
+ ],
  "sentences": [
   {
-   "label": "water",
-   "text": "Water only one of the plants.",
+   "label": "place",
+   "text": "How do you think plants grow in this hot and dry place?",
    "words": [
-    "Water",
-    "only",
-    "one",
-    "of",
-    "the",
-    "plants."
+    "How",
+    "do",
+    "you",
+    "think",
+    "plants",
+    "grow",
+    "in",
+    "this",
+    "hot",
+    "and",
+    "dry",
+    "place?"
    ],
    "hl": [
     [
+     11,
      0,
-     1,
-     2
+     5
     ]
    ],
    "audio": "a/set5_m1.mp3",
    "evidence": "a/set5_s1.mp3",
+   "evidence_span": [
+    15.73,
+    26.76
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "water__noun"
+    "place__noun"
+   ]
+  },
+  {
+   "label": "plants · desert",
+   "text": "Many desert plants have thick stems and spiny leaves that help them store water.",
+   "words": [
+    "Many",
+    "desert",
+    "plants",
+    "have",
+    "thick",
+    "stems",
+    "and",
+    "spiny",
+    "leaves",
+    "that",
+    "help",
+    "them",
+    "store",
+    "water."
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     2,
+     0,
+     6
+    ],
+    [
+     1,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set5_m2.mp3",
+   "evidence": "a/set5_s2.mp3",
+   "evidence_span": [
+    139.35,
+    151.16
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun",
+    "desert__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Extra water falls off these leaves so that plants do not get too much water.",
+   "words": [
+    "Extra",
+    "water",
+    "falls",
+    "off",
+    "these",
+    "leaves",
+    "so",
+    "that",
+    "plants",
+    "do",
+    "not",
+    "get",
+    "too",
+    "much",
+    "water."
+   ],
+   "hl": [],
+   "audio": "a/set5_m3.mp3",
+   "evidence": "a/set5_s3.mp3",
+   "evidence_span": [
+    212.21,
+    230.1
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "rain · forest",
+   "text": "How does the shape of this plant's leaves help it survive in the rain forest?",
+   "words": [
+    "How",
+    "does",
+    "the",
+    "shape",
+    "of",
+    "this",
+    "plant's",
+    "leaves",
+    "help",
+    "it",
+    "survive",
+    "in",
+    "the",
+    "rain",
+    "forest?"
+   ],
+   "hl": [
+    [
+     13,
+     0,
+     4
+    ],
+    [
+     14,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set5_m4.mp3",
+   "evidence": "a/set5_s4.mp3",
+   "evidence_span": [
+    255.19,
+    309.3
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "rain__noun",
+    "forest__noun"
+   ]
+  },
+  {
+   "label": "help",
+   "text": "What parts help plants in the desert survive?",
+   "words": [
+    "What",
+    "parts",
+    "help",
+    "plants",
+    "in",
+    "the",
+    "desert",
+    "survive?"
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set5_m5.mp3",
+   "evidence": "a/set5_s5.mp3",
+   "evidence_span": [
+    418.35,
+    425.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "help__verb"
+   ]
+  },
+  {
+   "label": "know",
+   "text": "How do you know?",
+   "words": [
+    "How",
+    "do",
+    "you",
+    "know?"
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set5_m6.mp3",
+   "evidence": "a/set5_s6.mp3",
+   "evidence_span": [
+    642.55,
+    654.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "know__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 131,
+  "sentence_only": [],
+  "check_page": "check-set5.html",
+  "old_words": [
+   "water__noun"
+  ]
+ }
 }

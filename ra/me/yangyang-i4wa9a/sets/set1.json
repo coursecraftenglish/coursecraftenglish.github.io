@@ -3,543 +3,85 @@
  "title": "Chapter 1 Lesson 1 · Learning About Living Things",
  "book": "A Closer Look G1 (pgs. 20-27)",
  "date": "2026-10-31",
- "recording": "",
+ "recording": "2026-10-31 ACL G1 pp.20-27",
  "lesson": "Learning About Living Things, Chapter 1 Lesson 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "things__noun",
-  "plant__noun"
- ],
- "why": {
-  "things__noun": "things -> \"says\" (1:39, proven: 2 recognisers + clip re-check)",
-  "plant__noun": "plant -> \"flat\" (2:10, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Draw a picture with living and nonliving things in it.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Draw",
-    "a",
-    "picture",
-    "with",
-    "living",
-    "and",
-    "nonliving",
-    "things",
-    "in",
-    "it."
-   ],
-   "ids": [
-    15315,
-    257,
-    4286,
-    351,
-    2877,
-    290,
-    1729,
-    19950,
-    1243,
-    287,
-    340,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      1663,
-      257,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      530,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      373,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      15315,
-      290,
-      4286,
-      351,
-      2877,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      15315,
-      257,
-      4286,
-      351,
-      2193,
-      1075,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      15315,
-      257,
-      4286,
-      351,
-      340,
-      290,
-      1729,
-      19950,
-      1243,
-      287,
-      340,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   477.91,
-   483.13
-  ],
-  "evidence_heard": "cruel a picture is leather and nonlevel things in picture"
- },
  "analysis": {
   "accuracy": 71.4,
   "wcpm": 39
  },
- "evidence": {
-  "things__noun": "a/set1_s1.mp3",
-  "plant__noun": "a/set1_s2.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "survive__verb",
+  "observe__verb",
+  "clear__adj",
+  "water__noun",
+  "change__verb",
+  "bin__noun",
+  "plants__noun",
+  "car__noun"
+ ],
+ "why": {
+  "survive__verb": "survive: 3/3 (par=\"food\", ctc=\"-\", zip=\"hard\"); RESTART; PAUSE 1.8s; HELP? quiet voice 392.0-392.5s (\"\"); clip re-check missed it (6:34)",
+  "observe__verb": "observe: 3/3 (par=\"three\", ctc=\"three\", zip=\"three\"); RESTART; HELP? quiet voice 154.2-154.6s (\"ha\"); clip re-check missed it (2:37)",
+  "clear__adj": "clear: 3/3 (par=\"sorbet\", ctc=\"sment\", zip=\"floor\"); RESTART; clip re-check missed it (3:17)",
+  "water__noun": "water: 2/3 (ctc=\"but\", zip=\"plays\"); RESTART; HELP? quiet voice 385.5-385.7s (\"eat food he thought\"); clip re-check missed it (6:29)",
+  "change__verb": "change: 2/3 (ctc=\"-\", zip=\"are\"); RESTART; clip re-check missed it (4:28)",
+  "bin__noun": "bin: 3/3 (par=\"bed\", ctc=\"bit\", zip=\"bit\"); clip re-check missed it (2:19)",
+  "plants__noun": "plants: 2/3 (ctc=\"what\", zip=\"explain\"); RESTART; clip re-check missed it (6:53)",
+  "car__noun": "car: 2/3 (ctc=\"call\", zip=\"-\"); RESTART; clip re-check missed it (7:34)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "things",
-   "plant",
-   "bin"
-  ],
-  "dropped_candidates": [
-   "air",
-   "animals",
-   "are",
-   "art",
-   "cactus",
-   "car",
-   "change",
-   "chapter",
-   "classify",
-   "classroom",
-   "clear",
-   "different",
-   "draw",
-   "explore",
-   "find",
-   "food",
-   "grow",
-   "grows",
-   "help",
-   "hold",
-   "idea",
-   "inside",
-   "keeps",
-   "lab",
-   "learn",
-   "lesson",
-   "link",
-   "living",
-   "lot",
-   "main",
-   "need",
-   "needs",
-   "nonliving",
-   "nutrient",
-   "nutrients",
-   "observe",
-   "page",
-   "photo",
-   "plants",
-   "quick",
-   "read",
-   "rice",
-   "root",
-   "sort",
-   "sunflowers",
-   "sunlight",
-   "survive",
-   "thing",
-   "think",
-   "use",
-   "water",
-   "where",
-   "year"
-  ],
-  "old_words": [
-   "nonliving__adj",
-   "things__noun",
-   "living__adj",
+ "queue": [
+  "sunlight__noun",
+  "classify__verb",
+  "use__verb",
+  "draw__verb",
+  "explore__verb",
+  "read__verb",
+  "need__verb",
+  "plant__noun",
+  "infer__verb",
+  "help__verb",
+  "air__noun",
+  "grow__verb",
+  "nutrients__noun",
+  "different__adj",
+  "keeps__verb"
+ ],
+ "sound": {
+  "id": "r66-er",
+  "row": 66,
+  "title": "er, like in her",
+  "how": "e and r together say er: water, mother, never, paper.",
+  "tip": "Pull your tongue back and growl a little: er.",
+  "audio": "../../_lib/sounds/r66-er.mp3",
+  "big": "er",
+  "words": [
    "observe__verb",
-   "plant__noun"
+   "water__noun",
+   "infer__verb",
+   "chapter__noun",
+   "different__adj"
   ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern er on 3 doubted words: observe, water, infer"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "survive__verb": "a/set1_s4.mp3",
+  "water__noun": "a/set1_s4.mp3",
+  "change__verb": "a/set1_s2.mp3",
+  "bin__noun": "a/set1_s1.mp3",
+  "plants__noun": "a/set1_s5.mp3",
+  "car__noun": "a/set1_s6.mp3",
+  "observe__verb": "a/set1_w_observe.mp3",
+  "clear__adj": "a/set1_w_clear.mp3"
+ },
+ "nosay": [
+  "clear__adj",
+  "bin__noun",
+  "chapter__noun"
+ ],
  "sentences": [
-  {
-   "label": "things",
-   "text": "What living and nonliving things do you see here?",
-   "words": [
-    "What",
-    "living",
-    "and",
-    "nonliving",
-    "things",
-    "do",
-    "you",
-    "see",
-    "here?"
-   ],
-   "hl": [
-    [
-     4,
-     0,
-     2
-    ]
-   ],
-   "audio": "a/set1_m1.mp3",
-   "evidence": "a/set1_s1.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "things__noun"
-   ],
-   "audio_src": "tts remy"
-  },
-  {
-   "label": "plant",
-   "text": "Look at a rock and a plant.",
-   "words": [
-    "Look",
-    "at",
-    "a",
-    "rock",
-    "and",
-    "a",
-    "plant."
-   ],
-   "hl": [
-    [
-     6,
-     0,
-     1
-    ]
-   ],
-   "audio": "a/set1_m2.mp3",
-   "evidence": "a/set1_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "plant__noun"
-   ],
-   "audio_src": "tts remy"
-  },
   {
    "label": "bin",
    "text": "Put the rock in a bin.",
@@ -554,15 +96,186 @@
    "hl": [
     [
      5,
-     1,
-     2
+     2,
+     3
     ]
    ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    135.19,
+    140.28
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bin__noun"
+   ]
+  },
+  {
+   "label": "change",
+   "text": "Nonliving things do not grow and change.",
+   "words": [
+    "Nonliving",
+    "things",
+    "do",
+    "not",
+    "grow",
+    "and",
+    "change."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    264.69,
+    269.54
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "change__verb"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Find living and nonliving things in your classroom.",
+   "words": [
+    "Find",
+    "living",
+    "and",
+    "nonliving",
+    "things",
+    "in",
+    "your",
+    "classroom."
+   ],
+   "hl": [],
    "audio": "a/set1_m3.mp3",
    "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    299.91,
+    304.61
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "survive · water",
+   "text": "A cactus does not need a lot of water to survive.",
+   "words": [
+    "A",
+    "cactus",
+    "does",
+    "not",
+    "need",
+    "a",
+    "lot",
+    "of",
+    "water",
+    "to",
+    "survive."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     7
+    ],
+    [
+     8,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    364.87,
+    394.53
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [],
-   "audio_src": "tts remy"
+   "keys": [
+    "survive__verb",
+    "water__noun"
+   ]
+  },
+  {
+   "label": "plants",
+   "text": "Plants use water, air, and sunlight to make their own food.",
+   "words": [
+    "Plants",
+    "use",
+    "water,",
+    "air,",
+    "and",
+    "sunlight",
+    "to",
+    "make",
+    "their",
+    "own",
+    "food."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    409.56,
+    423.42
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plants__noun"
+   ]
+  },
+  {
+   "label": "car",
+   "text": "Is a car living or nonliving?",
+   "words": [
+    "Is",
+    "a",
+    "car",
+    "living",
+    "or",
+    "nonliving?"
+   ],
+   "hl": [
+    [
+     2,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    451.55,
+    458.16
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "car__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 93,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "things__noun",
+   "plant__noun"
+  ]
+ }
 }

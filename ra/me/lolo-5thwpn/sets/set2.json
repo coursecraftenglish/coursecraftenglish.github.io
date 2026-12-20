@@ -3,521 +3,273 @@
  "title": "Chapter 1 Lessons 2-3 · Parts of Plants",
  "book": "A Closer Look G1 (pgs. 28-39)",
  "date": "2026-11-07",
- "recording": "",
+ "recording": "2026-11-07 ACL G1 reading",
  "lesson": "Parts of Plants, Chapter 1 Lessons 2-3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "air__noun"
- ],
- "why": {
-  "air__noun": "air -> \"ear\" (2:05, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Some plants have roots close to the surface of the ground.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "Some",
-    "plants",
-    "have",
-    "roots",
-    "close",
-    "to",
-    "the",
-    "surface",
-    "of",
-    "the",
-    "ground."
-   ],
-   "ids": [
-    2773,
-    6134,
-    423,
-    11135,
-    1969,
-    284,
-    262,
-    4417,
-    286,
-    262,
-    2323,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10,
-     11
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      2773,
-      6419,
-      423,
-      11135,
-      1969,
-      284,
-      262,
-      4417,
-      286,
-      262,
-      2323,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      2773,
-      318,
-      423,
-      11135,
-      1969,
-      284,
-      262,
-      4417,
-      286,
-      262,
-      2323,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      2773,
-      4618,
-      423,
-      11135,
-      1969,
-      284,
-      262,
-      4417,
-      286,
-      262,
-      2323,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      2773,
-      1410,
-      423,
-      11135,
-      1969,
-      284,
-      262,
-      4417,
-      286,
-      262,
-      2323,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      2773,
-      1410,
-      265,
-      423,
-      11135,
-      1969,
-      284,
-      262,
-      4417,
-      286,
-      262,
-      2323,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      2773,
-      3352,
-      423,
-      11135,
-      1969,
-      284,
-      262,
-      4417,
-      286,
-      262,
-      2323,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   182.47,
-   192.27
-  ],
-  "evidence_heard": "some plant have root clothes to the throfix of the ground"
- },
  "analysis": {
   "accuracy": 81.3,
   "wcpm": 45
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "thick__adj",
+  "different__adj",
+  "along__prep",
+  "communicate__verb",
+  "meet__verb",
+  "feet__noun",
+  "remember__verb",
+  "roots__noun"
+ ],
+ "why": {
+  "thick__adj": "thick: 3/3 (par=\"sick\", ctc=\"sick\", zip=\"sick\"); HELP: quiet voice 383.5-383.7s says \"what's was sick\"; clip re-check missed it (6:23)",
+  "different__adj": "different: 2/3 (ctc=\"not\", zip=\"our\"); RESTART (4:50)",
+  "along__prep": "along: 1/3 (ctc=\"alone\"); fixed it: \"alone\"; RESTART; PAUSE 3.8s; clip re-check missed it (6:43)",
+  "communicate__verb": "communicate: 2/3 (par=\"yes\", ctc=\"the\"); RESTART; clip re-check missed it (0:36)",
+  "meet__verb": "meet: 2/3 (par=\"yes\", ctc=\"with\"); RESTART; HELP? quiet voice 197.8-198.0s (\"shop we shall have\"); clip re-check missed it (3:20)",
+  "feet__noun": "feet: 2/3 (ctc=\"hundred\", zip=\"hundred\"); RESTART; clip re-check missed it (3:52)",
+  "remember__verb": "remember: 2/3 (ctc=\"level\", zip=\"apple\"); RESTART; clip re-check missed it (4:22)",
+  "roots__noun": "roots: 3/3 (par=\"root\", ctc=\"ruruitless\", zip=\"fruit\"); PAUSE 1.2s; clip re-check missed it (1:51)"
+ },
+ "queue": [
+  "describe__verb",
+  "air__noun",
+  "quick__adj",
+  "put__verb",
+  "ground__noun",
+  "parts__noun",
+  "food__noun",
+  "water__noun",
+  "write__verb",
+  "infer__verb",
+  "strawberry__noun",
+  "colored__adj",
+  "tree__noun",
+  "words__noun",
+  "observe__verb"
+ ],
+ "sound": {
+  "id": "r84-silent-e",
+  "row": 84,
+  "title": "Silent e: the vowel says its name",
+  "how": "A silent e at the end makes the vowel say its name: hop, hope; tap, tape.",
+  "tip": "The e makes no sound. Say the long vowel: m-ay-k, make.",
+  "audio": "../../_lib/sounds/r84-silent-e.mp3",
+  "big": "e",
+  "words": [
+   "communicate__verb",
+   "describe__verb",
+   "write__verb",
+   "close__adv"
+  ],
+  "why": "pattern e on 4 doubted words: communicate, describe, write, close"
+ },
+ "sentence": null,
  "evidence": {
-  "air__noun": "a/set2_s1.mp3"
+  "thick__adj": "a/set2_s5.mp3",
+  "different__adj": "a/set2_s4.mp3",
+  "along__prep": "a/set2_s6.mp3",
+  "feet__noun": "a/set2_s3.mp3",
+  "roots__noun": "a/set2_s1.mp3",
+  "communicate__verb": "a/set2_w_communicate.mp3",
+  "meet__verb": "a/set2_w_meet.mp3",
+  "remember__verb": "a/set2_w_remember.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "air"
-  ],
-  "dropped_candidates": [
-   "california's",
-   "celery",
-   "close",
-   "colored",
-   "communicate",
-   "compare",
-   "data",
-   "describe",
-   "different",
-   "draw",
-   "feet",
-   "find",
-   "floors",
-   "gently",
-   "infer",
-   "keep",
-   "kinds",
-   "lab",
-   "label",
-   "leaves",
-   "lens",
-   "lesson",
-   "meet",
-   "move",
-   "national",
-   "nutrients",
-   "observe",
-   "parts",
-   "plant",
-   "plant's",
-   "plants",
-   "put",
-   "quick",
-   "record",
-   "remember",
-   "roots",
-   "sequoia",
-   "sherman",
-   "sort",
-   "stems",
-   "strawberry",
-   "surface",
-   "tall",
-   "thick",
-   "thin",
-   "thing",
-   "tree",
-   "water",
-   "words",
-   "write"
-  ],
-  "old_words": [
-   "parts__noun",
-   "words__noun",
-   "observe__verb",
-   "infer__verb",
-   "roots__noun"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "communicate__verb",
+  "meet__verb"
+ ],
  "sentences": [
   {
-   "label": "air",
-   "text": "Leaves use sunlight and air to make food.",
+   "label": "roots",
+   "text": "Fruit, flower, stem, roots.",
    "words": [
-    "Leaves",
-    "use",
-    "sunlight",
-    "and",
-    "air",
-    "to",
-    "make",
-    "food."
+    "Fruit,",
+    "flower,",
+    "stem,",
+    "roots."
    ],
    "hl": [
     [
+     3,
      4,
-     0,
-     2
+     5
     ]
    ],
    "audio": "a/set2_m1.mp3",
    "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    103.59,
+    112.44
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "air__noun"
+    "roots__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "A tree named General Sherman in California's Sequoia National Park is said to be the tallest tree in the world.",
+   "words": [
+    "A",
+    "tree",
+    "named",
+    "General",
+    "Sherman",
+    "in",
+    "California's",
+    "Sequoia",
+    "National",
+    "Park",
+    "is",
+    "said",
+    "to",
+    "be",
+    "the",
+    "tallest",
+    "tree",
+    "in",
+    "the",
+    "world."
    ],
-   "audio_src": "tts remy"
+   "hl": [],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    203.27,
+    225.98
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "feet",
+   "text": "It is 275 feet tall.",
+   "words": [
+    "It",
+    "is",
+    "275",
+    "feet",
+    "tall."
+   ],
+   "hl": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    228.01,
+    233.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "feet__noun"
+   ]
+  },
+  {
+   "label": "different",
+   "text": "How are plants different?",
+   "words": [
+    "How",
+    "are",
+    "plants",
+    "different?"
+   ],
+   "hl": [
+    [
+     3,
+     8,
+     9
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    287.93,
+    290.86
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "different__adj"
+   ]
+  },
+  {
+   "label": "thick",
+   "text": "The thick stem of a tree is called a trunk.",
+   "words": [
+    "The",
+    "thick",
+    "stem",
+    "of",
+    "a",
+    "tree",
+    "is",
+    "called",
+    "a",
+    "trunk."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    382.45,
+    389.8
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "thick__adj"
+   ]
+  },
+  {
+   "label": "along",
+   "text": "Other plants, like grass, spread out along the ground.",
+   "words": [
+    "Other",
+    "plants,",
+    "like",
+    "grass,",
+    "spread",
+    "out",
+    "along",
+    "the",
+    "ground."
+   ],
+   "hl": [
+    [
+     6,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    392.63,
+    410.2
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "along__prep"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 79,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "air__noun"
+  ]
+ }
 }

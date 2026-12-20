@@ -3,532 +3,184 @@
  "title": "Chapter 3 Lesson 2 · What Animals Need to Live",
  "book": "A Closer Look G1 (pgs. 96-99)",
  "date": "2026-12-08",
- "recording": "",
+ "recording": "2026-12-08 ACL G1 Ch3 L2 What Animals Need to Live",
  "lesson": "What Animals Need to Live, Chapter 3 Lesson 2",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "air__noun",
-  "parts__noun"
- ],
- "why": {
-  "air__noun": "air -> \"here\" (1:50, proven: 2 recognisers + clip re-check)",
-  "parts__noun": "parts -> \"hearts\" (1:38, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Animals have body parts to help them get what they need to live.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set7.mp3",
-  "source": "narration animalneeds-3ef9c9",
-  "check": {
-   "words": [
-    "Animals",
-    "have",
-    "body",
-    "parts",
-    "to",
-    "help",
-    "them",
-    "get",
-    "what",
-    "they",
-    "need",
-    "to",
-    "live."
-   ],
-   "ids": [
-    25390,
-    423,
-    1767,
-    3354,
-    284,
-    1037,
-    606,
-    651,
-    644,
-    484,
-    761,
-    284,
-    2107,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      5044,
-      423,
-      1767,
-      3354,
-      284,
-      1037,
-      606,
-      651,
-      644,
-      484,
-      761,
-      284,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      5044,
-      423,
-      1767,
-      3354,
-      284,
-      1037,
-      606,
-      651,
-      644,
-      484,
-      761,
-      284,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      25390,
-      423,
-      24407,
-      3354,
-      284,
-      1037,
-      606,
-      651,
-      644,
-      484,
-      761,
-      284,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      25390,
-      423,
-      1767,
-      636,
-      284,
-      1037,
-      606,
-      651,
-      644,
-      484,
-      761,
-      284,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      25390,
-      423,
-      1767,
-      11954,
-      284,
-      1037,
-      606,
-      651,
-      644,
-      484,
-      761,
-      284,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 12,
-     "ids": [
-      25390,
-      423,
-      1767,
-      3354,
-      284,
-      1037,
-      606,
-      651,
-      644,
-      484,
-      761,
-      284,
-      2666,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set7_ev_sentence.mp3",
-  "evidence_span": [
-   59.77,
-   67.31
-  ],
-  "evidence_heard": "animals have buddy part to help them get what they need to live"
- },
  "analysis": {
   "accuracy": 91.2,
   "wcpm": 70
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "air__noun",
+  "breathe__verb",
+  "taken__verb",
+  "animals__noun",
+  "help__verb",
+  "ears__noun",
+  "legs__noun",
+  "fins__noun"
+ ],
+ "why": {
+  "air__noun": "air: 3/3 (par=\"ear\", ctc=\"here\", zip=\"ear\"); HELP: quiet voice 101.3-101.4s says \"that you at ear\"; clip re-check missed it (1:41)",
+  "breathe__verb": "breathe: 2/3 (ctc=\"breeze\", zip=\"breaths\"); RESTART; clip re-check missed it (1:46)",
+  "taken__verb": "taken: 1/3 (zip=\"taking\"); RESTART; clip re-check missed it (0:13)",
+  "animals__noun": "animals: 1/3 (zip=\"ma\"); RESTART; clip re-check missed it (1:36)",
+  "help__verb": "help: RESTART; PAUSE 1.2s (1:45)",
+  "ears__noun": "ears: RESTART; PAUSE 1.7s (1:16)",
+  "legs__noun": "legs: 3/3 (par=\"lags\", ctc=\"to\", zip=\"lags\"); clip re-check missed it (1:25)",
+  "fins__noun": "fins: 3/3 (par=\"things\", ctc=\"fings\", zip=\"wings\"); clip re-check missed it (1:27)"
+ },
+ "queue": [
+  "eyes__noun",
+  "gills__noun",
+  "parts__noun",
+  "lesson__noun",
+  "living__adj",
+  "kinds__noun",
+  "needs__noun",
+  "body__noun",
+  "lungs__noun",
+  "noses__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "parts__noun",
+   "kinds__noun",
+   "animals__noun",
+   "things__noun",
+   "places__noun",
+   "others__adj"
+  ],
+  "why": "pattern -s on 2 doubted words: parts, kinds"
+ },
+ "sentence": null,
  "evidence": {
-  "parts__noun": "a/set7_s1.mp3",
-  "air__noun": "a/set7_s2.mp3"
+  "air__noun": "a/set7_s4.mp3",
+  "breathe__verb": "a/set7_s5.mp3",
+  "taken__verb": "a/set7_s1.mp3",
+  "animals__noun": "a/set7_s4.mp3",
+  "help__verb": "a/set7_s5.mp3",
+  "ears__noun": "a/set7_s2.mp3",
+  "legs__noun": "a/set7_s3.mp3",
+  "fins__noun": "a/set7_s3.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "air",
-   "parts"
-  ],
-  "dropped_candidates": [
-   "amphibians",
-   "animal",
-   "animals",
-   "body",
-   "breathe",
-   "coins",
-   "cut",
-   "extra",
-   "fins",
-   "forest",
-   "giant",
-   "gills",
-   "help",
-   "kinds",
-   "legs",
-   "lesson",
-   "lime",
-   "live",
-   "living",
-   "lungs",
-   "need",
-   "needs",
-   "nests",
-   "noses",
-   "rain",
-   "roots",
-   "seeds",
-   "soil"
-  ],
-  "old_words": [
-   "air__noun",
-   "legs__noun",
-   "fins__noun"
-  ],
-  "check_page": "check-set7.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "taken__verb"
+ ],
  "sentences": [
   {
-   "label": "parts",
+   "label": "taken",
+   "text": "Have you ever taken care of an animal?",
+   "words": [
+    "Have",
+    "you",
+    "ever",
+    "taken",
+    "care",
+    "of",
+    "an",
+    "animal?"
+   ],
+   "hl": [
+    [
+     3,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set7_m1.mp3",
+   "evidence": "a/set7_s1.mp3",
+   "evidence_span": [
+    8.29,
+    17.89
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "taken__verb"
+   ]
+  },
+  {
+   "label": "ears",
+   "text": "Eyes, ears, and noses also tell animals of danger.",
+   "words": [
+    "Eyes,",
+    "ears,",
+    "and",
+    "noses",
+    "also",
+    "tell",
+    "animals",
+    "of",
+    "danger."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set7_m2.mp3",
+   "evidence": "a/set7_s2.mp3",
+   "evidence_span": [
+    71.75,
+    82.98
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ears__noun"
+   ]
+  },
+  {
+   "label": "legs · fins",
+   "text": "Legs, wings, and fins can help them get away from danger.",
+   "words": [
+    "Legs,",
+    "wings,",
+    "and",
+    "fins",
+    "can",
+    "help",
+    "them",
+    "get",
+    "away",
+    "from",
+    "danger."
+   ],
+   "hl": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set7_m3.mp3",
+   "evidence": "a/set7_s3.mp3",
+   "evidence_span": [
+    84.93,
+    92.58
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "legs__noun",
+    "fins__noun"
+   ]
+  },
+  {
+   "label": "air · animals",
    "text": "Animals also have body parts that help them get air.",
    "words": [
     "Animals",
@@ -544,20 +196,65 @@
    ],
    "hl": [
     [
-     4,
+     9,
      0,
-     1
+     3
+    ],
+    [
+     0,
+     0,
+     7
     ]
    ],
-   "audio": "a/set7_m1.mp3",
-   "evidence": "a/set7_s1.mp3",
+   "audio": "a/set7_m4.mp3",
+   "evidence": "a/set7_s4.mp3",
+   "evidence_span": [
+    92.22,
+    101.92
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "parts__noun"
+    "air__noun",
+    "animals__noun"
    ]
   },
   {
-   "label": "air",
+   "label": "breathe · help",
+   "text": "Gills help fish breathe under water.",
+   "words": [
+    "Gills",
+    "help",
+    "fish",
+    "breathe",
+    "under",
+    "water."
+   ],
+   "hl": [
+    [
+     3,
+     3,
+     6
+    ],
+    [
+     1,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set7_m5.mp3",
+   "evidence": "a/set7_s5.mp3",
+   "evidence_span": [
+    101.47,
+    108.16
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "breathe__verb",
+    "help__verb"
+   ]
+  },
+  {
+   "label": "read smoothly",
    "text": "Lungs help other animals breathe air.",
    "words": [
     "Lungs",
@@ -567,19 +264,25 @@
     "breathe",
     "air."
    ],
-   "hl": [
-    [
-     5,
-     0,
-     2
-    ]
+   "hl": [],
+   "audio": "a/set7_m6.mp3",
+   "evidence": "a/set7_s6.mp3",
+   "evidence_span": [
+    107.95,
+    111.52
    ],
-   "audio": "a/set7_m2.mp3",
-   "evidence": "a/set7_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "air__noun"
-   ]
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 26,
+  "sentence_only": [],
+  "check_page": "check-set7.html",
+  "old_words": [
+   "air__noun",
+   "parts__noun"
+  ]
+ }
 }
