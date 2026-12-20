@@ -74,7 +74,22 @@
   "storybook__noun": "a/set1_s6.mp3",
   "ran__verb": "a/set1_s1.mp3",
   "bothering__verb": "a/set1_w_bothering.mp3",
-  "walked__verb": "a/set1_w_walked.mp3"
+  "walked__verb": "a/set1_w_walked.mp3",
+  "practiced__verb": "a/set1_q_practiced.mp3",
+  "today__noun": "a/set1_q_today.mp3",
+  "duck__noun": "a/set1_q_duck.mp3",
+  "tomorrow__noun": "a/set1_q_tomorrow.mp3",
+  "admire__verb": "a/set1_q_admire.mp3",
+  "impressed__adj": "a/set1_q_impressed.mp3",
+  "giving__verb": "a/set1_q_giving.mp3",
+  "feeling__verb": "a/set1_q_feeling.mp3",
+  "satisfied__adj": "a/set1_q_satisfied.mp3",
+  "hard__adv": "a/set1_q_hard.mp3",
+  "began__verb": "a/set1_q_began.mp3",
+  "leaped__verb": "a/set1_q_leaped.mp3",
+  "howl__noun": "a/set1_q_howl.mp3",
+  "awful__adj": "a/set1_q_awful.mp3",
+  "educated__adj": "a/set1_q_educated.mp3"
  },
  "nosay": [],
  "sentences": [

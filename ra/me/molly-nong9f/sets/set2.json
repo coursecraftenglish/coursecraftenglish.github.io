@@ -75,7 +75,22 @@
   "tomorrow__noun": "a/set2_s3.mp3",
   "bracelet__noun": "a/set2_s4.mp3",
   "disappointment__noun": "a/set2_w_disappointment.mp3",
-  "watched__verb": "a/set2_w_watched.mp3"
+  "watched__verb": "a/set2_w_watched.mp3",
+  "rope__noun": "a/set2_q_rope.mp3",
+  "told__verb": "a/set2_q_told.mp3",
+  "wanted__verb": "a/set2_q_wanted.mp3",
+  "own__adj": "a/set2_q_own.mp3",
+  "green__adj": "a/set2_q_green.mp3",
+  "wrapped__verb": "a/set2_q_wrapped.mp3",
+  "paper__noun": "a/set2_q_paper.mp3",
+  "pictures__noun": "a/set2_q_pictures.mp3",
+  "tied__verb": "a/set2_q_tied.mp3",
+  "other__det": "a/set2_q_other.mp3",
+  "sang__verb": "a/set2_q_sang.mp3",
+  "took__verb": "a/set2_q_took.mp3",
+  "hiding__verb": "a/set2_q_hiding.mp3",
+  "tugging__verb": "a/set2_q_tugging.mp3",
+  "trickster__noun": "a/set2_q_trickster.mp3"
  },
  "nosay": [],
  "sentences": [

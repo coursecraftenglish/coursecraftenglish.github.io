@@ -32,7 +32,7 @@
   "engine__noun": "engine: 3/3 (par=\"pause\", ctc=\"palse\", zip=\"pulse\"); PAUSE 1.8s; clip re-check missed it (11:11)"
  },
  "queue": [
-  "still__adj",
+  "still__adv",
   "ball__noun",
   "math__noun",
   "water__noun",
@@ -74,7 +74,22 @@
   "looking__verb": "a/set3_s2.mp3",
   "stayed__verb": "a/set3_s5.mp3",
   "engine__noun": "a/set3_s6.mp3",
-  "liked__verb": "a/set3_w_liked.mp3"
+  "liked__verb": "a/set3_w_liked.mp3",
+  "still__adv": "a/set3_q_still.mp3",
+  "ball__noun": "a/set3_q_ball.mp3",
+  "math__noun": "a/set3_q_math.mp3",
+  "water__noun": "a/set3_q_water.mp3",
+  "sort__verb": "a/set3_q_sort.mp3",
+  "fun__noun": "a/set3_q_fun.mp3",
+  "rains__verb": "a/set3_q_rains.mp3",
+  "canary__noun": "a/set3_q_canary.mp3",
+  "fruit__noun": "a/set3_q_fruit.mp3",
+  "little__adj": "a/set3_q_little.mp3",
+  "men__noun": "a/set3_q_men.mp3",
+  "back__adv": "a/set3_q_back.mp3",
+  "war__noun": "a/set3_q_war.mp3",
+  "shiny__adj": "a/set3_q_shiny.mp3",
+  "jumping__verb": "a/set3_q_jumping.mp3"
  },
  "nosay": [],
  "sentences": [
