@@ -74,7 +74,22 @@
   "make__verb": "a/set1_s4.mp3",
   "told__verb": "a/set1_s1.mp3",
   "hop__verb": "a/set1_s3.mp3",
-  "yelled__verb": "a/set1_w_yelled.mp3"
+  "yelled__verb": "a/set1_w_yelled.mp3",
+  "hole__noun": "a/set1_q_hole.mp3",
+  "bandaged__verb": "a/set1_q_bandaged.mp3",
+  "several__adj": "a/set1_q_several.mp3",
+  "around__prep": "a/set1_q_around.mp3",
+  "asked__verb": "a/set1_q_asked.mp3",
+  "whispered__verb": "a/set1_q_whispered.mp3",
+  "along__prep": "a/set1_q_along.mp3",
+  "looked__verb": "a/set1_q_looked.mp3",
+  "watch__verb": "a/set1_q_watch.mp3",
+  "stick__noun": "a/set1_q_stick.mp3",
+  "silly__adj": "a/set1_q_silly.mp3",
+  "gossip__noun": "a/set1_q_gossip.mp3",
+  "perfectly__adv": "a/set1_q_perfectly.mp3",
+  "little__adj": "a/set1_q_little.mp3",
+  "things__noun": "a/set1_q_things.mp3"
  },
  "nosay": [],
  "sentences": [

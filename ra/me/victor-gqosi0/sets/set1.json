@@ -66,7 +66,13 @@
   "think__verb": "a/set1_s2.mp3",
   "sunlight__noun": "a/set1_s5.mp3",
   "snowy__adj": "a/set1_w_snowy.mp3",
-  "chart__noun": "a/set1_w_chart.mp3"
+  "chart__noun": "a/set1_w_chart.mp3",
+  "animals__noun": "a/set1_q_animals.mp3",
+  "places__noun": "a/set1_q_places.mp3",
+  "plants__noun": "a/set1_q_plants.mp3",
+  "need__verb": "a/set1_q_need.mp3",
+  "below__adv": "a/set1_q_below.mp3",
+  "made__verb": "a/set1_q_made.mp3"
  },
  "nosay": [],
  "sentences": [

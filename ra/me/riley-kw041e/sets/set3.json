@@ -33,7 +33,6 @@
  },
  "queue": [
   "knew__verb",
-  "lot__noun",
   "bugs__insect",
   "rangers__noun",
   "lived__verb",
@@ -46,7 +45,8 @@
   "gallon__noun",
   "helped__verb",
   "loved__verb",
-  "leaves__go_away"
+  "leaves__plant",
+  "between__prep"
  ],
  "sound": {
   "id": "past-ed",
@@ -75,7 +75,22 @@
   "watches__verb": "a/set3_s4.mp3",
   "wallowing__verb": "a/set3_s6.mp3",
   "wanted__verb": "a/set3_w_wanted.mp3",
-  "blind__adj": "a/set3_w_blind.mp3"
+  "blind__adj": "a/set3_w_blind.mp3",
+  "knew__verb": "a/set3_q_knew.mp3",
+  "bugs__insect": "a/set3_q_bugs.mp3",
+  "rangers__noun": "a/set3_q_rangers.mp3",
+  "lived__verb": "a/set3_q_lived.mp3",
+  "puppies__noun": "a/set3_q_puppies.mp3",
+  "worked__verb": "a/set3_q_worked.mp3",
+  "arrived__verb": "a/set3_q_arrived.mp3",
+  "lip__noun": "a/set3_q_lip.mp3",
+  "body__noun": "a/set3_q_body.mp3",
+  "wallow__verb": "a/set3_q_wallow.mp3",
+  "gallon__noun": "a/set3_q_gallon.mp3",
+  "helped__verb": "a/set3_q_helped.mp3",
+  "loved__verb": "a/set3_q_loved.mp3",
+  "leaves__plant": "a/set3_q_leaves.mp3",
+  "between__prep": "a/set3_q_between.mp3"
  },
  "nosay": [],
  "sentences": [
