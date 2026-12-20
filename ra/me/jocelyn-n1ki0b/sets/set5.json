@@ -32,7 +32,6 @@
   "math__noun": "math: 3/3 (par=\"plus\", ctc=\"mas\", zip=\"-\"); RESTART; clip re-check missed it (6:47)"
  },
  "queue": [
-  "jasmine__name",
   "survive__verb",
   "desert__noun",
   "rain__noun",
@@ -46,7 +45,8 @@
   "read__verb",
   "wind__noun",
   "think__verb",
-  "leaves__go_away"
+  "leaves__plant",
+  "plant__noun"
  ],
  "sound": {
   "id": "final-s",
@@ -75,7 +75,22 @@
   "predict__verb": "a/set5_w_predict.mp3",
   "classify__verb": "a/set5_w_classify.mp3",
   "observe__verb": "a/set5_w_observe.mp3",
-  "math__noun": "a/set5_w_math.mp3"
+  "math__noun": "a/set5_w_math.mp3",
+  "survive__verb": "a/set5_q_survive.mp3",
+  "desert__noun": "a/set5_q_desert.mp3",
+  "rain__noun": "a/set5_q_rain.mp3",
+  "cents__noun": "a/set5_q_cents.mp3",
+  "falls__verb": "a/set5_q_falls.mp3",
+  "helps__verb": "a/set5_q_helps.mp3",
+  "forest__noun": "a/set5_q_forest.mp3",
+  "water__noun": "a/set5_q_water.mp3",
+  "happens__verb": "a/set5_q_happens.mp3",
+  "places__noun": "a/set5_q_places.mp3",
+  "read__verb": "a/set5_q_read.mp3",
+  "wind__noun": "a/set5_q_wind.mp3",
+  "think__verb": "a/set5_q_think.mp3",
+  "leaves__plant": "a/set5_q_leaves.mp3",
+  "plant__noun": "a/set5_q_plant.mp3"
  },
  "nosay": [],
  "sentences": [

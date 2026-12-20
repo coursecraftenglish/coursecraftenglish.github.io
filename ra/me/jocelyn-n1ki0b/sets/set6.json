@@ -74,7 +74,22 @@
   "cut__verb": "a/set6_s1.mp3",
   "salamanders__noun": "a/set6_s6.mp3",
   "amphibians__noun": "a/set6_w_amphibians.mp3",
-  "porcupines__noun": "a/set6_w_porcupines.mp3"
+  "porcupines__noun": "a/set6_w_porcupines.mp3",
+  "partner__noun": "a/set6_q_partner.mp3",
+  "spider__noun": "a/set6_q_spider.mp3",
+  "salamander__noun": "a/set6_q_salamander.mp3",
+  "legs__noun": "a/set6_q_legs.mp3",
+  "groups__noun": "a/set6_q_groups.mp3",
+  "bird__noun": "a/set6_q_bird.mp3",
+  "birds__noun": "a/set6_q_birds.mp3",
+  "describe__verb": "a/set6_q_describe.mp3",
+  "magazines__noun": "a/set6_q_magazines.mp3",
+  "fins__noun": "a/set6_q_fins.mp3",
+  "eggs__noun": "a/set6_q_eggs.mp3",
+  "skin__noun": "a/set6_q_skin.mp3",
+  "fish__noun": "a/set6_q_fish.mp3",
+  "classify__verb": "a/set6_q_classify.mp3",
+  "read__verb": "a/set6_q_read.mp3"
  },
  "nosay": [],
  "sentences": [

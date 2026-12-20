@@ -44,9 +44,9 @@
   "read__verb",
   "tear__verb",
   "think__verb",
-  "flat__adv",
   "compare__verb",
-  "write__verb"
+  "write__verb",
+  "plants__noun"
  ],
  "sound": {
   "id": "final-s",
@@ -75,7 +75,22 @@
   "animals__noun": "a/set8_s3.mp3",
   "kinds__noun": "a/set8_s1.mp3",
   "horses__noun": "a/set8_w_horses.mp3",
-  "record__verb": "a/set8_w_record.mp3"
+  "record__verb": "a/set8_w_record.mp3",
+  "goat__noun": "a/set8_q_goat.mp3",
+  "help__verb": "a/set8_q_help.mp3",
+  "live__verb": "a/set8_q_live.mp3",
+  "claws__noun": "a/set8_q_claws.mp3",
+  "lesson__noun": "a/set8_q_lesson.mp3",
+  "different__adj": "a/set8_q_different.mp3",
+  "eating__verb": "a/set8_q_eating.mp3",
+  "dried__adj": "a/set8_q_dried.mp3",
+  "rabbit__noun": "a/set8_q_rabbit.mp3",
+  "read__verb": "a/set8_q_read.mp3",
+  "tear__verb": "a/set8_q_tear.mp3",
+  "think__verb": "a/set8_q_think.mp3",
+  "compare__verb": "a/set8_q_compare.mp3",
+  "write__verb": "a/set8_q_write.mp3",
+  "plants__noun": "a/set8_q_plants.mp3"
  },
  "nosay": [],
  "sentences": [

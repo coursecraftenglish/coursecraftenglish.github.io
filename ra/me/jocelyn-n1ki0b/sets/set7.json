@@ -75,7 +75,22 @@
   "zebras__noun": "a/set7_s2.mp3",
   "bar__graph": "a/set7_s6.mp3",
   "investigate__verb": "a/set7_s4.mp3",
-  "classify__verb": "a/set7_w_classify.mp3"
+  "classify__verb": "a/set7_w_classify.mp3",
+  "help__verb": "a/set7_q_help.mp3",
+  "dog__noun": "a/set7_q_dog.mp3",
+  "lens__noun": "a/set7_q_lens.mp3",
+  "tell__verb": "a/set7_q_tell.mp3",
+  "kinds__noun": "a/set7_q_kinds.mp3",
+  "communicate__verb": "a/set7_q_communicate.mp3",
+  "cares__verb": "a/set7_q_cares.mp3",
+  "likes__verb": "a/set7_q_likes.mp3",
+  "information__noun": "a/set7_q_information.mp3",
+  "claws__noun": "a/set7_q_claws.mp3",
+  "crickets__noun": "a/set7_q_crickets.mp3",
+  "essential__adj": "a/set7_q_essential.mp3",
+  "meet__verb": "a/set7_q_meet.mp3",
+  "lungs__noun": "a/set7_q_lungs.mp3",
+  "taken__verb": "a/set7_q_taken.mp3"
  },
  "nosay": [],
  "sentences": [
