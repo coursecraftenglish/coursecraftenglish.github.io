@@ -3,589 +3,79 @@
  "title": "Reading 4 · Lola and Tiva: An Unlikely Friendship",
  "book": "Wonders G2 Anthology (pgs. 82-99)",
  "date": "2026-11-15",
- "recording": "",
+ "recording": "Riley_2026-11-15",
  "lesson": "Lola and Tiva: An Unlikely Friendship, Reading 4",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "needed__verb",
-  "drank__verb"
- ],
- "why": {
-  "drank__verb": "drank -> \"drink\" (4:03, proven: 2 recognisers + clip re-check)",
-  "needed__verb": "needed -> \"needs\" (2:48, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "When a rhino rolls in the mud, it is called wallowing.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set3.mp3",
-  "source": "narration lolativa-9cef4f",
-  "check": {
-   "words": [
-    "When",
-    "a",
-    "rhino",
-    "rolls",
-    "in",
-    "the",
-    "mud,",
-    "it",
-    "is",
-    "called",
-    "wallowing."
-   ],
-   "ids": [
-    1649,
-    257,
-    9529,
-    2879,
-    14088,
-    287,
-    262,
-    17492,
-    11,
-    340,
-    318,
-    1444,
-    3355,
-    7855,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12,
-     13,
-     14
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      531,
-      257,
-      9529,
-      2879,
-      14088,
-      287,
-      262,
-      17492,
-      11,
-      340,
-      318,
-      1444,
-      3355,
-      7855,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      810,
-      257,
-      9529,
-      2879,
-      14088,
-      287,
-      262,
-      17492,
-      11,
-      340,
-      318,
-      1444,
-      3355,
-      7855,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      11752,
-      257,
-      9529,
-      2879,
-      14088,
-      287,
-      262,
-      17492,
-      11,
-      340,
-      318,
-      1444,
-      3355,
-      7855,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      810,
-      257,
-      9529,
-      2879,
-      14088,
-      287,
-      262,
-      17492,
-      11,
-      340,
-      318,
-      1444,
-      3355,
-      7855,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      1649,
-      530,
-      9529,
-      2879,
-      14088,
-      287,
-      262,
-      17492,
-      11,
-      340,
-      318,
-      1444,
-      3355,
-      7855,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      1649,
-      286,
-      9529,
-      2879,
-      14088,
-      287,
-      262,
-      17492,
-      11,
-      340,
-      318,
-      1444,
-      3355,
-      7855,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13,
-       14
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set3_ev_sentence.mp3",
-  "evidence_span": [
-   515.09,
-   520.31
-  ],
-  "evidence_heard": "where a vinyl roll in the ma it is called swish"
- },
  "analysis": {
   "accuracy": 73.7,
   "wcpm": 48
  },
- "evidence": {
-  "needed__verb": "a/set3_s1.mp3",
-  "drank__verb": "a/set3_s2.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "tried__verb",
+  "wanted__verb",
+  "shrubs__noun",
+  "blind__adj",
+  "baths__noun",
+  "needed__verb",
+  "watches__verb",
+  "wallowing__verb"
+ ],
+ "why": {
+  "tried__verb": "tried: 3/3 (par=\"where\", ctc=\"two\", zip=\"dear\"); RESTART; PAUSE 3.1s; clip re-check missed it (5:07)",
+  "wanted__verb": "wanted: 3/3 (par=\"want\", ctc=\"ra\", zip=\"ran\"); RESTART; PAUSE 1.7s; clip re-check missed it (3:43)",
+  "shrubs__noun": "shrubs: 3/3 (par=\"boy\", ctc=\"-\", zip=\"half\"); RESTART; PAUSE 2.7s; clip re-check missed it (6:05)",
+  "blind__adj": "blind: 3/3 (par=\"being\", ctc=\"being\", zip=\"being\"); RESTART; PAUSE 1.1s; clip re-check missed it (2:02)",
+  "baths__noun": "baths: 3/3 (par=\"bath\", ctc=\"best\", zip=\"best\"); RESTART; PAUSE 1.4s; clip re-check missed it (8:31)",
+  "needed__verb": "needed: 3/3 (par=\"needs\", ctc=\"need\", zip=\"must\"); RESTART; clip re-check missed it (2:48)",
+  "watches__verb": "watches: 3/3 (par=\"would\", ctc=\"with\", zip=\"would\"); RESTART; PAUSE 1.8s; clip re-check missed it (7:26)",
+  "wallowing__verb": "wallowing: 3/3 (par=\"swish\", ctc=\"spinish\", zip=\"slush\"); RESTART; HELP? quiet voice 518.8-518.9s (\"it's con i scar\"); clip re-check missed it (8:39)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "drank",
-   "needed"
-  ],
-  "dropped_candidates": [
-   "animal",
-   "animals",
-   "arrived",
-   "ate",
-   "away",
-   "baths",
-   "became",
-   "begged",
-   "best",
-   "between",
-   "big",
-   "biting",
-   "blind",
-   "body",
-   "brought",
-   "bugs",
-   "calf",
-   "called",
-   "climb",
-   "conservancy",
-   "danger",
-   "dries",
-   "ears",
-   "eat",
-   "everyone",
-   "free",
-   "friend",
-   "full",
-   "fun",
-   "gallon",
-   "girl",
-   "grown",
-   "helped",
-   "hook",
-   "hungry",
-   "instead",
-   "kenya",
-   "knew",
-   "learned",
-   "leaves",
-   "licked",
-   "lip",
-   "lived",
-   "lola",
-   "lot",
-   "loved",
-   "meal",
-   "months",
-   "mother's",
-   "mud",
-   "often",
-   "once",
-   "people",
-   "pet",
-   "pick",
-   "place",
-   "posed",
-   "protect",
-   "protects",
-   "puppies",
-   "puppy",
-   "rangers",
-   "real",
-   "really",
-   "rhino",
-   "rhinoceros",
-   "rhinos",
-   "roam",
-   "rolls",
-   "run",
-   "safe",
-   "searched",
-   "shaped",
-   "shrubs",
-   "shy",
-   "skin",
-   "smell",
-   "smelled",
-   "spent",
-   "started",
-   "stayed",
-   "stays",
-   "sticks",
-   "strong",
-   "sun",
-   "sunscreen",
-   "sure",
-   "things",
-   "tried",
-   "twigs",
-   "upper",
-   "used",
-   "usually",
-   "walking",
-   "wallow",
-   "wallowing",
-   "wandered",
-   "wanted",
-   "watches",
-   "wild",
-   "wildlife",
-   "wore",
-   "worked",
-   "wrap"
-  ],
-  "old_words": [
-   "things__noun",
-   "rangers__noun",
+ "queue": [
+  "knew__verb",
+  "lot__noun",
+  "bugs__insect",
+  "rangers__noun",
+  "lived__verb",
+  "puppies__noun",
+  "worked__verb",
+  "arrived__verb",
+  "lip__noun",
+  "body__noun",
+  "wallow__verb",
+  "gallon__noun",
+  "helped__verb",
+  "loved__verb",
+  "leaves__go_away"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "wanted__verb",
    "needed__verb",
-   "bugs__insect",
-   "rhinos__noun"
+   "worked__verb",
+   "helped__verb",
+   "loved__verb",
+   "called__verb"
   ],
-  "check_page": "check-set3.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -ed on 11 doubted words: wanted, needed, worked, helped, loved, called, learned, searched, shaped, used, started"
+ },
+ "sentence": null,
+ "evidence": {
+  "tried__verb": "a/set3_s2.mp3",
+  "shrubs__noun": "a/set3_s3.mp3",
+  "baths__noun": "a/set3_s5.mp3",
+  "needed__verb": "a/set3_s1.mp3",
+  "watches__verb": "a/set3_s4.mp3",
+  "wallowing__verb": "a/set3_s6.mp3",
+  "wanted__verb": "a/set3_w_wanted.mp3",
+  "blind__adj": "a/set3_w_blind.mp3"
  },
  "nosay": [],
  "sentences": [
@@ -613,42 +103,185 @@
     [
      1,
      4,
-     5
+     6
     ]
    ],
    "audio": "a/set3_m1.mp3",
    "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    163.86,
+    175.11
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "needed__verb"
    ]
   },
   {
-   "label": "drank",
-   "text": "Lola drank a bottle five times a day.",
+   "label": "tried",
+   "text": "Like most pets, Lola never posed when Tiva tried to take pictures.",
    "words": [
+    "Like",
+    "most",
+    "pets,",
     "Lola",
-    "drank",
-    "a",
-    "bottle",
-    "five",
-    "times",
-    "a",
-    "day."
+    "never",
+    "posed",
+    "when",
+    "Tiva",
+    "tried",
+    "to",
+    "take",
+    "pictures."
    ],
    "hl": [
     [
-     1,
-     2,
-     3
+     8,
+     4,
+     5
     ]
    ],
    "audio": "a/set3_m2.mp3",
    "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    291.75,
+    309.91
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "drank__verb"
+    "tried__verb"
+   ]
+  },
+  {
+   "label": "shrubs",
+   "text": "She ate shrubs, twigs, and leaves.",
+   "words": [
+    "She",
+    "ate",
+    "shrubs,",
+    "twigs,",
+    "and",
+    "leaves."
+   ],
+   "hl": [
+    [
+     2,
+     5,
+     6
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    358.41,
+    372.08
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "shrubs__noun"
+   ]
+  },
+  {
+   "label": "watches",
+   "text": "The mother watches over her calf.",
+   "words": [
+    "The",
+    "mother",
+    "watches",
+    "over",
+    "her",
+    "calf."
+   ],
+   "hl": [
+    [
+     2,
+     5,
+     7
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    442.99,
+    450.96
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "watches__verb"
+   ]
+  },
+  {
+   "label": "baths",
+   "text": "Lola also needed to take baths.",
+   "words": [
+    "Lola",
+    "also",
+    "needed",
+    "to",
+    "take",
+    "baths."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    504.89,
+    512.16
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "baths__noun"
+   ]
+  },
+  {
+   "label": "wallowing",
+   "text": "When a rhino rolls in the mud, it is called wallowing.",
+   "words": [
+    "When",
+    "a",
+    "rhino",
+    "rolls",
+    "in",
+    "the",
+    "mud,",
+    "it",
+    "is",
+    "called",
+    "wallowing."
+   ],
+   "hl": [
+    [
+     10,
+     1,
+     6
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "evidence_span": [
+    513.87,
+    520.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "wallowing__verb"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 165,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": [
+   "needed__verb",
+   "drank__verb"
+  ]
+ }
 }

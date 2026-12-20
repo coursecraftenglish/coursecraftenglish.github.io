@@ -3,27 +3,51 @@
  "title": "Reading 1 · Help! A Story of Friendship",
  "book": "Wonders G2 Anthology (pgs. 10-30)",
  "date": "2026-10-29",
- "recording": "",
+ "recording": "Gavin_2026-10-29",
  "lesson": "Help! A Story of Friendship, Reading 1",
- "made": "2026-12-13",
- "show": 6,
+ "analysis": {
+  "accuracy": 85.3,
+  "wcpm": 92
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "hedgehog__noun",
+  "peered__verb",
+  "asked__verb",
   "gotten__verb",
-  "tie__verb",
-  "tight__adj",
-  "stick__noun",
-  "taking__verb"
+  "taking__verb",
+  "mornings__noun",
+  "fell__verb",
+  "saved__keep_safe",
+  "along__prep"
  ],
  "why": {
-  "hedgehog__noun": "hedgehog -> \"help\" (1:15, proven: 2 recognisers + clip re-check)",
-  "gotten__verb": "gotten -> \"got\" (1:43, proven: 2 recognisers + clip re-check)",
-  "stick__noun": "stick -> \"snake\" (4:59, proven: 2 recognisers + clip re-check)",
-  "tie__verb": "tie -> \"how\" (4:26, proven: 2 recognisers + clip re-check)",
-  "tight__adj": "tight -> \"type\" (4:33, proven: 2 recognisers + clip re-check)",
-  "taking__verb": "taking -> \"talking\" (5:38, proven: 2 recognisers + clip re-check)"
+  "peered__verb": "peered: 2/3 (par=\"help\", ctc=\"help\"); RESTART; clip re-check missed it (1:16)",
+  "asked__verb": "asked: 2/3 (ctc=\"said\", zip=\"said\"); RESTART; clip re-check missed it (4:14)",
+  "gotten__verb": "gotten: 3/3 (par=\"got\", ctc=\"got\", zip=\"got\"); clip re-check missed it (1:43)",
+  "taking__verb": "taking: 3/3 (par=\"talking\", ctc=\"talkucking\", zip=\"talking\"); clip re-check missed it (5:38)",
+  "mornings__noun": "mornings: 3/3 (par=\"minutes\", ctc=\"moments\", zip=\"moments\"); clip re-check missed it (5:36)",
+  "fell__verb": "fell: 3/3 (par=\"fallen\", ctc=\"find\", zip=\"her\"); clip re-check missed it (3:05)",
+  "saved__keep_safe": "saved: 3/3 (par=\"save\", ctc=\"too\", zip=\"and\"); clip re-check missed it (5:02)",
+  "along__prep": "along: 3/3 (par=\"a\", ctc=\"a\", zip=\"-\"); RESTART; clip re-check missed it (0:55)"
  },
- "queue": [],
+ "queue": [
+  "tie__verb",
+  "friend__noun",
+  "foot__noun",
+  "bouquet__noun",
+  "funny__adj",
+  "help__verb",
+  "back__adv",
+  "scaring__verb",
+  "hurt__verb",
+  "stick__noun",
+  "whispered__verb",
+  "cry__noun",
+  "prickly__adj",
+  "rescue__verb",
+  "tight__adj"
+ ],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -33,521 +57,77 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "stick__noun",
-   "tie__verb"
+   "peered__verb",
+   "saved__keep_safe",
+   "rescued__verb",
+   "helped__verb"
   ],
-  "why": "pattern consonant+vowel on 2 proven words: stick, tie"
+  "why": "pattern -ed on 4 doubted words: peered, saved, rescued, helped"
  },
- "sentence": {
-  "text": "Snake, Squirrel, Hedgehog, and Rabbit helped Mouse hobble home.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "narration help-d8a81a",
-  "check": {
-   "words": [
-    "Snake,",
-    "Squirrel,",
-    "Hedgehog,",
-    "and",
-    "Rabbit",
-    "helped",
-    "Mouse",
-    "hobble",
-    "home."
-   ],
-   "ids": [
-    16705,
-    11,
-    33039,
-    11,
-    19859,
-    31897,
-    11,
-    290,
-    22746,
-    4193,
-    10211,
-    32724,
-    903,
-    1363,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     4,
-     5,
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     13,
-     14
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      26042,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      531,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      26684,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      3013,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      895,
-      72,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      299,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   319.59,
-   324.89
-  ],
-  "evidence_heard": "snake squirrel headchugger and rabbit help mouse hobble home"
- },
- "analysis": {
-  "accuracy": 85.3,
-  "wcpm": 92
- },
+ "sentence": null,
  "evidence": {
-  "hedgehog__noun": "a/set1_s1.mp3",
-  "gotten__verb": "a/set1_s2.mp3",
-  "tie__verb": "a/set1_s3.mp3",
-  "tight__adj": "a/set1_s4.mp3",
-  "stick__noun": "a/set1_s5.mp3",
-  "taking__verb": "a/set1_s6.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "holly",
-   "hedgehog",
-   "squirrel",
-   "gotten",
-   "stick",
-   "tie",
-   "tight",
-   "taking"
-  ],
-  "dropped_candidates": [
-   "along",
-   "asked",
-   "bandaged",
-   "bouquet",
-   "cry",
-   "fell",
-   "foot",
-   "friend",
-   "give",
-   "helped",
-   "hurt",
-   "i'm",
-   "i've",
-   "keller",
-   "little",
-   "mornings",
-   "mouse",
-   "peered",
-   "picked",
-   "prickly",
-   "rabbit",
-   "rescue",
-   "rescued",
-   "saved",
-   "scaring",
-   "skunk",
-   "snake",
-   "snake's",
-   "someone",
-   "story",
-   "tail",
-   "talked",
-   "tied",
-   "whispered"
-  ],
-  "old_words": [
-   "hedgehog__noun",
-   "asked__verb",
-   "friend__noun",
-   "snake__noun",
-   "saved__keep_safe"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "peered__verb": "a/set1_s2.mp3",
+  "asked__verb": "a/set1_s5.mp3",
+  "gotten__verb": "a/set1_s3.mp3",
+  "taking__verb": "a/set1_s6.mp3",
+  "mornings__noun": "a/set1_s6.mp3",
+  "fell__verb": "a/set1_s4.mp3",
+  "along__prep": "a/set1_s1.mp3",
+  "saved__keep_safe": "a/set1_w_saved.mp3"
  },
  "nosay": [],
  "sentences": [
   {
-   "label": "hedgehog",
-   "text": "One morning Hedgehog found Mouse covering himself with leaves.",
+   "label": "along",
+   "text": "So Mouse went along.",
    "words": [
-    "One",
-    "morning",
-    "Hedgehog",
-    "found",
+    "So",
     "Mouse",
-    "covering",
-    "himself",
-    "with",
-    "leaves."
+    "went",
+    "along."
    ],
    "hl": [
     [
-     2,
-     2,
+     3,
+     0,
      5
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    54.13,
+    56.14
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "hedgehog__noun"
+    "along__prep"
+   ]
+  },
+  {
+   "label": "peered",
+   "text": "Hedgehog peered down.",
+   "words": [
+    "Hedgehog",
+    "peered",
+    "down."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    72.81,
+    77.45
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "peered__verb"
    ]
   },
   {
@@ -572,102 +152,86 @@
    "hl": [
     [
      2,
-     4,
-     5
+     3,
+     6
     ]
    ],
-   "audio": "a/set1_m2.mp3",
-   "evidence": "a/set1_s2.mp3",
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    102.39,
+    108.47
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "gotten__verb"
    ]
   },
   {
-   "label": "tie",
-   "text": "\"Now tie my tail around it,\" said Snake.",
+   "label": "fell",
+   "text": "\"Mouse fell into a deep, dark hole.",
    "words": [
-    "\"Now",
-    "tie",
-    "my",
-    "tail",
-    "around",
-    "it,\"",
-    "said",
-    "Snake."
+    "\"Mouse",
+    "fell",
+    "into",
+    "a",
+    "deep,",
+    "dark",
+    "hole."
    ],
    "hl": [
     [
      1,
      0,
-     1
-    ]
-   ],
-   "audio": "a/set1_m3.mp3",
-   "evidence": "a/set1_s3.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "tie__verb"
-   ]
-  },
-  {
-   "label": "tight",
-   "text": "\"Now make sure the knot is tight.\"",
-   "words": [
-    "\"Now",
-    "make",
-    "sure",
-    "the",
-    "knot",
-    "is",
-    "tight.\""
-   ],
-   "hl": [
-    [
-     6,
-     4,
-     5
+     4
     ]
    ],
    "audio": "a/set1_m4.mp3",
    "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    184.23,
+    187.16
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "tight__adj"
+    "fell__verb"
    ]
   },
   {
-   "label": "stick",
-   "text": "Then he saw the stick still tied to Snake's tail.",
+   "label": "asked",
+   "text": "\"How will you do it without scaring Mouse?\" asked Hedgehog.",
    "words": [
-    "Then",
-    "he",
-    "saw",
-    "the",
-    "stick",
-    "still",
-    "tied",
-    "to",
-    "Snake's",
-    "tail."
+    "\"How",
+    "will",
+    "you",
+    "do",
+    "it",
+    "without",
+    "scaring",
+    "Mouse?\"",
+    "asked",
+    "Hedgehog."
    ],
    "hl": [
     [
-     4,
-     1,
-     2
+     8,
+     0,
+     5
     ]
    ],
    "audio": "a/set1_m5.mp3",
    "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    251.17,
+    256.34
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "stick__noun"
-   ],
-   "audio_src": "tts remy"
+    "asked__verb"
+   ]
   },
   {
-   "label": "taking",
+   "label": "taking · mornings",
    "text": "Several mornings later, Hedgehog was taking his walk, and along came Mouse.",
    "words": [
     "Several",
@@ -686,16 +250,40 @@
    "hl": [
     [
      5,
+     5,
+     6
+    ],
+    [
      1,
-     2
+     2,
+     7
     ]
    ],
    "audio": "a/set1_m6.mp3",
    "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    335.93,
+    342.65
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "taking__verb"
+    "taking__verb",
+    "mornings__noun"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 73,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "hedgehog__noun",
+   "gotten__verb",
+   "tie__verb",
+   "tight__adj",
+   "stick__noun",
+   "taking__verb"
+  ]
+ }
 }

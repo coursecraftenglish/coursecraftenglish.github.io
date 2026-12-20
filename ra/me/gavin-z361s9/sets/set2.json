@@ -3,20 +3,118 @@
  "title": "Reading 2 · Big Red Lollipop",
  "book": "Wonders G2 Anthology (pgs. 34-55)",
  "date": "2026-11-07",
- "recording": "",
+ "recording": "Gavin_2026-11-07",
  "lesson": "Big Red Lollipop, Reading 2",
- "made": "2026-12-13",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "There's going to be games and toys, cake and ice cream!",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "narration bigredlollipop-7bdc80",
-  "check": {
+ "analysis": {
+  "accuracy": 79.2,
+  "wcpm": 86
+ },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "baby__adj",
+  "during__prep",
+  "party__noun",
+  "plead__verb",
+  "screams__verb",
+  "run__verb",
+  "toys__noun",
+  "bring__verb"
+ ],
+ "why": {
+  "baby__adj": "baby: 3/3 (par=\"video\", ctc=\"away\", zip=\"vex\"); RESTART; HELP? quiet voice 124.5-124.9s (\"next up and\"); clip re-check missed it (2:05)",
+  "during__prep": "during: 3/3 (par=\"to\", ctc=\"to\", zip=\"to\"); RESTART; clip re-check missed it (2:01)",
+  "party__noun": "party: 2/3 (ctc=\"birthday\", zip=\"birthday\"); RESTART; HELP? quiet voice 68.6-69.1s (\"eh come\"); clip re-check missed it (1:09)",
+  "plead__verb": "plead: 3/3 (par=\"please\", ctc=\"paid\", zip=\"played\"); clip re-check missed it (1:31)",
+  "screams__verb": "screams: 3/3 (par=\"green\", ctc=\"a\", zip=\"-\"); clip re-check missed it (0:21)",
+  "run__verb": "run: 3/3 (par=\"ran\", ctc=\"went\", zip=\"land\"); clip re-check missed it (0:09)",
+  "toys__noun": "toys: 3/3 (par=\"horse\", ctc=\"icequet\", zip=\"-\"); clip re-check missed it (0:18)",
+  "bring__verb": "bring: 3/3 (par=\"resonate\", ctc=\"saer\", zip=\"janna\"); clip re-check missed it (?)"
+ },
+ "queue": [
+  "wanna__verb",
+  "thinks__verb",
+  "down__adv",
+  "chairs__noun",
+  "games__noun",
+  "ice__noun",
+  "born__verb",
+  "invited__verb",
+  "fair__adj",
+  "ask__verb",
+  "sound__noun",
+  "falls__verb",
+  "musical__adj",
+  "cake__noun",
+  "cream__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "screams__verb",
+   "toys__noun",
+   "chairs__noun",
+   "thinks__verb",
+   "games__noun"
+  ],
+  "why": "pattern -s on 4 doubted words: screams, toys, chairs, thinks (chosen by hand)"
+ },
+ "sentence": null,
+ "evidence": {
+  "baby__adj": "a/set2_s6.mp3",
+  "during__prep": "a/set2_s6.mp3",
+  "plead__verb": "a/set2_s5.mp3",
+  "screams__verb": "a/set2_s3.mp3",
+  "run__verb": "a/set2_s1.mp3",
+  "toys__noun": "a/set2_s2.mp3",
+  "bring__verb": "a/set2_s4.mp3",
+  "party__noun": "a/set2_w_party.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "run",
+   "text": "I'm so excited I run all the way home from school.",
+   "words": [
+    "I'm",
+    "so",
+    "excited",
+    "I",
+    "run",
+    "all",
+    "the",
+    "way",
+    "home",
+    "from",
+    "school."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    7.65,
+    12.58
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "run__verb"
+   ]
+  },
+  {
+   "label": "toys",
+   "text": "There's going to be games and toys, cake and ice cream!",
    "words": [
     "There's",
     "going",
@@ -30,423 +128,179 @@
     "ice",
     "cream!"
    ],
-   "ids": [
-    1318,
-    338,
-    1016,
-    284,
-    307,
-    1830,
-    290,
-    14958,
-    11,
-    12187,
-    290,
-    4771,
-    8566,
-    0
-   ],
-   "wm": [
+   "hl": [
     [
+     6,
      0,
-     1
-    ],
+     4
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    16.27,
+    20.27
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "toys__noun"
+   ]
+  },
+  {
+   "label": "screams",
+   "text": "Sana screams, \"I wanna go too!\"",
+   "words": [
+    "Sana",
+    "screams,",
+    "\"I",
+    "wanna",
+    "go",
+    "too!\""
+   ],
+   "hl": [
     [
-     2
-    ],
+     1,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    20.87,
+    24.48
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "screams__verb"
+   ]
+  },
+  {
+   "label": "bring",
+   "text": "You call up your friend and ask if you can bring Sana, or else you can't go.\"",
+   "words": [
+    "You",
+    "call",
+    "up",
+    "your",
+    "friend",
+    "and",
+    "ask",
+    "if",
+    "you",
+    "can",
+    "bring",
+    "Sana,",
+    "or",
+    "else",
+    "you",
+    "can't",
+    "go.\""
+   ],
+   "hl": [
     [
-     3
-    ],
+     10,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    51.85,
+    59.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "bring__verb"
+   ]
+  },
+  {
+   "label": "plead",
+   "text": "I beg and plead, but Ami won't listen.",
+   "words": [
+    "I",
+    "beg",
+    "and",
+    "plead,",
+    "but",
+    "Ami",
+    "won't",
+    "listen."
+   ],
+   "hl": [
     [
+     3,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    90.73,
+    95.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plead__verb"
+   ]
+  },
+  {
+   "label": "baby · during",
+   "text": "Sana has to win all the games, and when she falls down during musical chairs, she cries like a baby.",
+   "words": [
+    "Sana",
+    "has",
+    "to",
+    "win",
+    "all",
+    "the",
+    "games,",
+    "and",
+    "when",
+    "she",
+    "falls",
+    "down",
+    "during",
+    "musical",
+    "chairs,",
+    "she",
+    "cries",
+    "like",
+    "a",
+    "baby."
+   ],
+   "hl": [
+    [
+     19,
+     0,
      4
     ],
     [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
      12,
-     13
+     0,
+     6
     ]
    ],
-   "rv": [
-    {
-     "i": 4,
-     "ids": [
-      1318,
-      338,
-      1016,
-      284,
-      307,
-      4461,
-      290,
-      14958,
-      11,
-      12187,
-      290,
-      4771,
-      8566,
-      0
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      1318,
-      338,
-      1016,
-      284,
-      307,
-      1830,
-      545,
-      14958,
-      11,
-      12187,
-      290,
-      4771,
-      8566,
-      0
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      1318,
-      338,
-      1016,
-      284,
-      307,
-      1830,
-      290,
-      8223,
-      11,
-      12187,
-      290,
-      4771,
-      8566,
-      0
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      1318,
-      338,
-      1016,
-      284,
-      307,
-      1830,
-      290,
-      14958,
-      11,
-      12187,
-      545,
-      4771,
-      8566,
-      0
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      1318,
-      338,
-      1016,
-      284,
-      307,
-      1830,
-      290,
-      14958,
-      11,
-      12187,
-      290,
-      4771,
-      21108,
-      8566,
-      0
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    }
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    112.41,
+    127.1
    ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   16.37,
-   20.23
-  ],
-  "evidence_heard": "there' going to be games and horse take and icequet cream"
- },
- "analysis": {
-  "accuracy": 79.2,
-  "wcpm": 86
- },
- "evidence": {},
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "baby__adj",
+    "during__prep"
+   ]
+  }
+ ],
  "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "ami"
-  ],
-  "dropped_candidates": [
-   "again",
-   "ask",
-   "asked",
-   "baby",
-   "born",
-   "bring",
-   "cake",
-   "chairs",
-   "during",
-   "fair",
-   "falls",
-   "friend",
-   "games",
-   "hedgehog",
-   "i'm",
-   "i've",
-   "ice",
-   "invited",
-   "lollipop",
-   "musical",
-   "party",
-   "peered",
-   "plead",
-   "rabbit",
-   "run",
-   "sally",
-   "sana",
-   "saved",
-   "screams",
-   "she's",
-   "snake",
-   "sound",
-   "squirrel",
-   "stick",
-   "taking",
-   "there's",
-   "thinks",
-   "tie",
-   "toys",
-   "wanna",
-   "wouldn't",
-   "you'll"
-  ],
-  "old_words": [
-   "screams__verb",
-   "toys__noun",
-   "chairs__noun",
-   "again__adv",
-   "bring__verb"
-  ],
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 48,
+  "sentence_only": [],
   "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [],
- "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below."
+  "old_words": []
+ }
 }

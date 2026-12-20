@@ -3,626 +3,166 @@
  "title": "Reading 1 · Wolf!",
  "book": "Wonders G3 Anthology (pgs. 14-15)",
  "date": "2026-10-28",
- "recording": "",
+ "recording": "Clemence_2026-10-28",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "fence__noun"
- ],
- "why": {
-  "fence__noun": "fence -> \"face\" (1:29, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "\"I'm so hungry that my eyes are playing tricks on me,\" he said to himself.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "I'm",
-    "so",
-    "hungry",
-    "that",
-    "my",
-    "eyes",
-    "are",
-    "playing",
-    "tricks",
-    "on",
-    "me,",
-    "he",
-    "said",
-    "to",
-    "himself."
-   ],
-   "ids": [
-    314,
-    1101,
-    523,
-    14720,
-    326,
-    616,
-    2951,
-    389,
-    2712,
-    15910,
-    319,
-    502,
-    11,
-    339,
-    531,
-    284,
-    2241,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15
-    ],
-    [
-     16,
-     17
-    ]
-   ],
-   "rv": [
-    {
-     "i": 2,
-     "ids": [
-      314,
-      1101,
-      523,
-      9174,
-      326,
-      616,
-      2951,
-      389,
-      2712,
-      15910,
-      319,
-      502,
-      11,
-      339,
-      531,
-      284,
-      2241,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      314,
-      1101,
-      523,
-      14720,
-      326,
-      616,
-      2951,
-      257,
-      2712,
-      15910,
-      319,
-      502,
-      11,
-      339,
-      531,
-      284,
-      2241,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      314,
-      1101,
-      523,
-      14720,
-      326,
-      616,
-      2951,
-      389,
-      8631,
-      15910,
-      319,
-      502,
-      11,
-      339,
-      531,
-      284,
-      2241,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      314,
-      1101,
-      523,
-      14720,
-      326,
-      616,
-      2951,
-      389,
-      2712,
-      7779,
-      319,
-      502,
-      11,
-      339,
-      531,
-      284,
-      2241,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      314,
-      1101,
-      523,
-      14720,
-      326,
-      616,
-      2951,
-      389,
-      2712,
-      15910,
-      1312,
-      502,
-      11,
-      339,
-      531,
-      284,
-      2241,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16,
-       17
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      314,
-      1101,
-      523,
-      14720,
-      326,
-      616,
-      2951,
-      389,
-      2712,
-      15910,
-      1965,
-      82,
-      502,
-      11,
-      339,
-      531,
-      284,
-      2241,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10,
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17,
-       18
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   122.67,
-   143.71
-  ],
-  "evidence_heard": "i'm so hungry that my eyes a playin truck on me she said to himself"
- },
  "analysis": {
   "accuracy": 69.7,
   "wcpm": 28
  },
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "peered__verb",
+  "money__noun",
+  "find__verb",
+  "farm__noun",
+  "leaped__verb",
+  "howl__noun",
+  "awful__adj",
+  "emergencies__noun"
+ ],
+ "why": {
+  "peered__verb": "peered: 3/3 (par=\"cared\", ctc=\"can\", zip=\"pinned\"); RESTART; PAUSE 2.4s; clip re-check missed it (1:19)",
+  "money__noun": "money: 3/3 (par=\"many\", ctc=\"man\", zip=\"many\"); HELP: quiet voice 37.6-38.0s says \"now oh many\"; clip re-check missed it (0:38)",
+  "find__verb": "find: 3/3 (par=\"found\", ctc=\"found\", zip=\"found\"); RESTART; clip re-check missed it (1:11)",
+  "farm__noun": "farm: 3/3 (par=\"firm\", ctc=\"of\", zip=\"firm\"); RESTART; clip re-check missed it (1:28)",
+  "leaped__verb": "leaped: 3/3 (par=\"and\", ctc=\"and\", zip=\"and\"); RESTART; clip re-check missed it (3:02)",
+  "howl__noun": "howl: 3/3 (par=\"house\", ctc=\"house\", zip=\"hoss\"); RESTART; clip re-check missed it (3:07)",
+  "awful__adj": "awful: 2/3 (par=\"affluent\", ctc=\"aful\"); RESTART; PAUSE 1.7s; clip re-check missed it (3:34)",
+  "emergencies__noun": "emergencies: 3/3 (par=\"each\", ctc=\"egms\", zip=\"a\"); RESTART; clip re-check missed it (0:47)"
+ },
+ "queue": [
+  "town__noun",
+  "deep__adj",
+  "feet__noun",
+  "ached__verb",
+  "stood__verb",
+  "fence__noun",
+  "cow__noun",
+  "read__verb",
+  "took__verb",
+  "breath__noun",
+  "complained__verb",
+  "reading__verb",
+  "tricks__noun",
+  "really__adv",
+  "tall__adj"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "peered__verb",
+   "leaped__verb",
+   "ached__verb",
+   "wandered__verb",
+   "tired__adj",
+   "remembered__verb"
+  ],
+  "why": "pattern -ed on 3 doubted words: peered, leaped, ached (chosen by hand)"
+ },
+ "sentence": null,
  "evidence": {
-  "fence__noun": "a/set1_s1.mp3"
+  "peered__verb": "a/set1_s3.mp3",
+  "money__noun": "a/set1_s1.mp3",
+  "find__verb": "a/set1_s2.mp3",
+  "farm__noun": "a/set1_s3.mp3",
+  "leaped__verb": "a/set1_s5.mp3",
+  "howl__noun": "a/set1_s5.mp3",
+  "emergencies__noun": "a/set1_s1.mp3",
+  "awful__adj": "a/set1_w_awful.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "i'll",
-   "fence"
-  ],
-  "dropped_candidates": [
-   "ached",
-   "awful",
-   "breath",
-   "budge",
-   "complained",
-   "concentrate",
-   "cow",
-   "deep",
-   "duck",
-   "emergencies",
-   "farm",
-   "feet",
-   "find",
-   "howl",
-   "hungry",
-   "leaped",
-   "lives",
-   "money",
-   "peered",
-   "playing",
-   "quiet",
-   "rabbits",
-   "ran",
-   "read",
-   "reading",
-   "really",
-   "stood",
-   "tall",
-   "there's",
-   "took",
-   "town",
-   "tricks",
-   "walking",
-   "wandered",
-   "wolf"
-  ],
-  "old_words": [
-   "feet__noun",
-   "cow__noun",
-   "really__adv",
-   "took__verb",
-   "ran__verb"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
+ "nosay": [
+  "awful__adj",
+  "emergencies__noun",
+  "ached__verb",
+  "tired__adj"
+ ],
  "sentences": [
   {
-   "label": "fence",
+   "label": "money · emergencies",
+   "text": "He was tired and hungry, his feet ached, and he had only a little money that he kept for emergencies.",
+   "words": [
+    "He",
+    "was",
+    "tired",
+    "and",
+    "hungry,",
+    "his",
+    "feet",
+    "ached,",
+    "and",
+    "he",
+    "had",
+    "only",
+    "a",
+    "little",
+    "money",
+    "that",
+    "he",
+    "kept",
+    "for",
+    "emergencies."
+   ],
+   "hl": [
+    [
+     14,
+     1,
+     4
+    ],
+    [
+     19,
+     0,
+     11
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    21.84,
+    47.82
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "money__noun",
+    "emergencies__noun"
+   ]
+  },
+  {
+   "label": "find",
+   "text": "I'll find some food there...",
+   "words": [
+    "I'll",
+    "find",
+    "some",
+    "food",
+    "there..."
+   ],
+   "hl": [
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    67.02,
+    74.48
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "find__verb"
+   ]
+  },
+  {
+   "label": "peered · farm",
    "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
    "words": [
     "As",
@@ -648,18 +188,144 @@
    ],
    "hl": [
     [
-     6,
+     2,
+     0,
+     6
+    ],
+    [
+     5,
      1,
      2
     ]
    ],
-   "audio": "a/set1_m1.mp3",
-   "evidence": "a/set1_s1.mp3",
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    74.03,
+    105.2
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "fence__noun"
+    "peered__verb",
+    "farm__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "\"I'm so hungry that my eyes are playing tricks on me,\" he said to himself.",
+   "words": [
+    "\"I'm",
+    "so",
+    "hungry",
+    "that",
+    "my",
+    "eyes",
+    "are",
+    "playing",
+    "tricks",
+    "on",
+    "me,\"",
+    "he",
+    "said",
+    "to",
+    "himself."
    ],
-   "audio_src": "tts remy"
+   "hl": [],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    122.57,
+    143.91
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "leaped · howl",
+   "text": "The wolf stood up tall, took a deep breath... and leaped at the animals with a howl—",
+   "words": [
+    "The",
+    "wolf",
+    "stood",
+    "up",
+    "tall,",
+    "took",
+    "a",
+    "deep",
+    "breath...",
+    "and",
+    "leaped",
+    "at",
+    "the",
+    "animals",
+    "with",
+    "a",
+    "howl—"
+   ],
+   "hl": [
+    [
+     10,
+     2,
+     6
+    ],
+    [
+     16,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    160.94,
+    188.98
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "leaped__verb",
+    "howl__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
+   "words": [
+    "Chickens",
+    "and",
+    "rabbits",
+    "ran",
+    "for",
+    "their",
+    "lives,",
+    "but",
+    "the",
+    "duck,",
+    "the",
+    "pig,",
+    "and",
+    "the",
+    "cow",
+    "didn't",
+    "budge."
+   ],
+   "hl": [],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    191.38,
+    210.66
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 63,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "fence__noun"
+  ]
+ }
 }

@@ -3,21 +3,51 @@
  "title": "Reading 2 · Big Red Lollipop",
  "book": "Wonders G2 Anthology (pgs. 34-55)",
  "date": "2026-11-01",
- "recording": "",
+ "recording": "Riley_2026-11-01",
  "lesson": "Big Red Lollipop, Reading 2",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 62.2,
+  "wcpm": 52
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "ruby__noun",
-  "lollipop__noun",
-  "night__noun"
+  "invited__verb",
+  "whistle__noun",
+  "take__verb",
+  "hear__verb",
+  "ate__verb",
+  "dining__adj",
+  "stick__noun",
+  "went__verb"
  ],
  "why": {
-  "lollipop__noun": "lollipop -> \"lily\" (3:24, proven: 2 recognisers + clip re-check)",
-  "ruby__noun": "ruby -> \"red\" (3:18, proven: 2 recognisers + clip re-check)",
-  "night__noun": "night -> \"right\" (3:33, proven: 2 recognisers + clip re-check)"
+  "invited__verb": "invited: 3/3 (par=\"it\", ctc=\"-\", zip=\"-\"); RESTART; PAUSE 1.2s; clip re-check missed it (0:47)",
+  "whistle__noun": "whistle: 3/3 (par=\"red\", ctc=\"-\", zip=\"whip\"); RESTART; HELP? quiet voice 168.3-168.4s (\"right i\"); clip re-check missed it (2:48)",
+  "take__verb": "take: 3/3 (par=\"mean\", ctc=\"-\", zip=\"mean\"); RESTART; PAUSE 1.3s; clip re-check missed it (9:17)",
+  "hear__verb": "hear: 3/3 (par=\"heard\", ctc=\"-\", zip=\"heard\"); RESTART; clip re-check missed it (4:27)",
+  "ate__verb": "ate: 3/3 (par=\"added\", ctc=\"at\", zip=\"at\"); RESTART; clip re-check missed it (5:38)",
+  "dining__adj": "dining: 3/3 (par=\"dinner\", ctc=\"dinner\", zip=\"-\"); RESTART; clip re-check missed it (4:53)",
+  "stick__noun": "stick: 3/3 (par=\"thing\", ctc=\"sick\", zip=\"-\"); HELP: quiet voice 369.4-369.5s says \"music sick\"; clip re-check missed it (6:09)",
+  "went__verb": "went: 3/3 (par=\"we\", ctc=\"-\", zip=\"-\"); RESTART; clip re-check missed it (7:52)"
  },
- "queue": [],
+ "queue": [
+  "tap__verb",
+  "really__adv",
+  "help__verb",
+  "want__verb",
+  "screams__verb",
+  "wanna__verb",
+  "beg__verb",
+  "eats__verb",
+  "runs__verb",
+  "fridge__noun",
+  "coats__noun",
+  "shame__noun",
+  "cake__noun",
+  "fool__noun",
+  "shoulder__noun"
+ ],
  "sound": {
   "id": "final-s",
   "row": 11,
@@ -27,17 +57,31 @@
   "audio": "../../_lib/sounds/final-s.mp3",
   "big": "-s",
   "words": [
-   "i_m__contr",
-   "night__noun"
+   "screams__verb",
+   "games__noun",
+   "hands__noun",
+   "chocolates__noun",
+   "brings__verb",
+   "puts__verb"
   ],
-  "why": "pattern consonant on 2 proven words: i'm, night"
+  "why": "pattern -s on 8 doubted words: screams, games, hands, chocolates, brings, puts, girls, friends"
  },
- "sentence": {
-  "text": "Inside there are chocolates and candies, a whistle, a ruby ring, and a big red lollipop!",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "narration bigredlollipop-7bdc80",
-  "check": {
+ "sentence": null,
+ "evidence": {
+  "whistle__noun": "a/set2_s1.mp3",
+  "take__verb": "a/set2_s6.mp3",
+  "hear__verb": "a/set2_s2.mp3",
+  "dining__adj": "a/set2_s3.mp3",
+  "stick__noun": "a/set2_s4.mp3",
+  "went__verb": "a/set2_s5.mp3",
+  "invited__verb": "a/set2_w_invited.mp3",
+  "ate__verb": "a/set2_w_ate.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "whistle",
+   "text": "Inside there are chocolates and candies, a whistle, a ruby ring, and a big red lollipop!",
    "words": [
     "Inside",
     "there",
@@ -56,824 +100,121 @@
     "red",
     "lollipop!"
    ],
-   "ids": [
-    14384,
-    612,
-    389,
-    442,
-    4668,
-    689,
-    290,
-    2658,
-    444,
-    11,
-    257,
-    16121,
-    11,
-    257,
-    43506,
-    5858,
-    11,
-    290,
-    257,
-    1263,
-    2266,
-    300,
-    692,
-    42800,
-    0
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3,
-     4,
-     5
-    ],
-    [
-     6
-    ],
+   "hl": [
     [
      7,
-     8,
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15,
-     16
-    ],
-    [
-     17
-    ],
-    [
-     18
-    ],
-    [
-     19
-    ],
-    [
-     20
-    ],
-    [
-     21,
-     22,
-     23,
-     24
+     3,
+     7
     ]
    ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      531,
-      612,
-      389,
-      442,
-      4668,
-      689,
-      290,
-      2658,
-      444,
-      11,
-      257,
-      16121,
-      11,
-      257,
-      43506,
-      5858,
-      11,
-      290,
-      257,
-      1263,
-      2266,
-      300,
-      692,
-      42800,
-      0
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18
-      ],
-      [
-       19
-      ],
-      [
-       20
-      ],
-      [
-       21,
-       22,
-       23,
-       24
-      ]
-     ]
-    },
-    {
-     "i": 1,
-     "ids": [
-      14384,
-      340,
-      389,
-      442,
-      4668,
-      689,
-      290,
-      2658,
-      444,
-      11,
-      257,
-      16121,
-      11,
-      257,
-      43506,
-      5858,
-      11,
-      290,
-      257,
-      1263,
-      2266,
-      300,
-      692,
-      42800,
-      0
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18
-      ],
-      [
-       19
-      ],
-      [
-       20
-      ],
-      [
-       21,
-       22,
-       23,
-       24
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      14384,
-      612,
-      373,
-      442,
-      4668,
-      689,
-      290,
-      2658,
-      444,
-      11,
-      257,
-      16121,
-      11,
-      257,
-      43506,
-      5858,
-      11,
-      290,
-      257,
-      1263,
-      2266,
-      300,
-      692,
-      42800,
-      0
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18
-      ],
-      [
-       19
-      ],
-      [
-       20
-      ],
-      [
-       21,
-       22,
-       23,
-       24
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      14384,
-      612,
-      389,
-      11311,
-      290,
-      2658,
-      444,
-      11,
-      257,
-      16121,
-      11,
-      257,
-      43506,
-      5858,
-      11,
-      290,
-      257,
-      1263,
-      2266,
-      300,
-      692,
-      42800,
-      0
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13,
-       14
-      ],
-      [
-       15
-      ],
-      [
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18
-      ],
-      [
-       19,
-       20,
-       21,
-       22
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      14384,
-      612,
-      389,
-      442,
-      4668,
-      689,
-      510,
-      2658,
-      444,
-      11,
-      257,
-      16121,
-      11,
-      257,
-      43506,
-      5858,
-      11,
-      290,
-      257,
-      1263,
-      2266,
-      300,
-      692,
-      42800,
-      0
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18
-      ],
-      [
-       19
-      ],
-      [
-       20
-      ],
-      [
-       21,
-       22,
-       23,
-       24
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      14384,
-      612,
-      389,
-      442,
-      4668,
-      689,
-      262,
-      2658,
-      444,
-      11,
-      257,
-      16121,
-      11,
-      257,
-      43506,
-      5858,
-      11,
-      290,
-      257,
-      1263,
-      2266,
-      300,
-      692,
-      42800,
-      0
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4,
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8,
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ],
-      [
-       17
-      ],
-      [
-       18
-      ],
-      [
-       19
-      ],
-      [
-       20
-      ],
-      [
-       21,
-       22,
-       23,
-       24
-      ]
-     ]
-    }
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    165.67,
+    173.03
    ],
-   "ok": -2.5
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "whistle__noun"
+   ]
   },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   165.61,
-   173.13
-  ],
-  "evidence_heard": "said it was chocolate and feather i whisper a red grey and a big red logo"
- },
- "analysis": {
-  "accuracy": 62.2,
-  "wcpm": 52
- },
- "evidence": {
-  "ruby__noun": "a/set2_s1.mp3",
-  "lollipop__noun": "a/set2_s2.mp3",
-  "night__noun": "a/set2_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "lollipop",
-   "i'm",
-   "there's",
-   "ruby",
-   "night"
-  ],
-  "dropped_candidates": [
-   "across",
-   "already",
-   "ami",
-   "aside",
-   "ate",
-   "bags",
-   "bedtime",
-   "beg",
-   "begging",
-   "big",
-   "birthday",
-   "boots",
-   "born",
-   "bring",
-   "brings",
-   "brought",
-   "cake",
-   "call",
-   "can't",
-   "candies",
-   "car",
-   "chairs",
-   "chocolates",
-   "choice",
-   "closet",
-   "coats",
-   "cream",
-   "cries",
-   "cry",
-   "crying",
-   "dining",
-   "doesn't",
-   "don't",
-   "door",
-   "during",
-   "eats",
-   "else",
-   "fair",
-   "falls",
-   "fine",
-   "fool",
-   "fridge",
-   "friend's",
-   "friends",
-   "front",
-   "games",
-   "girls",
-   "gives",
-   "going",
-   "greedy",
-   "green",
-   "hands",
-   "hard",
-   "hear",
-   "help",
-   "herself",
-   "hides",
-   "hips",
-   "i've",
-   "ice",
-   "inside",
-   "invitation",
-   "invitations",
-   "invite",
-   "invited",
-   "it's",
-   "kitchen",
-   "known",
-   "last",
-   "laugh",
-   "listen",
-   "little",
-   "living",
-   "mine",
-   "mom",
-   "musical",
-   "parties",
-   "party",
-   "plead",
-   "puts",
-   "quick",
-   "rat",
-   "really",
-   "red",
-   "ring",
-   "room",
-   "rubina",
-   "run",
-   "runs",
-   "sally",
-   "sally's",
-   "sana",
-   "save",
-   "says",
-   "scoots",
-   "screams",
-   "sees",
-   "shame",
-   "sharing",
-   "she's",
-   "shelf",
-   "shoulder",
-   "shove",
-   "sister",
-   "sofa",
-   "something",
-   "sound",
-   "stick",
-   "stuck",
-   "tap",
-   "taste",
-   "thanks",
-   "that's",
-   "they'll",
-   "thing",
-   "things",
-   "thinks",
-   "through",
-   "throw",
-   "toys",
-   "triangle",
-   "trying",
-   "turn",
-   "wanna",
-   "want",
-   "watch",
-   "waving",
-   "way",
-   "we're",
-   "weird",
-   "what's",
-   "whistle",
-   "win",
-   "won't",
-   "wouldn't",
-   "yelling",
-   "you'll"
-  ],
-  "old_words": [
-   "says__verb",
-   "lollipop__noun",
-   "screams__verb",
-   "runs__verb"
-  ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
- },
- "nosay": [],
- "sentences": [
   {
-   "label": "ruby",
-   "text": "By bedtime, her candies are all gone, her whistle is broken, and the ruby in her ring is missing.",
+   "label": "hear",
+   "text": "I hear a sound in the front hall closet.",
    "words": [
-    "By",
-    "bedtime,",
-    "her",
-    "candies",
-    "are",
-    "all",
-    "gone,",
-    "her",
-    "whistle",
-    "is",
-    "broken,",
-    "and",
-    "the",
-    "ruby",
+    "I",
+    "hear",
+    "a",
+    "sound",
     "in",
-    "her",
-    "ring",
-    "is",
-    "missing."
+    "the",
+    "front",
+    "hall",
+    "closet."
+   ],
+   "hl": [
+    [
+     1,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    263.26,
+    271.15
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hear__verb"
+   ]
+  },
+  {
+   "label": "dining",
+   "text": "Quick as a rat, she scoots through my legs and runs around and around the living room, the dining room, the kitchen, yelling, \"Ami!",
+   "words": [
+    "Quick",
+    "as",
+    "a",
+    "rat,",
+    "she",
+    "scoots",
+    "through",
+    "my",
+    "legs",
+    "and",
+    "runs",
+    "around",
+    "and",
+    "around",
+    "the",
+    "living",
+    "room,",
+    "the",
+    "dining",
+    "room,",
+    "the",
+    "kitchen,",
+    "yelling,",
+    "\"Ami!"
+   ],
+   "hl": [
+    [
+     18,
+     3,
+     6
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    282.99,
+    297.39
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dining__adj"
+   ]
+  },
+  {
+   "label": "stick",
+   "text": "Sana runs to the fridge and brings back the triangle stuck to the stick.",
+   "words": [
+    "Sana",
+    "runs",
+    "to",
+    "the",
+    "fridge",
+    "and",
+    "brings",
+    "back",
+    "the",
+    "triangle",
+    "stuck",
+    "to",
+    "the",
+    "stick."
    ],
    "hl": [
     [
@@ -882,78 +223,97 @@
      2
     ]
    ],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    363.35,
+    369.81
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "ruby__noun"
+    "stick__noun"
    ]
   },
   {
-   "label": "lollipop",
-   "text": "I put my big red lollipop on the top shelf of the fridge to have in the morning.",
+   "label": "went",
+   "text": "You went to Rubina's friend's party, now Rubina and Maryam can go to your friend's party.\"",
    "words": [
-    "I",
-    "put",
-    "my",
-    "big",
-    "red",
-    "lollipop",
-    "on",
-    "the",
-    "top",
-    "shelf",
-    "of",
-    "the",
-    "fridge",
+    "You",
+    "went",
     "to",
-    "have",
-    "in",
-    "the",
-    "morning."
+    "Rubina's",
+    "friend's",
+    "party,",
+    "now",
+    "Rubina",
+    "and",
+    "Maryam",
+    "can",
+    "go",
+    "to",
+    "your",
+    "friend's",
+    "party.\""
    ],
    "hl": [
     [
-     5,
      1,
-     3
+     2,
+     4
     ]
    ],
-   "audio": "a/set2_m2.mp3",
-   "evidence": "a/set2_s2.mp3",
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    471.81,
+    482.58
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "lollipop__noun"
+    "went__verb"
    ]
   },
   {
-   "label": "night",
-   "text": "All night I dream about how good it will taste.",
+   "label": "take",
+   "text": "\"Don't make Sana take Maryam to the party.\"",
    "words": [
-    "All",
-    "night",
-    "I",
-    "dream",
-    "about",
-    "how",
-    "good",
-    "it",
-    "will",
-    "taste."
+    "\"Don't",
+    "make",
+    "Sana",
+    "take",
+    "Maryam",
+    "to",
+    "the",
+    "party.\""
    ],
    "hl": [
     [
-     1,
+     3,
      0,
-     1
+     4
     ]
    ],
-   "audio": "a/set2_m3.mp3",
-   "evidence": "a/set2_s3.mp3",
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    551.25,
+    561.25
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "night__noun"
+    "take__verb"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 217,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "ruby__noun",
+   "lollipop__noun",
+   "night__noun"
+  ]
+ }
 }

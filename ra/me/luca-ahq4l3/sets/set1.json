@@ -3,557 +3,312 @@
  "title": "Reading 1 · Wolf!",
  "book": "Wonders G3 Anthology",
  "date": "2026-10-30",
- "recording": "",
+ "recording": "Luca_2026-10-30",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "He opened The Three Little Pigs and began to read:",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "He",
-    "opened",
-    "The",
-    "Three",
-    "Little",
-    "Pigs",
-    "and",
-    "began",
-    "to",
-    "read."
-   ],
-   "ids": [
-    679,
-    4721,
-    262,
-    1115,
-    1310,
-    22333,
-    290,
-    2540,
-    284,
-    1100,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      673,
-      4721,
-      262,
-      1115,
-      1310,
-      22333,
-      290,
-      2540,
-      284,
-      1100,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      673,
-      4721,
-      262,
-      1115,
-      1310,
-      22333,
-      290,
-      2540,
-      284,
-      1100,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      673,
-      4721,
-      262,
-      1115,
-      1310,
-      22333,
-      290,
-      2540,
-      284,
-      1100,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      284,
-      4721,
-      262,
-      1115,
-      1310,
-      22333,
-      290,
-      2540,
-      284,
-      1100,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      26684,
-      4721,
-      262,
-      1115,
-      1310,
-      22333,
-      290,
-      2540,
-      284,
-      1100,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      356,
-      4721,
-      262,
-      1115,
-      1310,
-      22333,
-      290,
-      2540,
-      284,
-      1100,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   247.23,
-   250.53
-  ],
-  "evidence_heard": "the to the free little place and began the read"
- },
  "analysis": {
   "accuracy": 48.6,
   "wcpm": 54
  },
- "evidence": {},
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [],
-  "dropped_candidates": [
-   "ached",
-   "added",
-   "admire",
-   "afternoon",
-   "animals",
-   "anyone",
-   "asked",
-   "awful",
-   "back",
-   "became",
-   "become",
-   "began",
-   "between",
-   "book",
-   "books",
-   "bookshop",
-   "bothering",
-   "bought",
-   "breath",
-   "budge",
-   "can't",
-   "chickens",
-   "class",
-   "comfortable",
-   "complained",
-   "concentrate",
-   "confidence",
-   "couldn't",
-   "counted",
-   "cow",
-   "dangerous",
-   "didn't",
-   "ding",
-   "don't",
-   "dong",
-   "duck",
-   "dusty",
-   "educated",
-   "effort",
-   "else",
-   "emergencies",
-   "emerging",
-   "even",
-   "eyes",
-   "farm",
-   "feeling",
-   "fence",
-   "find",
-   "finished",
-   "first",
-   "found",
-   "friends",
-   "fun",
-   "gate",
-   "genie",
-   "give",
-   "giving",
-   "growled",
-   "hard",
-   "hardworking",
-   "he's",
-   "himself",
-   "hood",
-   "howl",
-   "i'll",
-   "ignore",
-   "ignored",
-   "impressed",
-   "interrupted",
-   "join",
-   "jumped",
-   "kept",
-   "leaped",
-   "learned",
-   "least",
-   "left",
-   "legs",
-   "letter",
-   "library",
-   "line",
-   "listened",
-   "little",
-   "long",
-   "master",
-   "minute",
-   "money",
-   "mother",
-   "noise",
-   "offered",
-   "once",
-   "opened",
-   "outside",
-   "own",
-   "passion",
-   "peered",
-   "picnic",
-   "pig",
-   "pigs",
-   "pirate",
-   "practiced",
-   "public",
-   "quite",
-   "rabbits",
-   "racket",
-   "ran",
-   "rang",
-   "read",
-   "reading",
-   "red",
-   "remarked",
-   "repeated",
-   "replied",
-   "run",
-   "satisfied",
-   "serious",
-   "since",
-   "somewhere",
-   "soon",
-   "splendid",
-   "stood",
-   "stopping",
-   "stories",
-   "story",
-   "storybook",
-   "storytellers",
-   "straight",
-   "strange",
-   "stretched",
-   "studied",
-   "style",
-   "suddenly",
-   "sun",
-   "tail",
-   "tall",
-   "there's",
-   "they'll",
-   "thought",
-   "time",
-   "today",
-   "took",
-   "treated",
-   "tricks",
-   "tucked",
-   "upon",
-   "used",
-   "wasn't",
-   "we're",
-   "without",
-   "wolf",
-   "wonderful",
-   "word",
-   "write",
-   "you've"
-  ],
-  "old_words": [
-   "duck__noun",
-   "pig__noun",
-   "cow__noun",
-   "farm__noun",
-   "run__verb"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "storytellers__noun",
+  "pig__noun",
+  "learned__verb",
+  "duck__noun",
+  "storybook__noun",
+  "farm__noun",
+  "tall__adj",
+  "became__verb"
+ ],
+ "why": {
+  "storytellers__noun": "storytellers: 3/3 (par=\"star\", ctc=\"-\", zip=\"me\"); RESTART; PAUSE 2.2s; HELP: quiet voice 379.5-379.7s says \"i still\"; clip re-check missed it (6:21)",
+  "pig__noun": "pig: 2/3 (ctc=\"big\", zip=\"big\"); RESTART; clip re-check missed it (0:31)",
+  "learned__verb": "learned: 3/3 (par=\"also\", ctc=\"be\", zip=\"-\"); RESTART; PAUSE 1.3s; clip re-check missed it (3:01)",
+  "duck__noun": "duck: 3/3 (par=\"at\", ctc=\"-\", zip=\"-\"); RESTART; clip re-check missed it (6:30)",
+  "storybook__noun": "storybook: 3/3 (par=\"-\", ctc=\"-\", zip=\"story\"); RESTART; clip re-check missed it (4:46)",
+  "farm__noun": "farm: 3/3 (par=\"farmhouse\", ctc=\"far\", zip=\"framos\"); clip re-check missed it (0:22)",
+  "tall__adj": "tall: 3/3 (par=\"couch\", ctc=\"gras\", zip=\"-\"); RESTART; clip re-check missed it (6:13)",
+  "became__verb": "became: 3/3 (par=\"should\", ctc=\"-\", zip=\"-\"); RESTART; clip re-check missed it (3:05)"
  },
- "nosay": [],
- "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below.",
- "sentences": []
+ "queue": [
+  "long__adj",
+  "animals__noun",
+  "cow__noun",
+  "books__noun",
+  "read__verb",
+  "educated__adj",
+  "left__adj",
+  "picnic__noun",
+  "little__adj",
+  "took__verb",
+  "dangerous__adj",
+  "went__verb",
+  "soon__adv",
+  "opened__verb",
+  "fence__noun"
+ ],
+ "sound": {
+  "id": "r73-or",
+  "row": 73,
+  "title": "or, like in for",
+  "how": "o and r together say or: for, sort, story, forest.",
+  "tip": "Round your lips, then pull your tongue back: or.",
+  "audio": "../../_lib/sounds/r73-or.mp3",
+  "big": "or",
+  "words": [
+   "story__noun",
+   "ignored__verb",
+   "stories__noun",
+   "morning__noun"
+  ],
+  "why": "pattern or on 3 doubted words: storytellers, story, tomorrow"
+ },
+ "sentence": null,
+ "evidence": {
+  "storytellers__noun": "a/set1_s6.mp3",
+  "pig__noun": "a/set1_s2.mp3",
+  "learned__verb": "a/set1_s3.mp3",
+  "storybook__noun": "a/set1_s4.mp3",
+  "farm__noun": "a/set1_s1.mp3",
+  "tall__adj": "a/set1_s5.mp3",
+  "duck__noun": "a/set1_w_duck.mp3",
+  "became__verb": "a/set1_w_became.mp3"
+ },
+ "nosay": [
+  "storytellers__noun",
+  "storybook__noun",
+  "tall__adj"
+ ],
+ "sentences": [
+  {
+   "label": "farm",
+   "text": "There's a farm outside this village, he thought.",
+   "words": [
+    "There's",
+    "a",
+    "farm",
+    "outside",
+    "this",
+    "village,",
+    "he",
+    "thought."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    21.31,
+    25.55
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "farm__noun"
+   ]
+  },
+  {
+   "label": "pig",
+   "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
+   "words": [
+    "As",
+    "he",
+    "peered",
+    "over",
+    "the",
+    "farm",
+    "fence,",
+    "he",
+    "saw",
+    "a",
+    "pig,",
+    "a",
+    "duck,",
+    "and",
+    "a",
+    "cow",
+    "reading",
+    "in",
+    "the",
+    "sun."
+   ],
+   "hl": [
+    [
+     10,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    27.47,
+    35.36
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "pig__noun"
+   ]
+  },
+  {
+   "label": "learned",
+   "text": "The wolf was serious and hardworking, and after much effort he learned to read and write.",
+   "words": [
+    "The",
+    "wolf",
+    "was",
+    "serious",
+    "and",
+    "hardworking,",
+    "and",
+    "after",
+    "much",
+    "effort",
+    "he",
+    "learned",
+    "to",
+    "read",
+    "and",
+    "write."
+   ],
+   "hl": [
+    [
+     11,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    176.05,
+    184.49
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "learned__verb"
+   ]
+  },
+  {
+   "label": "storybook",
+   "text": "He counted the little money he had left, went to the bookshop, and bought a splendid new storybook.",
+   "words": [
+    "He",
+    "counted",
+    "the",
+    "little",
+    "money",
+    "he",
+    "had",
+    "left,",
+    "went",
+    "to",
+    "the",
+    "bookshop,",
+    "and",
+    "bought",
+    "a",
+    "splendid",
+    "new",
+    "storybook."
+   ],
+   "hl": [
+    [
+     17,
+     5,
+     9
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    272.83,
+    287.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "storybook__noun"
+   ]
+  },
+  {
+   "label": "tall",
+   "text": "They lay in the tall grass and told stories all the afternoon long.",
+   "words": [
+    "They",
+    "lay",
+    "in",
+    "the",
+    "tall",
+    "grass",
+    "and",
+    "told",
+    "stories",
+    "all",
+    "the",
+    "afternoon",
+    "long."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    371.29,
+    378.57
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tall__adj"
+   ]
+  },
+  {
+   "label": "storytellers",
+   "text": "\"We should all become storytellers,\" said the cow suddenly.",
+   "words": [
+    "\"We",
+    "should",
+    "all",
+    "become",
+    "storytellers,\"",
+    "said",
+    "the",
+    "cow",
+    "suddenly."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     12
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    378.27,
+    384.34
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "storytellers__noun"
+   ]
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 248,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": []
+ }
 }

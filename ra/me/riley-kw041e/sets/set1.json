@@ -3,24 +3,51 @@
  "title": "Reading 1 · Help! A Story of Friendship",
  "book": "Wonders G2 Anthology (pgs. 10-30)",
  "date": "2026-10-28",
- "recording": "",
+ "recording": "Riley_2026-10-28",
  "lesson": "Help! A Story of Friendship, Reading 1",
- "made": "2026-12-13",
- "show": 5,
+ "analysis": {
+  "accuracy": 72.4,
+  "wcpm": 51
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "perfectly__adv",
-  "looked__verb",
-  "gotten__verb",
-  "watch__verb",
-  "hide__verb"
+  "picked__verb",
+  "rescued__verb",
+  "peered__verb",
+  "yelled__verb",
+  "give__verb",
+  "make__verb",
+  "told__verb",
+  "hop__verb"
  ],
  "why": {
-  "perfectly__adv": "perfectly -> \"perfect\" (0:46, proven: 2 recognisers + clip re-check)",
-  "gotten__verb": "gotten -> \"forgotten\" (2:17, proven: 2 recognisers + clip re-check)",
-  "watch__verb": "watch -> \"catch\" (2:29, proven: 2 recognisers + clip re-check)",
-  "hide__verb": "hide -> \"head\" (5:34, proven: 2 recognisers + clip re-check)"
+  "picked__verb": "picked: 3/3 (par=\"and\", ctc=\"pick\", zip=\"pick\"); RESTART; clip re-check missed it (8:50)",
+  "rescued__verb": "rescued: 3/3 (par=\"went\", ctc=\"-\", zip=\"-\"); RESTART; clip re-check missed it (7:29)",
+  "peered__verb": "peered: 3/3 (par=\"-\", ctc=\"take\", zip=\"take\"); PAUSE 9.0s; HELP? quiet voice 79.3-79.6s (\"speak\"); clip re-check missed it (1:26)",
+  "yelled__verb": "yelled: 1/3 (ctc=\"yes\"); RESTART; clip re-check missed it (2:05)",
+  "give__verb": "give: 1/3 (ctc=\"ah\"); RESTART; HELP? quiet voice 523.9-524.2s (\"oh\"); clip re-check missed it (8:45)",
+  "make__verb": "make: 2/3 (ctc=\"-\", zip=\"work\"); PAUSE 2.8s; HELP? quiet voice 404.8-405.2s (\"six\"); clip re-check missed it (6:47)",
+  "told__verb": "told: 3/3 (par=\"said\", ctc=\"say\", zip=\"said\"); clip re-check missed it (0:23)",
+  "hop__verb": "hop: 3/3 (par=\"hug\", ctc=\"putut\", zip=\"have\"); HELP? quiet voice 295.5-295.8s (\"you come\"); clip re-check missed it (4:55)"
  },
- "queue": [],
+ "queue": [
+  "hole__noun",
+  "bandaged__verb",
+  "several__adj",
+  "around__prep",
+  "asked__verb",
+  "whispered__verb",
+  "along__prep",
+  "looked__verb",
+  "watch__verb",
+  "stick__noun",
+  "silly__adj",
+  "gossip__noun",
+  "perfectly__adv",
+  "little__adj",
+  "things__noun"
+ ],
  "sound": {
   "id": "past-ed",
   "row": 42,
@@ -30,707 +57,252 @@
   "audio": "../../_lib/sounds/past-ed.mp3",
   "big": "-ed",
   "words": [
-   "couldn_t__verb",
-   "wouldn_t__verb"
+   "picked__verb",
+   "whispered__verb",
+   "looked__verb",
+   "gasped__verb",
+   "turned__verb"
   ],
-  "why": "pattern unknown on 2 proven words: couldn't, wouldn't"
+  "why": "pattern -ed on 5 doubted words: picked, whispered, looked, gasped, turned"
  },
- "sentence": {
-  "text": "Snake, Squirrel, Hedgehog, and Rabbit helped Mouse hobble home.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "narration help-d8a81a",
-  "check": {
-   "words": [
-    "Snake,",
-    "Squirrel,",
-    "Hedgehog,",
-    "and",
-    "Rabbit",
-    "helped",
-    "Mouse",
-    "hobble",
-    "home."
-   ],
-   "ids": [
-    16705,
-    11,
-    33039,
-    11,
-    19859,
-    31897,
-    11,
-    290,
-    22746,
-    4193,
-    10211,
-    32724,
-    903,
-    1363,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     4,
-     5,
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     13,
-     14
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      26042,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      299,
-      539,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      2876,
-      303,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      20528,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      1306,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       4,
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ],
-      [
-       13,
-       14
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      336,
-      64,
-      11,
-      33039,
-      11,
-      19859,
-      31897,
-      11,
-      290,
-      22746,
-      4193,
-      10211,
-      32724,
-      903,
-      1363,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1,
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5,
-       6,
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12,
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   470.27,
-   476.69
-  ],
-  "evidence_heard": "snakes grow hedgehogs and they have mouths hurry home"
- },
- "analysis": {
-  "accuracy": 72.4,
-  "wcpm": 51
- },
+ "sentence": null,
  "evidence": {
-  "perfectly__adv": "a/set1_s1.mp3",
-  "looked__verb": "a/set1_s2.mp3",
-  "gotten__verb": "a/set1_s3.mp3",
-  "watch__verb": "a/set1_s4.mp3",
-  "hide__verb": "a/set1_s5.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "perfectly",
-   "looked",
-   "squirrel",
-   "gotten",
-   "watch",
-   "couldn't",
-   "wouldn't",
-   "hide",
-   "shade"
-  ],
-  "dropped_candidates": [
-   "along",
-   "asked",
-   "bandaged",
-   "bouquet",
-   "calm",
-   "can't",
-   "climb",
-   "covering",
-   "dangerous",
-   "deep",
-   "down",
-   "fell",
-   "flowers",
-   "found",
-   "fox",
-   "gasped",
-   "gossip",
-   "hedgehog",
-   "hello",
-   "helped",
-   "hiding",
-   "hobble",
-   "hole",
-   "hop",
-   "hurt",
-   "i'm",
-   "i've",
-   "insist",
-   "it's",
-   "knot",
-   "later",
-   "little",
-   "mice",
-   "mornings",
-   "mouse",
-   "nervously",
-   "now",
-   "paying",
-   "peered",
-   "picked",
-   "prickly",
-   "rabbit",
-   "rescued",
-   "saved",
-   "scaring",
-   "secret",
-   "several",
-   "silly",
-   "skunk",
-   "snake",
-   "snake's",
-   "someone",
-   "spiders",
-   "stick",
-   "still",
-   "sure",
-   "taking",
-   "talked",
-   "things",
-   "tie",
-   "tied",
-   "together",
-   "told",
-   "turned",
-   "walls",
-   "wasn't",
-   "whispered",
-   "worrying",
-   "yelled"
-  ],
-  "old_words": [
-   "hedgehog__noun",
-   "squirrel__noun",
-   "skunk__noun",
-   "mouse__noun",
-   "asked__verb"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "picked__verb": "a/set1_s6.mp3",
+  "rescued__verb": "a/set1_s5.mp3",
+  "peered__verb": "a/set1_s2.mp3",
+  "give__verb": "a/set1_s6.mp3",
+  "make__verb": "a/set1_s4.mp3",
+  "told__verb": "a/set1_s1.mp3",
+  "hop__verb": "a/set1_s3.mp3",
+  "yelled__verb": "a/set1_w_yelled.mp3"
  },
  "nosay": [
   "looked__verb"
  ],
  "sentences": [
   {
-   "label": "perfectly",
-   "text": "We can walk together, and you will be perfectly safe.\"",
+   "label": "told",
+   "text": "\"Fox told Skunk and Skunk told me that snakes are very dangerous to mice.\"",
    "words": [
-    "We",
-    "can",
-    "walk",
-    "together,",
+    "\"Fox",
+    "told",
+    "Skunk",
     "and",
-    "you",
-    "will",
-    "be",
-    "perfectly",
-    "safe.\""
+    "Skunk",
+    "told",
+    "me",
+    "that",
+    "snakes",
+    "are",
+    "very",
+    "dangerous",
+    "to",
+    "mice.\""
    ],
    "hl": [
     [
-     8,
-     4,
-     5
+     1,
+     0,
+     4
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    21.83,
+    32.04
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "perfectly__adv"
+    "told__verb"
    ]
   },
   {
-   "label": "looked",
-   "text": "He looked around nervously.",
+   "label": "peered",
+   "text": "Hedgehog peered down.",
    "words": [
-    "He",
-    "looked",
-    "around",
-    "nervously."
+    "Hedgehog",
+    "peered",
+    "down."
    ],
    "hl": [
     [
      1,
      0,
-     1
+     6
     ]
    ],
    "audio": "a/set1_m2.mp3",
    "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    86.45,
+    88.02
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "looked__verb"
+    "peered__verb"
    ]
   },
   {
-   "label": "gotten",
-   "text": "\"Mouse has gotten it into his head to be afraid of Snake,\" said Hedgehog.",
+   "label": "hop",
+   "text": "Squirrel is afraid to go down by herself, Rabbit wouldn't be able to hop out, and I'm too prickly.\"",
    "words": [
-    "\"Mouse",
-    "has",
-    "gotten",
-    "it",
-    "into",
-    "his",
-    "head",
-    "to",
-    "be",
+    "Squirrel",
+    "is",
     "afraid",
-    "of",
-    "Snake,\"",
-    "said",
-    "Hedgehog."
+    "to",
+    "go",
+    "down",
+    "by",
+    "herself,",
+    "Rabbit",
+    "wouldn't",
+    "be",
+    "able",
+    "to",
+    "hop",
+    "out,",
+    "and",
+    "I'm",
+    "too",
+    "prickly.\""
    ],
    "hl": [
     [
-     2,
+     13,
      0,
-     1
+     3
     ]
    ],
    "audio": "a/set1_m3.mp3",
    "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    287.15,
+    301.74
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "gotten__verb"
+    "hop__verb"
    ]
   },
   {
-   "label": "watch",
-   "text": "\"He was so nervous that he didn't watch where he was going.",
+   "label": "make",
+   "text": "\"Now make sure the knot is tight.\"",
    "words": [
-    "\"He",
-    "was",
-    "so",
-    "nervous",
-    "that",
-    "he",
-    "didn't",
-    "watch",
-    "where",
-    "he",
-    "was",
-    "going."
+    "\"Now",
+    "make",
+    "sure",
+    "the",
+    "knot",
+    "is",
+    "tight.\""
    ],
    "hl": [
     [
-     7,
+     1,
      0,
-     1
+     4
     ]
    ],
    "audio": "a/set1_m4.mp3",
    "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    407.01,
+    410.58
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "watch__verb"
+    "make__verb"
    ]
   },
   {
-   "label": "hide",
-   "text": "Mouse was trying to hide from you when he fell into the hole.\"",
+   "label": "rescued",
+   "text": "\"He rescued you,\" said Rabbit.",
    "words": [
-    "Mouse",
-    "was",
-    "trying",
-    "to",
-    "hide",
-    "from",
-    "you",
-    "when",
-    "he",
-    "fell",
-    "into",
-    "the",
-    "hole.\""
+    "\"He",
+    "rescued",
+    "you,\"",
+    "said",
+    "Rabbit."
    ],
    "hl": [
     [
-     4,
      1,
-     2
+     0,
+     7
     ]
    ],
    "audio": "a/set1_m5.mp3",
    "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    448.15,
+    452.31
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "hide__verb"
+    "rescued__verb"
    ]
   },
   {
-   "label": "shade",
-   "text": "Mouse turned a deep shade of pink.",
+   "label": "picked · give",
+   "text": "\"I'm going to say thank you to Snake,\" said Mouse, \"and to give him some flowers that I picked.\"",
    "words": [
-    "Mouse",
-    "turned",
-    "a",
-    "deep",
-    "shade",
-    "of",
-    "pink."
+    "\"I'm",
+    "going",
+    "to",
+    "say",
+    "thank",
+    "you",
+    "to",
+    "Snake,\"",
+    "said",
+    "Mouse,",
+    "\"and",
+    "to",
+    "give",
+    "him",
+    "some",
+    "flowers",
+    "that",
+    "I",
+    "picked.\""
    ],
    "hl": [
     [
+     18,
      4,
-     3,
-     4
+     6
+    ],
+    [
+     12,
+     1,
+     2
     ]
    ],
    "audio": "a/set1_m6.mp3",
    "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    509.29,
+    531.48
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
-   "keys": []
+   "keys": [
+    "picked__verb",
+    "give__verb"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 129,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "perfectly__adv",
+   "looked__verb",
+   "gotten__verb",
+   "watch__verb",
+   "hide__verb"
+  ]
+ }
 }

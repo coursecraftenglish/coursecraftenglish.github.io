@@ -3,421 +3,169 @@
  "title": "Reading 1 · Wolf!",
  "book": "Wonders G3 Anthology (pgs. 14-15)",
  "date": "2026-10-29",
- "recording": "",
+ "recording": "Audrey_2026-10-29",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "quiet__adj",
-  "duck__noun",
-  "tall__adj"
- ],
- "why": {
-  "quiet__adj": "quiet -> \"quite\" (0:09, proven: 2 recognisers + clip re-check)",
-  "duck__noun": "duck -> \"dog\" (1:05, proven: 2 recognisers + clip re-check)",
-  "tall__adj": "tall -> \"ta\" (1:46, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "But he really was very hungry and didn't stop to think about it for long.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "But",
-    "he",
-    "really",
-    "was",
-    "very",
-    "hungry",
-    "and",
-    "didn't",
-    "stop",
-    "to",
-    "think",
-    "about",
-    "it",
-    "for",
-    "long."
-   ],
-   "ids": [
-    887,
-    339,
-    1107,
-    373,
-    845,
-    14720,
-    290,
-    1422,
-    470,
-    2245,
-    284,
-    892,
-    546,
-    340,
-    329,
-    890,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14
-    ],
-    [
-     15,
-     16
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      887,
-      673,
-      1107,
-      373,
-      845,
-      14720,
-      290,
-      1422,
-      470,
-      2245,
-      284,
-      892,
-      546,
-      340,
-      329,
-      890,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 10,
-     "ids": [
-      887,
-      339,
-      1107,
-      373,
-      845,
-      14720,
-      290,
-      1422,
-      470,
-      2245,
-      284,
-      2740,
-      546,
-      340,
-      329,
-      890,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    },
-    {
-     "i": 14,
-     "ids": [
-      887,
-      339,
-      1107,
-      373,
-      845,
-      14720,
-      290,
-      1422,
-      470,
-      2245,
-      284,
-      892,
-      546,
-      340,
-      329,
-      8591,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14
-      ],
-      [
-       15,
-       16
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   91.73,
-   102.47
-  ],
-  "evidence_heard": "but he really was very hungry and didn't stop to speak about it for la"
- },
  "analysis": {
   "accuracy": 87.1,
   "wcpm": 52
  },
- "evidence": {
-  "quiet__adj": "a/set1_s1.mp3",
-  "duck__noun": "a/set1_s2.mp3",
-  "tall__adj": "a/set1_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "find__verb",
+  "howl__noun",
+  "ached__verb",
+  "rabbits__noun",
+  "money__noun",
+  "leaped__verb",
+  "tired__adj",
+  "pig__noun"
+ ],
+ "why": {
+  "find__verb": "find: 2/3 (ctc=\"upside\", zip=\"thought\"); RESTART; HELP: quiet voice 41.6-41.8s says \"five sad\"; clip re-check missed it (0:41)",
+  "howl__noun": "howl: 3/3 (par=\"wall\", ctc=\"wa\", zip=\"what\"); RESTART; PAUSE 2.1s; clip re-check missed it (2:05)",
+  "ached__verb": "ached: 3/3 (par=\"egg\", ctc=\"a\", zip=\"at\"); RESTART; clip re-check missed it (0:21)",
+  "rabbits__noun": "rabbits: RESTART; HELP: quiet voice 130.9-131.2s says \"but the rat\" (2:11)",
+  "money__noun": "money: 3/3 (par=\"bunny\", ctc=\"body\", zip=\"body\"); clip re-check missed it (0:26)",
+  "leaped__verb": "leaped: 3/3 (par=\"lifted\", ctc=\"liaped\", zip=\"slipped\"); PAUSE 2.1s; clip re-check missed it (1:54)",
+  "tired__adj": "tired: PAUSE 2.2s; HELP: quiet voice 13.5-13.8s says \"and and plot\" (0:14)",
+  "pig__noun": "pig: 1/3 (ctc=\"big\"); RESTART; clip re-check missed it (1:03)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "quiet",
-   "duck",
-   "tall"
+ "queue": [
+  "long__adj",
+  "duck__verb",
+  "stood__verb",
+  "tall__adj",
+  "reading__verb",
+  "quiet__adj",
+  "food__noun",
+  "farm__noun",
+  "saw__verb",
+  "sun__noun",
+  "think__verb",
+  "lives__noun",
+  "town__noun"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "ached__verb",
+   "leaped__verb",
+   "wandered__verb",
+   "tired__adj",
+   "remembered__verb",
+   "peered__verb"
   ],
-  "dropped_candidates": [
-   "ached",
-   "budge",
-   "emergencies",
-   "farm",
-   "find",
-   "howl",
-   "i'll",
-   "leaped",
-   "lives",
-   "long",
-   "money",
-   "reading",
-   "stood",
-   "sun",
-   "there's",
-   "think",
-   "town"
-  ],
-  "old_words": [
-   "long__adj",
-   "duck__noun",
-   "money__noun",
-   "howl__noun",
-   "leaped__verb"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -ed on 2 doubted words: ached, leaped (chosen by hand)"
+ },
+ "sentence": null,
+ "evidence": {
+  "find__verb": "a/set1_s2.mp3",
+  "howl__noun": "a/set1_s5.mp3",
+  "ached__verb": "a/set1_s1.mp3",
+  "rabbits__noun": "a/set1_s6.mp3",
+  "money__noun": "a/set1_s1.mp3",
+  "leaped__verb": "a/set1_s5.mp3",
+  "tired__adj": "a/set1_s1.mp3",
+  "pig__noun": "a/set1_s3.mp3"
  },
  "nosay": [
-  "tall__adj"
+  "ached__verb",
+  "rabbits__noun",
+  "tired__adj"
  ],
  "sentences": [
   {
-   "label": "quiet",
-   "text": "After walking for many days, a wolf wandered into a quiet little town.",
+   "label": "ached · money · tired",
+   "text": "He was tired and hungry, his feet ached, and he had only a little money that he kept for emergencies.",
    "words": [
-    "After",
-    "walking",
-    "for",
-    "many",
-    "days,",
+    "He",
+    "was",
+    "tired",
+    "and",
+    "hungry,",
+    "his",
+    "feet",
+    "ached,",
+    "and",
+    "he",
+    "had",
+    "only",
     "a",
-    "wolf",
-    "wandered",
-    "into",
-    "a",
-    "quiet",
     "little",
-    "town."
+    "money",
+    "that",
+    "he",
+    "kept",
+    "for",
+    "emergencies."
    ],
    "hl": [
     [
-     10,
-     3,
-     4
+     7,
+     2,
+     5
+    ],
+    [
+     14,
+     0,
+     5
+    ],
+    [
+     2,
+     0,
+     5
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    11.41,
+    31.17
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "quiet__adj"
-   ],
-   "audio_src": "tts remy"
+    "ached__verb",
+    "money__noun",
+    "tired__adj"
+   ]
   },
   {
-   "label": "duck",
+   "label": "find",
+   "text": "I'll find some food there...",
+   "words": [
+    "I'll",
+    "find",
+    "some",
+    "food",
+    "there..."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    39.29,
+    45.1
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "find__verb"
+   ]
+  },
+  {
+   "label": "pig",
    "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
    "words": [
     "As",
@@ -443,22 +191,55 @@
    ],
    "hl": [
     [
-     12,
-     1,
-     2
+     10,
+     0,
+     1
     ]
    ],
-   "audio": "a/set1_m2.mp3",
-   "evidence": "a/set1_s2.mp3",
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    44.81,
+    70.08
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "duck__noun"
-   ],
-   "audio_src": "tts remy"
+    "pig__noun"
+   ]
   },
   {
-   "label": "tall",
-   "text": "The wolf stood up tall, took a deep breath... and leaped at the animals with a howl—Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
+   "label": "read smoothly",
+   "text": "But he really was very hungry and didn't stop to think about it for long.",
+   "words": [
+    "But",
+    "he",
+    "really",
+    "was",
+    "very",
+    "hungry",
+    "and",
+    "didn't",
+    "stop",
+    "to",
+    "think",
+    "about",
+    "it",
+    "for",
+    "long."
+   ],
+   "hl": [],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    91.63,
+    102.37
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "howl · leaped",
+   "text": "The wolf stood up tall, took a deep breath... and leaped at the animals with a howl—",
    "words": [
     "The",
     "wolf",
@@ -476,7 +257,36 @@
     "animals",
     "with",
     "a",
-    "howl—",
+    "howl—"
+   ],
+   "hl": [
+    [
+     16,
+     0,
+     4
+    ],
+    [
+     10,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    102.23,
+    126.38
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "howl__noun",
+    "leaped__verb"
+   ]
+  },
+  {
+   "label": "rabbits",
+   "text": "Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
+   "words": [
     "Chickens",
     "and",
     "rabbits",
@@ -497,18 +307,32 @@
    ],
    "hl": [
     [
-     4,
-     1,
-     3
+     2,
+     0,
+     7
     ]
    ],
-   "audio": "a/set1_m3.mp3",
-   "evidence": "a/set1_s3.mp3",
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    125.93,
+    141.76
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "tall__adj"
-   ],
-   "audio_src": "tts remy"
+    "rabbits__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 35,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "quiet__adj",
+   "duck__noun",
+   "tall__adj"
+  ]
+ }
 }
