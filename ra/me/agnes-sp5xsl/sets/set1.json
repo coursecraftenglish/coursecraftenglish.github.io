@@ -45,7 +45,7 @@
   "mammals__noun",
   "animal__noun",
   "young__adj",
-  "lives__noun",
+  "lives__verb",
   "breathe__verb"
  ],
  "sound": {
@@ -74,7 +74,22 @@
   "hatch__verb": "a/set1_s1.mp3",
   "alike__adj": "a/set1_s4.mp3",
   "larva__noun": "a/set1_w_larva.mp3",
-  "adaptation__noun": "a/set1_w_adaptation.mp3"
+  "adaptation__noun": "a/set1_w_adaptation.mp3",
+  "classify__verb": "a/set1_q_classify.mp3",
+  "dies__verb": "a/set1_q_dies.mp3",
+  "stage__noun": "a/set1_q_stage.mp3",
+  "compare__verb": "a/set1_q_compare.mp3",
+  "other__det": "a/set1_q_other.mp3",
+  "talk__verb": "a/set1_q_talk.mp3",
+  "fur__noun": "a/set1_q_fur.mp3",
+  "safe__adj": "a/set1_q_safe.mp3",
+  "stay__verb": "a/set1_q_stay.mp3",
+  "animals__noun": "a/set1_q_animals.mp3",
+  "mammals__noun": "a/set1_q_mammals.mp3",
+  "animal__noun": "a/set1_q_animal.mp3",
+  "young__adj": "a/set1_q_young.mp3",
+  "lives__verb": "a/set1_q_lives.mp3",
+  "breathe__verb": "a/set1_q_breathe.mp3"
  },
  "nosay": [],
  "sentences": [
