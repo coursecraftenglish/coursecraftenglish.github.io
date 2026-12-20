@@ -3,369 +3,131 @@
  "title": "Lesson 7 · Deltona Is Going Batty",
  "book": "Wonders G3 Anthology (pgs. 120-123)",
  "date": "2026-12-15",
- "recording": "",
+ "recording": "2026-12-15 Deltona Is Going Batty",
  "lesson": "Deltona Is Going Batty, Wonders G3 Lesson 7",
- "made": "2026-12-15",
- "show": 9,
- "words": [
-  "bats__noun",
-  "sounds__noun",
-  "comes__verb",
-  "man__noun",
-  "involved__adj",
-  "government__noun",
-  "officials__noun",
-  "successful__adj",
-  "talked__verb"
- ],
- "why": {
-  "bats__noun": "bats -> \"best\" (0:27, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Bats can live in bat houses.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "narration deltona-c5f010",
-  "check": {
-   "words": [
-    "Bats",
-    "can",
-    "live",
-    "in",
-    "bat",
-    "houses."
-   ],
-   "ids": [
-    347,
-    1381,
-    460,
-    2107,
-    287,
-    7365,
-    7777,
-    13
-   ],
-   "wm": [
-    [
-     0,
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      347,
-      4595,
-      460,
-      2107,
-      287,
-      7365,
-      7777,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 0,
-     "ids": [
-      347,
-      3775,
-      460,
-      2107,
-      287,
-      7365,
-      7777,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      347,
-      1381,
-      460,
-      2107,
-      287,
-      2089,
-      7777,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      347,
-      1381,
-      460,
-      2107,
-      287,
-      6131,
-      7777,
-      13
-     ],
-     "wm": [
-      [
-       0,
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   77.75,
-   80.25
-  ],
-  "evidence_heard": "back can live in bad houses"
- },
  "analysis": {
   "accuracy": 82.3,
   "wcpm": 88
  },
- "nosay": [
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
   "bats__noun",
-  "man__noun",
+  "officials__noun",
+  "talked__verb",
   "involved__adj",
   "government__noun",
-  "officials__noun",
-  "successful__adj"
+  "successful__adj",
+  "worked__verb",
+  "celebrated__verb"
  ],
+ "why": {
+  "bats__noun": "bats: 3/3 (par=\"back\", ctc=\"back\", zip=\"five\"); clip re-check missed it (1:17)",
+  "officials__noun": "officials: 2/3 (par=\"official\", ctc=\"official\"); RESTART; clip re-check missed it (1:31)",
+  "talked__verb": "talked: 3/3 (par=\"official\", ctc=\"official\", zip=\"take\"); RESTART; clip re-check missed it (1:33)",
+  "involved__adj": "involved: 3/3 (par=\"evolved\", ctc=\"evol\", zip=\"-\"); clip re-check missed it (0:20)",
+  "government__noun": "government: 2/3 (ctc=\"go\", zip=\"gomered\"); clip re-check missed it (0:39)",
+  "successful__adj": "successful: 2/3 (par=\"safe\", zip=\"suscend\"); clip re-check missed it (3:48)",
+  "worked__verb": "worked: 3/3 (par=\"works\", ctc=\"work\", zip=\"tona\"); RESTART; clip re-check missed it (0:14)",
+  "celebrated__verb": "celebrated: 3/3 (par=\"celebrate\", ctc=\"celebrate\", zip=\"won't\"); RESTART; clip re-check missed it (1:59)"
+ },
+ "queue": [
+  "services__noun",
+  "community__noun",
+  "willing__adj",
+  "provide__verb",
+  "voters__noun",
+  "things__noun",
+  "bat__noun",
+  "man__noun",
+  "bug__illness",
+  "departments__noun",
+  "sounds__noun",
+  "liked__verb",
+  "cost__verb",
+  "wanted__verb",
+  "vote__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "services__noun",
+   "officials__noun",
+   "departments__noun",
+   "sounds__noun",
+   "comes__verb",
+   "bugs__insect"
+  ],
+  "why": "pattern -s on 9 doubted words: services, officials, departments, sounds, comes, bugs, let, plan, takes"
+ },
+ "sentence": null,
  "evidence": {
-  "sounds__noun": "a/set1_s1.mp3",
-  "comes__verb": "a/set1_s2.mp3",
-  "man__noun": "a/set1_s3.mp3",
-  "involved__adj": "a/set1_s3.mp3",
-  "government__noun": "a/set1_s4.mp3",
+  "bats__noun": "a/set1_s4.mp3",
   "officials__noun": "a/set1_s5.mp3",
-  "bats__noun": "a/set1_s6.mp3",
-  "talked__verb": "a/set1_s7.mp3",
-  "successful__adj": "a/set1_s8.mp3"
+  "talked__verb": "a/set1_s5.mp3",
+  "involved__adj": "a/set1_s2.mp3",
+  "government__noun": "a/set1_s3.mp3",
+  "successful__adj": "a/set1_s6.mp3",
+  "worked__verb": "a/set1_s1.mp3",
+  "celebrated__verb": "a/set1_w_celebrated.mp3"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "bats"
-  ],
-  "dropped_candidates": [
-   "agreed",
-   "ask",
-   "bat",
-   "batty",
-   "because",
-   "bug",
-   "bugs",
-   "celebrated",
-   "city",
-   "community",
-   "cost",
-   "day",
-   "deltona's",
-   "departments",
-   "elected",
-   "government",
-   "help",
-   "house",
-   "involved",
-   "liked",
-   "man",
-   "many",
-   "officials",
-   "people",
-   "plan",
-   "provide",
-   "running",
-   "services",
-   "solve",
-   "sounds",
-   "successful",
-   "takes",
-   "talked",
-   "things",
-   "vote",
-   "voters",
-   "wanted",
-   "willing",
-   "worked"
-  ],
-  "old_words": [
-   "worked__verb",
-   "liked__verb",
-   "wanted__verb",
-   "many__adj",
-   "because__conj"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence",
-  "omar_confirmed": [
-   "bats",
-   "sounds",
-   "comes",
-   "man",
-   "involved",
-   "government",
-   "officials",
-   "successful",
-   "talked"
-  ]
- },
+ "nosay": [
+  "bats__noun",
+  "officials__noun",
+  "involved__adj",
+  "government__noun",
+  "successful__adj",
+  "celebrated__verb",
+  "services__noun",
+  "departments__noun"
+ ],
  "sentences": [
   {
-   "label": "sounds",
-   "text": "In Deltona, Florida, those are the sounds of summer.",
+   "label": "worked",
+   "text": "The mayor of Deltona worked with a group of people to solve the bug problem.",
    "words": [
-    "In",
-    "Deltona,",
-    "Florida,",
-    "those",
-    "are",
-    "the",
-    "sounds",
+    "The",
+    "mayor",
     "of",
-    "summer."
+    "Deltona",
+    "worked",
+    "with",
+    "a",
+    "group",
+    "of",
+    "people",
+    "to",
+    "solve",
+    "the",
+    "bug",
+    "problem."
    ],
    "hl": [
     [
-     6,
-     5,
+     4,
+     4,
      6
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    12.13,
+    19.97
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "sounds__noun"
+    "worked__verb"
    ]
   },
   {
-   "label": "comes",
-   "text": "When summer comes, so do bugs.",
-   "words": [
-    "When",
-    "summer",
-    "comes,",
-    "so",
-    "do",
-    "bugs."
-   ],
-   "hl": [
-    [
-     2,
-     4,
-     5
-    ]
-   ],
-   "audio": "a/set1_m2.mp3",
-   "evidence": "a/set1_s2.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "comes__verb"
-   ]
-  },
-  {
-   "label": "man · involved",
+   "label": "involved",
    "text": "A man involved with the group came up with a fantastic answer.",
    "words": [
     "A",
@@ -384,15 +146,18 @@
    "hl": [
     [
      2,
-     2,
-     3
+     0,
+     2
     ]
    ],
-   "audio": "a/set1_m3.mp3",
-   "evidence": "a/set1_s3.mp3",
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    19.73,
+    26.97
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "man__noun",
     "involved__adj"
    ]
   },
@@ -413,41 +178,19 @@
    "hl": [
     [
      5,
-     9,
+     2,
      10
     ]
    ],
-   "audio": "a/set1_m4.mp3",
-   "evidence": "a/set1_s4.mp3",
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    37.53,
+    41.31
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "government__noun"
-   ]
-  },
-  {
-   "label": "officials",
-   "text": "The mayor and other city officials met.",
-   "words": [
-    "The",
-    "mayor",
-    "and",
-    "other",
-    "city",
-    "officials",
-    "met."
-   ],
-   "hl": [
-    [
-     5,
-     8,
-     9
-    ]
-   ],
-   "audio": "a/set1_m5.mp3",
-   "evidence": "a/set1_s5.mp3",
-   "note": "Listen, then read it. Say the red part clearly.",
-   "keys": [
-    "officials__noun"
    ]
   },
   {
@@ -464,204 +207,23 @@
    "hl": [
     [
      0,
-     3,
+     2,
      4
     ]
    ],
-   "audio": "a/set1_m6.mp3",
-   "evidence": "a/set1_s6.mp3",
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    77.65,
+    80.15
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "bats__noun"
-   ],
-   "check": {
-    "words": [
-     "Bats",
-     "can",
-     "live",
-     "in",
-     "bat",
-     "houses."
-    ],
-    "ids": [
-     347,
-     1381,
-     460,
-     2107,
-     287,
-     7365,
-     7777,
-     13
-    ],
-    "wm": [
-     [
-      0,
-      1
-     ],
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      4
-     ],
-     [
-      5
-     ],
-     [
-      6,
-      7
-     ]
-    ],
-    "rv": [
-     {
-      "i": 0,
-      "ids": [
-       347,
-       4595,
-       460,
-       2107,
-       287,
-       7365,
-       7777,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6,
-        7
-       ]
-      ]
-     },
-     {
-      "i": 0,
-      "ids": [
-       347,
-       3775,
-       460,
-       2107,
-       287,
-       7365,
-       7777,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6,
-        7
-       ]
-      ]
-     },
-     {
-      "i": 4,
-      "ids": [
-       347,
-       1381,
-       460,
-       2107,
-       287,
-       2089,
-       7777,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6,
-        7
-       ]
-      ]
-     },
-     {
-      "i": 4,
-      "ids": [
-       347,
-       1381,
-       460,
-       2107,
-       287,
-       6131,
-       7777,
-       13
-      ],
-      "wm": [
-       [
-        0,
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6,
-        7
-       ]
-      ]
-     }
-    ],
-    "ok": -2.5
-   }
+   ]
   },
   {
-   "label": "talked",
+   "label": "officials · talked",
    "text": "The city officials talked to the people of Deltona about the plan.",
    "words": [
     "The",
@@ -679,15 +241,25 @@
    ],
    "hl": [
     [
+     2,
+     8,
+     9
+    ],
+    [
      3,
-     4,
+     2,
      6
     ]
    ],
-   "audio": "a/set1_m7.mp3",
-   "evidence": "a/set1_s7.mp3",
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    88.85,
+    95.76
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
+    "officials__noun",
     "talked__verb"
    ]
   },
@@ -710,16 +282,37 @@
    "hl": [
     [
      9,
-     0,
+     2,
      10
     ]
    ],
-   "audio": "a/set1_m8.mp3",
-   "evidence": "a/set1_s8.mp3",
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    225.11,
+    233.69
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "successful__adj"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 83,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "bats__noun",
+   "sounds__noun",
+   "comes__verb",
+   "man__noun",
+   "involved__adj",
+   "government__noun",
+   "officials__noun",
+   "successful__adj",
+   "talked__verb"
+  ]
+ }
 }

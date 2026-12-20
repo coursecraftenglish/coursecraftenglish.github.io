@@ -3,364 +3,290 @@
  "title": "Chapter 2 Lesson 1 · Animal Groups",
  "book": "A Closer Look G2 (pgs. 48-55)",
  "date": "2026-11-27",
- "recording": "",
+ "recording": "agnes1127",
  "lesson": "Animal Groups, Chapter 2 Lesson 1",
- "made": "2026-12-14",
- "show": 5,
- "words": [
-  "birds__noun"
- ],
- "why": {
-  "birds__noun": "birds -> \"bluebirds\" (2:49, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Their gills help them breathe. Their fins help them swim.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "narration animalgroups-c5e465",
-  "check": {
-   "words": [
-    "Their",
-    "gills",
-    "help",
-    "them",
-    "breathe.",
-    "Their",
-    "fins",
-    "help",
-    "them",
-    "swim."
-   ],
-   "ids": [
-    5334,
-    308,
-    2171,
-    1037,
-    606,
-    18044,
-    13,
-    5334,
-    42080,
-    1037,
-    606,
-    9422,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11,
-     12
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      5334,
-      308,
-      2040,
-      1037,
-      606,
-      18044,
-      13,
-      5334,
-      42080,
-      1037,
-      606,
-      9422,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 2,
-     "ids": [
-      5334,
-      308,
-      2171,
-      423,
-      606,
-      18044,
-      13,
-      5334,
-      42080,
-      1037,
-      606,
-      9422,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    },
-    {
-     "i": 7,
-     "ids": [
-      5334,
-      308,
-      2171,
-      1037,
-      606,
-      18044,
-      13,
-      5334,
-      42080,
-      423,
-      606,
-      9422,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11,
-       12
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   184.25,
-   190.03
-  ],
-  "evidence_heard": "the ideals have them brief the fin have them sweet"
- },
  "analysis": {
   "accuracy": 95.5,
   "wcpm": 94
  },
- "evidence": {
-  "birds__noun": "a/set1_s1.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "cycle__noun",
+  "larva__noun",
+  "adaptation__noun",
+  "mammal__noun",
+  "moist__adj",
+  "kinds__noun",
+  "hatch__verb",
+  "alike__adj"
+ ],
+ "why": {
+  "cycle__noun": "cycle: 3/3 (par=\"circle\", ctc=\"circle\", zip=\"-\"); clip re-check missed it (0:42)",
+  "larva__noun": "larva: 3/3 (par=\"page\", ctc=\"page\", zip=\"page\"); RESTART; clip re-check missed it (0:38)",
+  "adaptation__noun": "adaptation: 3/3 (par=\"abdiction\", ctc=\"aegation\", zip=\"abdation\"); clip re-check missed it (0:46)",
+  "mammal__noun": "mammal: 2/3 (ctc=\"animal\", zip=\"animal\"); RESTART; clip re-check missed it (2:40)",
+  "moist__adj": "moist: 2/3 (ctc=\"most\", zip=\"-\"); fixed it: \"most\"; RESTART; clip re-check missed it (3:20)",
+  "kinds__noun": "kinds: 2/3 (par=\"hands\", zip=\"hands\"); RESTART (1:14)",
+  "hatch__verb": "hatch: 3/3 (par=\"had\", ctc=\"had\", zip=\"had\"); clip re-check missed it (0:44)",
+  "alike__adj": "alike: 3/3 (par=\"alive\", ctc=\"of\", zip=\"amack\"); clip re-check missed it (1:17)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "birds"
-  ],
-  "dropped_candidates": [
-   "adaptation",
-   "alike",
-   "alligator",
-   "amphibian",
-   "amphibians",
-   "animals",
-   "backbones",
-   "begin",
-   "big",
-   "body",
-   "breathe",
-   "classify",
-   "compare",
-   "cycle",
-   "cycles",
-   "dies",
-   "eggs",
-   "explore",
-   "feeds",
-   "female",
-   "fins",
-   "fur",
-   "gills",
-   "groups",
-   "hair",
-   "hatch",
-   "help",
-   "helps",
-   "idea",
-   "kinds",
-   "larva",
-   "life",
-   "lions",
-   "live",
-   "lives",
-   "living",
-   "mammal",
-   "moist",
-   "need",
-   "part",
-   "partner",
-   "pictures",
-   "put",
-   "reptile",
-   "safe",
-   "scientists",
-   "shelter",
-   "skin",
-   "stage",
-   "stay",
-   "swim",
-   "talk",
-   "thousands",
-   "use",
-   "vocabulary",
-   "young"
-  ],
-  "old_words": [
-   "cycle__noun",
-   "larva__noun",
-   "adaptation__noun",
-   "pictures__noun",
+ "queue": [
+  "classify__verb",
+  "dies__verb",
+  "stage__noun",
+  "compare__verb",
+  "other__det",
+  "talk__verb",
+  "fur__noun",
+  "safe__adj",
+  "stay__verb",
+  "animals__noun",
+  "mammals__noun",
+  "animal__noun",
+  "young__adj",
+  "lives__noun",
+  "breathe__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "kinds__noun",
+   "animals__noun",
+   "mammals__noun",
+   "backbones__noun",
    "helps__verb"
   ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 6 doubted words: kinds, animals, mammals, breathe, backbones, helps"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "cycle__noun": "a/set1_s1.mp3",
+  "mammal__noun": "a/set1_s5.mp3",
+  "moist__adj": "a/set1_s6.mp3",
+  "kinds__noun": "a/set1_s3.mp3",
+  "hatch__verb": "a/set1_s1.mp3",
+  "alike__adj": "a/set1_s4.mp3",
+  "larva__noun": "a/set1_w_larva.mp3",
+  "adaptation__noun": "a/set1_w_adaptation.mp3"
+ },
+ "nosay": [
+  "moist__adj",
+  "alike__adj"
+ ],
  "sentences": [
   {
-   "label": "birds",
-   "text": "Birds are the only animals with feathers.",
+   "label": "cycle · hatch",
+   "text": "The stage in the life cycle of some animals after they hatch from eggs.",
    "words": [
-    "Birds",
-    "are",
+    "The",
+    "stage",
+    "in",
     "the",
-    "only",
+    "life",
+    "cycle",
+    "of",
+    "some",
     "animals",
-    "with",
-    "feathers."
+    "after",
+    "they",
+    "hatch",
+    "from",
+    "eggs."
    ],
    "hl": [
     [
-     0,
-     0,
-     1
+     5,
+     1,
+     2
+    ],
+    [
+     11,
+     2,
+     5
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    39.53,
+    46.22
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "birds__noun"
+    "cycle__noun",
+    "hatch__verb"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "A body part or the way an animal acts that helps it stay alive.",
+   "words": [
+    "A",
+    "body",
+    "part",
+    "or",
+    "the",
+    "way",
+    "an",
+    "animal",
+    "acts",
+    "that",
+    "helps",
+    "it",
+    "stay",
+    "alive."
    ],
-   "audio_src": "tts remy"
+   "hl": [],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    47.85,
+    60.22
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "kinds",
+   "text": "There are thousands of different kinds of animals.",
+   "words": [
+    "There",
+    "are",
+    "thousands",
+    "of",
+    "different",
+    "kinds",
+    "of",
+    "animals."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    71.51,
+    76.06
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "kinds__noun"
+   ]
+  },
+  {
+   "label": "alike",
+   "text": "How are these animals alike and different?",
+   "words": [
+    "How",
+    "are",
+    "these",
+    "animals",
+    "alike",
+    "and",
+    "different?"
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    75.93,
+    78.86
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "alike__adj"
+   ]
+  },
+  {
+   "label": "mammal",
+   "text": "A female mammal makes milk for its young.",
+   "words": [
+    "A",
+    "female",
+    "mammal",
+    "makes",
+    "milk",
+    "for",
+    "its",
+    "young."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    158.15,
+    163.56
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "mammal__noun"
+   ]
+  },
+  {
+   "label": "moist",
+   "text": "Their moist skin helps them live on land and in water.",
+   "words": [
+    "Their",
+    "moist",
+    "skin",
+    "helps",
+    "them",
+    "live",
+    "on",
+    "land",
+    "and",
+    "in",
+    "water."
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    199.51,
+    206.39
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "moist__adj"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 95,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "birds__noun"
+  ]
+ }
 }

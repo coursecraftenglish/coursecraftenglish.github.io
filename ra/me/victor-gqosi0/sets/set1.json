@@ -5,414 +5,167 @@
  "date": "2026-12-15",
  "recording": "2026-12-15 Places to Live.mp4",
  "lesson": "Places to Live, A Closer Look G2 Chapter 3 Lesson 1",
- "made": "2026-12-15",
- "show": 5,
- "words": [
-  "live__verb",
-  "habitat__noun",
-  "snowy__adj"
- ],
- "why": {
-  "live__verb": "live -> \"leave\" (1:14, proven: 2 recognisers + clip re-check)",
-  "habitat__noun": "habitat -> \"habit\" (1:33, proven: 2 recognisers + clip re-check)",
-  "snowy__adj": "snowy -> \"snow\" (2:47, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "A habitat is a place where plants and animals live.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "narration placestolive-e96309, cut 56.70-59.95 s",
-  "check": {
-   "words": [
-    "A",
-    "habitat",
-    "is",
-    "a",
-    "place",
-    "where",
-    "plants",
-    "and",
-    "animals",
-    "live."
-   ],
-   "ids": [
-    317,
-    20018,
-    318,
-    257,
-    1295,
-    810,
-    6134,
-    290,
-    4695,
-    2107,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9,
-     10
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      317,
-      7947,
-      318,
-      257,
-      1295,
-      810,
-      6134,
-      290,
-      4695,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      317,
-      20018,
-      318,
-      257,
-      1295,
-      393,
-      6134,
-      290,
-      4695,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      317,
-      20018,
-      318,
-      257,
-      1295,
-      810,
-      4618,
-      290,
-      4695,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 8,
-     "ids": [
-      317,
-      20018,
-      318,
-      257,
-      1295,
-      810,
-      6134,
-      290,
-      5044,
-      2107,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    },
-    {
-     "i": 9,
-     "ids": [
-      317,
-      20018,
-      318,
-      257,
-      1295,
-      810,
-      6134,
-      290,
-      4695,
-      2666,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9,
-       10
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   92.79,
-   102.11
-  ],
-  "evidence_heard": "a habit is a place or plant and animal sleeve"
- },
  "analysis": {
   "accuracy": 91.0,
   "wcpm": 54
  },
- "evidence": {
-  "live__verb": "a/set1_s1.mp3",
-  "habitat__noun": "a/set1_s2.mp3",
-  "snowy__adj": "a/set1_s3.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "footprints__noun",
+  "habitat__noun",
+  "grassy__adj",
+  "snowy__adj",
+  "draw__verb",
+  "chart__noun",
+  "think__verb",
+  "sunlight__noun"
+ ],
+ "why": {
+  "footprints__noun": "footprints: 3/3 (par=\"fruit\", ctc=\"fruit\", zip=\"fruit\"); RESTART; clip re-check missed it (0:24)",
+  "habitat__noun": "habitat: 3/3 (par=\"habit\", ctc=\"habit\", zip=\"-\"); clip re-check missed it (1:33)",
+  "grassy__adj": "grassy: 3/3 (par=\"gassy\", ctc=\"gasy\", zip=\"gasy\"); clip re-check missed it (2:45)",
+  "snowy__adj": "snowy: 3/3 (par=\"snow\", ctc=\"snke\", zip=\"snow\"); clip re-check missed it (2:47)",
+  "draw__verb": "draw: 1/3 (ctc=\"three\"); RESTART; clip re-check missed it (0:55)",
+  "chart__noun": "chart: 2/3 (ctc=\"charge\", zip=\"habit\"); clip re-check missed it (1:27)",
+  "think__verb": "think: HELP: quiet voice 31.2-31.5s says \"sing think\" (0:31)",
+  "sunlight__noun": "sunlight: 2/3 (ctc=\"down\", zip=\"stung\"); clip re-check missed it (2:08)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "live",
-   "habitat",
-   "snowy"
-  ],
-  "dropped_candidates": [
-   "all",
-   "animals",
-   "can_t",
-   "chart",
-   "eggs",
-   "essential",
-   "footprints",
-   "grassy",
-   "it_s",
-   "lives",
-   "need",
-   "places",
-   "plants",
-   "sunlight",
-   "where",
-   "wonder"
-  ],
-  "old_words": [
-   "live__verb",
-   "where__adv",
-   "wonder__verb",
+ "queue": [
+  "animals__noun",
+  "places__noun",
+  "plants__noun",
+  "need__verb",
+  "below__adv",
+  "made__verb"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "animals__noun",
+   "places__noun",
    "plants__noun",
-   "chart__noun"
+   "footprints__noun",
+   "lives__noun",
+   "homes__noun"
   ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -s on 3 doubted words: animals, places, plants"
+ },
+ "sentence": null,
+ "evidence": {
+  "footprints__noun": "a/set1_s1.mp3",
+  "habitat__noun": "a/set1_s4.mp3",
+  "grassy__adj": "a/set1_s6.mp3",
+  "draw__verb": "a/set1_s3.mp3",
+  "think__verb": "a/set1_s2.mp3",
+  "sunlight__noun": "a/set1_s5.mp3",
+  "snowy__adj": "a/set1_w_snowy.mp3",
+  "chart__noun": "a/set1_w_chart.mp3"
  },
  "nosay": [
+  "footprints__noun",
   "habitat__noun",
+  "grassy__adj",
   "snowy__adj"
  ],
  "sentences": [
   {
-   "label": "live",
-   "text": "What other animals could live near this animal?",
+   "label": "footprints",
+   "text": "Look at the footprints below.",
    "words": [
-    "What",
-    "other",
-    "animals",
-    "could",
-    "live",
-    "near",
-    "this",
-    "animal?"
+    "Look",
+    "at",
+    "the",
+    "footprints",
+    "below."
    ],
    "hl": [
     [
-     4,
-     1,
-     2
+     3,
+     0,
+     10
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    22.33,
+    27.58
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "live__verb"
+    "footprints__noun"
+   ]
+  },
+  {
+   "label": "think",
+   "text": "What animal do you think made them?",
+   "words": [
+    "What",
+    "animal",
+    "do",
+    "you",
+    "think",
+    "made",
+    "them?"
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    28.17,
+    34.14
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "think__verb"
+   ]
+  },
+  {
+   "label": "draw",
+   "text": "Draw a picture of the animal and the place where it lives.",
+   "words": [
+    "Draw",
+    "a",
+    "picture",
+    "of",
+    "the",
+    "animal",
+    "and",
+    "the",
+    "place",
+    "where",
+    "it",
+    "lives."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    54.51,
+    65.8
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "draw__verb"
    ]
   },
   {
@@ -433,346 +186,92 @@
    "hl": [
     [
      1,
-     4,
-     5
+     5,
+     7
     ]
    ],
-   "audio": "a/set1_m2.mp3",
-   "evidence": "a/set1_s2.mp3",
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    92.69,
+    102.36
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "habitat__noun"
-   ],
-   "check": {
-    "words": [
-     "A",
-     "habitat",
-     "is",
-     "a",
-     "place",
-     "where",
-     "plants",
-     "and",
-     "animals",
-     "live."
-    ],
-    "ids": [
-     317,
-     20018,
-     318,
-     257,
-     1295,
-     810,
-     6134,
-     290,
-     4695,
-     2107,
-     13
-    ],
-    "wm": [
-     [
-      0
-     ],
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      4
-     ],
-     [
-      5
-     ],
-     [
-      6
-     ],
-     [
-      7
-     ],
-     [
-      8
-     ],
-     [
-      9,
-      10
-     ]
-    ],
-    "rv": [
-     {
-      "i": 1,
-      "ids": [
-       317,
-       7947,
-       318,
-       257,
-       1295,
-       810,
-       6134,
-       290,
-       4695,
-       2107,
-       13
-      ],
-      "wm": [
-       [
-        0
-       ],
-       [
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7
-       ],
-       [
-        8
-       ],
-       [
-        9,
-        10
-       ]
-      ]
-     },
-     {
-      "i": 5,
-      "ids": [
-       317,
-       20018,
-       318,
-       257,
-       1295,
-       393,
-       6134,
-       290,
-       4695,
-       2107,
-       13
-      ],
-      "wm": [
-       [
-        0
-       ],
-       [
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7
-       ],
-       [
-        8
-       ],
-       [
-        9,
-        10
-       ]
-      ]
-     },
-     {
-      "i": 6,
-      "ids": [
-       317,
-       20018,
-       318,
-       257,
-       1295,
-       810,
-       4618,
-       290,
-       4695,
-       2107,
-       13
-      ],
-      "wm": [
-       [
-        0
-       ],
-       [
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7
-       ],
-       [
-        8
-       ],
-       [
-        9,
-        10
-       ]
-      ]
-     },
-     {
-      "i": 8,
-      "ids": [
-       317,
-       20018,
-       318,
-       257,
-       1295,
-       810,
-       6134,
-       290,
-       5044,
-       2107,
-       13
-      ],
-      "wm": [
-       [
-        0
-       ],
-       [
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7
-       ],
-       [
-        8
-       ],
-       [
-        9,
-        10
-       ]
-      ]
-     },
-     {
-      "i": 9,
-      "ids": [
-       317,
-       20018,
-       318,
-       257,
-       1295,
-       810,
-       6134,
-       290,
-       4695,
-       2666,
-       13
-      ],
-      "wm": [
-       [
-        0
-       ],
-       [
-        1
-       ],
-       [
-        2
-       ],
-       [
-        3
-       ],
-       [
-        4
-       ],
-       [
-        5
-       ],
-       [
-        6
-       ],
-       [
-        7
-       ],
-       [
-        8
-       ],
-       [
-        9,
-        10
-       ]
-      ]
-     }
-    ],
-    "ok": -2.5
-   }
+   ]
   },
   {
-   "label": "snowy",
-   "text": "cold and snowy",
+   "label": "sunlight",
+   "text": "Plants need soil, rain, sunlight, and animals in their habitats to live.",
    "words": [
-    "cold",
+    "Plants",
+    "need",
+    "soil,",
+    "rain,",
+    "sunlight,",
     "and",
-    "snowy"
+    "animals",
+    "in",
+    "their",
+    "habitats",
+    "to",
+    "live."
+   ],
+   "hl": [
+    [
+     4,
+     0,
+     8
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    122.87,
+    141.06
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "sunlight__noun"
+   ]
+  },
+  {
+   "label": "grassy",
+   "text": "wet and grassy",
+   "words": [
+    "wet",
+    "and",
+    "grassy"
    ],
    "hl": [
     [
      2,
-     4,
-     5
+     1,
+     2
     ]
    ],
-   "audio": "a/set1_m3.mp3",
-   "evidence": "a/set1_s3.mp3",
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    164.07,
+    166.39
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "snowy__adj"
+    "grassy__adj"
    ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 26,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "live__verb",
+   "habitat__noun",
+   "snowy__adj"
+  ]
+ }
 }
