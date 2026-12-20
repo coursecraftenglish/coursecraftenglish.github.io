@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-18-castle-on-hester-street",
+ "title": "Reading 8 · The Castle on Hester Street",
+ "book": "Wonders G3 Anthology (pgs. 124-139)",
+ "date": "2026-12-18",
+ "recording": "2026-12-18 The Castle on Hester Street part 1 + part 2",
+ "lesson": "The Castle on Hester Street, Reading 8",
+ "made": "2026-12-19",
+ "show": 5,
+ "words": [
+  "leave__verb"
+ ],
+ "queue": [],
+ "sound": null,
+ "sentence": {
+  "text": "“We couldn’t live or work where we wanted.",
+  "note": "Read it 3 times. Then record and listen to yourself.",
+  "audio": "a/set3_sentence.mp3",
+  "evidence": "a/set3_ev_sentence.mp3",
+  "evidence_span": [
+   110.33,
+   117.41
+  ],
+  "evidence_heard": "we couldn't live to work we we once",
+  "page": 129
+ },
+ "why": {
+  "leave__verb": "leave -> \"live\" (part 2, 1:25, proven: 2 recognisers + clip re-check)"
+ },
+ "evidence": {
+  "leave__verb": "a/set3_s1.mp3"
+ },
+ "proof": {
+  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
+  "proven": [
+   "sol",
+   "leave"
+  ],
+  "dropped_candidates": [
+   "dear",
+   "drown",
+   "flew",
+   "grandmother",
+   "it's",
+   "jews",
+   "join",
+   "julie",
+   "julie's",
+   "remember",
+   "shone",
+   "story",
+   "telling",
+   "true",
+   "wagon",
+   "wanted"
+  ],
+  "old_words": [],
+  "check_page": "check-set3.html",
+  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence",
+  "omar_confirmed": [
+   "leave"
+  ],
+  "not_on_page": "Sol -> \"so\" (part 1, 0:06) machine-proven but a name: never a practice word",
+  "page": 129
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "leave",
+   "text": "We had to leave Russia any way we could.”",
+   "words": [
+    "We",
+    "had",
+    "to",
+    "leave",
+    "Russia",
+    "any",
+    "way",
+    "we",
+    "could.”"
+   ],
+   "hl": [
+    [
+     3,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "leave__verb"
+   ],
+   "page": 129
+  }
+ ],
+ "analysis": {
+  "accuracy": 80.5,
+  "wcpm": 45
+ }
+}
