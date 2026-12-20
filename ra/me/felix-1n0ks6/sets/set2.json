@@ -3,592 +3,198 @@
  "title": "Reading 3 · Gary the Dreamer",
  "book": "Wonders G3 Anthology",
  "date": "2026-11-13",
- "recording": "",
+ "recording": "2026-11-13 Gary the Dreamer (Wonders G3 L3) part 1 + 2026-11-13 Gary the Dreamer (Wonders G3 L3) part 2",
  "lesson": "Gary the Dreamer, Reading 3",
- "made": "2026-12-13",
- "show": 5,
- "words": [
-  "thumb__noun"
- ],
- "why": {
-  "thumb__noun": "thumb -> \"some\" (1:40, proven: 2 recognisers + clip re-check)"
- },
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "But my bird flew away when the little door of its cage was left open.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "But",
-    "my",
-    "bird",
-    "flew",
-    "away",
-    "when",
-    "the",
-    "little",
-    "door",
-    "of",
-    "its",
-    "cage",
-    "was",
-    "left",
-    "open."
-   ],
-   "ids": [
-    887,
-    616,
-    6512,
-    13112,
-    1497,
-    618,
-    262,
-    1310,
-    3420,
-    286,
-    663,
-    17186,
-    373,
-    1364,
-    1280,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6
-    ],
-    [
-     7
-    ],
-    [
-     8
-    ],
-    [
-     9
-    ],
-    [
-     10
-    ],
-    [
-     11
-    ],
-    [
-     12
-    ],
-    [
-     13
-    ],
-    [
-     14,
-     15
-    ]
-   ],
-   "rv": [
-    {
-     "i": 1,
-     "ids": [
-      887,
-      17266,
-      6512,
-      13112,
-      1497,
-      618,
-      262,
-      1310,
-      3420,
-      286,
-      663,
-      17186,
-      373,
-      1364,
-      1280,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      887,
-      616,
-      6512,
-      13112,
-      1497,
-      9493,
-      262,
-      1310,
-      3420,
-      286,
-      663,
-      17186,
-      373,
-      1364,
-      1280,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      887,
-      616,
-      6512,
-      13112,
-      1497,
-      351,
-      262,
-      1310,
-      3420,
-      286,
-      663,
-      17186,
-      373,
-      1364,
-      1280,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      887,
-      616,
-      6512,
-      13112,
-      1497,
-      351,
-      262,
-      1310,
-      3420,
-      286,
-      663,
-      17186,
-      373,
-      1364,
-      1280,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 10,
-     "ids": [
-      887,
-      616,
-      6512,
-      13112,
-      1497,
-      618,
-      262,
-      1310,
-      3420,
-      286,
-      428,
-      17186,
-      373,
-      1364,
-      1280,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    },
-    {
-     "i": 11,
-     "ids": [
-      887,
-      616,
-      6512,
-      13112,
-      1497,
-      618,
-      262,
-      1310,
-      3420,
-      286,
-      663,
-      1339,
-      373,
-      1364,
-      1280,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7
-      ],
-      [
-       8
-      ],
-      [
-       9
-      ],
-      [
-       10
-      ],
-      [
-       11
-      ],
-      [
-       12
-      ],
-      [
-       13
-      ],
-      [
-       14,
-       15
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   103.43,
-   116.57
-  ],
-  "evidence_heard": "but my bird flew away when the little door of this case was not open"
- },
  "analysis": {
   "accuracy": 80.1,
   "wcpm": 36
  },
- "evidence": {
-  "thumb__noun": "a/set2_s1.mp3"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "liked__verb",
+  "thumb__noun",
+  "nowhere__adv",
+  "math__noun",
+  "mouth__noun",
+  "canary__noun",
+  "carrot__noun",
+  "rains__verb"
+ ],
+ "why": {
+  "liked__verb": "liked: 3/3 (par=\"to\", ctc=\"like\", zip=\"the\"); RESTART; PAUSE 1.1s; clip re-check missed it (0:35)",
+  "thumb__noun": "thumb: 3/3 (par=\"is\", ctc=\"so\", zip=\"some\"); RESTART; PAUSE 3.6s; clip re-check missed it (1:40)",
+  "nowhere__adv": "nowhere: 3/3 (par=\"now\", ctc=\"at\", zip=\"i'd\"); RESTART; clip re-check missed it (1:04)",
+  "math__noun": "math: 2/3 (par=\"mouse\", zip=\"mouse\"); RESTART; PAUSE 1.4s; clip re-check missed it (2:36)",
+  "mouth__noun": "mouth: 2/3 (ctc=\"moth\", zip=\"mouse\"); RESTART; clip re-check missed it (0:37)",
+  "canary__noun": "canary: 2/3 (ctc=\"graenary\", zip=\"gray\"); RESTART; clip re-check missed it (1:30)",
+  "carrot__noun": "carrot: 2/3 (ctc=\"carriage\", zip=\"carriage\"); RESTART; clip re-check missed it (3:11)",
+  "rains__verb": "rains: 3/3 (par=\"-\", ctc=\"rate\", zip=\"re\"); PAUSE 1.3s; clip re-check missed it (0:09)"
  },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "thumb"
-  ],
-  "dropped_candidates": [
-   "ants",
-   "arrive",
-   "bigger",
-   "blackie",
-   "bloom",
-   "cage",
-   "canary",
-   "carrot",
-   "chickens",
-   "couch",
-   "dog's",
-   "fence",
-   "grade",
-   "left",
-   "liked",
-   "lives",
-   "math",
-   "month",
-   "mouth",
-   "nowhere",
-   "open",
-   "peered",
-   "playing",
-   "rain",
-   "rains",
-   "ran",
-   "scared",
-   "small",
-   "sorry",
-   "stayed",
-   "sun",
-   "third"
-  ],
-  "old_words": [
-   "rains__verb",
+ "queue": [
+  "rain__noun",
+  "arrive__verb",
+  "stayed__verb",
+  "small__adj",
+  "ants__noun",
+  "open__verb",
+  "think__verb",
+  "really__adv",
+  "bigger__adj",
+  "left__adj",
+  "sorry__adj",
+  "third__noun",
+  "scared__adj",
+  "read__verb"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
    "liked__verb",
-   "rain__noun",
+   "lived__verb",
    "stayed__verb",
-   "bigger__adj"
+   "scared__adj"
   ],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "why": "pattern -ed on 3 doubted words: liked, arrive, open"
  },
- "nosay": [],
+ "sentence": null,
+ "evidence": {
+  "liked__verb": "a/set2_s2.mp3",
+  "thumb__noun": "a/set2_s4.mp3",
+  "nowhere__adv": "a/set2_s3.mp3",
+  "math__noun": "a/set2_s5.mp3",
+  "mouth__noun": "a/set2_s2.mp3",
+  "canary__noun": "a/set2_s4.mp3",
+  "carrot__noun": "a/set2_s6.mp3",
+  "rains__verb": "a/set2_s1.mp3"
+ },
+ "nosay": [
+  "nowhere__adv",
+  "mouth__noun",
+  "canary__noun",
+  "carrot__noun",
+  "scared__adj"
+ ],
  "sentences": [
   {
-   "label": "thumb",
+   "label": "rains",
+   "text": "I was born in April, a month when it rains and rains.",
+   "words": [
+    "I",
+    "was",
+    "born",
+    "in",
+    "April,",
+    "a",
+    "month",
+    "when",
+    "it",
+    "rains",
+    "and",
+    "rains."
+   ],
+   "hl": [
+    [
+     9,
+     2,
+     5
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    0.85,
+    12.37
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "rains__verb"
+   ]
+  },
+  {
+   "label": "liked · mouth",
+   "text": "Maybe this is why when I was three years old I liked to open my mouth and taste rain!",
+   "words": [
+    "Maybe",
+    "this",
+    "is",
+    "why",
+    "when",
+    "I",
+    "was",
+    "three",
+    "years",
+    "old",
+    "I",
+    "liked",
+    "to",
+    "open",
+    "my",
+    "mouth",
+    "and",
+    "taste",
+    "rain!"
+   ],
+   "hl": [
+    [
+     11,
+     4,
+     5
+    ],
+    [
+     15,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    12.05,
+    41.32
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "liked__verb",
+    "mouth__noun"
+   ]
+  },
+  {
+   "label": "nowhere",
+   "text": "Bees arrive out of nowhere.",
+   "words": [
+    "Bees",
+    "arrive",
+    "out",
+    "of",
+    "nowhere."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     7
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    53.27,
+    65.66
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "nowhere__adv"
+   ]
+  },
+  {
+   "label": "thumb · canary",
    "text": "I had a canary just bigger than a big person's thumb.",
    "words": [
     "I",
@@ -607,16 +213,99 @@
     [
      10,
      0,
+     5
+    ],
+    [
+     3,
+     0,
      2
     ]
    ],
-   "audio": "a/set2_m1.mp3",
-   "evidence": "a/set2_s1.mp3",
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    85.63,
+    101.12
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "thumb__noun"
+    "thumb__noun",
+    "canary__noun"
+   ]
+  },
+  {
+   "label": "math",
+   "text": "I was scared of math—poor me!",
+   "words": [
+    "I",
+    "was",
+    "scared",
+    "of",
+    "math—",
+    "poor",
+    "me!"
    ],
-   "audio_src": "tts remy"
+   "hl": [
+    [
+     4,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    147.17,
+    159.72
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "math__noun"
+   ]
+  },
+  {
+   "label": "carrot",
+   "text": "I read in bed with carrot sticks like pencils in my hands.",
+   "words": [
+    "I",
+    "read",
+    "in",
+    "bed",
+    "with",
+    "carrot",
+    "sticks",
+    "like",
+    "pencils",
+    "in",
+    "my",
+    "hands."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    183.13,
+    198.54
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carrot__noun"
+   ]
   }
- ]
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 45,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "thumb__noun"
+  ]
+ }
 }

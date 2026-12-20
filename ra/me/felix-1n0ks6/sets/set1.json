@@ -3,364 +3,335 @@
  "title": "Reading 1 · Wolf!",
  "book": "Wonders G3 Anthology",
  "date": "2026-10-30",
- "recording": "",
+ "recording": "2026-10-30 Wolf! (Wonders G3 L1) part 1 + 2026-10-30 Wolf! (Wonders G3 L1) part 2",
  "lesson": "Wolf!, Reading 1",
- "made": "2026-12-13",
- "show": 5,
- "words": [],
- "why": {},
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "This is a farm for educated animals.",
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1.mp3",
-  "source": "remy tts",
-  "check": {
-   "words": [
-    "This",
-    "is",
-    "a",
-    "farm",
-    "for",
-    "educated",
-    "animals."
-   ],
-   "ids": [
-    770,
-    318,
-    257,
-    5318,
-    329,
-    15657,
-    4695,
-    13
-   ],
-   "wm": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     4
-    ],
-    [
-     5
-    ],
-    [
-     6,
-     7
-    ]
-   ],
-   "rv": [
-    {
-     "i": 0,
-     "ids": [
-      318,
-      318,
-      257,
-      5318,
-      329,
-      15657,
-      4695,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      770,
-      318,
-      257,
-      277,
-      296,
-      329,
-      15657,
-      4695,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ]
-     ]
-    },
-    {
-     "i": 3,
-     "ids": [
-      770,
-      318,
-      257,
-      277,
-      296,
-      329,
-      15657,
-      4695,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3,
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6
-      ],
-      [
-       7,
-       8
-      ]
-     ]
-    },
-    {
-     "i": 4,
-     "ids": [
-      770,
-      318,
-      257,
-      5318,
-      1440,
-      15657,
-      4695,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7
-      ]
-     ]
-    },
-    {
-     "i": 5,
-     "ids": [
-      770,
-      318,
-      257,
-      5318,
-      329,
-      2711,
-      876,
-      4695,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5,
-       6
-      ],
-      [
-       7,
-       8
-      ]
-     ]
-    },
-    {
-     "i": 6,
-     "ids": [
-      770,
-      318,
-      257,
-      5318,
-      329,
-      15657,
-      597,
-      5908,
-      13
-     ],
-     "wm": [
-      [
-       0
-      ],
-      [
-       1
-      ],
-      [
-       2
-      ],
-      [
-       3
-      ],
-      [
-       4
-      ],
-      [
-       5
-      ],
-      [
-       6,
-       7,
-       8
-      ]
-     ]
-    }
-   ],
-   "ok": -2.5
-  },
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   284.04,
-   290.62
-  ],
-  "evidence_heard": "this is a form for educated animal"
- },
  "analysis": {
   "accuracy": 83.6,
   "wcpm": 40
  },
- "evidence": {},
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "i'll"
-  ],
-  "dropped_candidates": [
-   "ached",
-   "animals",
-   "anyone",
-   "breath",
-   "budge",
-   "can't",
-   "chickens",
-   "cow",
-   "dangerous",
-   "deep",
-   "educated",
-   "emergencies",
-   "farm",
-   "fence",
-   "food",
-   "hardworking",
-   "howl",
-   "leaped",
-   "learn",
-   "lives",
-   "long",
-   "money",
-   "never",
-   "peered",
-   "pig",
-   "playing",
-   "ran",
-   "somewhere",
-   "strange",
-   "sun",
-   "tall",
-   "there's",
-   "treated",
-   "trying",
-   "used",
-   "we're",
-   "wolf"
-  ],
-  "old_words": [
-   "ran__verb",
-   "lives__verb",
-   "sun__noun",
-   "playing__verb",
-   "chickens__noun"
-  ],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+ "made": "2026-12-20",
+ "show": 8,
+ "words": [
+  "fence__noun",
+  "lives__noun",
+  "ached__verb",
+  "sun__noun",
+  "hardworking__adj",
+  "tall__adj",
+  "treated__verb",
+  "noise__noun"
+ ],
+ "why": {
+  "fence__noun": "fence: 3/3 (par=\"fruit\", ctc=\"freless\", zip=\"wret\"); RESTART; PAUSE 1.1s; clip re-check missed it (1:15)",
+  "lives__noun": "lives: 3/3 (par=\"four\", ctc=\"four\", zip=\"jest\"); RESTART; PAUSE 2.3s; clip re-check missed it (3:14)",
+  "ached__verb": "ached: 3/3 (par=\"were\", ctc=\"was\", zip=\"were\"); RESTART; clip re-check missed it (0:26)",
+  "sun__noun": "sun: 3/3 (par=\"side\", ctc=\"so\", zip=\"sign\"); RESTART; HELP? quiet voice 88.6-88.9s (\"he\"); clip re-check missed it (1:28)",
+  "hardworking__adj": "hardworking: 3/3 (par=\"hard\", ctc=\"hard\", zip=\"hard\"); RESTART; clip re-check missed it (6:32)",
+  "tall__adj": "tall: 2/3 (ctc=\"a\", zip=\"tow\"); RESTART; clip re-check missed it (2:22)",
+  "treated__verb": "treated: 2/3 (ctc=\"trusted\", zip=\"petroot\"); RESTART; clip re-check missed it (5:15)",
+  "noise__noun": "noise: 1/3 (zip=\"awful\"); fixed it: \"nose\"; RESTART; HELP? quiet voice 212.0-212.2s (\"yeah i see\") (3:32)"
  },
- "nosay": [],
- "sentences": [],
- "great": "Great reading! 🎉 No words to practice from this reading. Read the sentence below."
+ "queue": [
+  "food__noun",
+  "peered__verb",
+  "playing__verb",
+  "howl__noun",
+  "ran__verb",
+  "trying__verb",
+  "never__adv",
+  "farm__noun",
+  "took__verb",
+  "pig__noun",
+  "animals__noun",
+  "feet__noun",
+  "money__noun",
+  "long__adj",
+  "deep__adj"
+ ],
+ "sound": {
+  "id": "r63-ee",
+  "row": 63,
+  "title": "ee says its name",
+  "how": "Two e's together say ee: see, feet, trees, keep.",
+  "tip": "Smile wide and say ee.",
+  "audio": "../../_lib/sounds/r63-ee.mp3",
+  "big": "ee",
+  "words": [
+   "feet__noun",
+   "deep__adj",
+   "seen__verb",
+   "see__verb"
+  ],
+  "why": "pattern ee on 2 doubted words: feet, deep"
+ },
+ "sentence": null,
+ "evidence": {
+  "fence__noun": "a/set1_s2.mp3",
+  "lives__noun": "a/set1_s4.mp3",
+  "ached__verb": "a/set1_s1.mp3",
+  "sun__noun": "a/set1_s2.mp3",
+  "hardworking__adj": "a/set1_s6.mp3",
+  "tall__adj": "a/set1_s3.mp3",
+  "treated__verb": "a/set1_s5.mp3",
+  "noise__noun": "a/set1_w_noise.mp3"
+ },
+ "nosay": [
+  "ached__verb",
+  "hardworking__adj",
+  "tall__adj",
+  "treated__verb",
+  "noise__noun"
+ ],
+ "sentences": [
+  {
+   "label": "ached",
+   "text": "He was tired and hungry, his feet ached, and he had only a little money that he kept for emergencies.",
+   "words": [
+    "He",
+    "was",
+    "tired",
+    "and",
+    "hungry,",
+    "his",
+    "feet",
+    "ached,",
+    "and",
+    "he",
+    "had",
+    "only",
+    "a",
+    "little",
+    "money",
+    "that",
+    "he",
+    "kept",
+    "for",
+    "emergencies."
+   ],
+   "hl": [
+    [
+     7,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set1_m1.mp3",
+   "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    13.23,
+    43.65
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ached__verb"
+   ]
+  },
+  {
+   "label": "fence · sun",
+   "text": "As he peered over the farm fence, he saw a pig, a duck, and a cow reading in the sun.",
+   "words": [
+    "As",
+    "he",
+    "peered",
+    "over",
+    "the",
+    "farm",
+    "fence,",
+    "he",
+    "saw",
+    "a",
+    "pig,",
+    "a",
+    "duck,",
+    "and",
+    "a",
+    "cow",
+    "reading",
+    "in",
+    "the",
+    "sun."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     5
+    ],
+    [
+     19,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set1_m2.mp3",
+   "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    66.93,
+    89.38
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "fence__noun",
+    "sun__noun"
+   ]
+  },
+  {
+   "label": "tall",
+   "text": "The wolf stood up tall, took a deep breath... and leaped at the animals with a howl—",
+   "words": [
+    "The",
+    "wolf",
+    "stood",
+    "up",
+    "tall,",
+    "took",
+    "a",
+    "deep",
+    "breath...",
+    "and",
+    "leaped",
+    "at",
+    "the",
+    "animals",
+    "with",
+    "a",
+    "howl—"
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    139.51,
+    173.02
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tall__adj"
+   ]
+  },
+  {
+   "label": "lives",
+   "text": "Chickens and rabbits ran for their lives, but the duck, the pig, and the cow didn't budge.",
+   "words": [
+    "Chickens",
+    "and",
+    "rabbits",
+    "ran",
+    "for",
+    "their",
+    "lives,",
+    "but",
+    "the",
+    "duck,",
+    "the",
+    "pig,",
+    "and",
+    "the",
+    "cow",
+    "didn't",
+    "budge."
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    184.65,
+    201.42
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lives__noun"
+   ]
+  },
+  {
+   "label": "treated",
+   "text": "The wolf had never been treated like this before.",
+   "words": [
+    "The",
+    "wolf",
+    "had",
+    "never",
+    "been",
+    "treated",
+    "like",
+    "this",
+    "before."
+   ],
+   "hl": [
+    [
+     5,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    307.19,
+    318.64
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "treated__verb"
+   ]
+  },
+  {
+   "label": "hardworking",
+   "text": "The wolf was serious and hardworking, and after much effort he learned to read and write.",
+   "words": [
+    "The",
+    "wolf",
+    "was",
+    "serious",
+    "and",
+    "hardworking,",
+    "and",
+    "after",
+    "much",
+    "effort",
+    "he",
+    "learned",
+    "to",
+    "read",
+    "and",
+    "write."
+   ],
+   "hl": [
+    [
+     5,
+     4,
+     11
+    ]
+   ],
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    386.55,
+    412.03
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hardworking__adj"
+   ]
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 70,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": []
+ }
 }
