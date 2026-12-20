@@ -555,7 +555,7 @@ paused over 1 s before it, or a quiet second voice (a parent) said it first. Up 
 <div class="s">heard “get” at 19:10 · 1/3 (zip=&quot;get&quot;); PAUSE 1.0s; HELP? quiet voice 1149.4-1149.6s (&quot;yeah yes&quot;) · clip: “Why not give it a”</div>
 <div class="v"><button data-v="add">Real mistake</button><button data-v="ok">Read fine</button></div></div>
 <h2>Summary</h2><textarea id="out" readonly></textarea><button onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('out').value)">Copy</button>
-<audio id="au" preload="none"></audio><audio id="ca" preload="auto" src="a/set4_cands.mp3"></audio>
+<audio id="au" preload="none"></audio><audio id="ca" preload="auto" src="a/set4_cands2.mp3"></audio>
 <script>const au=document.getElementById('au'),ca=document.getElementById('ca');let stopAt=null;
 document.querySelectorAll('button.pl').forEach(b=>b.onclick=()=>{au.pause();ca.pause();if(b.dataset.src){au.src=b.dataset.src;au.play()}else{ca.currentTime=+b.dataset.a;stopAt=+b.dataset.b;ca.play()}});
 ca.ontimeupdate=()=>{if(stopAt!=null&&ca.currentTime>=stopAt){ca.pause();stopAt=null}};
