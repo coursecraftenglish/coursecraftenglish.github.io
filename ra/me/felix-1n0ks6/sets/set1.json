@@ -45,7 +45,7 @@
   "animals__noun",
   "feet__noun",
   "money__noun",
-  "long__adj",
+  "long__time",
   "deep__adj"
  ],
  "sound": {
@@ -73,7 +73,22 @@
   "hardworking__adj": "a/set1_s6.mp3",
   "tall__adj": "a/set1_s3.mp3",
   "treated__verb": "a/set1_s5.mp3",
-  "noise__noun": "a/set1_w_noise.mp3"
+  "noise__noun": "a/set1_w_noise.mp3",
+  "food__noun": "a/set1_q_food.mp3",
+  "peered__verb": "a/set1_q_peered.mp3",
+  "playing__verb": "a/set1_q_playing.mp3",
+  "howl__noun": "a/set1_q_howl.mp3",
+  "ran__verb": "a/set1_q_ran.mp3",
+  "trying__verb": "a/set1_q_trying.mp3",
+  "never__adv": "a/set1_q_never.mp3",
+  "farm__noun": "a/set1_q_farm.mp3",
+  "took__verb": "a/set1_q_took.mp3",
+  "pig__noun": "a/set1_q_pig.mp3",
+  "animals__noun": "a/set1_q_animals.mp3",
+  "feet__noun": "a/set1_q_feet.mp3",
+  "money__noun": "a/set1_q_money.mp3",
+  "long__time": "a/set1_q_long.mp3",
+  "deep__adj": "a/set1_q_deep.mp3"
  },
  "nosay": [],
  "sentences": [

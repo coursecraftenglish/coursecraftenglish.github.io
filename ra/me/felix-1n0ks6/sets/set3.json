@@ -69,7 +69,17 @@
   "flew__verb": "a/set3_s3.mp3",
   "drown__verb": "a/set3_s6.mp3",
   "wagon__noun": "a/set3_s2.mp3",
-  "shone__verb": "a/set3_s3.mp3"
+  "shone__verb": "a/set3_s3.mp3",
+  "grandmother__noun": "a/set3_q_grandmother.mp3",
+  "wanted__verb": "a/set3_q_wanted.mp3",
+  "grandfather__noun": "a/set3_q_grandfather.mp3",
+  "thought__verb": "a/set3_q_thought.mp3",
+  "leave__verb": "a/set3_q_leave.mp3",
+  "story__noun": "a/set3_q_story.mp3",
+  "remember__verb": "a/set3_q_remember.mp3",
+  "dear__noun": "a/set3_q_dear.mp3",
+  "boat__noun": "a/set3_q_boat.mp3",
+  "true__adj": "a/set3_q_true.mp3"
  },
  "nosay": [],
  "sentences": [
