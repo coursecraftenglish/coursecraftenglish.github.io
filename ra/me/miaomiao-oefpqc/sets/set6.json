@@ -74,7 +74,22 @@
   "bigger__adj": "a/set6_s1.mp3",
   "favorite__adj": "a/set6_s5.mp3",
   "seeds__noun": "a/set6_w_seeds.mp3",
-  "nowhere__adv": "a/set6_w_nowhere.mp3"
+  "nowhere__adv": "a/set6_w_nowhere.mp3",
+  "trees__noun": "a/set6_q_trees.mp3",
+  "hands__noun": "a/set6_q_hands.mp3",
+  "apple__noun": "a/set6_q_apple.mp3",
+  "fell__verb": "a/set6_q_fell.mp3",
+  "writing__verb": "a/set6_q_writing.mp3",
+  "looking__verb": "a/set6_q_looking.mp3",
+  "three__num": "a/set6_q_three.mp3",
+  "anytime__adv": "a/set6_q_anytime.mp3",
+  "lemon__noun": "a/set6_q_lemon.mp3",
+  "thumb__noun": "a/set6_q_thumb.mp3",
+  "played__verb": "a/set6_q_played.mp3",
+  "back__adv": "a/set6_q_back.mp3",
+  "went__verb": "a/set6_q_went.mp3",
+  "first__adj": "a/set6_q_first.mp3",
+  "name__verb": "a/set6_q_name.mp3"
  },
  "nosay": [],
  "sentences": [

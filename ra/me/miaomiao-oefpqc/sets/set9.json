@@ -75,7 +75,22 @@
   "symbols__noun": "a/set9_s3.mp3",
   "presidents__noun": "a/set9_s2.mp3",
   "carved__verb": "a/set9_w_carved.mp3",
-  "millions__num": "a/set9_w_millions.mp3"
+  "millions__num": "a/set9_w_millions.mp3",
+  "ask__verb": "a/set9_q_ask.mp3",
+  "essential__adj": "a/set9_q_essential.mp3",
+  "led__verb": "a/set9_q_led.mp3",
+  "four__num": "a/set9_q_four.mp3",
+  "ago__adv": "a/set9_q_ago.mp3",
+  "faces__noun": "a/set9_q_faces.mp3",
+  "visit__verb": "a/set9_q_visit.mp3",
+  "big__adj": "a/set9_q_big.mp3",
+  "workers__noun": "a/set9_q_workers.mp3",
+  "landmarks__noun": "a/set9_q_landmarks.mp3",
+  "heads__noun": "a/set9_q_heads.mp3",
+  "landmark__noun": "a/set9_q_landmark.mp3",
+  "qualities__noun": "a/set9_q_qualities.mp3",
+  "ended__verb": "a/set9_q_ended.mp3",
+  "grow__verb": "a/set9_q_grow.mp3"
  },
  "nosay": [],
  "sentences": [

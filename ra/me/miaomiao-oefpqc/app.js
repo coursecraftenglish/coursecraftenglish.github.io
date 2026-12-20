@@ -88,7 +88,7 @@ function wbtn(k){const b=document.createElement('button');b.type='button';b.clas
   b.innerHTML='<img alt="" loading="lazy" src="'+pic(k)+'"><span><span class="ww'+(label(k).length>11?' xlong':label(k).length>8?' long':'')+'">'+label(k)+'</span><br><span class="ws" aria-label="'+best(k)+' of 3 stars">'+starsHTML(best(k))+'</span></span>';
   const im=b.querySelector('img');im.onerror=()=>{im.style.visibility='hidden'};
   b.onclick=()=>openCard(k);return b}
-function current(){return D.words.concat(D.queue||[]).filter((k,i,a)=>a.indexOf(k)===i&&!mastered(k)).slice(0,D.show||5)}
+function current(){return D.words.concat((D.queue||[]).filter(k=>evSrc(k))).filter((k,i,a)=>a.indexOf(k)===i&&!mastered(k)).slice(0,D.show||5)}   // Omar Dec 20: a fill-in word must have its own "In my reading" clip
 function evSrc(k){return D&&D.evidence&&D.evidence[k]?D.evidence[k]:null}
 function wcell(k){const d=document.createElement('div');d.className='wcell';d.appendChild(wbtn(k));const ev=evSrc(k);
   if(ev){const e=document.createElement('button');e.type='button';e.className='evb';e.dataset.k=k;e.innerHTML='In my reading <span aria-hidden="true">▶</span>';

@@ -75,7 +75,22 @@
   "boss__noun": "a/set8_s3.mp3",
   "engineer__noun": "a/set8_s2.mp3",
   "wheels__noun": "a/set8_w_wheels.mp3",
-  "grease__verb": "a/set8_w_grease.mp3"
+  "grease__verb": "a/set8_w_grease.mp3",
+  "drips__verb": "a/set8_q_drips.mp3",
+  "lawn__noun": "a/set8_q_lawn.mp3",
+  "rolled__verb": "a/set8_q_rolled.mp3",
+  "boys__noun": "a/set8_q_boys.mp3",
+  "drawings__noun": "a/set8_q_drawings.mp3",
+  "told__verb": "a/set8_q_told.mp3",
+  "sprinkler__noun": "a/set8_q_sprinkler.mp3",
+  "steam__noun": "a/set8_q_steam.mp3",
+  "run__noun": "a/set8_q_run.mp3",
+  "rumbled__verb": "a/set8_q_rumbled.mp3",
+  "travel__verb": "a/set8_q_travel.mp3",
+  "knockoffs__noun": "a/set8_q_knockoffs.mp3",
+  "substitutes__noun": "a/set8_q_substitutes.mp3",
+  "copied__verb": "a/set8_q_copied.mp3",
+  "shoes__noun": "a/set8_q_shoes.mp3"
  },
  "nosay": [],
  "sentences": [
