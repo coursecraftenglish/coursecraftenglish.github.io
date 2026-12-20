@@ -5,153 +5,213 @@
  "date": "2026-12-18",
  "recording": "2026-12-18 Deltona Is Going Batty",
  "lesson": "Deltona Is Going Batty, Reading 7",
- "made": "2026-12-19",
- "show": 5,
+ "analysis": {
+  "accuracy": 82.5,
+  "wcpm": 91
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
+  "officials__noun",
+  "bats__noun",
   "town__noun",
-  "bat__noun",
+  "talked__verb",
   "provide__verb",
-  "compare__verb"
+  "compare__verb",
+  "liked__verb",
+  "wanted__verb"
  ],
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "The officials met again to vote on the plan.",
-  "page": 121,
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set1_sentence.mp3",
-  "evidence": "a/set1_ev_sentence.mp3",
-  "evidence_span": [
-   109.51,
-   117.05
-  ],
-  "evidence_heard": "the officers met again to vote on the plan"
- },
  "why": {
-  "town__noun": "town -> \"time\" (1:09, proven: 2 recognisers + clip re-check)",
-  "bat__noun": "bat -> \"best\" (1:18, proven: 2 recognisers + clip re-check)",
-  "provide__verb": "provide -> \"prove\" (4:10, proven: 2 recognisers + clip re-check)",
-  "compare__verb": "compare -> \"complete\" (4:45, proven: 2 recognisers + clip re-check)"
+  "officials__noun": "officials: 3/3 (par=\"officers\", ctc=\"te\", zip=\"he\"); RESTART; PAUSE 1.1s; clip re-check missed it (1:26)",
+  "bats__noun": "bats: 3/3 (par=\"buds\", ctc=\"but\", zip=\"but\"); clip re-check missed it (1:10)",
+  "town__noun": "town: 3/3 (par=\"time\", ctc=\"timey\", zip=\"-\"); HELP? quiet voice 69.1-69.2s (\"yeah but\"); clip re-check missed it (1:09)",
+  "talked__verb": "talked: 3/3 (par=\"officers\", ctc=\"officers\", zip=\"officers\"); RESTART; clip re-check missed it (1:29)",
+  "provide__verb": "provide: 3/3 (par=\"prove\", ctc=\"prove\", zip=\"prove\"); clip re-check missed it (4:10)",
+  "compare__verb": "compare: 3/3 (par=\"complete\", ctc=\"complete\", zip=\"complete\"); clip re-check missed it (4:45)",
+  "liked__verb": "liked: 3/3 (par=\"like\", ctc=\"had\", zip=\"have\"); clip re-check missed it (0:37)",
+  "wanted__verb": "wanted: 3/3 (par=\"want\", ctc=\"one\", zip=\"want\"); clip re-check missed it (1:46)"
  },
+ "queue": [
+  "bug__illness",
+  "solve__verb",
+  "bat__noun",
+  "bugs__insect",
+  "other__det",
+  "city__noun",
+  "local__adj",
+  "worked__verb",
+  "let__verb",
+  "people__noun",
+  "ran__verb",
+  "take__verb",
+  "met__verb",
+  "move__verb",
+  "many__adj"
+ ],
+ "sound": {
+  "id": "r01-short-a",
+  "row": 1,
+  "title": "Short a, like in apple",
+  "how": "The letter a often says a short /a/ sound: back, black, ran, hatch.",
+  "tip": "Open your mouth wide and smile a little: a, a, apple.",
+  "audio": "../../_lib/sounds/r01-short-a.mp3",
+  "big": "a",
+  "words": [
+   "bats__noun",
+   "bat__noun",
+   "ran__verb",
+   "back__adv"
+  ],
+  "why": "pattern a on 3 doubted words: bats, bat, ran"
+ },
+ "sentence": null,
  "evidence": {
-  "town__noun": "a/set1_s1.mp3",
-  "bat__noun": "a/set1_s2.mp3",
-  "provide__verb": "a/set1_s3.mp3",
-  "compare__verb": "a/set1_s4.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "town",
-   "bat",
-   "provide",
-   "compare"
-  ],
-  "dropped_candidates": [
-   "answer",
-   "answers",
-   "bats",
-   "batty",
-   "bug",
-   "bugs",
-   "celebrated",
-   "city",
-   "cooperation",
-   "deltona's",
-   "elected",
-   "enjoy",
-   "going",
-   "group",
-   "house",
-   "houses",
-   "involved",
-   "let",
-   "libraries",
-   "liked",
-   "live",
-   "local",
-   "manager",
-   "mayor",
-   "move",
-   "officials",
-   "pay",
-   "police",
-   "question",
-   "ran",
-   "services",
-   "solve",
-   "sounds",
-   "talked",
-   "towns",
-   "utilities",
-   "wanted",
-   "worked"
-  ],
-  "old_words": [],
-  "check_page": "check-set1.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "officials__noun": "a/set1_s3.mp3",
+  "bats__noun": "a/set1_s2.mp3",
+  "talked__verb": "a/set1_s3.mp3",
+  "provide__verb": "a/set1_s5.mp3",
+  "compare__verb": "a/set1_s6.mp3",
+  "liked__verb": "a/set1_s1.mp3",
+  "wanted__verb": "a/set1_s4.mp3",
+  "town__noun": "a/set1_w_town.mp3"
  },
  "nosay": [
+  "officials__noun",
+  "bats__noun",
   "town__noun",
-  "bat__noun",
-  "provide__verb"
+  "provide__verb",
+  "bat__noun"
  ],
  "sentences": [
   {
-   "label": "town",
-   "text": "It would not cost the town any money.",
+   "label": "liked",
+   "text": "The mayor and the city government liked this idea.",
    "words": [
-    "It",
-    "would",
-    "not",
-    "cost",
+    "The",
+    "mayor",
+    "and",
     "the",
-    "town",
-    "any",
-    "money."
+    "city",
+    "government",
+    "liked",
+    "this",
+    "idea."
    ],
    "hl": [
     [
-     5,
-     1,
-     3
+     6,
+     4,
+     5
     ]
    ],
    "audio": "a/set1_m1.mp3",
    "evidence": "a/set1_s1.mp3",
+   "evidence_span": [
+    34.53,
+    38.9
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "town__noun"
+    "liked__verb"
    ]
   },
   {
-   "label": "bat",
-   "text": "Volunteers will put the bat houses in parks and public places.",
+   "label": "bats",
+   "text": "Bats can live in bat houses.",
    "words": [
-    "Volunteers",
-    "will",
-    "put",
-    "the",
-    "bat",
-    "houses",
+    "Bats",
+    "can",
+    "live",
     "in",
-    "parks",
-    "and",
-    "public",
-    "places."
+    "bat",
+    "houses."
    ],
    "hl": [
     [
-     4,
+     0,
      1,
-     2
+     3
     ]
    ],
    "audio": "a/set1_m2.mp3",
    "evidence": "a/set1_s2.mp3",
+   "evidence_span": [
+    70.15,
+    73.64
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "bat__noun"
+    "bats__noun"
+   ]
+  },
+  {
+   "label": "officials · talked",
+   "text": "The city officials talked to the people of Deltona about the plan.",
+   "words": [
+    "The",
+    "city",
+    "officials",
+    "talked",
+    "to",
+    "the",
+    "people",
+    "of",
+    "Deltona",
+    "about",
+    "the",
+    "plan."
+   ],
+   "hl": [
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     3,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set1_m3.mp3",
+   "evidence": "a/set1_s3.mp3",
+   "evidence_span": [
+    82.17,
+    99.83
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "officials__noun",
+    "talked__verb"
+   ]
+  },
+  {
+   "label": "wanted",
+   "text": "They wanted to try the plan.",
+   "words": [
+    "They",
+    "wanted",
+    "to",
+    "try",
+    "the",
+    "plan."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set1_m4.mp3",
+   "evidence": "a/set1_s4.mp3",
+   "evidence_span": [
+    106.57,
+    109.73
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "wanted__verb"
    ]
   },
   {
@@ -185,11 +245,15 @@
     [
      20,
      4,
-     7
+     6
     ]
    ],
-   "audio": "a/set1_m3.mp3",
-   "evidence": "a/set1_s3.mp3",
+   "audio": "a/set1_m5.mp3",
+   "evidence": "a/set1_s5.mp3",
+   "evidence_span": [
+    239.09,
+    252.63
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "provide__verb"
@@ -216,20 +280,32 @@
    "hl": [
     [
      0,
-     3,
-     7
+     4,
+     6
     ]
    ],
-   "audio": null,
-   "evidence": "a/set1_s4.mp3",
+   "audio": "a/set1_m6.mp3",
+   "evidence": "a/set1_s6.mp3",
+   "evidence_span": [
+    284.81,
+    291.74
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "compare__verb"
    ]
   }
  ],
- "analysis": {
-  "accuracy": 82.5,
-  "wcpm": 91
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 88,
+  "sentence_only": [],
+  "check_page": "check-set1.html",
+  "old_words": [
+   "town__noun",
+   "bat__noun",
+   "provide__verb",
+   "compare__verb"
+  ]
  }
 }

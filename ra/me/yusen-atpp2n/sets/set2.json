@@ -5,205 +5,226 @@
  "date": "2026-12-18",
  "recording": "2026-12-18 The Castle on Hester Street",
  "lesson": "The Castle on Hester Street, Reading 8",
- "made": "2026-12-19",
- "show": 5,
+ "analysis": {
+  "accuracy": 85.0,
+  "wcpm": 93
+ },
+ "made": "2026-12-20",
+ "show": 8,
  "words": [
-  "photograph__noun",
-  "stitches__noun",
-  "seen__verb"
+  "thought__verb",
+  "glad__adj",
+  "patch__noun",
+  "inspected__verb",
+  "closet__noun",
+  "shone__verb",
+  "grandmother__noun",
+  "stitches__noun"
  ],
- "queue": [],
- "sound": null,
- "sentence": {
-  "text": "Julie was about to join in, when her grandmother said, “Sol, what are you telling that child?”",
-  "page": 129,
-  "note": "Read it 3 times. Then record and listen to yourself.",
-  "audio": "a/set2_sentence.mp3",
-  "evidence": "a/set2_ev_sentence.mp3",
-  "evidence_span": [
-   92.59,
-   102.13
-  ],
-  "evidence_heard": "troy was about to from in when her grandmother said so what are you telling the children"
- },
  "why": {
-  "photograph__noun": "photograph -> \"photo\" (6:21, proven: 2 recognisers + clip re-check)",
-  "stitches__noun": "stitches -> \"which\" (7:14, proven: 2 recognisers + clip re-check)",
-  "seen__verb": "seen -> \"since\" (7:52, proven: 2 recognisers + clip re-check)"
+  "thought__verb": "thought: 3/3 (par=\"said\", ctc=\"said\", zip=\"said\"); HELP? quiet voice 137.5-137.6s (\"i i\"); clip re-check missed it (2:17)",
+  "glad__adj": "glad: 3/3 (par=\"leaky\", ctc=\"ley\", zip=\"gleekie\"); RESTART; clip re-check missed it (3:26)",
+  "patch__noun": "patch: 3/3 (par=\"pitch\", ctc=\"pige\", zip=\"peach\"); clip re-check missed it (1:22)",
+  "inspected__verb": "inspected: 3/3 (par=\"expected\", ctc=\"expect\", zip=\"expected\"); clip re-check missed it (3:39)",
+  "closet__noun": "closet: 3/3 (par=\"cloud\", ctc=\"cloudt\", zip=\"clouded\"); clip re-check missed it (4:18)",
+  "shone__verb": "shone: 3/3 (par=\"sounded\", ctc=\"so\", zip=\"shun\"); clip re-check missed it (1:52)",
+  "grandmother__noun": "grandmother: 3/3 (par=\"grandma\", ctc=\"grandmather\", zip=\"grandma\"); clip re-check missed it (7:25)",
+  "stitches__noun": "stitches: 3/3 (par=\"which\", ctc=\"is\", zip=\"which\"); clip re-check missed it (7:14)"
  },
+ "queue": [
+  "miles__noun",
+  "hooray__interj",
+  "rode__verb",
+  "drown__verb",
+  "grandfather__noun",
+  "sang__verb",
+  "astronomer__noun",
+  "chocolates__noun",
+  "grandpa__noun",
+  "boat__noun",
+  "met__verb",
+  "fly__verb",
+  "carved__verb",
+  "dresses__noun",
+  "enough__adv"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "waited__verb",
+   "wanted__verb",
+   "stayed__verb",
+   "started__verb",
+   "showed__verb",
+   "smiled__verb"
+  ],
+  "why": "pattern -ed on 6 doubted words: waited, wanted, stayed, started, showed, smiled"
+ },
+ "sentence": null,
  "evidence": {
-  "photograph__noun": "a/set2_s1.mp3",
-  "stitches__noun": "a/set2_s2.mp3",
-  "seen__verb": "a/set2_s3.mp3"
- },
- "proof": {
-  "rule": "Omar Dec 15, 2026: proven words only (2 recognisers + clip re-check + real deviation)",
-  "proven": [
-   "julie's",
-   "sol",
-   "photograph",
-   "stitches",
-   "seen"
-  ],
-  "dropped_candidates": [
-   "astronomer",
-   "bennie",
-   "blizzard",
-   "boarders",
-   "boat",
-   "box",
-   "braids",
-   "brothers",
-   "bundles",
-   "buttonholes",
-   "buttons",
-   "carrying",
-   "carved",
-   "child",
-   "chocolates",
-   "closet",
-   "couldn't",
-   "day",
-   "docked",
-   "don't",
-   "dresses",
-   "drown",
-   "ellis",
-   "enough",
-   "essential",
-   "esther",
-   "even",
-   "ever",
-   "factory",
-   "families",
-   "filled",
-   "fly",
-   "fourteen",
-   "full",
-   "given",
-   "glad",
-   "goat",
-   "grandfather",
-   "grandmother",
-   "grandpa",
-   "grandpa's",
-   "hair",
-   "hard",
-   "hear",
-   "help",
-   "herman",
-   "home",
-   "hooray",
-   "hundreds",
-   "immigrate",
-   "insist",
-   "inspected",
-   "jews",
-   "join",
-   "julie",
-   "let",
-   "life",
-   "louie",
-   "matzoh",
-   "met",
-   "mighty",
-   "miles",
-   "moishe",
-   "mr",
-   "nibbling",
-   "old",
-   "passed",
-   "patch",
-   "patted",
-   "pay",
-   "pigeons",
-   "piled",
-   "precious",
-   "president",
-   "proudly",
-   "puddles",
-   "rocked",
-   "rode",
-   "roosevelt",
-   "rose",
-   "rough",
-   "russia",
-   "ruthie",
-   "sabbath",
-   "sad",
-   "sang",
-   "sat",
-   "sewed",
-   "shared",
-   "shone",
-   "showed",
-   "sick",
-   "sleds",
-   "smiled",
-   "snow",
-   "sofa",
-   "sold",
-   "started",
-   "stayed",
-   "tailor",
-   "tell",
-   "theodore",
-   "thought",
-   "through",
-   "true",
-   "truth",
-   "united",
-   "wagon",
-   "waited",
-   "wanted",
-   "watch",
-   "we'll",
-   "whose",
-   "wilson",
-   "winter",
-   "wondered",
-   "work"
-  ],
-  "old_words": [],
-  "check_page": "check-set2.html",
-  "sentences": "Dec 15: one book sentence per practice word; evidence = whole sentence"
+  "thought__verb": "a/set2_s3.mp3",
+  "glad__adj": "a/set2_s4.mp3",
+  "patch__noun": "a/set2_s1.mp3",
+  "shone__verb": "a/set2_s2.mp3",
+  "grandmother__noun": "a/set2_s6.mp3",
+  "stitches__noun": "a/set2_s5.mp3",
+  "inspected__verb": "a/set2_w_inspected.mp3",
+  "closet__noun": "a/set2_w_closet.mp3"
  },
  "nosay": [
-  "photograph__noun",
-  "stitches__noun"
+  "glad__adj",
+  "patch__noun",
+  "inspected__verb",
+  "shone__verb",
+  "grandmother__noun",
+  "stitches__noun",
+  "showed__verb",
+  "smiled__verb"
  ],
  "sentences": [
   {
-   "label": "photograph",
-   "text": "Julie’s grandfather found a photograph of a young girl and showed it to Julie.",
+   "label": "patch",
+   "text": "“9,092 miles to go, 9,092 miles, after we pass that small patch of snow we’ll have 9,091 miles to go.”",
    "words": [
-    "Julie’s",
-    "grandfather",
-    "found",
-    "a",
-    "photograph",
-    "of",
-    "a",
-    "young",
-    "girl",
-    "and",
-    "showed",
-    "it",
+    "“9,092",
+    "miles",
     "to",
-    "Julie."
+    "go,",
+    "9,092",
+    "miles,",
+    "after",
+    "we",
+    "pass",
+    "that",
+    "small",
+    "patch",
+    "of",
+    "snow",
+    "we’ll",
+    "have",
+    "9,091",
+    "miles",
+    "to",
+    "go.”"
    ],
    "hl": [
     [
-     4,
-     5,
-     10
+     11,
+     1,
+     2
     ]
    ],
    "audio": "a/set2_m1.mp3",
    "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    76.03,
+    89.18
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "photograph__noun"
+    "patch__noun"
+   ]
+  },
+  {
+   "label": "shone",
+   "text": "It shone like a shooting star when we flew over the ocean.”",
+   "words": [
+    "It",
+    "shone",
+    "like",
+    "a",
+    "shooting",
+    "star",
+    "when",
+    "we",
+    "flew",
+    "over",
+    "the",
+    "ocean.”"
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    112.29,
+    116.85
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "shone__verb"
+   ]
+  },
+  {
+   "label": "thought",
+   "text": "The boat rocked so much, I thought we would drown.",
+   "words": [
+    "The",
+    "boat",
+    "rocked",
+    "so",
+    "much,",
+    "I",
+    "thought",
+    "we",
+    "would",
+    "drown."
+   ],
+   "hl": [
+    [
+     6,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    134.65,
+    139.82
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "thought__verb"
+   ]
+  },
+  {
+   "label": "glad",
+   "text": "‘Mighty glad you could come.”",
+   "words": [
+    "‘Mighty",
+    "glad",
+    "you",
+    "could",
+    "come.”"
+   ],
+   "hl": [
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    205.03,
+    207.35
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "glad__adj"
    ]
   },
   {
@@ -224,47 +245,68 @@
     [
      2,
      0,
-     2
+     8
     ]
    ],
-   "audio": "a/set2_m2.mp3",
-   "evidence": "a/set2_s2.mp3",
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    433.89,
+    436.85
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
     "stitches__noun"
    ]
   },
   {
-   "label": "seen",
-   "text": "No one had ever seen such a beautiful child.",
+   "label": "grandmother",
+   "text": "“As soon as I met your grandmother, I wanted to marry her,” Julie’s grandfather said.",
    "words": [
-    "No",
-    "one",
-    "had",
-    "ever",
-    "seen",
-    "such",
-    "a",
-    "beautiful",
-    "child."
+    "“As",
+    "soon",
+    "as",
+    "I",
+    "met",
+    "your",
+    "grandmother,",
+    "I",
+    "wanted",
+    "to",
+    "marry",
+    "her,”",
+    "Julie’s",
+    "grandfather",
+    "said."
    ],
    "hl": [
     [
-     4,
-     1,
-     3
+     6,
+     6,
+     11
     ]
    ],
-   "audio": "a/set2_m3.mp3",
-   "evidence": "a/set2_s3.mp3",
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    443.47,
+    450.19
+   ],
    "note": "Listen, then read it. Say the red part clearly.",
    "keys": [
-    "seen__verb"
+    "grandmother__noun"
    ]
   }
  ],
- "analysis": {
-  "accuracy": 85.0,
-  "wcpm": 93
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 192,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": [
+   "photograph__noun",
+   "stitches__noun",
+   "seen__verb"
+  ]
  }
 }
