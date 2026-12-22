@@ -1,0 +1,32 @@
+{
+ "key": "constitution__noun",
+ "word": "constitution",
+ "exact_form": "constitution",
+ "headword": "constitution",
+ "part_of_speech": "noun",
+ "definition": "the most important set of rules for a country",
+ "example": "The Constitution says how the country works.",
+ "sense_note": "Meaning: the most important set of rules for a country",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "vote-7816d7"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/pics/constitution__noun.jpg",
+  "source_site": "vote-7816d7",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/constitution__noun.mp3",
+  "source_site": "vote-7816d7",
+  "voice": "remy"
+ },
+ "say": null
+}

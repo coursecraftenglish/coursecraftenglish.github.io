@@ -1,0 +1,32 @@
+{
+ "key": "winner__noun",
+ "word": "winner",
+ "exact_form": "winner",
+ "headword": "winner",
+ "part_of_speech": "noun",
+ "definition": "the person who wins",
+ "example": "The winner gets a gold medal.",
+ "sense_note": "Meaning: the person who wins",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "vote-7816d7"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/pics/winner__noun.jpg",
+  "source_site": "vote-7816d7",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/winner__noun.mp3",
+  "source_site": "vote-7816d7",
+  "voice": "remy"
+ },
+ "say": null
+}

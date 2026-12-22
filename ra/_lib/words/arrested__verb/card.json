@@ -1,0 +1,32 @@
+{
+ "key": "arrested__verb",
+ "word": "arrested",
+ "exact_form": "arrested",
+ "headword": "arrest",
+ "part_of_speech": "verb",
+ "definition": "taken away by the police",
+ "example": "The police arrested the robber.",
+ "sense_note": "Meaning: taken away by the police",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "vote-7816d7"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/pics/arrested__verb.jpg",
+  "source_site": "vote-7816d7",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/arrested__verb.mp3",
+  "source_site": "vote-7816d7",
+  "voice": "remy"
+ },
+ "say": null
+}

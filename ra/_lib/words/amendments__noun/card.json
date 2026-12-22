@@ -1,0 +1,32 @@
+{
+ "key": "amendments__noun",
+ "word": "amendments",
+ "exact_form": "amendments",
+ "headword": "amendment",
+ "part_of_speech": "noun",
+ "definition": "changes added to a set of rules",
+ "example": "The class made two amendments to our rules.",
+ "sense_note": "Meaning: changes added to a set of rules",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "vote-7816d7"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/pics/amendments__noun.jpg",
+  "source_site": "vote-7816d7",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/amendments__noun.mp3",
+  "source_site": "vote-7816d7",
+  "voice": "remy"
+ },
+ "say": null
+}

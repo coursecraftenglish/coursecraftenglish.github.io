@@ -1,0 +1,32 @@
+{
+ "key": "election__noun",
+ "word": "election",
+ "exact_form": "election",
+ "headword": "election",
+ "part_of_speech": "noun",
+ "definition": "a time when people vote to choose a leader",
+ "example": "The town has an election in May.",
+ "sense_note": "Meaning: a time when people vote to choose a leader",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "vote-7816d7"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/pics/election__noun.jpg",
+  "source_site": "vote-7816d7",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/election__noun.mp3",
+  "source_site": "vote-7816d7",
+  "voice": "remy"
+ },
+ "say": null
+}
