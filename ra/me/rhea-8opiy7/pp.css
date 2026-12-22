@@ -134,5 +134,7 @@ h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:8px}
 .coff{font-size:12.5px;color:var(--mute);margin:4px 0 0}
 
 .chunk.whole{min-width:120px}.chunk.whole .ct{font-size:27px}.chunk.turtle{margin-left:10px}.chunk.turtle .ct{font-size:25px}
-.stabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.stab{border:2px solid var(--line);background:#fffdf9;border-radius:999px;padding:5px 11px;font-size:14px;font-weight:700}.stab.on{background:#ffe15a;border-color:#f0b400}
+.stabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.stab{border:2px solid var(--line);background:#fffdf9;border-radius:999px;padding:5px 11px;font-size:14px;font-weight:700;color:#3b2f52}.stab.on{background:#ffe15a;border-color:#f0b400;color:#2b2233}
 .sent .tg{color:#e0342b;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+/* Dec 22, 2026: sentence chips readable in dark mode (white chip + near-white text before) */
+@media (prefers-color-scheme:dark){.stab{background:#2f2a3c;border-color:#4a4260;color:#f3eefc}.stab.on,.stab.done.on{background:#ffe15a;border-color:#f0b400;color:#2b2233}.stab.done{color:#e8f8ee}.sent .tg{color:#ff8a80}}
