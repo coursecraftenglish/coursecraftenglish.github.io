@@ -8,6 +8,7 @@
    as one sound (clip.mp3) + the slow turtle whole word. A part button never plays the whole word; no unclickable parts. Every practice word has an "In my reading" clip cut from the child's own
    recording (set json "evidence"), and the sentence can have the child's attempt (sentence.evidence).
    Say it = the read-along / phonics-site engine (Whisper tiny.en on the phone; no audio ever leaves the phone).
+   Dec 22, 2026 (v9): an unscored sentence recording (no check, or the scorer is off) never praises: neutral "Here is your reading..." message.
    Dec 22, 2026 (v8): Read the sentences earns stars too (all green ★★★, one pink word ★★, a few ★), shown under the sentence and on each numbered chip, counted in the set's stars.
   Stars live only in this phone's localStorage: per set, and a word with ★★★ in any set counts as mastered everywhere. */
 (async function(){
@@ -389,7 +390,7 @@ srec.onclick=function(){
       if(!heard){msg2('I didn’t hear you. Tap 🎤 Record and read it out loud.');return}
       const st=S_(sid);st.sent.n=(st.sent.n||0)+1;st.sent.t=Date.now();save();
       ready.then(r=>{
-        if(r instanceof Error||scorerOff()||!window.MT.ready()||!(S.check&&S.check.ids)){msg2('Great reading! Tap ▶ Hear yourself, then 🔊 Hear it, and compare.',true);return}
+        if(r instanceof Error||scorerOff()||!window.MT.ready()||!(S.check&&S.check.ids)){msg2('Here is your reading. Tap ▶ Hear yourself, then 🔊 Hear it, and compare.',true);return}
         msg2('Listening…');srec.disabled=true;
         return window.MT.to16k(buf).then(x=>window.MT.scoreSent(x,S.check)).then(res=>{srec.disabled=false;
           const red=res.words.map(v=>v<S.check.ok);window.__ppSent={words:res.words,red};drawSent(red);
