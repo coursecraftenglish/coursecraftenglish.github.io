@@ -1,0 +1,357 @@
+{
+ "id": "2026-12-22-vote",
+ "title": "Reading 9 · Vote!",
+ "book": "Wonders G3 Anthology (pgs. 148-151)",
+ "date": "2026-12-22",
+ "recording": "Clemence_2026-12-22",
+ "lesson": "Vote!, Reading 9",
+ "analysis": {
+  "accuracy": 55.3,
+  "wcpm": 16
+ },
+ "made": "2026-12-22",
+ "show": 8,
+ "words": [
+  "mayor__noun",
+  "rallies__noun",
+  "vote__verb",
+  "took__verb",
+  "elected__verb",
+  "decided__verb",
+  "convince__verb",
+  "constitution__noun"
+ ],
+ "why": {
+  "mayor__noun": "mayor: 3/3 (par=\"is\", ctc=\"if\", zip=\"did\"); RESTART; PAUSE 1.8s; HELP? quiet voice 68.4-68.8s (\"no\"); clip re-check missed it (1:08)",
+  "rallies__noun": "rallies: 3/3 (par=\"they\", ctc=\"-\", zip=\"had\"); RESTART; PAUSE 1.1s; clip re-check missed it (5:00)",
+  "vote__verb": "vote: 2/3 (par=\"brochure\", zip=\"broad\"); RESTART; HELP? quiet voice 93.7-94.1s (\"this to says\"); clip re-check missed it (1:36)",
+  "took__verb": "took: 2/3 (ctc=\"eight\", zip=\"could\"); RESTART; PAUSE 1.3s; HELP? quiet voice 382.7-383.2s (\"yeah poor\"); clip re-check missed it (6:23)",
+  "elected__verb": "elected: 3/3 (par=\"it\", ctc=\"it\", zip=\"it\"); RESTART; clip re-check missed it (1:06)",
+  "decided__verb": "decided: 3/3 (par=\"-\", ctc=\"-\", zip=\"tent\"); PAUSE 12.4s; HELP? quiet voice 156.6-156.9s (\"oh\"); clip re-check missed it (2:48)",
+  "convince__verb": "convince: 3/3 (par=\"come\", ctc=\"come\", zip=\"-\"); PAUSE 2.6s; HELP? quiet voice 79.1-79.9s (\"ah ah\"); clip re-check missed it (1:20)",
+  "constitution__noun": "constitution: 3/3 (par=\"-\", ctc=\"uh\", zip=\"-\"); PAUSE 16.9s; HELP? quiet voice 218.4-218.8s (\"ra\"); clip re-check missed it (3:48)"
+ },
+ "queue": [
+  "favorite__adj",
+  "trying__verb",
+  "possible__adj",
+  "decide__verb",
+  "problem__noun",
+  "marched__verb",
+  "arrested__verb",
+  "winner__noun",
+  "election__noun",
+  "amendments__noun",
+  "town__noun",
+  "books__noun",
+  "even__adv",
+  "angry__adj",
+  "protested__verb"
+ ],
+ "sound": {
+  "id": "r84-silent-e",
+  "row": 84,
+  "title": "Silent e: the vowel says its name",
+  "how": "A silent e at the end makes the vowel say its name: hop, hope; tap, tape.",
+  "tip": "The e makes no sound. Say the long vowel: m-ay-k, make.",
+  "audio": "../../_lib/sounds/r84-silent-e.mp3",
+  "big": "e",
+  "words": [
+   "vote__verb",
+   "decide__verb",
+   "suppose__verb",
+   "sometimes__adv",
+   "decided__verb",
+   "wrote__verb"
+  ],
+  "why": "pattern e on 4 doubted words: vote, strikes, decide, votes"
+ },
+ "sentence": null,
+ "evidence": {
+  "mayor__noun": "a/set2_s1.mp3",
+  "rallies__noun": "a/set2_s4.mp3",
+  "vote__verb": "a/set2_s1.mp3",
+  "took__verb": "a/set2_s6.mp3",
+  "elected__verb": "a/set2_s1.mp3",
+  "decided__verb": "a/set2_s2.mp3",
+  "convince__verb": "a/set2_s1.mp3",
+  "constitution__noun": "a/set2_s3.mp3",
+  "favorite__adj": "a/set2_q_favorite.mp3",
+  "trying__verb": "a/set2_q_trying.mp3",
+  "possible__adj": "a/set2_q_possible.mp3",
+  "decide__verb": "a/set2_q_decide.mp3",
+  "problem__noun": "a/set2_q_problem.mp3",
+  "marched__verb": "a/set2_q_marched.mp3",
+  "arrested__verb": "a/set2_q_arrested.mp3",
+  "winner__noun": "a/set2_q_winner.mp3",
+  "election__noun": "a/set2_q_election.mp3",
+  "amendments__noun": "a/set2_q_amendments.mp3",
+  "town__noun": "a/set2_q_town.mp3",
+  "books__noun": "a/set2_q_books.mp3",
+  "even__adv": "a/set2_q_even.mp3",
+  "angry__adj": "a/set2_q_angry.mp3",
+  "protested__verb": "a/set2_q_protested.mp3"
+ },
+ "nosay": [
+  "amendments__noun",
+  "angry__adj",
+  "arrested__verb",
+  "constitution__noun",
+  "convince__verb",
+  "decide__verb",
+  "decided__verb",
+  "elected__verb",
+  "election__noun",
+  "favorite__adj",
+  "marched__verb",
+  "mayor__noun",
+  "possible__adj",
+  "protested__verb",
+  "rallies__noun",
+  "suppose__verb",
+  "town__noun",
+  "vote__verb",
+  "winner__noun"
+ ],
+ "sentences": [
+  {
+   "label": "mayor · vote · elected · convince",
+   "text": "If someone wants to be elected mayor, she needs to convince as many people as possible to vote for her!",
+   "words": [
+    "If",
+    "someone",
+    "wants",
+    "to",
+    "be",
+    "elected",
+    "mayor,",
+    "she",
+    "needs",
+    "to",
+    "convince",
+    "as",
+    "many",
+    "people",
+    "as",
+    "possible",
+    "to",
+    "vote",
+    "for",
+    "her!"
+   ],
+   "hl": [
+    [
+     6,
+     2,
+     5
+    ],
+    [
+     17,
+     0,
+     4
+    ],
+    [
+     5,
+     0,
+     7
+    ],
+    [
+     10,
+     2,
+     7
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    60.39,
+    98.66
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "mayor__noun",
+    "vote__verb",
+    "elected__verb",
+    "convince__verb"
+   ]
+  },
+  {
+   "label": "decided",
+   "text": "But sometimes the winner of an election is decided by just a few votes.",
+   "words": [
+    "But",
+    "sometimes",
+    "the",
+    "winner",
+    "of",
+    "an",
+    "election",
+    "is",
+    "decided",
+    "by",
+    "just",
+    "a",
+    "few",
+    "votes."
+   ],
+   "hl": [
+    [
+     8,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    137.87,
+    176.88
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "decided__verb"
+   ]
+  },
+  {
+   "label": "constitution",
+   "text": "When this country began, the Founding Fathers wrote a constitution.",
+   "words": [
+    "When",
+    "this",
+    "country",
+    "began,",
+    "the",
+    "Founding",
+    "Fathers",
+    "wrote",
+    "a",
+    "constitution."
+   ],
+   "hl": [
+    [
+     9,
+     0,
+     12
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    209.31,
+    229.9
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "constitution__noun"
+   ]
+  },
+  {
+   "label": "rallies",
+   "text": "They held rallies and made speeches.",
+   "words": [
+    "They",
+    "held",
+    "rallies",
+    "and",
+    "made",
+    "speeches."
+   ],
+   "hl": [
+    [
+     2,
+     1,
+     6
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    294.68,
+    305.08
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "rallies__noun"
+   ]
+  },
+  {
+   "label": "read smoothly",
+   "text": "They marched, were arrested, and went on hunger strikes.",
+   "words": [
+    "They",
+    "marched,",
+    "were",
+    "arrested,",
+    "and",
+    "went",
+    "on",
+    "hunger",
+    "strikes."
+   ],
+   "hl": [],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    308.68,
+    339.5
+   ],
+   "note": "Listen, then read it smoothly, without stopping.",
+   "keys": []
+  },
+  {
+   "label": "took",
+   "text": "But it took many years, four amendments to the Constitution, and several new laws before all citizens, 18 years or older, were allowed to vote.",
+   "words": [
+    "But",
+    "it",
+    "took",
+    "many",
+    "years,",
+    "four",
+    "amendments",
+    "to",
+    "the",
+    "Constitution,",
+    "and",
+    "several",
+    "new",
+    "laws",
+    "before",
+    "all",
+    "citizens,",
+    "18",
+    "years",
+    "or",
+    "older,",
+    "were",
+    "allowed",
+    "to",
+    "vote."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    374.02,
+    429.68
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "took__verb"
+   ]
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 95,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": []
+ }
+}
