@@ -8,7 +8,8 @@
    as one sound (clip.mp3) + the slow turtle whole word. A part button never plays the whole word; no unclickable parts. Every practice word has an "In my reading" clip cut from the child's own
    recording (set json "evidence"), and the sentence can have the child's attempt (sentence.evidence).
    Say it = the read-along / phonics-site engine (Whisper tiny.en on the phone; no audio ever leaves the phone).
-   Stars live only in this phone's localStorage: per set, and a word with ★★★ in any set counts as mastered everywhere. */
+   Dec 22, 2026 (v8): Read the sentences earns stars too (all green ★★★, one pink word ★★, a few ★), shown under the sentence and on each numbered chip, counted in the set's stars.
+  Stars live only in this phone's localStorage: per set, and a word with ★★★ in any set counts as mastered everywhere. */
 (async function(){
 'use strict';
 const $=id=>document.getElementById(id);
@@ -48,6 +49,10 @@ function sayItem(k){if(D&&D.nosay&&D.nosay.indexOf(k)>=0)return Promise.resolve(
 const pic=k=>LIB+k+'/picture.jpg', clip=k=>LIB+k+'/clip.mp3';
 const label=k=>k.split('__')[0].replace(/_/g,' ');
 const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+function sentList(d){const L=(d.sentences||[]).slice();if(d.sentence&&!L.some(x=>x.text===d.sentence.text))L.push(d.sentence);return L.filter(x=>x.check&&x.check.ids)}
+const sentId=x=>x.text;
+const sentBest=(id,x)=>{const st=P.s[id];return (st&&st.sent&&st.sent.b&&st.sent.b[sentId(x)])||0};
+function sentStarsN(red){const n=red.filter(Boolean).length,L=red.length;return n===0?3:n===1?2:(n<=Math.max(2,Math.round(L*0.25))?1:0)}   // Dec 22 (Omar): stars for Read the sentences: all green = ★★★, one pink word = ★★, a few = ★
 function setKeys(d){return d.words.concat(d.sound?d.sound.words:[]).filter((k,i,a)=>a.indexOf(k)===i)}
 
 /* ---------- views ---------- */
@@ -67,7 +72,7 @@ async function openSet(id){
   S_(id);drawSetPage();window.scrollTo(0,0)}
 
 /* ---------- home ---------- */
-function setProgress(id,d){const ks=setKeys(d);const got=ks.reduce((a,k)=>a+bestIn(id,k),0);return {got,max:ks.length*3,mast:ks.filter(mastered).length,n:ks.length}}
+function setProgress(id,d){const ks=setKeys(d),sl=sentList(d);const got=ks.reduce((a,k)=>a+bestIn(id,k),0)+sl.reduce((a,x)=>a+sentBest(id,x),0);return {got,max:(ks.length+sl.length)*3,mast:ks.filter(mastered).length,n:ks.length,sents:sl.length,sentDone:sl.filter(x=>sentBest(id,x)>=3).length}}
 function drawHome(){const L=$('setlist');L.innerHTML='';
   SETS.forEach((s,i)=>{const a=document.createElement('a');a.className='setc'+(i===0?' new':'');a.href='#set='+s.id;
     a.innerHTML='<span class="sn">'+(SETS.length-i)+'</span><span class="sb"><span class="st"></span><span class="sd"></span><span class="sp"><span class="sbar"><i></i></span><span class="ss"></span></span></span><span class="go" aria-hidden="true">›</span>';
@@ -108,10 +113,15 @@ let SL=[];   // Dec 15 (Omar): one sentence per practice word (the book sentence
 function drawSetPage(){redraw();SL=(D.sentences||[]).slice();if(D.sentence&&!SL.some(x=>x.text===D.sentence.text))SL.push(D.sentence);
   const tb=$('stabs');tb.innerHTML='';tb.hidden=SL.length<2;
   const h=$('secSent').querySelector('h2 .ttl');if(h)h.textContent=SL.length>1?'Read the sentences':'Read it smoothly';
-  SL.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.className='stab';b.textContent=(i+1)+(x.label?' · '+x.label:'');b.onclick=()=>pickSent(i);tb.appendChild(b)});
+  SL.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.className='stab';b.onclick=()=>pickSent(i);tb.appendChild(b)});drawTabs();
   pickSent(0)}
+function drawTabs(){document.querySelectorAll('#stabs .stab').forEach((b,i)=>{const x=SL[i];if(!x)return;const n=x.check&&x.check.ids?sentBest(SID,x):-1;
+  b.innerHTML='';b.appendChild(document.createTextNode((i+1)+(x.label?' · '+x.label:'')));b.classList.toggle('done',n>=3);
+  if(n>=0){const sp=document.createElement('span');sp.className='tst';sp.innerHTML=' '+starsHTML(n);sp.setAttribute('aria-label',n+' of 3 stars');b.appendChild(sp)}})}
+function drawSentStars(n,best){const el=$('sst');if(!el)return;if(n==null){el.innerHTML=best>0?'<span class="lbl">Best: </span>'+starsHTML(best):'';el.className='st3 sst'+(best>0?' best':'');return}
+  el.className='st3 sst';el.innerHTML=starsHTML(n);el.setAttribute('aria-label',n+' of 3 stars')}
 function pickSent(i){if(rec)rec.stop();stopAll();S=SL[i];document.querySelectorAll('#stabs .stab').forEach((b,j)=>b.classList.toggle('on',j===i));
-  $('snote').textContent=S.note||'';drawSent(null);msg2('');sme.hidden=true;sentRec=null;$('shear').hidden=!S.audio;
+  $('snote').textContent=S.note||'';drawSent(null);msg2('');sme.hidden=true;sentRec=null;$('shear').hidden=!S.audio;drawSentStars(null,S.check&&S.check.ids?sentBest(SID,S):0);
   const se=$('sev');if(se){se.hidden=!S.evidence;se.onclick=()=>{if(S.evidence)playEv(se,S.evidence)}}}
 $('back').onclick=$('back2').onclick=e=>{e.preventDefault();location.hash='';if(location.hash)location.hash='';showHome()};
 
@@ -353,6 +363,8 @@ function feedback(res,item,pr){
 $('splay').onclick=()=>{if(D&&D.sound)play(D.sound.audio,1)};
 
 /* ---------- sentence ---------- */
+(function(){if(!document.getElementById('sst')){const m=document.getElementById('smsg2');if(m){const d=document.createElement('div');d.className='st3 sst';d.id='sst';m.parentNode.insertBefore(d,m)}}
+  const st=document.createElement('style');st.textContent='.sst{font-size:34px;margin-top:4px}.sst.best{font-size:20px}.sst .lbl{font-size:14px;color:var(--ink,#5b5170);font-weight:700;vertical-align:middle} .stab .tst{font-size:13px;color:var(--gold);letter-spacing:-1px}.stab .tst .e{color:#d8cfbf}.stab.done{background:#e8f8ee;border-color:#7fd3a0}.stab.done.on{background:#ffe15a;border-color:#f0b400} @media (prefers-color-scheme:dark){.stab .tst .e{color:#555}.stab.done{background:#1f3a2b;border-color:#2f7a4d}}';document.head.appendChild(st)})();   // v8: stars box + styles added here, so index.html and pp.css stay unchanged
 let S=null;const srec=$('srec'),sme=$('sme'),smsg2=$('smsg2');let sentRec=null,sentStarting=false;
 function drawSent(red){const el=$('stext');el.innerHTML='';const ws=S.check&&S.check.words?S.check.words:S.words;const hl=S.hl||[];
   ws.forEach((w,i)=>{if(i&&!/[\u2014-]$/.test(ws[i-1]))el.appendChild(document.createTextNode(' '));const s=document.createElement('span');s.className='wd'+(red==null?'':red[i]?' bad':' ok');
@@ -365,7 +377,7 @@ srec.onclick=function(){
   if(rec){rec.stop();return}
   stopAll();loadEl=$('sload2');
   if(sentStarting){msg2('Waiting for the microphone… If a question is showing, tap “Allow”.');return}
-  unlockAudio();drawSent(null);msg2('');
+  unlockAudio();drawSent(null);msg2('');drawSentStars(null,0);
   if(!hasGUM()){msg2(micMessage(new Error('nomic'),'🎤 Record'));return}
   sentStarting=true;prefetchEngine();const sid=SID;
   askMic(()=>msg2('Waiting for the microphone… If a question is showing, tap “Allow”.')).then(s=>{sentStarting=false;
@@ -381,9 +393,13 @@ srec.onclick=function(){
         msg2('Listening…');srec.disabled=true;
         return window.MT.to16k(buf).then(x=>window.MT.scoreSent(x,S.check)).then(res=>{srec.disabled=false;
           const red=res.words.map(v=>v<S.check.ok);window.__ppSent={words:res.words,red};drawSent(red);
-          const nRed=red.filter(Boolean).length;
-          if(!nRed){st.sent.ok=(st.sent.ok||0)+1;save();msg2('Smooth and clear! 🎉 Tap ▶ Hear yourself.',true)}
+          const nRed=red.filter(Boolean).length,n=sentStarsN(red);drawSentStars(n);fx(n);
+          st.sent.b=st.sent.b||{};const sk=sentId(S),was=st.sent.b[sk]||0;
+          if(n>was){st.sent.b[sk]=n;if(n>=3)toast('⭐ Sentence mastered! Great reading!',2600)}
+          if(!nRed){st.sent.ok=(st.sent.ok||0)+1;msg2('Smooth and clear! 🎉 Tap ▶ Hear yourself.',true)}
+          else if(n===2)msg2('Almost! Practice the pink word, then read the whole sentence again for ★★★.');
           else msg2('Nice reading! Practice the pink word'+(nRed>1?'s':'')+', then read the whole sentence again.');
+          save();if(sid===SID){drawTabs();drawMine()}
         }).catch(()=>{srec.disabled=false;msg2('Tap ▶ Hear yourself, then 🔊 Hear it, and compare.')})})},12,2.0)},
   e=>{sentStarting=false;msg2(micMessage(e,'🎤 Record'))})};
 
@@ -416,7 +432,7 @@ function makePicture(){
     x.textAlign='left';y+=84});
   y=mastWall(x,W,y+30,m);
   x.fillStyle='#2b2340';x.font='36px '+FONT;
-  y=wrap(x,'Sentence practice: '+(st.sent.n?('read '+st.sent.n+' time'+(st.sent.n>1?'s':'')+(st.sent.ok?', smooth '+st.sent.ok+'×':'')):'not yet'),70,y+10,W-140,46);
+  y=wrap(x,'Sentences: '+(pr.sents?(pr.sentDone+' of '+pr.sents+' with ★★★'+(st.sent.n?' · read '+st.sent.n+' time'+(st.sent.n>1?'s':''):'')):(st.sent.n?('read '+st.sent.n+' time'+(st.sent.n>1?'s':'')):'not yet')),70,y+10,W-140,46);
   x.textAlign='center';x.fillStyle='#7b5cff';x.font='600 32px '+FONT;x.fillText('For Teacher Omar · CourseCraft English',W/2,H-40);
   return c}
 async function makeAllPicture(){
@@ -449,7 +465,7 @@ window.__ppScore=async function(url,k){window.RA_MT_BASE=ENGINE_BASE;await prefe
 window.__ppShow=async function(k,res){await openCard(k);const item=await sayItem(k);showResult(k,item,res);meb.hidden=false};
 window.__ppSentScore=async function(url){await prefetchEngine();await window.MT.load();const ab=await (await fetch(url)).arrayBuffer();const ctx=new (window.AudioContext||window.webkitAudioContext)();
   const buf=await new Promise((res,rej)=>{const p=ctx.decodeAudioData(ab,res,rej);if(p&&p.then)p.then(res,rej)});const x=await window.MT.to16k(buf);const r=await window.MT.scoreSent(x,S.check);
-  const red=r.words.map(v=>v<S.check.ok);drawSent(red);return {words:r.words,red}};
+  const red=r.words.map(v=>v<S.check.ok);drawSent(red);const n=sentStarsN(red);drawSentStars(n);return {words:r.words,red,stars:n}};
 window.__ppState=()=>JSON.parse(JSON.stringify(P));
 
 route();
