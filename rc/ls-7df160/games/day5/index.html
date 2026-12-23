@@ -146,6 +146,34 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 @keyframes flash{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}20%{transform:translate(-50%,-50%) scale(1.1);opacity:1}35%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 .shake{animation:shake .45s}
+/* ---------- ALL WRITE, THEN SHOW (shared) */
+.opt.mode{border:2px solid var(--p);background:var(--soft)}
+.turnbar.team{border-color:var(--p);background:linear-gradient(90deg,#fff,var(--soft))}
+.turnbar .avs{display:flex;flex:0 0 auto}
+.turnbar .avs .av{width:46px;height:46px;flex:0 0 46px;margin-right:-12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--pc);animation:pop .3s}
+.turnbar .avs .av:last-child{margin-right:4px}
+.wsteps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.wsteps span{display:inline-flex;align-items:center;gap:6px;background:#ffffff2a;border:2px solid #ffffff44;color:inherit;border-radius:999px;padding:3px 12px 3px 4px;font-weight:900;font-size:14px;opacity:.75}
+.wsteps span i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--p);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px}
+.wsteps span i svg{width:14px;height:14px}
+.wsteps span.on{opacity:1;background:var(--p);border-color:#fff;color:#fff;box-shadow:0 3px 0 #0003}
+.wsteps span.done{opacity:.95}
+.tickbox{background:#fff;color:var(--ink);border-radius:18px;padding:12px 14px;margin-top:12px;box-shadow:0 8px 20px #0003;animation:pop .3s}
+.tkl{font-weight:900;color:var(--p);font-size:17px;margin-bottom:8px}
+.ticks{display:flex;gap:8px;flex-wrap:wrap}
+.tk{display:flex;align-items:center;gap:8px;border:3px solid var(--pc);background:#fff;border-radius:16px;padding:6px 10px 6px 6px;font-size:18px;font-weight:900;color:var(--ink);transition:all .15s;min-width:140px}
+.tk .av{width:38px;height:38px;flex:0 0 38px}
+.tk b{flex:1;text-align:left}
+.tk i{width:28px;height:28px;border-radius:8px;border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;color:#fff}
+.tk i svg{width:20px;height:20px}
+.tk.on{background:var(--pc);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0003}
+.tk.on i{background:#fff;color:var(--pc);border-color:#fff}
+.tkc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:14px}
+.gclock{text-align:center}
+.gclock .gct{font-size:44px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--p);line-height:1}
+.gclock.low .gct{color:#d64545;animation:pulse 1s infinite}
+.gclock.off .gct{color:#bbb}
+.gclock .muted{font-size:13px;margin-top:4px}
 @media (max-width:900px){
  .gamegrid{grid-template-columns:1fr}
  .side{position:static}
@@ -172,6 +200,9 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
  .sbr .pts{font-size:24px}
  .sbr .nm{font-size:16px}
  .sbr .av{width:36px;height:36px;flex-basis:36px}
+ .turnbar .avs .av{width:34px;height:34px;flex-basis:34px}
+ .tk{min-width:0;font-size:16px}
+ .tk .av{width:30px;height:30px;flex-basis:30px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
@@ -240,6 +271,9 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 @keyframes douse{0%{transform:scale(1)}50%{transform:scale(.6) skewX(10deg);opacity:.8}100%{transform:scale(0);opacity:0}}
 @media (max-width:700px){.d5grid{grid-template-columns:70px minmax(0,1fr) 64px;gap:8px}.power{width:52px}.power i{height:20px}.spkw{width:60px}.flames i{width:48px;height:40px}.mt small{display:none}.mhead{font-size:20px}}
 @media (max-width:480px){.d5grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.centre{grid-column:1/-1;order:-1}.meterbox{flex-direction:row;flex-wrap:wrap;justify-content:center}.power{flex-direction:row-reverse;flex-wrap:wrap;justify-content:center;width:auto}.power i{width:18px!important;height:26px!important}.power::before{display:none}.power i{width:22px;height:30px}.flames{flex-direction:row-reverse}.flames i{width:26px;height:30px}.flames span{display:none}.spkw{width:44px}}
+.arcade .tickbox{margin:12px 0 0}
+.arcade .tk{color:var(--ink)}
+.arcade .tk.on{color:#fff}
 
 </style>
 </head>
@@ -256,16 +290,17 @@ const CFG={day:5,name:'Beat the Blaze!',page:20,maxPlayers:5,
  hook:'A small fire has started in the camp kitchen! Work as ONE team. Charge the Sonic Speaker to full power before the Flame Meter is full.',
  solo:'the child and the teacher are the team and take turns. The teacher "forgets" some answers.',
  soloPartner:{name:'Teacher Omar',color:'#1a3a8f',av:'teacher'},
- five:'strict turn order. "Combine!" is the only time players may help each other.',
- options:n=>`<div class="opt">Flames allowed: <span class="seg" data-opt="flames"><button data-v="6" class="on">6 (normal)</button><button data-v="5">5 (harder)</button></span></div>
+ five:'everyone writes every mission, so nobody waits. "Combine!" is the only time players may help each other.',
+ options:n=>`${Core.modeOpt(n)}<div class="opt">Flames allowed: <span class="seg" data-opt="flames"><button data-v="6" class="on">6 (normal)</button><button data-v="5">5 (harder)</button></span></div>
   <div class="opt">Strong group: <span class="seg" data-opt="kw"><button data-v="0" class="on">normal</button><button data-v="1">FORCE FIELD needs a key word</button></span></div>`,
  howto:`<div class="note" style="margin:0 0 8px"><b>Say aloud first:</b> this is a story game. We never play with fire, and nobody makes loud sounds near ears (student book p. 34).</div>
- <ol><li>Take turns. Roll the dice to find your mission type: 1-2 DIRECT IT, 3-4 FORCE FIELD, 5-6 WHAT IF?</li>
- <li>The teacher reads the mission. Answer in a full sentence within 20 seconds.</li>
- <li>Good answer? Everybody colours 1 POWER bar.</li>
- <li>Wrong, or no answer in time? Everybody colours 1 FLAME (then the teacher gives the answer).</li>
- <li><b>Combine!</b> Once in the game, the team may shout "Combine!" before answering and discuss the answer together for 30 seconds.</li>
- <li>10 power bars before 6 flames = the fire is extinguished. The whole team wins! At the end, write the best answer in the TEAM LOG.</li></ol>`};
+ <div class="note" style="margin:0 0 8px"><b>All write, then show (default).</b> Everyone writes an answer. If most answers are right, add 1 POWER bar; otherwise add 1 FLAME.</div>
+ <ol><li>Roll the dice to find the mission type: 1-2 DIRECT IT, 3-4 FORCE FIELD, 5-6 WHAT IF? (The players take turns to roll.)</li>
+ <li>The teacher reads the mission. <b>Everyone writes</b> the answer in a full sentence. Pens down, then <b>everyone shows</b> it together.</li>
+ <li>The teacher ticks every right answer. <b>Most answers right</b> (more than half)? Everybody colours 1 POWER bar. If not, everybody colours 1 FLAME (then the teacher gives the answer).</li>
+ <li><b>Combine!</b> Once in the game, the team may shout "Combine!" and discuss the answer together for 30 seconds before writing.</li>
+ <li>10 power bars before 6 flames = the fire is extinguished. The whole team wins! At the end, write the best answer in the TEAM LOG.</li></ol>
+ <p style="margin:10px 0 4px"><b>One player at a time</b> (choose it on the start screen): players take turns, roll and answer aloud within 20 seconds. Good answer = 1 POWER; wrong or no answer in time = 1 FLAME.</p>`};
 
 /* ===== Teacher Omar's Discovery Camp - shared game core (inlined into every game) ===== */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
@@ -454,6 +489,18 @@ const Core={S:null,undoStack:[],
   const R=rank||this.ranking();
   modal(`${CFG.trophy||TROPHY}<h2>${title}</h2><p style="font-size:20px;margin:0">${sub||''}</p><div class="rank">${R.map((p,k)=>`<div class="sbr ${k==0?'on':''}" style="--pc:${p.color}"><div style="font-weight:900;width:26px;font-size:20px">${k+1}</div><div class="av">${avatar(p)}</div><div class="mid"><div class="nm">${esc(p.name)}</div></div><div class="pts">${pts?pts(p):p.score}</div></div>`).join('')}</div><div class="ctl" style="justify-content:center">${extraBtns}<button class="b big" data-m="_again">${ICON.reset} ${again}</button><button class="b ghost" data-m="_players">${ICON.people} New players</button></div>`,{cls:'win'})}
 };
+/* ---------- ALL WRITE, THEN SHOW helpers (shared by Days 1, 3, 4, 5, 6) */
+Object.assign(Core,{
+ andList(a){return a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:(a[0]||'')},
+ modeOpt(n){return n>1?`<div class="opt mode">How do they answer? <span class="seg" data-opt="mode"><button data-v="all" class="on">All write, then show</button><button data-v="turn">One player at a time</button></span></div>`:''},
+ isAll(S,o){return S.players.filter(p=>!p.bot).length>1&&(o.mode||'all')==='all'},
+ teambar(label,big,extra=''){const S=this.S;return `<div class="turnbar team"><div class="avs">${S.players.map(p=>`<div class="av" style="--pc:${p.color}">${avatar(p)}</div>`).join('')}</div><div class="who"><small>${label}</small>${big||'Everyone writes!'}</div><div class="sp"></div>${extra}<div id="tmr"></div><div class="tctl"><button class="b sm alt" id="tStart" title="Start the timer">${ICON.play}</button><button class="b sm ghost" id="tStop" title="Stop the timer">${ICON.pause}</button></div></div>`},
+ writeSteps(step){const L=['Everyone writes','Show together','Teacher marks'];return `<div class="wsteps">${L.map((l,i)=>`<span class="${i<step?'done':''} ${i===step?'on':''}"><i>${i<step?ICON.check:i+1}</i>${l}</span>`).join('')}</div>`},
+ tickRow(ticks,idxs,{label='Tick every player who got it right',note=''}={}){const S=this.S;
+  return `<div class="tickbox"><div class="tkl">${label}</div><div class="ticks">${idxs.map(i=>{const p=S.players[i],on=ticks.includes(i);return `<button class="tk ${on?'on':''}" data-tk="${i}" style="--pc:${p.color}" aria-pressed="${on}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b><i>${on?ICON.check:''}</i></button>`}).join('')}</div><div class="tkc"><button class="b sm ghost" data-tkall="1">All right</button><button class="b sm ghost" data-tkall="0">Clear</button>${note?`<span class="muted">${note}</span>`:''}</div></div>`},
+ bindTicks(ticks,idxs,after){$$('[data-tk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.tk,k=ticks.indexOf(i);if(k>=0){ticks.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12})}else{ticks.push(i);SFX.tone(880,.09,{type:'triangle',vol:.15})}after()});
+  $$('[data-tkall]').forEach(b=>b.onclick=()=>{ticks.length=0;if(b.dataset.tkall==='1')idxs.forEach(i=>ticks.push(i));SFX.pop();after()})}
+});
 Modal._no=()=>{};
 document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo();const a=e.target.closest('.ansbtn');if(a){const t=a.nextElementSibling;t.hidden=!t.hidden;a.innerHTML=t.hidden?ICON.eye+' '+a.dataset.lbl:'Hide answer';if(!t.hidden)SFX.reveal()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
@@ -488,45 +535,60 @@ const FLAMEP='M50 6 C60 28 82 42 82 66 A32 32 0 0 1 18 66 C18 50 28 40 34 28 C37
 function speakerSVG(cls=''){return `<svg viewBox="0 0 120 120" class="spk ${cls}"><rect x="18" y="30" width="44" height="60" rx="10" fill="#263238" stroke="#90caf9" stroke-width="3"/><circle cx="40" cy="70" r="14" fill="#546e7a" stroke="#90caf9" stroke-width="3"/><circle cx="40" cy="70" r="5" fill="#90caf9"/><circle cx="40" cy="44" r="6" fill="#546e7a" stroke="#90caf9" stroke-width="2"/><rect x="30" y="90" width="20" height="18" rx="4" fill="#37474f"/>${[0,1,2].map(i=>`<path class="ring r${i}" d="M${70+i*14} ${48-i*8} A${24+i*12} ${24+i*12} 0 0 1 ${70+i*14} ${92+i*8}" stroke="#4fc3f7" stroke-width="5" fill="none" stroke-linecap="round"/>`).join('')}</svg>`}
 const Game={
  init(S,o){S.maxF=+(o.flames||6);S.kw=o.kw==='1';S.power=0;S.flames=0;S.decks={};for(const k in DECK)S.decks[k]={order:shuffle([...Array(8).keys()]),pos:0};
-  S.cur=null;S.phase='safety';S.combine=0;S.comboNow=false;S.roll=0;S.last=null;S.players.forEach(p=>{p.score=0})},
+  S.cur=null;S.phase='safety';S.combine=0;S.comboNow=false;S.roll=0;S.last=null;S.players.forEach(p=>{p.score=0});S.mode=Core.isAll(S,o)?'all':'turn';S.ticks=[];S.resTxt=''},
+ over(S){return S.power>=10||S.flames>=S.maxF},
+ need(S){return Math.floor(S.players.length/2)+1},
  render(){const S=Core.S,p=S.players[S.turn];let h='';
-  h+=Core.turnbar(p,S.comboNow?'COMBINE! The whole team':'It\'s your turn',`<button class="b alt combo" id="combo" ${S.combine||S.phase!=='mission'?'disabled':''}>${S.combine?'Combine! used':'Combine!'}</button>`);
+  const all=S.mode==='all';
+  if(all)h+=Core.teambar(S.phase==='roll'?`${esc(p.name)} rolls for the team`:S.comboNow&&S.phase==='mission'?'COMBINE! Discuss for 30 seconds, then write':'All write, then show',S.phase==='mark'?'Show together!':S.phase==='mission'?'Everyone writes!':'One team!',`<button class="b alt combo" id="combo" ${S.combine||S.phase!=='mission'?'disabled':''}>${S.combine?'Combine! used':'Combine!'}</button>`);
+  else h+=Core.turnbar(p,S.comboNow?'COMBINE! The whole team':'It\'s your turn',`<button class="b alt combo" id="combo" ${S.combine||S.phase!=='mission'?'disabled':''}>${S.combine?'Combine! used':'Combine!'}</button>`);
   h+=`<div class="stage arcade"><div class="safety">Story game: we never play with fire, and nobody makes loud sounds near ears (p. 34).</div><div class="d5grid">`;
   h+=`<div class="meterbox"><div class="mlbl">POWER</div><div class="power">${[...Array(10)].map((_,i)=>`<i class="${9-i<S.power?'on':''}"><span>${10-i}</span></i>`).join('')}</div><div class="spkw">${speakerSVG(S.power?'live':'')}</div><div class="mfoot">${S.power}/10</div></div>`;
   h+=`<div class="centre">`;
   if(S.phase==='safety'){h+=`<div class="intro"><div class="alarm">KITCHEN FIRE ALERT!</div><p>Work as ONE team. Charge the Sonic Speaker to <b>10 POWER</b> before the Flame Meter reaches <b>${S.maxF} FLAMES</b>.</p><p class="sl">Teacher, say aloud: <b>This is a story game. We never play with fire, and nobody makes loud sounds near ears.</b></p><button class="b big" id="begin">${ICON.play} Start the mission</button></div>`}
   if(S.phase==='roll'){h+=`<div class="dicebox"><div id="die" class="die">${dieSVG(S.roll||5)}</div><button class="b big" id="roll">Roll the dice</button></div><div class="mtypes">${['direct','force','whatif'].map((k,i)=>`<div class="mt" style="--c:${DECK[k].c}"><span class="dd">${dieSVG(2*i+1,'#fff')}${dieSVG(2*i+2,'#fff')}</span><b>${DECK[k].name}</b><small>${DECK[k].line}</small></div>`).join('')}</div>`}
-  if(S.phase==='mission'||S.phase==='after'){const d=DECK[S.cur.type],q=d.q[S.cur.i];
+  if(S.phase==='mission'||S.phase==='after'||S.phase==='mark'){const d=DECK[S.cur.type],q=d.q[S.cur.i];
    h+=`<div class="mcard" style="--c:${d.c}"><div class="mhead"><span class="dd1">${dieSVG(S.roll,'#fff')}</span>${d.name}<small>${d.line}</small></div><div class="mq">${q[0]}</div><span class="starter">${d.st}</span>${S.kw&&S.cur.type==='force'?'<div class="kwnote">Strong group: use a key word! force · pressure · generate · combine · direct · oxygen · extinguish</div>':''}
     ${S.phase==='after'?`<div class="anstext">${S.cur.type==='whatif'?'Sample: ':''}<b>${q[1]}</b> (${q[2]})</div>`:Core.answer(`${S.cur.type==='whatif'?'Accept any prediction with a reason that fits the science. Sample: ':''}<b>${q[1]}</b> (${q[2]})`)}</div>`;
-   if(S.phase==='mission')h+=`<div class="ctl center"><button class="b ok big" id="good">${ICON.check} Good answer</button><button class="b no big" id="bad">${ICON.cross} Wrong / time up</button></div>`;
-   else h+=`<div class="res ${S.last}">${S.last==='good'?'+1 POWER!':'+1 FLAME!'}</div><div class="ctl center"><button class="b big" id="next">${ICON.next} Next player</button></div>`}
+   if(all&&S.phase==='mission')h+=`<div class="ctl center"><button class="b big" id="showW">${ICON.eye} Pens down: show together!</button></div>`;
+   else if(all&&S.phase==='mark'){const nd=this.need(S);h+=Core.tickRow(S.ticks,S.players.map((_,i)=>i),{label:`Tick every right answer · ${nd} of ${S.players.length} needed for POWER`})+`<div class="ctl center"><button class="b big ${S.ticks.length>=nd?'ok':'no'}" id="check">${S.ticks.length>=nd?ICON.check:ICON.cross} ${S.ticks.length} of ${S.players.length} right: ${S.ticks.length>=nd?'+1 POWER':'+1 FLAME'}</button></div>`}
+   else if(all&&S.phase==='after')h+=`<div class="res ${S.last}">${S.resTxt}</div><div class="ctl center">${this.over(S)?'':`<button class="b big" id="next">${ICON.next} Next mission</button>`}</div>`;
+   else if(S.phase==='mission')h+=`<div class="ctl center"><button class="b ok big" id="good">${ICON.check} Good answer</button><button class="b no big" id="bad">${ICON.cross} Wrong / time up</button></div>`;
+   else h+=`<div class="res ${S.last}">${S.last==='good'?'+1 POWER!':'+1 FLAME!'}</div><div class="ctl center">${this.over(S)?'':`<button class="b big" id="next">${ICON.next} Next player</button>`}</div>`}
   h+=`</div>`;
   h+=`<div class="meterbox"><div class="mlbl fl">FLAMES</div><div class="flames">${[...Array(6)].map((_,i)=>{const k=5-i;const dis=k>=S.maxF;return `<i class="${k<S.flames?'on':''} ${dis?'dis':''}"><svg viewBox="0 0 100 100"><path d="${FLAMEP}"/></svg><span>${k+1}</span></i>`}).join('')}</div><div class="mfoot">${S.flames}/${S.maxF}</div></div>`;
   h+=`</div></div>`;
-  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Team</h3>${Core.scoreboard({sub:p=>'good answers'})}</div>
-   <div class="panel">${Core.undoRow()}<div class="ctl"><button class="b ghost sm" id="skip">${ICON.next} Skip to next player</button></div></div>
+  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Team</h3>${Core.scoreboard({active:all?-1:S.turn,sub:p=>'good answers'})}</div>
+   <div class="panel">${Core.undoRow()}<div class="ctl"><button class="b ghost sm" id="skip">${ICON.next} ${all?'Skip this mission':'Skip to next player'}</button></div></div>
    <div class="panel"><h3>Mission decks</h3><div class="decks">${Object.keys(DECK).map(k=>`<div><b style="color:${DECK[k].c}">${DECK[k].name}</b> ${8-S.decks[k].pos} left</div>`).join('')}</div></div>`;
   $('#game').innerHTML=`<div class="gamegrid"><div>${h}</div><div class="side">${side}</div></div>`;
-  Core.refreshUndo();Core.mountTimer(S.comboNow?30:20,()=>{$('#bad')&&$('#bad').classList.add('shake')});this.bind()},
+  Core.refreshUndo();Core.mountTimer(all?(S.comboNow?75:45):S.comboNow?30:20,()=>{$('#bad')&&$('#bad').classList.add('shake')});this.bind()},
  bind(){const S=Core.S;
   $('#begin')&&($('#begin').onclick=()=>{Core.push('start');S.phase='roll';SFX.turn();this.render()});
   $('#roll')&&($('#roll').onclick=()=>this.roll());
   $('#good')&&($('#good').onclick=()=>this.score(true));
   $('#bad')&&($('#bad').onclick=()=>this.score(false));
   $('#next')&&($('#next').onclick=()=>this.next());
-  $('#combo')&&($('#combo').onclick=()=>{Core.push('combine');S.combine=1;S.comboNow=true;SFX.correct();flash('Combine!','#4fc3f7');this.render();Timer.start(30,()=>{$('#good')&&$('#good').classList.add('shake')})});
+  $('#showW')&&($('#showW').onclick=()=>{Core.push('show');Timer.stop();S.phase='mark';S.ticks=[];SFX.reveal();flash('Show it!','#4fc3f7');this.render()});
+  if(S.mode==='all'&&S.phase==='mark')Core.bindTicks(S.ticks,S.players.map((_,i)=>i),()=>this.render());
+  $('#check')&&($('#check').onclick=()=>this.scoreAll());
+  $('#combo')&&($('#combo').onclick=()=>{Core.push('combine');S.combine=1;S.comboNow=true;SFX.correct();flash('Combine!','#4fc3f7');this.render();if(S.mode==='all')Timer.start(75,()=>{$('#showW')&&$('#showW').classList.add('shake')});else Timer.start(30,()=>{$('#good')&&$('#good').classList.add('shake')})});
   $('#skip').onclick=()=>{Core.push('skip');this.next()};
  },
  roll(){const S=Core.S;Core.push('roll');SFX.dice();const n=1+rnd(6);const d=$('#die');$('#roll').disabled=true;let k=0;const steps=REDUCED?1:9;d.classList.add('rolling');
   const iv=setInterval(()=>{k++;d.innerHTML=dieSVG(k>=steps?n:1+rnd(6));if(k>=steps){clearInterval(iv);d.classList.remove('rolling');const t=TYPE(n);const dk=S.decks[t];if(dk.pos>=8){dk.order=shuffle(dk.order);dk.pos=0}
-   S.roll=n;S.cur={type:t,i:dk.order[dk.pos]};dk.pos++;S.phase='mission';flash(DECK[t].name,'#fff');this.render();Timer.start(20,()=>{$('#bad')&&$('#bad').classList.add('shake')})}},75)},
+   S.roll=n;S.cur={type:t,i:dk.order[dk.pos]};dk.pos++;S.phase='mission';flash(DECK[t].name,'#fff');this.render();if(S.mode==='all')Timer.start(45,()=>{$('#showW')&&$('#showW').classList.add('shake')});else Timer.start(20,()=>{$('#bad')&&$('#bad').classList.add('shake')})}},75)},
+ scoreAll(){const S=Core.S;Timer.stop();Core.push('check answers');const nd=this.need(S),ok=S.ticks.length>=nd;S.comboNow=false;S.last=ok?'good':'bad';
+  S.ticks.forEach(i=>S.players[i].score++);S.resTxt=`${S.ticks.length} of ${S.players.length} right: ${ok?'+1 POWER!':'+1 FLAME!'}`;
+  if(ok){S.power++;SFX.correct()}else{S.flames++;SFX.wrong();this.crackle()}
+  S.phase='after';this.render();setTimeout(()=>S.ticks.forEach(i=>Core.bump(i)),50);
+  if(S.power>=10){setTimeout(()=>this.end(true),700)}else if(S.flames>=S.maxF){setTimeout(()=>this.end(false),700)}},
  score(ok){const S=Core.S;Timer.stop();Core.push(ok?'good answer':'flame');S.comboNow=false;S.last=ok?'good':'bad';
   if(ok){S.power++;S.players[S.turn].score++;SFX.correct();setTimeout(()=>Core.bump(S.turn),50)}else{S.flames++;SFX.wrong();this.crackle()}
   S.phase='after';this.render();
   if(S.power>=10){setTimeout(()=>this.end(true),700)}else if(S.flames>=S.maxF){setTimeout(()=>this.end(false),700)}},
  crackle(){for(let i=0;i<8;i++)SFX.noise(.04,{f:3000+rnd(3000),q:2,vol:.12,at:i*.05+Math.random()*.03})},
- next(){const S=Core.S;Core.push('next');S.turn=(S.turn+1)%S.players.length;S.phase='roll';S.cur=null;S.comboNow=false;Timer.stop();SFX.turn();this.render()},
+ next(){const S=Core.S;if(this.over(S))return;Core.push('next');S.turn=(S.turn+1)%S.players.length;S.phase='roll';S.cur=null;S.comboNow=false;S.ticks=[];Timer.stop();SFX.turn();this.render()},
  end(win){const S=Core.S;Timer.stop();Modal._again=()=>Core.start(true);Modal._players=()=>Core.showSetup();
   if(win){SFX.win();confetti();
    modal(`<div class="endscene win">${speakerSVG('live big')}<svg viewBox="0 0 100 100" class="endflame out"><path d="${FLAMEP}"/></svg></div><h2>The fire is extinguished!</h2><p style="font-size:20px;margin:0">${S.power} POWER before ${S.maxF} FLAMES. The whole team wins!</p><p>Now choose your best answer and write it in the TEAM LOG.</p><div class="ctl" style="justify-content:center"><button class="b big" data-m="_again">${ICON.reset} Play again</button><button class="b ghost" data-m="_players">${ICON.people} New players</button></div>`,{cls:'win'})}
