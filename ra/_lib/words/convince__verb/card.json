@@ -26,7 +26,10 @@
   "file": "clip.mp3",
   "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/convince__verb.mp3",
   "source_site": "vote-7816d7",
-  "voice": "remy"
+  "voice": "unknown (vote-7816d7 read-along word clip)"
  },
- "say": null
+ "say": {
+  "file": "say.json",
+  "source": "Say it calibration (Remy + Mark refs), 2026-12-22"
+ }
 }

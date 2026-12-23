@@ -92,27 +92,7 @@
   "angry__adj": "a/set2_q_angry.mp3",
   "protested__verb": "a/set2_q_protested.mp3"
  },
- "nosay": [
-  "amendments__noun",
-  "angry__adj",
-  "arrested__verb",
-  "constitution__noun",
-  "convince__verb",
-  "decide__verb",
-  "decided__verb",
-  "elected__verb",
-  "election__noun",
-  "favorite__adj",
-  "marched__verb",
-  "mayor__noun",
-  "possible__adj",
-  "protested__verb",
-  "rallies__noun",
-  "suppose__verb",
-  "town__noun",
-  "vote__verb",
-  "winner__noun"
- ],
+ "nosay": [],
  "sentences": [
   {
    "label": "mayor · vote · elected · convince",

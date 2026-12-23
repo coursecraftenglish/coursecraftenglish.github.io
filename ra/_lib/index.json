@@ -6,12 +6,12 @@
  "layout": "words/<key>/{card.json,picture.jpg,clip.mp3,say.json,part1.mp3...}",
  "key_rule": "exact printed form + \"__\" + sense id (part of speech, or a meaning tag when one spelling has two meanings)",
  "counts": {
-  "entries": 3514,
+  "entries": 3523,
   "little": 219,
-  "pictures": 3385,
-  "clips": 3124,
-  "say": 1079,
-  "uploaded": 3514,
+  "pictures": 3394,
+  "clips": 3133,
+  "say": 1094,
+  "uploaded": 3523,
   "content": 3060,
   "distinct_words": 3065,
   "parts": 597
@@ -2073,6 +2073,24 @@
    }
   },
   {
+   "key": "amendments__noun",
+   "word": "amendments",
+   "headword": "amendment",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "changes added to a set of rules",
+   "ex": "The class made two amendments to our rules.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
+  },
+  {
    "key": "america__noun",
    "word": "america",
    "headword": "america",
@@ -2412,7 +2430,7 @@
    "ex": "He is angry because his tower fell.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "wolfwolf-3aa3cb"
    ],
@@ -3384,6 +3402,24 @@
     "heard": "Around.",
     "fit": -0.56
    }
+  },
+  {
+   "key": "arrested__verb",
+   "word": "arrested",
+   "headword": "arrest",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "taken away by the police",
+   "ex": "The police arrested the robber.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
   },
   {
    "key": "arrive__verb",
@@ -11401,6 +11437,24 @@
    "uploaded": true
   },
   {
+   "key": "citizens__noun",
+   "word": "citizens",
+   "headword": "citizen",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "people who belong to a country",
+   "ex": "Citizens of a country can vote.",
+   "pic": true,
+   "clip": true,
+   "say": false,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
+  },
+  {
    "key": "city__noun",
    "word": "city",
    "headword": "city",
@@ -13248,6 +13302,24 @@
    }
   },
   {
+   "key": "constitution__noun",
+   "word": "constitution",
+   "headword": "constitution",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "the most important set of rules for a country",
+   "ex": "The Constitution says how the country works.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
+  },
+  {
    "key": "constricting__verb",
    "word": "constricting",
    "headword": "constrict",
@@ -13444,6 +13516,24 @@
     "heard": "converted.",
     "fit": -2.29
    }
+  },
+  {
+   "key": "convince__verb",
+   "word": "convince",
+   "headword": "convince",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "to make someone agree with you",
+   "ex": "I convince my mom to get a puppy.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
   },
   {
    "key": "convinced__adj",
@@ -15872,7 +15962,7 @@
    "ex": "I decide to wear my red shoes.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "animalgroups-c5e465",
     "deltona-c5f010"
@@ -15895,7 +15985,7 @@
    "ex": "I can't decide. Pizza or pasta?",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010"
    ],
@@ -20022,7 +20112,7 @@
    "ex": "Our class elected Ana as class leader.",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "deltona-c5f010"
    ],
@@ -20031,6 +20121,24 @@
     "heard": "Elected.",
     "fit": -0.38
    }
+  },
+  {
+   "key": "election__noun",
+   "word": "election",
+   "headword": "election",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "a time when people vote to choose a leader",
+   "ex": "The town has an election in May.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
   },
   {
    "key": "electrical__adj",
@@ -41588,6 +41696,24 @@
    }
   },
   {
+   "key": "marched__verb",
+   "word": "marched",
+   "headword": "march",
+   "pos": "verb",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "walked together in a big group to show an idea",
+   "ex": "People marched in the street with signs.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
+  },
+  {
    "key": "mark__verb",
    "word": "mark",
    "headword": "mark",
@@ -51151,7 +51277,7 @@
    "ex": "Is it possible to swim across the lake?",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "fortmose-ac42aa"
    ],
@@ -51984,7 +52110,7 @@
    "ex": "The kids protested, \"That's not fair!\"",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "roadrunner-e1251c"
    ],
@@ -53433,6 +53559,24 @@
     "heard": "Raked.",
     "fit": -0.66
    }
+  },
+  {
+   "key": "rallies__noun",
+   "word": "rallies",
+   "headword": "rally",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "big meetings where people come to show what they think",
+   "ex": "People held rallies in the park.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
   },
   {
    "key": "ran__lead",
@@ -67328,7 +67472,7 @@
    "ex": "Suppose you could fly. Where would you go?",
    "pic": true,
    "clip": true,
-   "say": false,
+   "say": true,
    "src": [
     "worldupclose-cf9cba"
    ],
@@ -77353,6 +77497,24 @@
     "heard": "Winked.",
     "fit": -2.66
    }
+  },
+  {
+   "key": "winner__noun",
+   "word": "winner",
+   "headword": "winner",
+   "pos": "noun",
+   "tier": "content",
+   "sites": 1,
+   "tokens": 1,
+   "d": "the person who wins",
+   "ex": "The winner gets a gold medal.",
+   "pic": true,
+   "clip": true,
+   "say": true,
+   "src": [
+    "vote-7816d7"
+   ],
+   "uploaded": true
   },
   {
    "key": "winter__noun",
@@ -89302,6 +89464,33 @@
   ],
   "thumb": [
    "thumb__noun"
+  ],
+  "amendments": [
+   "amendments__noun"
+  ],
+  "arrested": [
+   "arrested__verb"
+  ],
+  "constitution": [
+   "constitution__noun"
+  ],
+  "convince": [
+   "convince__verb"
+  ],
+  "election": [
+   "election__noun"
+  ],
+  "marched": [
+   "marched__verb"
+  ],
+  "rallies": [
+   "rallies__noun"
+  ],
+  "winner": [
+   "winner__noun"
+  ],
+  "citizens": [
+   "citizens__noun"
   ]
  },
  "pending": [
@@ -89441,5 +89630,5 @@
   "past__prep",
   "journeys__trips"
  ],
- "updated": "2026-12-11 (practice pages backfill run 2: say + parts for the group pages and Miao Miao older sets)"
+ "updated": "2026-12-22 (Clemence set2 Vote!: 9 new cards from vote-7816d7 + say.json for 15 practice/queue words)"
 }

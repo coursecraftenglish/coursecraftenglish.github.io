@@ -1,0 +1,32 @@
+{
+ "key": "citizens__noun",
+ "word": "citizens",
+ "exact_form": "citizens",
+ "headword": "citizen",
+ "part_of_speech": "noun",
+ "definition": "people who belong to a country",
+ "example": "Citizens of a country can vote.",
+ "sense_note": "Meaning: people who belong to a country",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "vote-7816d7"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/pics/citizens__noun.jpg",
+  "source_site": "vote-7816d7",
+  "checked": "checked when its site was built"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/vote-7816d7/w/citizens__noun.mp3",
+  "source_site": "vote-7816d7",
+  "voice": "unknown (vote-7816d7 read-along word clip)"
+ },
+ "say": null
+}
