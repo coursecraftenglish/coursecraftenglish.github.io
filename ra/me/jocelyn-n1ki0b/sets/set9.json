@@ -1,0 +1,1061 @@
+{
+ "id": "2026-12-23-animals-grow-change",
+ "title": "Chapter 3 Lesson 4 · Animals Grow and Change",
+ "book": "A Closer Look G1 (pgs. 108-115)",
+ "date": "2026-12-23",
+ "recording": "2026-12-23 Animals Grow and Change pgs 108-115 (ACL G1 Ch3 L4)",
+ "lesson": "Animals Grow and Change, Chapter 3 Lesson 4",
+ "analysis": {
+  "accuracy": 86.7,
+  "wcpm": 46
+ },
+ "made": "2026-12-23",
+ "show": 8,
+ "words": [
+  "tadpoles__noun",
+  "hatches__verb",
+  "mammals__noun",
+  "essential__adj",
+  "eggs__noun",
+  "spiny__adj",
+  "birds__noun",
+  "life__noun"
+ ],
+ "why": {
+  "tadpoles__noun": "tadpoles: 3/3 (par=\"temples\", ctc=\"-\", zip=\"her\"); clip re-check missed it (7:38)",
+  "hatches__verb": "hatches: 3/3 (par=\"a\", ctc=\"a\", zip=\"a\"); RESTART; clip re-check missed it (4:45)",
+  "mammals__noun": "mammals: 3/3 (par=\"animals\", ctc=\"namals\", zip=\"now\"); clip re-check missed it (3:03)",
+  "essential__adj": "essential: 3/3 (par=\"be\", ctc=\"be\", zip=\"it\"); RESTART; clip re-check missed it (1:52)",
+  "eggs__noun": "eggs: 3/3 (par=\"act\", ctc=\"-\", zip=\"axe\"); clip re-check missed it (7:35)",
+  "spiny__adj": "spiny: 3/3 (par=\"many\", ctc=\"been\", zip=\"been\"); clip re-check missed it (4:57)",
+  "birds__noun": "birds: 3/3 \"you\" at 4:10 (heading \"How do birds grow and change?\", RESTART); clip: \"Baby birds are not born with feathers.\" (5:25)",
+  "life__noun": "life: 2/3 (ctc=\"live\", zip=\"live\"); RESTART; clip re-check missed it (2:52)"
+ },
+ "queue": [
+  "classify__verb",
+  "adult__noun",
+  "cycle__noun",
+  "animals__noun",
+  "own__adj",
+  "enough__adv",
+  "grown__adj",
+  "tadpole__noun",
+  "frogs__noun",
+  "becomes__verb",
+  "ways__noun",
+  "mothers__noun",
+  "bird__noun",
+  "baby__adj",
+  "hatched__verb"
+ ],
+ "sound": {
+  "id": "r88-o-e",
+  "row": 88,
+  "title": "o_e says o",
+  "how": "o, a letter, then e: the o says its name: hope, rope, home, hole.",
+  "tip": "Round your lips and say oh: h-oh-p.",
+  "audio": "../../_lib/sounds/r88-o-e.mp3",
+  "big": "o_e",
+  "words": [
+   "tadpoles__noun",
+   "tadpole__noun",
+   "whole__adj",
+   "hope__noun"
+  ],
+  "why": "pattern o_e on 2 doubted words: tadpoles, tadpole (chosen by hand)"
+ },
+ "sentence": null,
+ "evidence": {
+  "tadpoles__noun": "a/set9_s6.mp3",
+  "hatches__verb": "a/set9_s4.mp3",
+  "mammals__noun": "a/set9_s1.mp3",
+  "eggs__noun": "a/set9_s5.mp3",
+  "birds__noun": "a/set9_s3.mp3",
+  "life__noun": "a/set9_s2.mp3",
+  "essential__adj": "a/set9_w_essential.mp3",
+  "spiny__adj": "a/set9_w_spiny.mp3",
+  "classify__verb": "a/set9_q_classify.mp3",
+  "adult__noun": "a/set9_q_adult.mp3",
+  "cycle__noun": "a/set9_q_cycle.mp3",
+  "animals__noun": "a/set9_q_animals.mp3",
+  "own__adj": "a/set9_q_own.mp3",
+  "enough__adv": "a/set9_q_enough.mp3",
+  "grown__adj": "a/set9_q_grown.mp3",
+  "tadpole__noun": "a/set9_q_tadpole.mp3",
+  "frogs__noun": "a/set9_q_frogs.mp3",
+  "becomes__verb": "a/set9_q_becomes.mp3",
+  "ways__noun": "a/set9_q_ways.mp3",
+  "mothers__noun": "a/set9_q_mothers.mp3",
+  "bird__noun": "a/set9_q_bird.mp3",
+  "baby__adj": "a/set9_q_baby.mp3",
+  "hatched__verb": "a/set9_q_hatched.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "mammals",
+   "text": "Mammals grow and change their whole lives.",
+   "words": [
+    "Mammals",
+    "grow",
+    "and",
+    "change",
+    "their",
+    "whole",
+    "lives."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set9_m1.mp3",
+   "evidence": "a/set9_s1.mp3",
+   "evidence_span": [
+    183.13,
+    193.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "mammals__noun"
+   ],
+   "check": {
+    "words": [
+     "Mammals",
+     "grow",
+     "and",
+     "change",
+     "their",
+     "whole",
+     "lives."
+    ],
+    "ids": [
+     39502,
+     874,
+     1663,
+     290,
+     1487,
+     511,
+     2187,
+     3160,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 0,
+      "ids": [
+       39502,
+       282,
+       1663,
+       290,
+       1487,
+       511,
+       2187,
+       3160,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 0,
+      "ids": [
+       7298,
+       1424,
+       1663,
+       290,
+       1487,
+       511,
+       2187,
+       3160,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 0,
+      "ids": [
+       31182,
+       1663,
+       290,
+       1487,
+       511,
+       2187,
+       3160,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "life",
+   "text": "This is the life cycle of a fox.",
+   "words": [
+    "This",
+    "is",
+    "the",
+    "life",
+    "cycle",
+    "of",
+    "a",
+    "fox."
+   ],
+   "hl": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "audio": "a/set9_m2.mp3",
+   "evidence": "a/set9_s2.mp3",
+   "evidence_span": [
+    167.83,
+    174.97
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "life__noun"
+   ],
+   "check": {
+    "words": [
+     "This",
+     "is",
+     "the",
+     "life",
+     "cycle",
+     "of",
+     "a",
+     "fox."
+    ],
+    "ids": [
+     770,
+     318,
+     262,
+     1204,
+     6772,
+     286,
+     257,
+     21831,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 3,
+      "ids": [
+       770,
+       318,
+       262,
+       588,
+       6772,
+       286,
+       257,
+       21831,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       770,
+       318,
+       262,
+       2107,
+       6772,
+       286,
+       257,
+       21831,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       770,
+       318,
+       262,
+       1627,
+       6772,
+       286,
+       257,
+       21831,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "birds",
+   "text": "Baby birds are not born with feathers.",
+   "words": [
+    "Baby",
+    "birds",
+    "are",
+    "not",
+    "born",
+    "with",
+    "feathers."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set9_m3.mp3",
+   "evidence": "a/set9_s3.mp3",
+   "evidence_span": [
+    323.87,
+    329.6
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birds__noun"
+   ],
+   "check": {
+    "words": [
+     "Baby",
+     "birds",
+     "are",
+     "not",
+     "born",
+     "with",
+     "feathers."
+    ],
+    "ids": [
+     14801,
+     10087,
+     389,
+     407,
+     4642,
+     351,
+     27400,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 1,
+      "ids": [
+       14801,
+       2456,
+       389,
+       407,
+       4642,
+       351,
+       27400,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       14801,
+       6512,
+       389,
+       407,
+       4642,
+       351,
+       27400,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       14801,
+       20246,
+       389,
+       407,
+       4642,
+       351,
+       27400,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "hatches",
+   "text": "This bird hatches from its egg.",
+   "words": [
+    "This",
+    "bird",
+    "hatches",
+    "from",
+    "its",
+    "egg."
+   ],
+   "hl": [
+    [
+     2,
+     5,
+     7
+    ]
+   ],
+   "audio": "a/set9_m4.mp3",
+   "evidence": "a/set9_s4.mp3",
+   "evidence_span": [
+    284.41,
+    289.42
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hatches__verb"
+   ],
+   "check": {
+    "words": [
+     "This",
+     "bird",
+     "hatches",
+     "from",
+     "its",
+     "egg."
+    ],
+    "ids": [
+     770,
+     6512,
+     6877,
+     2052,
+     422,
+     663,
+     5935,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "eggs",
+   "text": "Frogs lay eggs in water.",
+   "words": [
+    "Frogs",
+    "lay",
+    "eggs",
+    "in",
+    "water."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set9_m5.mp3",
+   "evidence": "a/set9_s5.mp3",
+   "evidence_span": [
+    454.09,
+    458.35
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "eggs__noun"
+   ],
+   "check": {
+    "words": [
+     "Frogs",
+     "lay",
+     "eggs",
+     "in",
+     "water."
+    ],
+    "ids": [
+     28328,
+     82,
+     3830,
+     9653,
+     287,
+     1660,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 2,
+      "ids": [
+       28328,
+       82,
+       3830,
+       355,
+       287,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       28328,
+       82,
+       3830,
+       7405,
+       287,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       28328,
+       82,
+       3830,
+       5935,
+       287,
+       1660,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "tadpoles",
+   "text": "Tadpoles, or young frogs, hatch from the eggs.",
+   "words": [
+    "Tadpoles,",
+    "or",
+    "young",
+    "frogs,",
+    "hatch",
+    "from",
+    "the",
+    "eggs."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     7
+    ]
+   ],
+   "audio": "a/set9_m6.mp3",
+   "evidence": "a/set9_s6.mp3",
+   "evidence_span": [
+    457.95,
+    466.64
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tadpoles__noun"
+   ],
+   "check": {
+    "words": [
+     "Tadpoles,",
+     "or",
+     "young",
+     "frogs,",
+     "hatch",
+     "from",
+     "the",
+     "eggs."
+    ],
+    "ids": [
+     50077,
+     79,
+     4316,
+     11,
+     393,
+     1862,
+     37475,
+     11,
+     25834,
+     422,
+     262,
+     9653,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11,
+      12
+     ]
+    ],
+    "alt": {
+     "ids": [
+      36264,
+      79,
+      4316,
+      393,
+      1862,
+      37475,
+      25834,
+      422,
+      262,
+      9653,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    "ok": -2.5
+   }
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 97,
+  "sentence_only": [],
+  "check_page": "check-set9.html",
+  "old_words": []
+ }
+}
