@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See It Move · Day 3 · How to Become Invisible</title>
+<meta name="claude:search" content="An interactive science explainer for children about invisibility. Turn four lenses on and off and change the viewing angle to see light rays guided around a hidden hand, switch a glass frog between day and night and watch its red blood cells pack into its mirror-covered liver, add tiny pillars to a glasswing butterfly's wing to stop reflections, and change a liquid until a glass ball disappears. Animated light rays on a leaf-green and silver background.">
+<style>
+:root{--mag:#2e7d32;--acc2:#546e7a;--soft:#eef7ee;--tagbg:#cfd8dc;--tagfg:#1b5e20;--ink:#1d1b2b;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#2e7d32,#1b4d3e 60%,#263238);color:var(--ink);min-height:100vh}
+header{color:#fff;padding:18px 20px 8px;text-align:center}
+header .tag{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;border-radius:20px;padding:4px 14px;font-size:14px;letter-spacing:.5px}
+header h1{margin:8px 0 2px;font-size:clamp(24px,5vw,38px)}
+header p{margin:0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 10px}
+.tabs button{border:0;border-radius:22px;padding:10px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:#ffffff33;color:#fff}
+.tabs button.on{background:#fff;color:var(--mag)}
+main{max-width:980px;margin:0 auto;padding:0 12px 30px}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 10px 30px #0004;display:none}
+.card.on{display:block}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.row>*{flex:1 1 320px;min-width:0}
+h2{margin:0 0 6px;color:var(--mag)}
+.say{background:var(--soft);border-left:6px solid var(--mag);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.say b{color:var(--mag)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.btns button{border:0;border-radius:14px;padding:9px 14px;font:800 15px inherit;font-family:inherit;cursor:pointer;color:#fff;background:var(--acc2)}
+.btns button.sel{outline:3px solid var(--mag);outline-offset:2px}
+.btns button:disabled{opacity:.45;cursor:not-allowed}
+canvas,svg{width:100%;height:auto;display:block;border-radius:16px;background:#f7f7fb}
+label.sl{display:block;font-weight:800;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--mag);height:28px}
+.swatch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:8px 0}
+.swatch i{width:44px;height:44px;border-radius:50%;display:inline-block;border:3px solid #fff;box-shadow:0 0 0 2px #ccc;flex:none}
+.readout{font-weight:800;font-size:18px;margin:8px 0}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.challenge{margin-top:10px;padding:10px 14px;border-radius:12px;background:#fff8e1;border:2px dashed #f0b429;font-weight:700}
+.note{font-size:14px;opacity:.8;margin-top:8px}
+.win{color:#1b8a3a}
+footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:10px}
+@media (max-width:700px){.row>canvas,.row>.vis{order:-1;position:sticky;top:4px;z-index:3;box-shadow:0 6px 14px #0003}.row>.vis{background:#fff;border-radius:16px}}
+.ticks{position:relative;height:18px;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child:not(:first-child){transform:translateX(-70%)}
+
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">DAY 3 · SEE IT MOVE</span>
+  <h1>How to Become Invisible</h1>
+  <p>Guide the light. Hide the blood. Stop the shine.</p>
+</header>
+<div class="tabs">
+  <button data-t="t1" class="on">1 · Lens cloak</button>
+  <button data-t="t2">2 · Glass frog</button>
+  <button data-t="t3">3 · Clear wings &amp; glass</button>
+</div>
+<main>
+
+<!-- TAB 1 : paragraph 1 -->
+<section class="card on" id="t1">
+  <div class="row">
+    <div>
+      <h2>Seeing, and the four-lens cloak</h2>
+      <div class="say">To see the wall, light must travel from the wall <b>into your eyes</b>. A hand in the way <b>blocks</b> some of the light, so you see the hand. In the cloak, <b>four lenses</b> bend the light <b>around</b> the hand. The hand becomes <b>invisible</b>, but the wall stays visible. The trick only works from <b>certain angles</b>.</div>
+      <div class="btns"><button id="lOn" class="sel">Lenses ON</button><button id="lOff">Lenses OFF</button></div>
+      <label class="sl">Where you look from: <span id="angV"></span></label>
+      <input type="range" id="ang3" min="0" max="12" step="0.5" value="0">
+      <div class="ends"><span>straight on</span><span>from an angle</span></div>
+      <div class="readout" id="seeTxt"></div>
+      <div class="challenge">Try it: turn the lenses <b>OFF</b>. What do you see? Turn them <b>ON</b> again, then move the slider. When does the hand appear?</div>
+    </div>
+    <canvas id="c1" width="520" height="400"></canvas>
+  </div>
+</section>
+
+<!-- TAB 2 : paragraph 3 -->
+<section class="card" id="t2">
+  <div class="row">
+    <div>
+      <h2>The glass frog's hiding trick</h2>
+      <div class="say">A glass frog's belly is <b>transparent</b>, but red blood shows up on a green leaf. So while it sleeps by day, it packs nearly <b>9 in 10</b> red blood cells into its liver, an <b>organ</b> with a shiny, <b>mirror-like</b> cover. The frog becomes <b>2 to 3 times</b> more transparent. At night, the cells go back into its blood.</div>
+      <div class="btns"><button id="dayB" class="sel" style="background:#f9a825;color:#3e2723">☀ Day: asleep</button><button id="nightB" style="background:#283593">☾ Night: awake</button></div>
+      <div class="readout" id="frogTxt"></div>
+      <div class="challenge">Think: scientists are <b>puzzled</b>. Packing so much blood together would make dangerous clots in most animals. Why might solving this help people one day?</div>
+    </div>
+    <canvas id="c2" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 3 : paragraph 5 -->
+<section class="card" id="t3">
+  <div class="row">
+    <div>
+      <h2>Clear wings and vanishing glass</h2>
+      <div class="btns"><button id="mWing" class="sel">Butterfly wing</button><button id="mGlass">Glass in oil</button></div>
+      <div id="wingCtl">
+        <div class="say">A window is clear but <b>shiny</b>. The glasswing butterfly's wing <b>surface</b> is covered in tiny <b>pillars</b> of different heights, placed <b>at random</b>. They let the wing reflect only <b>2 to 5 per cent</b> of the light. With so little shine, birds find the butterfly hard to follow, which helps its <b>survival</b>.</div>
+        <label class="sl">Add tiny pillars to the surface:</label>
+        <input type="range" id="pil" min="0" max="100" value="0">
+        <div class="ends"><span>smooth like a window</span><span>butterfly wing</span></div>
+      </div>
+      <div id="glassCtl" style="display:none">
+        <div class="say">Light usually changes speed and <b>bends</b> a little when it goes into glass. Those small bends let us <b>see</b> the glass. Some kinds of glass bend light by the <b>same amount</b> as cooking oil. Then the light goes straight through, so the glass seems to <b>disappear</b>.</div>
+        <label class="sl">What is in the jar? <span id="liqV"></span></label>
+        <input type="range" id="liq" min="0" max="2" step="1" value="0">
+        <div class="ends"><span>air</span><span>water</span><span>cooking oil</span></div>
+        <div class="note">Safety: only try the glass trick with an adult. Glass can break, and oil is slippery.</div>
+      </div>
+      <div class="readout" id="t3Txt"></div>
+      <div class="challenge" id="ch3">Challenge: make the wing so clear that the bird loses it.</div>
+    </div>
+    <canvas id="c3" width="520" height="420"></canvas>
+  </div>
+</section>
+</main>
+<footer>Teacher Omar's Discovery Camp · Winter 2027 · The Secret of Light &amp; Sound</footer>
+
+<script>
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();}}
+const $=id=>document.getElementById(id);
+let TAB='t1';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===b.dataset.t));
+  TAB=b.dataset.t;
+});
+function wl2rgb(w){let r=0,g=0,b=0;
+ if(w>=380&&w<440){r=-(w-440)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=-(w-510)/20}
+ else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=-(w-645)/65}else if(w<=780){r=1}
+ let f=1; if(w>700)f=.3+.7*(780-w)/80; if(w<420)f=.3+.7*(w-380)/40;
+ return [r,g,b].map(v=>Math.round(255*Math.pow(Math.max(0,v*f),.8)));}
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+const FONT='Nunito,"Trebuchet MS",sans-serif';
+function T(x,s,X,Y,col='#333',size=15,align='left',weight='bold'){x.fillStyle=col;x.font=`${weight} ${size}px ${FONT}`;x.textAlign=align;x.fillText(s,X,Y);x.textAlign='left';}
+function arrowHead(x,x1,y1,x2,y2,col,s=10){const a=Math.atan2(y2-y1,x2-x1);x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-.45),y2-s*Math.sin(a-.45));x.lineTo(x2-s*Math.cos(a+.45),y2-s*Math.sin(a+.45));x.closePath();x.fill();}
+function arrow(x,x1,y1,x2,y2,col,w=3,s=10){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();arrowHead(x,x1,y1,x2,y2,col,s);}
+function box(x,X,Y,W,H,fill='#fff',stroke='#ccc',r=14){x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=2;x.beginPath();x.roundRect(X,Y,W,H,r);x.fill();x.stroke();}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DRAW={};let FRAME=0;
+function loop(){FRAME++;const f=DRAW[TAB];if(f)f();requestAnimationFrame(loop);}
+
+// ================= TAB 1: lens cloak
+const AXY=196,FL=55,LZ=[110,220,300,410],HAND={x0:152,x1:178,y1:184};
+let lensOn=true;
+const STR=['#e53935','#fb8c00','#fdd835','#43a047','#1e88e5','#3949ab','#8e24aa'];
+$('lOn').onclick=()=>{lensOn=true;$('lOn').classList.add('sel');$('lOff').classList.remove('sel')};
+$('lOff').onclick=()=>{lensOn=false;$('lOff').classList.add('sel');$('lOn').classList.remove('sel')};
+function handShape(x){x.fillStyle='#f5c9a8';x.strokeStyle='#a1665e';x.lineWidth=2;
+ x.beginPath();x.roundRect(HAND.x0+3,30,HAND.x1-HAND.x0-6,120,8);x.fill();x.stroke();
+ x.beginPath();x.roundRect(HAND.x0-2,120,HAND.x1-HAND.x0+4,HAND.y1-120,9);x.fill();x.stroke();
+ x.strokeStyle='#a1665e';x.lineWidth=1.5;for(let k=1;k<4;k++){x.beginPath();x.moveTo(HAND.x0-2+k*7.5,HAND.y1-22);x.lineTo(HAND.x0-2+k*7.5,HAND.y1-2);x.stroke();}
+ x.fillStyle='#7e57c2';x.fillRect(HAND.x0+3,30,HAND.x1-HAND.x0-6,30);}
+let tick1=0;
+DRAW.t1=function(){const c=$('c1'),x=c.getContext('2d');x.clearRect(0,0,520,400);tick1+=0.02;
+ const ang=+$('ang3').value,s=-Math.tan(ang*Math.PI/180);
+ $('angV').textContent=ang===0?'straight on':ang<4?'a very small angle':ang<8?'a small angle':'a bigger angle';
+ // wall picture
+ x.fillStyle='#d7ccc8';x.fillRect(0,0,26,400);T(x,'wall',13,392,'#5d4037',13,'center');
+ STR.forEach((col,k)=>{x.fillStyle=col;x.fillRect(6,AXY-56+k*16,18,16);});
+ // lenses
+ if(lensOn)LZ.forEach((lx,i)=>{x.fillStyle='rgba(129,212,250,.5)';x.strokeStyle='#0288d1';x.lineWidth=2;x.beginPath();x.ellipse(lx,AXY,9,64,0,0,7);x.fill();x.stroke();T(x,'lens '+(i+1),lx,AXY+84,'#0277bd',12,'center');});
+ else LZ.forEach(lx=>{x.strokeStyle='#cfd8dc';x.setLineDash([4,4]);x.lineWidth=1.5;x.beginPath();x.ellipse(lx,AXY,9,64,0,0,7);x.stroke();x.setLineDash([]);});
+ // rays
+ const seen=[];let exitY=[];
+ STR.forEach((col,k)=>{let y=AXY-48+k*16,sl=s,X=26;const pts=[[X,y]];let blocked=false;
+   const stops=lensOn?LZ.concat([500]):[500];
+   for(const xs of stops){ // step to xs checking hand
+     const nx=xs;for(let xx=X;xx<=nx;xx+=2){const yy=y+sl*(xx-X);if(xx>=HAND.x0&&xx<=HAND.x1&&yy<HAND.y1){pts.push([xx,yy]);blocked=true;break;}}
+     if(blocked)break; y=y+sl*(nx-X);X=nx;pts.push([X,y]);
+     if(lensOn&&xs!==500)sl=sl-(y-AXY)/FL;}
+   x.strokeStyle=col;x.lineWidth=2.5;x.globalAlpha=.9;x.beginPath();pts.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.stroke();x.globalAlpha=1;
+   if(blocked){const p=pts[pts.length-1];x.fillStyle=col;x.beginPath();x.arc(p[0],p[1],4,0,7);x.fill();}
+   else exitY.push(y);
+   seen.push(blocked?null:col);});
+ handShape(x);
+ if(lensOn){x.strokeStyle='#2e7d32';x.setLineDash([5,4]);x.lineWidth=1.5;x.beginPath();x.ellipse(165,AXY,30,16,0,0,7);x.stroke();x.setLineDash([]);T(x,'light squeezes',165,AXY+34,'#2e7d32',12,'center');T(x,'past here',165,AXY+48,'#2e7d32',12,'center');}
+ T(x,'hand',HAND.x1+6,24,'#6d4c41',13);
+ // eye
+ const ey=exitY.length?exitY.reduce((a,b)=>a+b)/exitY.length:AXY+(500-26)*s;
+ x.save();x.translate(494,clamp(ey,60,340));x.fillStyle='#fff';x.strokeStyle='#333';x.lineWidth=2.5;x.beginPath();x.ellipse(0,0,20,13,0,0,7);x.fill();x.stroke();x.fillStyle='#3e2723';x.beginPath();x.arc(-7,0,7,0,7);x.fill();x.restore();
+ T(x,'your eye',490,clamp(ey,60,340)+30,'#333',12,'center');
+ // what eye sees
+ box(x,300,10,210,92,'#fafafa','#bbb',10);T(x,'what your eye sees:',405,28,'#333',13,'center');
+ seen.forEach((col,k)=>{x.fillStyle=col||'#f5c9a8';x.fillRect(316+k*25,38,22,54);if(!col){x.strokeStyle='#a1665e';x.lineWidth=1;x.strokeRect(316+k*25,38,22,54);}});
+ const nb=seen.filter(v=>!v).length;
+ $('seeTxt').innerHTML=nb===0?'<span class="win">The whole wall, and no hand. The hand is invisible!</span>':(lensOn?'Oh no! From this angle the light hits the hand. You can see part of it.':'You see the hand. It blocks '+nb+' of the light rays from the wall.');
+};
+['lOn','lOff'].forEach(id=>$(id).style.background='#546e7a');
+// ================= TAB 2: glass frog
+let isDay=true,pk=0.89,tf=0;
+$('dayB').onclick=()=>{isDay=true;$('dayB').classList.add('sel');$('nightB').classList.remove('sel')};
+$('nightB').onclick=()=>{isDay=false;$('nightB').classList.add('sel');$('dayB').classList.remove('sel')};
+const NC=40,cells=[...Array(NC)].map((_,i)=>({u:i/NC,hide:i%10!==0,lp:[312+((i*37)%5)*9-18,236+((i*53)%4)*8-12]}));
+const LIV={x:312,y:236};
+function loopPt(u){const a=u*Math.PI*2;return [260+92*Math.cos(a),232+52*Math.sin(a)];}
+DRAW.t2=function(){const c=$('c2'),x=c.getContext('2d');tf+=1;
+ const target=isDay?0.89:0;pk+=(target-pk)*0.025;
+ // background
+ x.fillStyle=isDay?'#b3e5fc':'#1a237e';x.fillRect(0,0,520,420);
+ if(isDay){x.fillStyle='#fff59d';x.beginPath();x.arc(470,46,26,0,7);x.fill();}else{x.fillStyle='#fff9c4';x.beginPath();x.arc(470,46,22,0,7);x.fill();x.fillStyle='#1a237e';x.beginPath();x.arc(480,40,20,0,7);x.fill();}
+ // leaf
+ const lg=isDay?'#66bb6a':'#2e5e30';x.fillStyle=lg;x.beginPath();x.moveTo(20,230);x.quadraticCurveTo(220,20,500,220);x.quadraticCurveTo(260,430,20,230);x.fill();
+ x.strokeStyle=isDay?'#388e3c':'#1b3d1c';x.lineWidth=3;x.beginPath();x.moveTo(20,230);x.lineTo(500,222);x.stroke();
+ x.lineWidth=2;for(let k=0;k<7;k++){const vx=80+k*60;x.beginPath();x.moveTo(vx,228);x.lineTo(vx+50,120+Math.abs(k-3)*18);x.moveTo(vx,228);x.lineTo(vx+50,336-Math.abs(k-3)*18);x.stroke();}
+ // frog body (see-through)
+ const circ=1-pk; // fraction circulating
+ x.fillStyle=`rgba(200,230,170,${0.28+0.12*circ})`;x.strokeStyle='#558b2f';x.lineWidth=2.5;
+ x.beginPath();x.ellipse(260,232,128,82,0,0,7);x.fill();x.stroke();
+ // legs
+ [[150,170,-0.6],[370,170,0.6],[150,296,0.6],[370,296,-0.6]].forEach(([lx,ly,r])=>{x.save();x.translate(lx,ly);x.rotate(r);x.beginPath();x.ellipse(0,0,36,14,0,0,7);x.fill();x.stroke();x.restore();});
+ // head & eyes
+ x.beginPath();x.ellipse(400,232,46,40,0,0,7);x.fill();x.stroke();
+ [[412,202],[412,262]].forEach(([ex,ey])=>{x.fillStyle='#c5e1a5';x.strokeStyle='#558b2f';x.beginPath();x.arc(ex,ey,13,0,7);x.fill();x.stroke();
+   if(isDay){x.strokeStyle='#33691e';x.lineWidth=2;x.beginPath();x.arc(ex,ey,7,0.2,Math.PI-0.2);x.stroke();}
+   else{x.fillStyle='#212121';x.beginPath();x.arc(ex+3,ey,6,0,7);x.fill();}});
+ if(isDay)T(x,'z z z',440,182,'#33691e',16);
+ // red tint of blood in body
+ x.fillStyle=`rgba(229,57,53,${0.16*circ})`;x.beginPath();x.ellipse(260,232,124,78,0,0,7);x.fill();
+ // vessel loop
+ x.strokeStyle=`rgba(198,40,40,${0.25+0.45*circ})`;x.lineWidth=5;x.beginPath();x.ellipse(260,232,92,52,0,0,7);x.stroke();
+ // heart
+ x.fillStyle='#c62828';x.beginPath();x.arc(352,232,9,0,7);x.fill();
+ // liver with mirror cover
+ const gr=x.createLinearGradient(282,210,342,262);gr.addColorStop(0,'#eceff1');gr.addColorStop(.5,'#90a4ae');gr.addColorStop(1,'#eceff1');
+ x.fillStyle=gr;x.strokeStyle='#546e7a';x.lineWidth=2.5;x.beginPath();x.ellipse(LIV.x,LIV.y,36,28,0,0,7);x.fill();x.stroke();
+ x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.arc(LIV.x-8,LIV.y-8,16,3.6,4.6);x.stroke();
+ // cells
+ cells.forEach((cl,i)=>{cl.u=(cl.u+0.0025)%1;const [px,py]=loopPt(cl.u);const k=cl.hide?clamp(pk/0.89,0,1):0;
+   const cx=px+(cl.lp[0]-px)*k,cy=py+(cl.lp[1]-py)*k;const inside=k>0.95;
+   x.fillStyle=inside?'rgba(198,40,40,.35)':'#d32f2f';x.strokeStyle='#8e0000';x.lineWidth=1;x.beginPath();x.ellipse(cx,cy,5,3.5,cl.u*6,0,7);x.fill();if(!inside)x.stroke();});
+ // labels
+ x.strokeStyle='#263238';x.lineWidth=1.5;x.beginPath();x.moveTo(LIV.x-20,LIV.y-24);x.lineTo(200,128);x.stroke();box(x,110,104,180,26,'rgba(255,255,255,.9)','#90a4ae',8);T(x,'liver (mirror-like cover)',200,122,'#37474f',13,'center');T(x,'heart',352,262,'#b71c1c',12,'center');
+ // meter
+ box(x,10,342,250,68,'#fff','#ddd',10);T(x,'How see-through is the frog?',20,362,'#333',13);
+ const tr=1+1.5*(pk/0.89);x.fillStyle='#e0e0e0';x.fillRect(20,372,230,14);x.fillStyle='#26a69a';x.fillRect(20,372,230*(tr/2.6),14);
+ T(x,(pk<0.05?'normal':pk>0.85?'2 to 3 times more transparent':'getting more transparent...'),20,402,'#00796b',13);
+ const inBlood=Math.round(40*(1-pk))+'';
+ // why red inset
+ box(x,276,342,236,68,'#fff','#ddd',10);T(x,'Why red shows up:',286,362,'#333',13);
+ x.fillStyle='#d32f2f';x.beginPath();x.ellipse(394,388,12,8,0,0,7);x.fill();
+ arrow(x,300,378,378,386,'#43a047',3,8);T(x,'green: absorbed',290,404,'#2e7d32',11);
+ arrow(x,408,386,470,372,'#e53935',3,8);T(x,'red: reflected',430,404,'#c62828',11);
+ $('frogTxt').innerHTML=isDay?(pk>0.85?'<span class="win">Day: almost all the red cells are hidden in the liver. Much harder to see!</span>':'The red cells are moving into the liver...'):(pk<0.05?'Night: the frog is awake. The red cells are back in the blood.':'The red cells are going back into the blood...');
+};
+// ================= TAB 3: wing & glass
+let mode3='wing';
+$('mWing').onclick=()=>{mode3='wing';$('mWing').classList.add('sel');$('mGlass').classList.remove('sel');$('wingCtl').style.display='';$('glassCtl').style.display='none'};
+$('mGlass').onclick=()=>{mode3='glass';$('mGlass').classList.add('sel');$('mWing').classList.remove('sel');$('wingCtl').style.display='none';$('glassCtl').style.display=''};
+const PIL=[...Array(46)].map((_,i)=>({h:10+((i*7919)%23),dx:((i*104729)%7)-3}));
+let tb=0;
+function bird(x,X,Y,s,col){x.save();x.translate(X,Y);x.scale(s,s);x.fillStyle=col;x.beginPath();x.ellipse(0,0,22,13,0,0,7);x.fill();x.beginPath();x.arc(20,-8,9,0,7);x.fill();
+ x.fillStyle='#ffb300';x.beginPath();x.moveTo(28,-9);x.lineTo(38,-6);x.lineTo(28,-4);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(22,-10,3,0,7);x.fill();x.fillStyle='#000';x.beginPath();x.arc(23,-10,1.5,0,7);x.fill();
+ x.fillStyle=col;x.beginPath();x.moveTo(-6,-4);x.lineTo(6,-26);x.lineTo(10,-4);x.fill();x.restore();}
+function drawWing(x){const p=+$('pil').value/100;tb+=0.03;
+ x.fillStyle='#e8f5e9';x.fillRect(0,0,520,420);
+ // background flowers so you can see through
+ for(let k=0;k<6;k++){x.fillStyle=['#f06292','#ffb74d','#ba68c8'][k%3];x.beginPath();x.arc(60+k*80,190+(k%2)*30,14,0,7);x.fill();}
+ // butterfly with clear wings
+ const refl=8-5*p; // percent-ish
+ x.save();x.translate(260,180);
+ [[-1,1],[1,1]].forEach(([sx])=>{x.save();x.scale(sx,1);
+   x.fillStyle='rgba(255,255,255,.18)';x.strokeStyle='#4e342e';x.lineWidth=4;x.beginPath();x.moveTo(4,-4);x.quadraticCurveTo(90,-120,150,-60);x.quadraticCurveTo(130,0,4,8);x.closePath();x.fill();x.stroke();
+   x.beginPath();x.moveTo(4,10);x.quadraticCurveTo(110,30,100,90);x.quadraticCurveTo(50,110,4,22);x.closePath();x.fill();x.stroke();
+   // glare
+   x.fillStyle=`rgba(255,255,255,${0.12*refl})`;x.beginPath();x.moveTo(40,-40);x.lineTo(95,-80);x.lineTo(110,-66);x.lineTo(55,-26);x.closePath();x.fill();
+   x.restore();});
+ x.fillStyle='#3e2723';x.beginPath();x.ellipse(0,10,6,40,0,0,7);x.fill();x.strokeStyle='#3e2723';x.lineWidth=2;x.beginPath();x.moveTo(-2,-28);x.quadraticCurveTo(-12,-60,-22,-66);x.moveTo(2,-28);x.quadraticCurveTo(12,-60,22,-66);x.stroke();
+ x.restore();
+ // sun + rays to wing and reflected rays
+ x.fillStyle='#ffd54f';x.beginPath();x.arc(40,40,24,0,7);x.fill();
+ arrow(x,64,58,330,120,'rgba(255,160,0,.9)',4,10);
+ const rw=1+refl*1.2;arrow(x,330,120,440,40,`rgba(255,160,0,${0.15+refl/10})`,rw,8+rw);
+ T(x,'shine bounces off',440,66,'#e65100',12,'center');
+ // bird
+ const lost=refl<3.5;bird(x,470,30+Math.sin(tb)*4,0.9,'#5c6bc0');T(x,lost?'Where did it go?':'I can see the shine!',452,100,'#283593',12,'center');
+ // zoom of surface
+ box(x,10,296,500,114,'#fff','#ccc',12);T(x,'ZOOM: the wing surface. The pillars are far thinner than a hair.',22,316,'#333',13);
+ x.fillStyle='#b2dfdb';x.fillRect(30,380,300,14);
+ const n=Math.round(p*46);for(let i=0;i<n;i++){const pl=PIL[i];x.fillStyle='#80cbc4';x.fillRect(32+i*6.4+pl.dx*0.5,380-pl.h,3.4,pl.h);}
+ T(x,n?'pillars of different heights, at random':'smooth surface',30,404,'#00695c',12);
+ // reflection meter
+ T(x,'light reflected:',350,340,'#333',13);x.fillStyle='#eee';x.fillRect(350,350,150,16);x.fillStyle='#ffa000';x.fillRect(350,350,150*refl/10,16);
+ T(x,p>0.8?'only 2 to 5 per cent':(p<0.2?'a lot more shine':'less shine...'),350,386,'#e65100',13);
+ $('t3Txt').innerHTML=lost?'<span class="win">Almost no shine! The wing is very hard to follow.</span>':'The smooth surface sends back a shine that a bird can spot.';
+ $('ch3').innerHTML=lost?'<span class="win">The bird has lost the butterfly. Engineers want to copy these pillars for phone screens!</span>':'Challenge: make the wing so clear that the bird loses it.';
+}
+// glass in liquid: ray tracing through a circle
+function refr(d,nrm,m){ // d unit dir, nrm unit normal facing against d, m = n1/n2
+ const ci=-(d.x*nrm.x+d.y*nrm.y);const k=1-m*m*(1-ci*ci);if(k<0)return null;const ct=Math.sqrt(k);
+ return {x:m*d.x+(m*ci-ct)*nrm.x,y:m*d.y+(m*ci-ct)*nrm.y};}
+function drawGlass(x){const li=+$('liq').value,nl=[1.0,1.33,1.47][li],NG=1.47,m=NG/nl; // how strongly each one bends light (textbook values); this glass matches the oil
+ const liqName=['air','water','cooking oil'][li];
+ $('liqV').textContent=liqName;
+ x.fillStyle='#fafafa';x.fillRect(0,0,520,420);
+ // jar
+ const J={x:90,y:60,w:340,h:300};
+ x.fillStyle=['rgba(255,255,255,0)','rgba(129,212,250,.35)','rgba(255,213,79,.45)'][li];x.fillRect(J.x,J.y+30,J.w,J.h-30);
+ x.strokeStyle='#90a4ae';x.lineWidth=4;x.beginPath();x.moveTo(J.x,J.y);x.lineTo(J.x,J.y+J.h);x.lineTo(J.x+J.w,J.y+J.h);x.lineTo(J.x+J.w,J.y);x.stroke();
+ // glass marble
+ const G={x:260,y:220,r:70};const vis=clamp(Math.abs(m-1)/0.15,0,1);
+ x.fillStyle=`rgba(178,235,242,${0.6*vis})`;x.strokeStyle=`rgba(0,96,100,${0.08+0.9*vis})`;x.lineWidth=3;x.beginPath();x.arc(G.x,G.y,G.r,0,7);x.fill();x.stroke();
+ x.fillStyle=`rgba(255,255,255,${0.9*vis})`;x.beginPath();x.ellipse(G.x-26,G.y-30,14,8,-0.7,0,7);x.fill();
+ // rays
+ for(let k=-5;k<=5;k++){let p={x:J.x+4,y:G.y+k*13},d={x:1,y:0};const pts=[{...p}];
+   const hit=(p,d,inside)=>{const ox=p.x-G.x,oy=p.y-G.y,b=ox*d.x+oy*d.y,cc=ox*ox+oy*oy-G.r*G.r,disc=b*b-cc;if(disc<0)return null;const t=inside?-b+Math.sqrt(disc):-b-Math.sqrt(disc);return t>1e-6?t:null;};
+   let t=hit(p,d,false);
+   if(t!==null){p={x:p.x+t*d.x,y:p.y+t*d.y};pts.push(p);let nrm={x:(p.x-G.x)/G.r,y:(p.y-G.y)/G.r};let d2=refr(d,nrm,1/m);if(d2){d=d2;const t2=hit(p,d,true);p={x:p.x+t2*d.x,y:p.y+t2*d.y};pts.push(p);nrm={x:-(p.x-G.x)/G.r,y:-(p.y-G.y)/G.r};const d3=refr(d,nrm,m);if(d3)d=d3;}}
+   const end=(J.x+J.w+70-p.x)/Math.max(0.2,d.x);pts.push({x:p.x+d.x*end,y:p.y+d.y*end});
+   x.strokeStyle='rgba(255,111,0,.85)';x.lineWidth=2;x.beginPath();pts.forEach((q,i)=>i?x.lineTo(q.x,q.y):x.moveTo(q.x,q.y));x.stroke();}
+ x.fillStyle='#ffd54f';x.beginPath();x.arc(40,G.y,22,0,7);x.fill();T(x,'light',40,G.y+40,'#e65100',13,'center');
+ T(x,'glass ball',G.x,G.y-G.r-12,`rgba(0,96,100,${0.35+0.65*vis})`,14,'center');
+ box(x,10,370,500,42,'#fff','#ddd',10);
+ T(x,vis<0.05?'Same bending: light goes straight through. The glass disappears!':(vis<0.4?'Small bends: the glass is hard to see.':'Big bends at the edges: you can clearly see the glass.'),260,397,vis<0.05?'#1b8a3a':'#333',14,'center');
+ $('t3Txt').innerHTML='';
+ $('ch3').innerHTML=vis<0.05?'<span class="win">It vanished! Invisibility is not magic: it is about controlling light.</span>':'Challenge: what must be in the jar to make the glass ball disappear?';
+}
+DRAW.t3=function(){const x=$('c3').getContext('2d');if(mode3==='wing')drawWing(x);else drawGlass(x);};
+window.__test={0:()=>{$('ang3').value=7;},1:()=>{},2:()=>{$('pil').value=100;}};
+window.__extra=[()=>{document.querySelector('[data-t=t1]').click();$('ang3').value=0;$('lOff').click();},()=>{document.querySelector('[data-t=t3]').click();$('mGlass').click();$('liq').value=1;},()=>{$('liq').value=2;},()=>{document.querySelector('[data-t=t2]').click();$('nightB').click();}];
+loop();
+</script>
+</body>
+</html>
