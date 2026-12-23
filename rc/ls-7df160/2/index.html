@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See It Move · Day 2 · 200 Eyes and a Colour Scanner</title>
+<meta name="claude:search" content="An interactive science explainer for children about eyes. Change the curve of the lens in a human eye and watch light rays focus into a sharp or blurry picture, move a starfish around a scallop's mirror eye and watch the curved mirror reflect light onto two layers of seeing cells, and compare how people and the mantis shrimp tell almost identical colours apart. Animated light rays on an ocean-blue and coral background.">
+<style>
+:root{--mag:#d9472f;--acc2:#0b6e99;--soft:#fff1ee;--tagbg:#ff6f61;--tagfg:#fff;--ink:#1d1b2b;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#0a6a96,#0a3d62 60%,#062844);color:var(--ink);min-height:100vh}
+header{color:#fff;padding:18px 20px 8px;text-align:center}
+header .tag{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;border-radius:20px;padding:4px 14px;font-size:14px;letter-spacing:.5px}
+header h1{margin:8px 0 2px;font-size:clamp(24px,5vw,38px)}
+header p{margin:0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 10px}
+.tabs button{border:0;border-radius:22px;padding:10px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:#ffffff33;color:#fff}
+.tabs button.on{background:#fff;color:var(--mag)}
+main{max-width:980px;margin:0 auto;padding:0 12px 30px}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 10px 30px #0004;display:none}
+.card.on{display:block}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.row>*{flex:1 1 320px;min-width:0}
+h2{margin:0 0 6px;color:var(--mag)}
+.say{background:var(--soft);border-left:6px solid var(--mag);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.say b{color:var(--mag)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.btns button{border:0;border-radius:14px;padding:9px 14px;font:800 15px inherit;font-family:inherit;cursor:pointer;color:#fff;background:var(--acc2)}
+.btns button.sel{outline:3px solid var(--mag);outline-offset:2px}
+.btns button:disabled{opacity:.45;cursor:not-allowed}
+canvas,svg{width:100%;height:auto;display:block;border-radius:16px;background:#f7f7fb}
+label.sl{display:block;font-weight:800;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--mag);height:28px}
+.swatch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:8px 0}
+.swatch i{width:44px;height:44px;border-radius:50%;display:inline-block;border:3px solid #fff;box-shadow:0 0 0 2px #ccc;flex:none}
+.readout{font-weight:800;font-size:18px;margin:8px 0}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.challenge{margin-top:10px;padding:10px 14px;border-radius:12px;background:#fff8e1;border:2px dashed #f0b429;font-weight:700}
+.note{font-size:14px;opacity:.8;margin-top:8px}
+.win{color:#1b8a3a}
+footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:10px}
+@media (max-width:700px){.row>canvas,.row>.vis{order:-1;position:sticky;top:4px;z-index:3;box-shadow:0 6px 14px #0003}.row>.vis{background:#fff;border-radius:16px}}
+.ticks{position:relative;height:18px;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child:not(:first-child){transform:translateX(-70%)}
+
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">DAY 2 · SEE IT MOVE</span>
+  <h1>200 Eyes and a Colour Scanner</h1>
+  <p>Bend the light. Bounce the light. Race the mantis shrimp.</p>
+</header>
+<div class="tabs">
+  <button data-t="t1" class="on">1 · Your eye</button>
+  <button data-t="t2">2 · Scallop mirror eye</button>
+  <button data-t="t3">3 · Mantis shrimp colours</button>
+</div>
+<main>
+
+<!-- TAB 1 : paragraph 1 -->
+<section class="card on" id="t1">
+  <div class="row">
+    <div>
+      <h2>How your eye makes a sharp picture</h2>
+      <div class="say">Light goes in through the <b>pupil</b>. The clear <b>lens</b> helps to bend the light into a sharp picture at the back of your eye. There, light-sensitive <b>cells</b> turn the light into signals for your brain.</div>
+      <label class="sl">Lens shape: <span id="lensVal"></span></label>
+      <input type="range" id="lens" min="0" max="100" value="15">
+      <div class="ends"><span>flatter</span><span>rounder</span></div>
+      <div class="readout" id="sharpTxt"></div>
+      <div class="challenge" id="ch1">Challenge: change the lens until the flower at the back of the eye is <b>sharp</b>.</div>
+    </div>
+    <canvas id="c1" width="520" height="400"></canvas>
+  </div>
+</section>
+
+<!-- TAB 2 : paragraph 2 -->
+<section class="card" id="t2">
+  <div class="row">
+    <div>
+      <h2>The scallop's mirror eye</h2>
+      <div class="say">A scallop's <b>lens</b> is too weak to focus light. So a <b>curved mirror</b> at the back of the eye reflects the light onto its seeing <b>cells</b>. There are <b>two layers</b> of cells. One probably <b>detects</b> dim light from the sides. The other seems best at catching movement in bright light.</div>
+      <label class="sl">Move the starfish:</label>
+      <input type="range" id="ang" min="-32" max="32" value="0">
+      <div class="ends"><span>from the side</span><span>in front</span><span>from the side</span></div>
+      <div class="readout" id="layerTxt"></div>
+      <div class="challenge">Try it: move the starfish to the <b>side</b>. Which layer of cells catches the light now?<br><span style="font-weight:600">Fun fact: some giant telescopes use a similar idea. They join many small mirrors into one curve.</span></div>
+    </div>
+    <canvas id="c2" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 3 : paragraph 5 -->
+<section class="card" id="t3">
+  <div class="row">
+    <div>
+      <h2>Mantis shrimp colours: compare or scan?</h2>
+      <div class="say">You have <b>3 kinds</b> of colour cell. Your brain <b>compares</b> their signals, so you can <b>distinguish</b> colours that are almost <b>identical</b>. Some mantis shrimp <b>species</b> have <b>12 kinds</b>. Their brain may <b>process</b> the whole pattern at once, like a scanner. This is <b>less precise</b>, but probably much <b>faster</b>.</div>
+      <label class="sl">How different are the two colours?</label>
+      <input type="range" id="diff" min="1" max="40" value="30">
+      <div class="ends"><span>almost identical</span><span>very different</span></div>
+      <div class="btns"><button id="race">Race! Who answers first?</button></div>
+      <div class="challenge" id="ch3">Challenge: make the colours so alike that the <b>shrimp fails</b>, but <b>you</b> can still tell them apart.</div>
+    </div>
+    <canvas id="c3" width="520" height="440"></canvas>
+  </div>
+</section>
+</main>
+<footer>Teacher Omar's Discovery Camp · Winter 2027 · The Secret of Light &amp; Sound</footer>
+
+<script>
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();}}
+const $=id=>document.getElementById(id);
+let TAB='t1';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===b.dataset.t));
+  TAB=b.dataset.t;
+});
+function wl2rgb(w){let r=0,g=0,b=0;
+ if(w>=380&&w<440){r=-(w-440)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=-(w-510)/20}
+ else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=-(w-645)/65}else if(w<=780){r=1}
+ let f=1; if(w>700)f=.3+.7*(780-w)/80; if(w<420)f=.3+.7*(w-380)/40;
+ return [r,g,b].map(v=>Math.round(255*Math.pow(Math.max(0,v*f),.8)));}
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+const FONT='Nunito,"Trebuchet MS",sans-serif';
+function T(x,s,X,Y,col='#333',size=15,align='left',weight='bold'){x.fillStyle=col;x.font=`${weight} ${size}px ${FONT}`;x.textAlign=align;x.fillText(s,X,Y);x.textAlign='left';}
+function arrowHead(x,x1,y1,x2,y2,col,s=10){const a=Math.atan2(y2-y1,x2-x1);x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-.45),y2-s*Math.sin(a-.45));x.lineTo(x2-s*Math.cos(a+.45),y2-s*Math.sin(a+.45));x.closePath();x.fill();}
+function arrow(x,x1,y1,x2,y2,col,w=3,s=10){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();arrowHead(x,x1,y1,x2,y2,col,s);}
+function box(x,X,Y,W,H,fill='#fff',stroke='#ccc',r=14){x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=2;x.beginPath();x.roundRect(X,Y,W,H,r);x.fill();x.stroke();}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DRAW={};let FRAME=0;
+function loop(){FRAME++;const f=DRAW[TAB];if(f)f();requestAnimationFrame(loop);}
+
+// ================= TAB 1: human eye
+const AX=200, LX=262, RET=478, OBX=48, OBH=62, U=LX-OBX, V0=RET-LX;
+const lensS=$('lens');
+function focal(){return 175-1.15*(+lensS.value);} // sharp near value 60
+let blur1=0,sig=0;
+function flower(x,X,Y,s,alpha=1,flip=false){x.save();x.globalAlpha=alpha;x.translate(X,Y);if(flip)x.scale(1,-1);
+  x.strokeStyle='#2e7d32';x.lineWidth=4*s;x.beginPath();x.moveTo(0,0);x.lineTo(0,-50*s);x.stroke();
+  x.fillStyle='#43a047';x.beginPath();x.ellipse(9*s,-22*s,9*s,4*s,-.5,0,7);x.fill();
+  x.fillStyle='#e53935';for(let k=0;k<5;k++){const a=k/5*Math.PI*2;x.beginPath();x.arc(Math.cos(a)*8*s,-56*s+Math.sin(a)*8*s,7*s,0,7);x.fill();}
+  x.fillStyle='#fdd835';x.beginPath();x.arc(0,-56*s,5*s,0,7);x.fill();x.restore();}
+DRAW.t1=function(){const c=$('c1'),x=c.getContext('2d');x.clearRect(0,0,520,400);
+ const f=focal();const v=f<U?1/(1/f-1/U):1e5;
+ // eyeball
+ x.fillStyle='#fff';x.strokeStyle='#90a4ae';x.lineWidth=4;x.beginPath();x.arc(368,AX,128,0,7);x.fill();x.stroke();
+ // retina band
+ x.strokeStyle='#f48fb1';x.lineWidth=10;x.beginPath();x.arc(368,AX,118,-0.75,0.75);x.stroke();
+ for(let k=-10;k<=10;k++){const a=k*0.07;x.strokeStyle='#c2185b';x.lineWidth=2;x.beginPath();x.moveTo(368+113*Math.cos(a),AX+113*Math.sin(a));x.lineTo(368+123*Math.cos(a),AX+123*Math.sin(a));x.stroke();}
+ // optic nerve
+ x.strokeStyle='#ffcc80';x.lineWidth=14;x.beginPath();x.moveTo(494,AX+10);x.quadraticCurveTo(512,AX+40,515,AX+90);x.stroke();
+ // iris & pupil
+ x.strokeStyle='#5d4037';x.lineWidth=9;x.beginPath();x.moveTo(244,AX-60);x.lineTo(244,AX-22);x.moveTo(244,AX+22);x.lineTo(244,AX+60);x.stroke();
+ // lens
+ const lw=5+(+lensS.value)*0.2;x.fillStyle='rgba(129,212,250,.55)';x.strokeStyle='#0288d1';x.lineWidth=2.5;x.beginPath();x.ellipse(LX,AX,lw,46,0,0,7);x.fill();x.stroke();
+ // object
+ flower(x,OBX,AX,1.1);
+ // rays: from flower top (red) and from base (green)
+ const spots=[];
+ [[OBH,'rgba(229,57,53,.85)'],[0,'rgba(46,125,50,.85)']].forEach(([h,col])=>{
+   const imgY=AX+h*v/U, ys=[];
+   for(let a=-18;a<=18;a+=9){const ly=AX+a;
+     x.strokeStyle=col;x.lineWidth=2;x.beginPath();x.moveTo(OBX,AX-h);x.lineTo(LX,ly);
+     const ry=ly+(imgY-ly)*(RET-LX)/v;x.lineTo(RET,ry);x.stroke();ys.push(ry);}
+   spots.push([Math.min(...ys),Math.max(...ys),col]);});
+ const spread=Math.max(...spots.map(s=>s[1]-s[0]));blur1=spread;
+ spots.forEach(([a,b,col])=>{x.fillStyle=col;x.globalAlpha=.35;x.beginPath();x.roundRect(RET-6,a-3,12,b-a+6,6);x.fill();x.globalAlpha=1;});
+ // labels
+ T(x,'pupil',228,AX-72,'#5d4037',14,'center');T(x,'lens',LX+16,AX+66,'#0277bd',14,'center');
+ T(x,'light-sensitive cells',372,AX-136,'#c2185b',14,'center');
+ T(x,'signals',470,AX+128,'#e65100',13);T(x,'to brain',470,AX+143,'#e65100',13);
+ // signal dots when sharp
+ const sharp=spread<6;
+ if(sharp){sig=(sig+0.02)%1;for(let k=0;k<3;k++){const p=(sig+k/3)%1;x.fillStyle='#ff6f00';x.beginPath();x.arc(494+p*18,AX+10+p*80,4,0,7);x.fill();}}
+ // brain view inset
+ box(x,8,286,150,108,'#fafafa','#bbb');T(x,'what your brain gets',83,304,'#333',13,'center');
+ x.save();x.beginPath();x.roundRect(10,308,146,84,10);x.clip();
+ const n=sharp?1:8, r=Math.min(spread*0.35,22);
+ for(let k=0;k<n;k++){const a=k/n*Math.PI*2;flower(x,83+(n>1?Math.cos(a)*r:0),384+(n>1?Math.sin(a)*r*0.6:0),1,n>1?0.22:1);}
+ x.restore();
+ $('lensVal').textContent=(+lensS.value<40?'flat':(+lensS.value<75?'medium':'very round'));
+ $('sharpTxt').innerHTML=sharp?'<span class="win">Sharp picture! The light meets at one point on the cells.</span>':(v<V0?'Blurry: the light meets too soon, in front of the cells.':'Blurry: the light has not met yet when it reaches the cells.');
+ $('ch1').innerHTML=sharp?'<span class="win">You did it! Your eye does this all day, without you even noticing.</span>':'Challenge: change the lens until the flower at the back of the eye is <b>sharp</b>.';
+};
+// ================= TAB 2: scallop mirror eye
+const C2={x:270,y:216},R2=150,LX2=C2.x-108,angS=$('ang');let tw=0;
+function starfish(x,X,Y,s,rot){x.save();x.translate(X,Y);x.rotate(rot);x.fillStyle='#ff7043';x.strokeStyle='#bf360c';x.lineWidth=2;x.beginPath();
+ for(let k=0;k<10;k++){const a=k/10*Math.PI*2-Math.PI/2,rr=k%2?s*0.42:s;x.lineTo(Math.cos(a)*rr,Math.sin(a)*rr);}x.closePath();x.fill();x.stroke();
+ x.fillStyle='#ffccbc';for(let k=0;k<5;k++){const a=k/5*Math.PI*2-Math.PI/2;x.beginPath();x.arc(Math.cos(a)*s*.5,Math.sin(a)*s*.5,2,0,7);x.fill();}x.restore();}
+DRAW.t2=function(){const c=$('c2'),x=c.getContext('2d');x.clearRect(0,0,520,420);tw+=0.03;
+ const th=(+angS.value)*Math.PI/180,d={x:Math.cos(th),y:Math.sin(th)},n={x:-d.y,y:d.x};
+ // mini scallop with eye ring
+ x.save();x.translate(470,352);x.fillStyle='#ffe0b2';x.strokeStyle='#e65100';x.lineWidth=2;x.beginPath();x.arc(0,8,38,Math.PI*1.05,Math.PI*1.95);x.lineTo(0,34);x.closePath();x.fill();x.stroke();
+ for(let k=0;k<5;k++){x.beginPath();x.moveTo(0,34);x.lineTo(Math.cos(Math.PI*(1.15+k*0.175))*36,8+Math.sin(Math.PI*(1.15+k*0.175))*36);x.stroke();}
+ for(let k=0;k<14;k++){const a=Math.PI*(1.05+k*0.065);x.fillStyle='#1565c0';x.beginPath();x.arc(Math.cos(a)*42,10+Math.sin(a)*42,2.8,0,7);x.fill();}
+ x.restore();T(x,'up to 200 eyes!',470,410,'#0d47a1',13,'center');
+ // eye body
+ x.fillStyle='#e3f2fd';x.strokeStyle='#90caf9';x.lineWidth=2;x.beginPath();x.arc(C2.x,C2.y,R2+8,-1.05,1.05);x.lineTo(C2.x-80,C2.y+80);x.quadraticCurveTo(C2.x-140,C2.y,C2.x-80,C2.y-80);x.closePath();x.fill();x.stroke();
+ // cell layers
+ const rf=0.5+0.14*clamp((Math.abs(+angS.value)-8)/14,0,1);
+ const layers=[[0.5,'#ab47bc','layer 2: movement in bright light'],[0.64,'#26a69a','layer 1: dim light from the sides']];
+ const fAng=th;
+ layers.forEach(([r,col],i)=>{x.strokeStyle=col;x.globalAlpha=.35;x.lineWidth=12;x.beginPath();x.arc(C2.x,C2.y,R2*r,-0.75,0.75);x.stroke();x.globalAlpha=1;
+   for(let k=-9;k<=9;k++){const a=k*0.08;x.fillStyle=col;x.beginPath();x.arc(C2.x+R2*r*Math.cos(a),C2.y+R2*r*Math.sin(a),2.6,0,7);x.fill();}});
+ // which layer lit
+ const lit=rf<0.55?0:(rf>0.6?1:-1);
+ if(lit>=0){const [r,col]=layers[lit];x.strokeStyle=col;x.lineWidth=14;x.globalAlpha=.55+.25*Math.sin(tw*4);x.beginPath();x.arc(C2.x,C2.y,R2*r,fAng-0.22,fAng+0.22);x.stroke();x.globalAlpha=1;}
+ // mirror tiles
+ for(let k=-18;k<=18;k++){const a=k*0.056;const mx=C2.x+R2*Math.cos(a),my=C2.y+R2*Math.sin(a);x.save();x.translate(mx,my);x.rotate(a);
+   x.fillStyle=k%2?'#cfd8dc':'#eceff1';x.strokeStyle='#78909c';x.lineWidth=1;x.fillRect(0,-4.6,9,9.2);x.strokeRect(0,-4.6,9,9.2);x.restore();}
+ // weak lens
+ x.fillStyle='rgba(129,212,250,.5)';x.strokeStyle='#0288d1';x.lineWidth=2;x.beginPath();x.ellipse(LX2,C2.y,9,40,0,0,7);x.fill();x.stroke();
+ // rays
+ const F={x:C2.x+R2*rf*d.x,y:C2.y+R2*rf*d.y};
+ for(let o=-32;o<=32;o+=16){const P0={x:LX2+o*n.x-140*d.x,y:C2.y+o*n.y-140*d.y};
+   const dx=P0.x-C2.x,dy=P0.y-C2.y,b=dx*d.x+dy*d.y,cc=dx*dx+dy*dy-R2*R2;const t=-b+Math.sqrt(b*b-cc);
+   const H={x:P0.x+t*d.x,y:P0.y+t*d.y};
+   const S=P0;
+   x.strokeStyle='rgba(255,179,0,.9)';x.lineWidth=2.5;x.beginPath();x.moveTo(S.x,S.y);x.lineTo(H.x,H.y);x.stroke();
+   x.strokeStyle='rgba(255,111,0,.95)';x.beginPath();x.moveTo(H.x,H.y);x.lineTo(F.x,F.y);x.stroke();arrowHead(x,H.x,H.y,(H.x+F.x)/2,(H.y+F.y)/2,'#ff6f00',8);}
+ x.fillStyle='#fff59d';x.strokeStyle='#ff6f00';x.lineWidth=2;x.beginPath();x.arc(F.x,F.y,6+Math.sin(tw*5),0,7);x.fill();x.stroke();
+ // starfish light source
+ starfish(x,LX2-160*d.x,C2.y-160*d.y,20,tw*0.3);
+ // labels
+ T(x,'weak lens',LX2,C2.y+60,'#0277bd',13,'center');
+ T(x,'curved mirror',C2.x+128,C2.y-150,'#455a64',14,'center');T(x,'(tiny square crystals)',C2.x+128,C2.y-135,'#607d8b',12,'center');
+ box(x,8,352,300,62,'#fff','#ddd',10);
+ x.fillStyle='#26a69a';x.fillRect(18,364,14,14);T(x,'layer 1: dim light from the sides',38,376,lit===1?'#00796b':'#555',13);
+ x.fillStyle='#ab47bc';x.fillRect(18,388,14,14);T(x,'layer 2: movement in bright light',38,400,lit===0?'#7b1fa2':'#555',13);
+ $('layerTxt').innerHTML=lit===0?'Light from the <b>front</b> lands on <span style="color:#7b1fa2">layer 2</span>.':lit===1?'Light from the <b>side</b> lands on <span style="color:#00796b">layer 1</span>.':'The light is moving between the two layers...';
+};
+// ================= TAB 3: compare vs scan
+const diffS=$('diff');const WA=510;let raceT=-1;
+const g=(w,c,s)=>Math.exp(-((w-c)**2)/(2*s*s));
+const bin=w=>Math.floor((w-400)/25);
+const HUM=[[440,30,'#1e88e5'],[535,40,'#43a047'],[565,45,'#e53935']];
+$('race').onclick=()=>{raceT=0};
+DRAW.t3=function(){const c=$('c3'),x=c.getContext('2d');x.clearRect(0,0,520,440);
+ const d=+diffS.value,WB=WA+d;
+ // slider steps only, no units shown: people fail only when the colours are almost the same; the shrimp fails much earlier (2014 test)
+ const humanOK=d>=2, shrimpOK=bin(WB)!==bin(WA);
+ // two colour patches
+ T(x,'Colour A',150,26,'#333',14,'center');T(x,'Colour B',370,26,'#333',14,'center');
+ [[150,WA],[370,WB]].forEach(([X,w])=>{x.fillStyle=rgb(wl2rgb(w));x.strokeStyle='#fff';x.lineWidth=4;x.beginPath();x.roundRect(X-90,34,180,46,14);x.fill();x.stroke();});
+ // HUMAN
+ box(x,8,92,248,250,'#fff','#ddd');T(x,'YOU: 3 kinds of colour cell',132,114,'#333',14,'center');
+ [[WA,30],[WB,140]].forEach(([w,X],j)=>{T(x,j?'B':'A',X+38,326,'#555',14,'center');
+   HUM.forEach(([cw,s,col],i)=>{const h=g(w,cw,s)*130;x.fillStyle=col;x.fillRect(X+i*26,310-h,20,h);});});
+ x.strokeStyle='#999';x.beginPath();x.moveTo(20,310);x.lineTo(244,310);x.stroke();
+ T(x,'compare',132,140,'#6d4c41',13,'center');arrow(x,100,148,160,148,'#8d6e63',2,7);arrowHead(x,160,148,100,148,'#8d6e63',7);
+ // SHRIMP
+ box(x,264,92,248,250,'#fff','#ddd');T(x,'MANTIS SHRIMP: 12 kinds',388,114,'#333',14,'center');
+ [[WA,170],[WB,250]].forEach(([w,Y],j)=>{T(x,j?'B':'A',280,Y+6,'#555',14);
+   for(let k=0;k<12;k++){const on=k===bin(w),cx=304+k*17;x.fillStyle=on?rgb(wl2rgb(412+k*25)):'#e0e0e0';x.beginPath();x.arc(cx,Y,7,0,7);x.fill();
+     if(on){x.strokeStyle='#333';x.lineWidth=2;x.stroke();}}});
+ T(x,'one pattern goes',388,206,'#6d4c41',13,'center');T(x,'straight to the brain',388,222,'#6d4c41',13,'center');
+ // verdicts
+ const v=(ok,X)=>{x.fillStyle=ok?'#e8f5e9':'#ffebee';x.beginPath();x.roundRect(X,286,232,46,10);x.fill();T(x,ok?'✓ "They are different!"':'✗ "They look the same."',X+116,315,ok?'#1b8a3a':'#c62828',16,'center');};
+ v(humanOK,16);v(shrimpOK,272);
+ // race
+ box(x,8,352,504,80,'#fafafa','#ddd');T(x,'Who answers first? (a picture of the idea, not real times)',20,374,'#333',13);
+ if(raceT>=0)raceT+=1/90;
+ const p=raceT<0?1:raceT;
+ const hp=clamp(p/1.0,0,1),sp=clamp(p/0.25,0,1);
+ x.fillStyle='#e0e0e0';x.fillRect(80,384,190,14);x.fillRect(80,408,190,14);
+ x.fillStyle='#5c6bc0';x.fillRect(80,384,190*hp,14);x.fillStyle='#ff7043';x.fillRect(80,408,190*sp,14);
+ T(x,'you',20,396,'#3949ab',13);T(x,'shrimp',20,420,'#e64a19',13);
+ T(x,hp>=1?'slower, but precise':'comparing...',280,396,'#3949ab',13,'left');T(x,sp>=1?'probably faster, less precise':'scanning...',280,420,'#e64a19',13,'left');
+ if(raceT>1.4)raceT=-1;
+ $('ch3').innerHTML=(humanOK&&!shrimpOK)?'<span class="win">Yes! You can still distinguish them, but the shrimp cannot. That is what scientists found in 2014.</span>':'Challenge: make the colours so alike that the <b>shrimp fails</b>, but <b>you</b> can still tell them apart.';
+};
+window.__test={0:()=>{$('lens').value=60;},1:()=>{$('ang').value=26;},2:()=>{$('diff').value=8;$('race').click();}};
+loop();
+</script>
+</body>
+</html>
