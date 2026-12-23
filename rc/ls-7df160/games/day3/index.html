@@ -146,6 +146,34 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 @keyframes flash{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}20%{transform:translate(-50%,-50%) scale(1.1);opacity:1}35%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 .shake{animation:shake .45s}
+/* ---------- ALL WRITE, THEN SHOW (shared) */
+.opt.mode{border:2px solid var(--p);background:var(--soft)}
+.turnbar.team{border-color:var(--p);background:linear-gradient(90deg,#fff,var(--soft))}
+.turnbar .avs{display:flex;flex:0 0 auto}
+.turnbar .avs .av{width:46px;height:46px;flex:0 0 46px;margin-right:-12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--pc);animation:pop .3s}
+.turnbar .avs .av:last-child{margin-right:4px}
+.wsteps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.wsteps span{display:inline-flex;align-items:center;gap:6px;background:#ffffff2a;border:2px solid #ffffff44;color:inherit;border-radius:999px;padding:3px 12px 3px 4px;font-weight:900;font-size:14px;opacity:.75}
+.wsteps span i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--p);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px}
+.wsteps span i svg{width:14px;height:14px}
+.wsteps span.on{opacity:1;background:var(--p);border-color:#fff;color:#fff;box-shadow:0 3px 0 #0003}
+.wsteps span.done{opacity:.95}
+.tickbox{background:#fff;color:var(--ink);border-radius:18px;padding:12px 14px;margin-top:12px;box-shadow:0 8px 20px #0003;animation:pop .3s}
+.tkl{font-weight:900;color:var(--p);font-size:17px;margin-bottom:8px}
+.ticks{display:flex;gap:8px;flex-wrap:wrap}
+.tk{display:flex;align-items:center;gap:8px;border:3px solid var(--pc);background:#fff;border-radius:16px;padding:6px 10px 6px 6px;font-size:18px;font-weight:900;color:var(--ink);transition:all .15s;min-width:140px}
+.tk .av{width:38px;height:38px;flex:0 0 38px}
+.tk b{flex:1;text-align:left}
+.tk i{width:28px;height:28px;border-radius:8px;border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;color:#fff}
+.tk i svg{width:20px;height:20px}
+.tk.on{background:var(--pc);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0003}
+.tk.on i{background:#fff;color:var(--pc);border-color:#fff}
+.tkc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:14px}
+.gclock{text-align:center}
+.gclock .gct{font-size:44px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--p);line-height:1}
+.gclock.low .gct{color:#d64545;animation:pulse 1s infinite}
+.gclock.off .gct{color:#bbb}
+.gclock .muted{font-size:13px;margin-top:4px}
 @media (max-width:900px){
  .gamegrid{grid-template-columns:1fr}
  .side{position:static}
@@ -172,6 +200,9 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
  .sbr .pts{font-size:24px}
  .sbr .nm{font-size:16px}
  .sbr .av{width:36px;height:36px;flex-basis:36px}
+ .turnbar .avs .av{width:34px;height:34px;flex-basis:34px}
+ .tk{min-width:0;font-size:16px}
+ .tk .av{width:30px;height:30px;flex-basis:30px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
@@ -219,6 +250,35 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 .lt .muted{font-size:12px}
 @media (max-width:900px){.d3grid{grid-template-columns:1fr}.hex b{font-size:clamp(8px,2.3vw,14px)}}
 @media (max-width:560px){.hex .hin{inset:3px;padding:12% 3% 10%}.hex b{font-size:8px}.hex b em{padding:0 3px}}
+.hex .pdots{position:absolute;left:0;right:0;bottom:9%;display:flex;justify-content:center;gap:3px;pointer-events:none}
+.hex .pdots i{width:13px;height:13px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px #0005}
+.forest .wsteps span{background:#eef3ef;border-color:#d5e3d7;color:#1b5e20}
+.forest .wsteps span.on{background:var(--p);color:#fff}
+.erows{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.erow{display:flex;align-items:center;gap:8px;border:3px solid #e3e9ec;border-radius:14px;padding:4px 6px;background:#fff;transition:all .15s}
+.erow.on{border-color:var(--pc);box-shadow:0 4px 12px #0002}
+.ewho{display:flex;align-items:center;gap:6px;border:0;background:none;padding:0;font-weight:900;font-size:16px;color:var(--ink);flex:1;min-width:0;text-align:left}
+.ewho b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ewho .av,.rgrid .av{width:30px;height:30px;flex:0 0 30px;display:inline-block;vertical-align:middle}
+.eslots{display:flex;gap:4px}
+.eslots i{width:30px;height:30px;border-radius:8px;border:2px dashed #b0bec5;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;color:var(--p)}
+.erow input{width:64px;font:800 15px inherit;font-family:inherit;border:2px solid #cfd8dc;border-radius:10px;padding:4px 6px}
+.rgrid{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+.rgrid th{font-size:11px;text-align:center;padding:3px;color:#37474f}
+.rgrid th em{font-style:normal;background:#2e7d32;color:#fff;border-radius:6px;padding:0 4px}
+.rgrid td{border-top:1px solid #eceff1;padding:3px;text-align:center}
+.rgrid td.rn{text-align:left;font-weight:900;white-space:nowrap}
+.rgrid td.rn small{color:var(--p);font-weight:800}
+.rgrid td.rp{font-weight:900;font-size:18px;color:var(--p)}
+.rgrid .cmrow td{background:#f1f8f1;font-weight:700;color:#555}
+.rt{width:32px;height:32px;border-radius:9px;border:3px solid #b0bec5;background:#fff;color:#fff;display:inline-flex;align-items:center;justify-content:center;padding:0;font-weight:900}
+.rt svg{width:20px;height:20px}
+.rt.on{background:#2e7d32;border-color:#2e7d32}
+.rt.pz{font-size:13px;color:#78909c;width:38px}
+.rt.pz.on{background:#f9a825;border-color:#f9a825;color:#fff}
+.d3grid.wide{grid-template-columns:minmax(0,430px) minmax(0,1fr)}
+.rgrid td.rn{max-width:130px;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:760px){.d3grid.wide{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -235,15 +295,17 @@ const CFG={day:3,name:'The Invisible Thread',page:12,maxPlayers:5,
  hook:'Some links are invisible until somebody reveals them! One clue word must connect three tiles.',
  solo:'the teacher and the child take turns as Clue Master. The guesser has four guesses.',
  soloPartner:{name:'Teacher Omar',color:'#78909c',av:'teacher'},
- five:'the guessers may guess in pairs. Everybody still gets a turn as Clue Master.',
- options:n=>`<div class="opt">Tiles: <span class="seg" data-opt="tiles"><button data-v="A" class="on">Days 1-3 (workbook)</button><button data-v="B">Days 4-6 (second set)</button></span></div>
+ five:'everyone writes three tiles at the same time, so nobody waits. Everybody still gets a turn as Clue Master.',
+ options:n=>`${Core.modeOpt(n)}<div class="opt">Tiles: <span class="seg" data-opt="tiles"><button data-v="A" class="on">Days 1-3 (workbook)</button><button data-v="B">Days 4-6 (second set)</button></span></div>
   <div class="opt">Rounds: <span class="seg" data-opt="rounds"><button data-v="6" class="on">6 (score strip)</button><button data-v="once">everyone once</button><button data-v="twice">everyone twice</button></span></div>
   <div class="opt">Easier start: <span class="seg" data-opt="easy"><button data-v="1" class="on">round 1 with TWO tiles</button><button data-v="0">three tiles always</button></span></div>`,
- howto:`<ol><li>The <b>Clue Master</b> secretly chooses THREE tiles and tells only the teacher (private chat). The teacher types the three numbers into the hidden box, or holds each tile for one second in <b>secret pick</b> mode. Nothing shows on the shared screen.</li>
+ howto:`<div class="note" style="margin:0 0 8px"><b>All write, then show (default).</b> Everyone secretly writes three tile numbers, then all show together. 1 point for every right tile. The Clue Master gets 1 point for every tile found by anyone.</div>
+ <ol><li>The <b>Clue Master</b> secretly chooses THREE tiles and tells only the teacher (private chat). The teacher types the three numbers into the hidden box, or holds each tile for one second in <b>secret pick</b> mode. Nothing shows on the shared screen.</li>
  <li>The Clue Master says ONE clue word that is not on the board: "My clue is '____', for three tiles."</li>
- <li>The guessers take turns. They have <b>FOUR guesses</b> in total. Every guess needs a reason: "I think it is ____ because ..." Then the teacher taps the tile.</li>
- <li>Each tile found = 1 point for the guesser AND 1 for the Clue Master. All three found = 2 bonus points for everyone.</li>
+ <li><b>Everyone writes</b> three tile numbers and a reason for one of them: "I think it is ____ because ..." Pens down, then <b>everyone shows</b> to the camera at the same time.</li>
+ <li>The teacher taps a player, then taps that player's tiles (or types the numbers). "Reveal the thread!" scores it: 1 point per right tile; the Clue Master gets 1 point per secret tile that anyone found.</li>
  <li>The Clue Master reveals: "The thread was ____!" Next Clue Master.</li></ol>
+ <p style="margin:10px 0 4px"><b>One player at a time</b> (choose it on the start screen): the guessers take turns and have <b>FOUR guesses</b> in total, each with a reason. Each tile found = 1 point for the guesser AND 1 for the Clue Master. All three found = 2 bonus points for everyone.</p>
  <div class="note">Fair play: the clue must be one English word. A good reason for a tile the Clue Master did not choose can earn a <b>puzzled point</b> (+1). Round 1 can use TWO tiles, with the teacher as the first Clue Master to model it.</div>`};
 
 /* ===== Teacher Omar's Discovery Camp - shared game core (inlined into every game) ===== */
@@ -433,6 +495,18 @@ const Core={S:null,undoStack:[],
   const R=rank||this.ranking();
   modal(`${CFG.trophy||TROPHY}<h2>${title}</h2><p style="font-size:20px;margin:0">${sub||''}</p><div class="rank">${R.map((p,k)=>`<div class="sbr ${k==0?'on':''}" style="--pc:${p.color}"><div style="font-weight:900;width:26px;font-size:20px">${k+1}</div><div class="av">${avatar(p)}</div><div class="mid"><div class="nm">${esc(p.name)}</div></div><div class="pts">${pts?pts(p):p.score}</div></div>`).join('')}</div><div class="ctl" style="justify-content:center">${extraBtns}<button class="b big" data-m="_again">${ICON.reset} ${again}</button><button class="b ghost" data-m="_players">${ICON.people} New players</button></div>`,{cls:'win'})}
 };
+/* ---------- ALL WRITE, THEN SHOW helpers (shared by Days 1, 3, 4, 5, 6) */
+Object.assign(Core,{
+ andList(a){return a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:(a[0]||'')},
+ modeOpt(n){return n>1?`<div class="opt mode">How do they answer? <span class="seg" data-opt="mode"><button data-v="all" class="on">All write, then show</button><button data-v="turn">One player at a time</button></span></div>`:''},
+ isAll(S,o){return S.players.filter(p=>!p.bot).length>1&&(o.mode||'all')==='all'},
+ teambar(label,big,extra=''){const S=this.S;return `<div class="turnbar team"><div class="avs">${S.players.map(p=>`<div class="av" style="--pc:${p.color}">${avatar(p)}</div>`).join('')}</div><div class="who"><small>${label}</small>${big||'Everyone writes!'}</div><div class="sp"></div>${extra}<div id="tmr"></div><div class="tctl"><button class="b sm alt" id="tStart" title="Start the timer">${ICON.play}</button><button class="b sm ghost" id="tStop" title="Stop the timer">${ICON.pause}</button></div></div>`},
+ writeSteps(step){const L=['Everyone writes','Show together','Teacher marks'];return `<div class="wsteps">${L.map((l,i)=>`<span class="${i<step?'done':''} ${i===step?'on':''}"><i>${i<step?ICON.check:i+1}</i>${l}</span>`).join('')}</div>`},
+ tickRow(ticks,idxs,{label='Tick every player who got it right',note=''}={}){const S=this.S;
+  return `<div class="tickbox"><div class="tkl">${label}</div><div class="ticks">${idxs.map(i=>{const p=S.players[i],on=ticks.includes(i);return `<button class="tk ${on?'on':''}" data-tk="${i}" style="--pc:${p.color}" aria-pressed="${on}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b><i>${on?ICON.check:''}</i></button>`}).join('')}</div><div class="tkc"><button class="b sm ghost" data-tkall="1">All right</button><button class="b sm ghost" data-tkall="0">Clear</button>${note?`<span class="muted">${note}</span>`:''}</div></div>`},
+ bindTicks(ticks,idxs,after){$$('[data-tk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.tk,k=ticks.indexOf(i);if(k>=0){ticks.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12})}else{ticks.push(i);SFX.tone(880,.09,{type:'triangle',vol:.15})}after()});
+  $$('[data-tkall]').forEach(b=>b.onclick=()=>{ticks.length=0;if(b.dataset.tkall==='1')idxs.forEach(i=>ticks.push(i));SFX.pop();after()})}
+});
 Modal._no=()=>{};
 document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo();const a=e.target.closest('.ansbtn');if(a){const t=a.nextElementSibling;t.hidden=!t.hidden;a.innerHTML=t.hidden?ICON.eye+' '+a.dataset.lbl:'Hide answer';if(!t.hidden)SFX.reveal()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
@@ -479,37 +553,54 @@ const LINKS=[['bird','FEATHER, WING, BERRY','blue jay p. 7; birds carry Pollia s
 function hexSVG(){return ''}
 const Game={
  init(S,o){const n=S.players.length;S.set=o.tiles||'A';S.order=[...Array(16).keys()];S.round=1;
-  S.rounds=o.rounds==='once'?n:o.rounds==='twice'?2*n:6;S.easy=o.easy!=='0';S.cm=0;S.players.forEach(p=>{p.score=0;p.rs=[]});
+  S.rounds=o.rounds==='once'?n:o.rounds==='twice'?2*n:6;S.easy=o.easy!=='0';S.cm=0;S.mode=Core.isAll(S,o)?'all':'turn';S.players.forEach(p=>{p.score=0;p.rs=[]});
   // with a teacher partner (solo) or the easy start, the teacher models round 1
   const t=S.players.findIndex(p=>p.bot);if(t>=0)S.cm=t;this.newRound(S)},
- newRound(S){S.need=(S.round===1&&S.easy)?2:3;S.secret=[];S.clue='';S.guesses=[];S.phase='secret';S.pick=false;S.bonus=false;
+ newRound(S){S.need=(S.round===1&&S.easy)?2:3;S.secret=[];S.clue='';S.guesses=[];S.phase='secret';S.pick=false;S.bonus=false;S.picks={};S.hits={};S.puzA=[];S.ent=null;S.base=null;
   const g=this.guessers(S);S.gp=0;S.players.forEach(p=>p.rs[S.round-1]=p.rs[S.round-1]||0)},
  guessers(S){return S.players.map((p,i)=>i).filter(i=>i!==S.cm)},
  curGuesser(S){const g=this.guessers(S);return g[S.gp%g.length]},
  add(S,i,v){S.players[i].score+=v;S.players[i].rs[S.round-1]=(S.players[i].rs[S.round-1]||0)+v},
  render(){const S=Core.S,cm=S.players[S.cm];let h='';
   if(S.phase==='guess'){const gi=this.curGuesser(S);h+=Core.turnbar(S.players[gi],'Guesser',`<div class="tokens">${[0,1,2,3].map(k=>`<i class="${k<S.guesses.length?(S.guesses[k].hit?'hit':'used'):''}"></i>`).join('')}<small>guesses</small></div>`)}
+  else if(S.mode==='all'&&['write','enter','reveal'].includes(S.phase))h+=Core.teambar(`Round ${S.round} · Clue Master: ${esc(cm.name)}`,S.phase==='write'?`Everyone writes ${S.need===2?'two':'three'} tiles!`:S.phase==='enter'?'Show together!':'The thread is revealed!');
   else h+=Core.turnbar(cm,'Clue Master');
-  h+=`<div class="stage forest"><div class="d3grid"><div class="hcol">`;
+  h+=`<div class="stage forest"><div class="d3grid ${S.mode==='all'&&['enter','reveal'].includes(S.phase)?'wide':''}"><div class="hcol">`;
   // info card
   if(S.phase==='secret'){h+=`<div class="info"><div class="it">Round ${S.round} of ${S.rounds}: <b>${esc(cm.name)}</b>, secretly choose <b>${S.need===2?'TWO':'THREE'} tiles</b> and tell only the teacher.</div>
     <div class="secretbox"><label>Teacher: type the ${S.need} tile numbers (hidden)<input type="password" id="sec" inputmode="numeric" autocomplete="off" placeholder="e.g. 2 6 14"></label><button class="b" id="lock">Lock</button></div>
     <div class="or">or <button class="b sm ${S.pick?'alt':'ghost'}" id="pickMode">${S.pick?'Secret pick ON: hold a tile for 1 second':'Secret pick: hold the tiles'}</button> <span class="dotsec">${[...Array(S.need)].map((_,k)=>`<i class="${k<S.secret.length?'f':''}"></i>`).join('')}</span></div></div>`}
   if(S.phase==='clue'){h+=`<div class="info"><div class="it">Tiles locked in. <b>${esc(cm.name)}</b>, say ONE clue word that is not on the board.</div><div class="starter">My clue is '____', for ${S.need===2?'two':'three'} tiles.</div>
     <div class="secretbox"><label>Clue word<input id="clueIn" maxlength="24" autocomplete="off" placeholder="type the clue"></label><button class="b" id="clueGo">Show clue</button></div></div>`}
-  if(S.phase==='guess'||S.phase==='reveal'){h+=`<div class="cluebig"><small>The clue is</small><span>${esc(S.clue)}</span><small>for ${S.need} tiles · found ${S.guesses.filter(g=>g.hit).length}/${S.need}</small></div>`}
+  if(S.phase==='guess'||S.phase==='reveal'&&S.mode!=='all'){h+=`<div class="cluebig"><small>The clue is</small><span>${esc(S.clue)}</span><small>for ${S.need} tiles · found ${S.guesses.filter(g=>g.hit).length}/${S.need}</small></div>`}
+  if(S.mode==='all'&&['write','enter','reveal'].includes(S.phase)){const fd=this.foundSet(S).length;h+=`<div class="cluebig"><small>The clue is</small><span>${esc(S.clue)}</span><small>for ${S.need} tiles${S.phase==='reveal'?` · found ${fd}/${S.need}`:''}</small></div>`+this.allPanel(S)}
   if(S.phase==='guess'){const last=S.guesses[S.guesses.length-1];h+=`<div class="info"><div class="starter">I think it is ____ because ...</div><div class="it" style="margin-top:6px">After the reason, tap the tile. <b>${4-S.guesses.length}</b> guess${4-S.guesses.length===1?'':'es'} left.</div>
    <div class="ctl">${last&&!last.hit&&!last.puz?`<button class="b sm alt" id="puz">+1 puzzled point for ${esc(S.players[last.by].name)}</button>`:''}<button class="b sm ghost" id="endR">End round now</button></div></div>`}
-  if(S.phase==='reveal'){const names=S.secret.map(n=>TILES[S.set][n-1]).join(', ');h+=`<div class="info"><div class="it"><b>${esc(cm.name)}</b>: "The thread was <b>${esc(S.clue)}</b>!"</div><div class="it">Secret tiles: <b>${names}</b>. Explain any tile that was missed.</div>${S.bonus?'<div class="bonus">All found! +2 bonus points for everyone!</div>':''}
+  if(S.phase==='reveal'&&S.mode!=='all'){const names=S.secret.map(n=>TILES[S.set][n-1]).join(', ');h+=`<div class="info"><div class="it"><b>${esc(cm.name)}</b>: "The thread was <b>${esc(S.clue)}</b>!"</div><div class="it">Secret tiles: <b>${names}</b>. Explain any tile that was missed.</div>${S.bonus?'<div class="bonus">All found! +2 bonus points for everyone!</div>':''}
    <div class="ctl"><button class="b big" id="nextR">${S.round>=S.rounds?'See the winner!':'Next Clue Master '+ICON.next}</button></div></div>`}
   h+=`</div><div class="comb ${S.pick&&S.phase==='secret'?'picking':''}">${S.order.map((ti,k)=>{const n=ti+1,w=TILES[S.set][ti];const g=S.guesses.find(x=>x.tile===n);const rev=S.phase==='reveal'&&S.secret.includes(n);
+    if(S.mode==='all'&&['enter','reveal'].includes(S.phase)){const who=this.guessers(S).filter(i=>(S.picks[i]||[]).includes(n));const fnd=S.phase==='reveal'&&this.foundSet(S).includes(n);const cls=S.phase==='reveal'?(fnd?'found':rev?'revealed':who.length?'miss':''):'';
+     return `<button class="hex ${cls}" data-t="${n}" aria-label="${n} ${w}"><span class="hin"><svg viewBox="0 0 100 100">${IC[w]}</svg><b><em>${n}</em> ${w}</b></span>${who.length?`<span class="pdots">${who.map(i=>`<i style="background:${S.players[i].color}"></i>`).join('')}</span>`:''}</button>`}
     return `<button class="hex ${g?(g.hit?'found':'miss'):''} ${rev&&!(g&&g.hit)?'revealed':''}" data-t="${n}" aria-label="${n} ${w}"><span class="hin"><svg viewBox="0 0 100 100">${IC[w]}</svg><b><em>${n}</em> ${w}</b></span></button>`}).join('')}</div></div>
    <div class="ctl" style="justify-content:flex-end"><button class="b sm ghost" id="shuf">Shuffle tiles</button>${S.phase==='secret'&&!S.secret.length?`<button class="b sm ghost" id="swapSet">Switch to ${S.set==='A'?'Days 4-6':'Days 1-3'} tiles</button>`:''}</div></div>`;
-  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Scoreboard · round ${S.round}/${S.rounds}</h3>${Core.scoreboard({active:S.phase==='guess'?this.curGuesser(S):S.cm,sub:(p,i)=>(i===S.cm?'<b style="color:var(--p)">Clue Master</b> · ':'')+p.rs.map((v,r)=>`R${r+1}: ${v}`).join(' · ')})}</div>
+  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Scoreboard · round ${S.round}/${S.rounds}</h3>${Core.scoreboard({active:S.phase==='guess'?this.curGuesser(S):S.mode==='all'&&S.phase==='enter'&&S.ent!=null?S.ent:S.cm,sub:(p,i)=>(i===S.cm?'<b style="color:var(--p)">Clue Master</b> · ':'')+p.rs.map((v,r)=>`R${r+1}: ${v}`).join(' · ')})}</div>
    <div class="panel">${Core.undoRow()}${S.phase==='guess'?`<div class="ctl"><button class="b ghost sm" id="skipG">${ICON.next} Next guesser</button></div>`:''}</div>
    ${S.set==='A'?`<div class="panel"><h3>Link table (teacher)</h3><details class="lt"><summary>Show possible threads</summary><table>${LINKS.map(l=>`<tr><td><b>${l[0]}</b></td><td>${l[1]}<div class="muted">${l[2]}</div></td></tr>`).join('')}</table></details></div>`:''}`;
   $('#game').innerHTML=`<div class="gamegrid"><div>${h}</div><div class="side">${side}</div></div>`;
-  Core.refreshUndo();Core.mountTimer(30,()=>{});this.bind()},
+  Core.refreshUndo();Core.mountTimer(S.mode==='all'?45:30,()=>{$('#showT')&&$('#showT').classList.add('shake')});this.bind()},
+ foundSet(S){const f=new Set();Object.values(S.hits).forEach(a=>a.forEach(t=>f.add(t)));return S.secret.filter(t=>f.has(t))},
+ roundPts(S){const pts=S.players.map(()=>0);this.guessers(S).forEach(i=>{pts[i]=(S.hits[i]||[]).length+(S.puzA.includes(i)?1:0)});pts[S.cm]+=this.foundSet(S).length;return pts},
+ rescore(S){const pts=this.roundPts(S);S.players.forEach((p,i)=>{p.score=S.base[i]+pts[i];p.rs[S.round-1]=S.rbase[i]+pts[i]})},
+ allPanel(S){const G=this.guessers(S),need=S.need,nm=need===2?'TWO':'THREE';
+  if(S.phase==='write')return `<div class="info">${Core.writeSteps(0)}<div class="it"><b>Everyone</b> (not ${esc(S.players[S.cm].name)}): secretly write ${nm} tile numbers and a reason for one of them.</div><div class="starter">I think it is ____ because ...</div><div class="ctl"><button class="b big" id="showT">${ICON.eye} Pens down: show together!</button></div></div>`;
+  if(S.phase==='enter')return `<div class="info">${Core.writeSteps(2)}<div class="it">Teacher: tap a player, then tap their ${need} tiles on the board (or type the numbers).</div><div class="erows">${G.map(i=>{const p=S.players[i],pk=S.picks[i]||[];return `<div class="erow ${S.ent===i?'on':''}" style="--pc:${p.color}"><button class="ewho" data-er="${i}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b></button><span class="eslots">${[...Array(need)].map((_,k)=>`<i>${pk[k]||''}</i>`).join('')}</span><input data-ei="${i}" inputmode="numeric" autocomplete="off" placeholder="type" value="${pk.join(' ')}" aria-label="Tiles of ${esc(p.name)}"></div>`}).join('')}</div><div class="ctl"><button class="b big" id="revealA">${ICON.eye} Reveal the thread!</button></div></div>`;
+  const names=S.secret.map(n=>TILES[S.set][n-1]),pts=this.roundPts(S);
+  return `<div class="info"><div class="it"><b>${esc(S.players[S.cm].name)}</b>: "The thread was <b>${esc(S.clue)}</b>!" Explain any tile that was missed.</div>
+   <table class="rgrid"><tr><th></th>${S.secret.map((n,k)=>`<th><em>${n}</em> ${names[k]}</th>`).join('')}<th>Puzzled</th><th>Points</th></tr>
+   ${G.map(i=>{const p=S.players[i],h=S.hits[i]||[];return `<tr style="--pc:${p.color}"><td class="rn"><span class="av">${avatar(p)}</span>${esc(p.name)}</td>${S.secret.map(n=>`<td><button class="rt ${h.includes(n)?'on':''}" data-rp="${i}" data-rt="${n}" aria-label="${esc(p.name)} found ${n}">${h.includes(n)?ICON.check:''}</button></td>`).join('')}<td><button class="rt pz ${S.puzA.includes(i)?'on':''}" data-pz="${i}" title="+1 puzzled point for a good reason">+1</button></td><td class="rp">+${pts[i]}</td></tr>`}).join('')}
+   <tr class="cmrow"><td class="rn"><span class="av">${avatar(S.players[S.cm])}</span>${esc(S.players[S.cm].name)}</td><td colspan="${S.secret.length+1}">Clue Master: 1 point per tile found by anyone</td><td class="rp">+${pts[S.cm]}</td></tr></table>
+   <div class="muted" style="font-size:14px">Tap a box to correct a tick.</div>
+   <div class="ctl"><button class="b big" id="nextR">${S.round>=S.rounds?'See the winner!':'Next Clue Master '+ICON.next}</button></div></div>`},
  bind(){const S=Core.S;
   const lock=()=>{const nums=($('#sec').value.match(/\d+/g)||[]).map(Number);const u=[...new Set(nums)];
    if(u.length!==S.need||u.some(n=>n<1||n>16)){SFX.wrong();toast(`Type ${S.need} different numbers from 1 to 16`,'bad');$('#sec').classList.add('shake');setTimeout(()=>$('#sec')&&$('#sec').classList.remove('shake'),500);return}
@@ -518,12 +609,20 @@ const Game={
   $('#pickMode')&&($('#pickMode').onclick=()=>{S.pick=!S.pick;if(!S.pick)S.secret=[];this.render()});
   const clue=()=>{const v=$('#clueIn').value.trim();if(!v){SFX.wrong();return}if(/\s/.test(v)){toast('One word only!','bad');SFX.wrong();return}
    if(TILES[S.set].includes(v.toUpperCase())){toast('That word is on the board. Choose another!','bad');SFX.wrong();return}
-   Core.push('clue');S.clue=v;S.phase='guess';S.gp=0;SFX.whoosh();flash(v,'#e0e0e0');this.render();Timer.start(30)};
+   Core.push('clue');S.clue=v;S.phase=S.mode==='all'?'write':'guess';S.gp=0;SFX.whoosh();flash(v,'#e0e0e0');this.render();Timer.start(S.mode==='all'?45:30,()=>{$('#showT')&&$('#showT').classList.add('shake')})};
   $('#clueGo')&&($('#clueGo').onclick=clue);$('#clueIn')&&($('#clueIn').onkeydown=e=>{if(e.key==='Enter')clue()});
   $$('.hex').forEach(b=>{const n=+b.dataset.t;
    if(S.phase==='secret'&&S.pick){let tm;const down=e=>{e.preventDefault();tm=setTimeout(()=>{if(!S.secret.includes(n)&&S.secret.length<S.need){S.secret.push(n);SFX.tone(1500,.04,{type:'square',vol:.05});this.dots();if(S.secret.length===S.need){Core.push('lock tiles');S.phase='clue';S.pick=false;SFX.reveal();toast('Tiles locked in secretly');setTimeout(()=>this.render(),300)}}},900)};const up=()=>clearTimeout(tm);
     b.addEventListener('pointerdown',down);b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEventListener('contextmenu',e=>e.preventDefault())}
+   else if(S.phase==='enter')b.onclick=()=>this.enterTile(n);
    else b.onclick=()=>this.guess(n)});
+  $('#showT')&&($('#showT').onclick=()=>{Core.push('show');Timer.stop();S.phase='enter';S.ent=this.guessers(S)[0];SFX.reveal();flash('Show it!','#e0f2f1');this.render()});
+  $$('[data-er]').forEach(b=>b.onclick=()=>{S.ent=+b.dataset.er;SFX.pop();this.render()});
+  $$('[data-ei]').forEach(inp=>{const i=+inp.dataset.ei;const set=()=>{if(this._busy)return;const nums=[...new Set((inp.value.match(/\d+/g)||[]).map(Number).filter(n=>n>=1&&n<=16))].slice(0,S.need);const G=this.guessers(S);if(nums.join(' ')!==(S.picks[i]||[]).join(' ')){Core.push('tiles');S.picks[i]=nums}S.ent=G[(G.indexOf(i)+1)%G.length];this._busy=true;this.render();this._busy=false;const nx=$(`[data-ei="${S.ent}"]`);nx&&nx.focus()};
+   inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();set()}};inp.onchange=set;inp.onfocus=()=>{if(S.ent!==i){S.ent=i;$$('.erow').forEach(r=>r.classList.toggle('on',r.contains(inp)))}}});
+  $('#revealA')&&($('#revealA').onclick=()=>this.revealAll());
+  $$('[data-rt]').forEach(b=>b.onclick=()=>{const i=+b.dataset.rp,n=+b.dataset.rt;Core.push('tick');const h=S.hits[i]=S.hits[i]||[];const k=h.indexOf(n);if(k>=0){h.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12})}else{h.push(n);SFX.correct()}this.rescore(S);this.render()});
+  $$('[data-pz]').forEach(b=>b.onclick=()=>{const i=+b.dataset.pz;Core.push('puzzled point');const k=S.puzA.indexOf(i);if(k>=0)S.puzA.splice(k,1);else{S.puzA.push(i);SFX.correct()}this.rescore(S);this.render();Core.bump(i)});
   $('#puz')&&($('#puz').onclick=()=>{const last=S.guesses[S.guesses.length-1];Core.push('puzzled point');last.puz=1;this.add(S,last.by,1);SFX.correct();this.render();Core.bump(last.by)});
   $('#endR')&&($('#endR').onclick=()=>{Core.push('end round');this.toReveal()});
   $('#skipG')&&($('#skipG').onclick=()=>{S.gp++;SFX.turn();this.render();Timer.start(30)});
@@ -531,6 +630,15 @@ const Game={
   $('#shuf').onclick=()=>{Core.push('shuffle');S.order=shuffle(S.order);SFX.dice();this.render()};
   $('#swapSet')&&($('#swapSet').onclick=()=>{Core.push('switch tiles');S.set=S.set==='A'?'B':'A';SFX.whoosh();this.render()});
  },
+ enterTile(n){const S=Core.S,G=this.guessers(S);if(S.ent==null)S.ent=G[0];const pk=S.picks[S.ent]=S.picks[S.ent]||[];const k=pk.indexOf(n);
+  if(k>=0){Core.push('untap');pk.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12});this.render();return}
+  if(pk.length>=S.need){toast(`${S.players[S.ent].name} has ${S.need} tiles already. Tap one to remove it.`);return}
+  Core.push('tile '+n);pk.push(n);SFX.tone(700+pk.length*120,.08,{type:'triangle',vol:.15});
+  if(pk.length>=S.need){const nx=G.find(i=>(S.picks[i]||[]).length<S.need);if(nx!=null)S.ent=nx}this.render()},
+ revealAll(){const S=Core.S,G=this.guessers(S);Core.push('reveal');Timer.stop();S.base=S.players.map(p=>p.score);S.rbase=S.players.map((p,i)=>p.rs[S.round-1]||0);
+  S.hits={};G.forEach(i=>S.hits[i]=(S.picks[i]||[]).filter(t=>S.secret.includes(t)));this.rescore(S);S.phase='reveal';
+  const f=this.foundSet(S).length;this.render();if(f){SFX.correct();flash(f===S.need?'All found!':'Thread!','#e0f2f1');if(f===S.need)setTimeout(()=>confetti(2000),300)}else{SFX.wrong();flash('No thread.','#ffcdd2')}
+  setTimeout(()=>S.players.forEach((p,i)=>Core.bump(i)),80)},
  dots(){$$('.dotsec i').forEach((d,k)=>d.classList.toggle('f',k<Core.S.secret.length))},
  guess(n){const S=Core.S;if(S.phase!=='guess')return;if(S.guesses.some(g=>g.tile===n)){toast('Already guessed!');return}
   Core.push('guess '+n);Timer.stop();const by=this.curGuesser(S),hit=S.secret.includes(n);S.guesses.push({tile:n,by,hit});
@@ -540,7 +648,7 @@ const Game={
   if(S.guesses.length>=4){this.toReveal(true);return}
   S.gp++;this.render();Core.bump(by);Timer.start(30)},
  toReveal(){const S=Core.S;S.phase='reveal';Timer.stop();this.render();setTimeout(()=>SFX.reveal(),600)},
- end(){Core.winScreen({title:`${esc(Core.ranking()[0].name)} wins!`,sub:'Now write MY BEST CLUE: \'____\' linked ____, ____ and ____ because ____.'})}
+ end(){const R=Core.ranking(),top=R.filter(x=>x.score===R[0].score);Core.winScreen({title:top.length>1?`A tie! ${Core.andList(top.map(x=>esc(x.name)))} win!`:`${esc(R[0].name)} wins!`,sub:'Now write MY BEST CLUE: \'____\' linked ____, ____ and ____ because ____.'})}
 };
 
 Core.init();
