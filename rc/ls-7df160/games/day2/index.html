@@ -146,6 +146,34 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 @keyframes flash{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}20%{transform:translate(-50%,-50%) scale(1.1);opacity:1}35%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 .shake{animation:shake .45s}
+/* ---------- ALL WRITE, THEN SHOW (shared) */
+.opt.mode{border:2px solid var(--p);background:var(--soft)}
+.turnbar.team{border-color:var(--p);background:linear-gradient(90deg,#fff,var(--soft))}
+.turnbar .avs{display:flex;flex:0 0 auto}
+.turnbar .avs .av{width:46px;height:46px;flex:0 0 46px;margin-right:-12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--pc);animation:pop .3s}
+.turnbar .avs .av:last-child{margin-right:4px}
+.wsteps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.wsteps span{display:inline-flex;align-items:center;gap:6px;background:#ffffff2a;border:2px solid #ffffff44;color:inherit;border-radius:999px;padding:3px 12px 3px 4px;font-weight:900;font-size:14px;opacity:.75}
+.wsteps span i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--p);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px}
+.wsteps span i svg{width:14px;height:14px}
+.wsteps span.on{opacity:1;background:var(--p);border-color:#fff;color:#fff;box-shadow:0 3px 0 #0003}
+.wsteps span.done{opacity:.95}
+.tickbox{background:#fff;color:var(--ink);border-radius:18px;padding:12px 14px;margin-top:12px;box-shadow:0 8px 20px #0003;animation:pop .3s}
+.tkl{font-weight:900;color:var(--p);font-size:17px;margin-bottom:8px}
+.ticks{display:flex;gap:8px;flex-wrap:wrap}
+.tk{display:flex;align-items:center;gap:8px;border:3px solid var(--pc);background:#fff;border-radius:16px;padding:6px 10px 6px 6px;font-size:18px;font-weight:900;color:var(--ink);transition:all .15s;min-width:140px}
+.tk .av{width:38px;height:38px;flex:0 0 38px}
+.tk b{flex:1;text-align:left}
+.tk i{width:28px;height:28px;border-radius:8px;border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;color:#fff}
+.tk i svg{width:20px;height:20px}
+.tk.on{background:var(--pc);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0003}
+.tk.on i{background:#fff;color:var(--pc);border-color:#fff}
+.tkc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:14px}
+.gclock{text-align:center}
+.gclock .gct{font-size:44px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--p);line-height:1}
+.gclock.low .gct{color:#d64545;animation:pulse 1s infinite}
+.gclock.off .gct{color:#bbb}
+.gclock .muted{font-size:13px;margin-top:4px}
 @media (max-width:900px){
  .gamegrid{grid-template-columns:1fr}
  .side{position:static}
@@ -172,6 +200,9 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
  .sbr .pts{font-size:24px}
  .sbr .nm{font-size:16px}
  .sbr .av{width:36px;height:36px;flex-basis:36px}
+ .turnbar .avs .av{width:34px;height:34px;flex-basis:34px}
+ .tk{min-width:0;font-size:16px}
+ .tk .av{width:30px;height:30px;flex-basis:30px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
@@ -432,6 +463,18 @@ const Core={S:null,undoStack:[],
   const R=rank||this.ranking();
   modal(`${CFG.trophy||TROPHY}<h2>${title}</h2><p style="font-size:20px;margin:0">${sub||''}</p><div class="rank">${R.map((p,k)=>`<div class="sbr ${k==0?'on':''}" style="--pc:${p.color}"><div style="font-weight:900;width:26px;font-size:20px">${k+1}</div><div class="av">${avatar(p)}</div><div class="mid"><div class="nm">${esc(p.name)}</div></div><div class="pts">${pts?pts(p):p.score}</div></div>`).join('')}</div><div class="ctl" style="justify-content:center">${extraBtns}<button class="b big" data-m="_again">${ICON.reset} ${again}</button><button class="b ghost" data-m="_players">${ICON.people} New players</button></div>`,{cls:'win'})}
 };
+/* ---------- ALL WRITE, THEN SHOW helpers (shared by Days 1, 3, 4, 5, 6) */
+Object.assign(Core,{
+ andList(a){return a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:(a[0]||'')},
+ modeOpt(n){return n>1?`<div class="opt mode">How do they answer? <span class="seg" data-opt="mode"><button data-v="all" class="on">All write, then show</button><button data-v="turn">One player at a time</button></span></div>`:''},
+ isAll(S,o){return S.players.filter(p=>!p.bot).length>1&&(o.mode||'all')==='all'},
+ teambar(label,big,extra=''){const S=this.S;return `<div class="turnbar team"><div class="avs">${S.players.map(p=>`<div class="av" style="--pc:${p.color}">${avatar(p)}</div>`).join('')}</div><div class="who"><small>${label}</small>${big||'Everyone writes!'}</div><div class="sp"></div>${extra}<div id="tmr"></div><div class="tctl"><button class="b sm alt" id="tStart" title="Start the timer">${ICON.play}</button><button class="b sm ghost" id="tStop" title="Stop the timer">${ICON.pause}</button></div></div>`},
+ writeSteps(step){const L=['Everyone writes','Show together','Teacher marks'];return `<div class="wsteps">${L.map((l,i)=>`<span class="${i<step?'done':''} ${i===step?'on':''}"><i>${i<step?ICON.check:i+1}</i>${l}</span>`).join('')}</div>`},
+ tickRow(ticks,idxs,{label='Tick every player who got it right',note=''}={}){const S=this.S;
+  return `<div class="tickbox"><div class="tkl">${label}</div><div class="ticks">${idxs.map(i=>{const p=S.players[i],on=ticks.includes(i);return `<button class="tk ${on?'on':''}" data-tk="${i}" style="--pc:${p.color}" aria-pressed="${on}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b><i>${on?ICON.check:''}</i></button>`}).join('')}</div><div class="tkc"><button class="b sm ghost" data-tkall="1">All right</button><button class="b sm ghost" data-tkall="0">Clear</button>${note?`<span class="muted">${note}</span>`:''}</div></div>`},
+ bindTicks(ticks,idxs,after){$$('[data-tk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.tk,k=ticks.indexOf(i);if(k>=0){ticks.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12})}else{ticks.push(i);SFX.tone(880,.09,{type:'triangle',vol:.15})}after()});
+  $$('[data-tkall]').forEach(b=>b.onclick=()=>{ticks.length=0;if(b.dataset.tkall==='1')idxs.forEach(i=>ticks.push(i));SFX.pop();after()})}
+});
 Modal._no=()=>{};
 document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo();const a=e.target.closest('.ansbtn');if(a){const t=a.nextElementSibling;t.hidden=!t.hidden;a.innerHTML=t.hidden?ICON.eye+' '+a.dataset.lbl:'Hide answer';if(!t.hidden)SFX.reveal()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
