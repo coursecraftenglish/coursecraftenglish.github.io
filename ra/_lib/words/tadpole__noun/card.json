@@ -1,0 +1,21 @@
+{
+ "key": "tadpole__noun",
+ "word": "tadpole",
+ "exact_form": "tadpole",
+ "headword": "tadpole",
+ "part_of_speech": "noun",
+ "definition": "a baby frog; it lives in water and has a tail",
+ "example": "The tadpole swims in the pond.",
+ "sense_note": "Meaning: a baby frog; it lives in water and has a tail",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along growchange-09786a pics (Nano Banana Pro), promoted to the library 2026-12-23"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along growchange-09786a word clip (Mark), promoted 2026-12-23, checked by Parakeet",
+  "voice": "Mark"
+ },
+ "say": null
+}
