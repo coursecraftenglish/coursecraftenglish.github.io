@@ -1,0 +1,1171 @@
+{
+ "id": "2026-12-23-animals-grow-change",
+ "title": "Chapter 3 Lesson 4 · Animals Grow and Change",
+ "book": "A Closer Look G1 (pgs. 110-115)",
+ "date": "2026-12-23",
+ "recording": "2026-12-23 Animals Grow and Change (ACL G1 Ch3 L4)",
+ "lesson": "Animals Grow and Change, Chapter 3 Lesson 4",
+ "analysis": {
+  "accuracy": 89.0,
+  "wcpm": 58
+ },
+ "made": "2026-12-23",
+ "show": 8,
+ "words": [
+  "tadpoles__noun",
+  "birth__noun",
+  "eggs__noun",
+  "live__verb",
+  "change__verb",
+  "birds__noun",
+  "break__come_apart",
+  "adult__noun"
+ ],
+ "why": {
+  "tadpoles__noun": "tadpoles: 3/3 (par=\"tadpools\", ctc=\"tapples\", zip=\"tappoes\"); clip re-check missed it (2:54)",
+  "birth__noun": "birth: 3/3 (par=\"burns\", ctc=\"bruns\", zip=\"brooms\"); clip re-check missed it (1:06)",
+  "eggs__noun": "eggs: 3/3 (par=\"the\", ctc=\"the\", zip=\"the\"); RESTART; clip re-check missed it (1:54)",
+  "live__verb": "live: 3/3 (par=\"leave\", ctc=\"leave\", zip=\"leave\"); clip re-check missed it (3:42)",
+  "change__verb": "change: 3/3 at 1:44 (par=\"think\", zip=\"tink\", in the heading); 2/3 \"cheat\" at 0:07 and 0:13 (clip: \"All animals grow and change.\")",
+  "birds__noun": "birds: RESTART on the heading at 1:41 (\"Birds are not hungry... How do birds\"); 2/3 \"bird\" at 2:04 (clip: \"Parent birds take care of them.\")",
+  "break__come_apart": "break: 1/3 (ctc=\"big\"); RESTART; PAUSE 1.1s; clip re-check missed it (1:52)",
+  "adult__noun": "adult: 1/3 (zip=\"ado's\"); RESTART; clip re-check missed it (3:35)"
+ },
+ "queue": [
+  "old__adj",
+  "bodies__noun",
+  "cycle__noun",
+  "lives__noun",
+  "themselves__pron",
+  "animals__noun",
+  "life__noun",
+  "hatch__verb",
+  "parts__noun",
+  "give__verb",
+  "young__adj",
+  "grow__verb",
+  "baby__adj",
+  "begins__verb",
+  "gills__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "eggs__noun",
+   "birds__noun",
+   "parts__noun",
+   "animals__noun",
+   "mammals__noun",
+   "themselves__pron"
+  ],
+  "why": "pattern -s on 5 doubted words: eggs, birds, cycle, life, parts"
+ },
+ "sentence": null,
+ "evidence": {
+  "tadpoles__noun": "a/set9_s4.mp3",
+  "birth__noun": "a/set9_s1.mp3",
+  "eggs__noun": "a/set9_s3.mp3",
+  "live__verb": "a/set9_s6.mp3",
+  "birds__noun": "a/set9_s2.mp3",
+  "break__come_apart": "a/set9_s3.mp3",
+  "adult__noun": "a/set9_s5.mp3",
+  "change__verb": "a/set9_w_change.mp3",
+  "old__adj": "a/set9_q_old.mp3",
+  "bodies__noun": "a/set9_q_bodies.mp3",
+  "cycle__noun": "a/set9_q_cycle.mp3",
+  "lives__noun": "a/set9_q_lives.mp3",
+  "themselves__pron": "a/set9_q_themselves.mp3",
+  "animals__noun": "a/set9_q_animals.mp3",
+  "life__noun": "a/set9_q_life.mp3",
+  "hatch__verb": "a/set9_q_hatch.mp3",
+  "parts__noun": "a/set9_q_parts.mp3",
+  "give__verb": "a/set9_q_give.mp3",
+  "young__adj": "a/set9_q_young.mp3",
+  "grow__verb": "a/set9_q_grow.mp3",
+  "baby__adj": "a/set9_q_baby.mp3",
+  "begins__verb": "a/set9_q_begins.mp3",
+  "gills__noun": "a/set9_q_gills.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "birth",
+   "text": "Mammals give birth to live young.",
+   "words": [
+    "Mammals",
+    "give",
+    "birth",
+    "to",
+    "live",
+    "young."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set9_m1.mp3",
+   "evidence": "a/set9_s1.mp3",
+   "evidence_span": [
+    64.09,
+    72.12
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birth__noun"
+   ],
+   "check": {
+    "words": [
+     "Mammals",
+     "give",
+     "birth",
+     "to",
+     "live",
+     "young."
+    ],
+    "ids": [
+     39502,
+     874,
+     1577,
+     4082,
+     284,
+     2107,
+     1862,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "birds",
+   "text": "Parent birds take care of them.",
+   "words": [
+    "Parent",
+    "birds",
+    "take",
+    "care",
+    "of",
+    "them."
+   ],
+   "hl": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set9_m2.mp3",
+   "evidence": "a/set9_s2.mp3",
+   "evidence_span": [
+    123.41,
+    127.3
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "birds__noun"
+   ],
+   "check": {
+    "words": [
+     "Parent",
+     "birds",
+     "take",
+     "care",
+     "of",
+     "them."
+    ],
+    "ids": [
+     16774,
+     10087,
+     1011,
+     1337,
+     286,
+     606,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 1,
+      "ids": [
+       16774,
+       2456,
+       1011,
+       1337,
+       286,
+       606,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       16774,
+       6512,
+       1011,
+       1337,
+       286,
+       606,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       16774,
+       20246,
+       1011,
+       1337,
+       286,
+       606,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "eggs · break",
+   "text": "They hatch, or break out of eggs.",
+   "words": [
+    "They",
+    "hatch,",
+    "or",
+    "break",
+    "out",
+    "of",
+    "eggs."
+   ],
+   "hl": [
+    [
+     6,
+     3,
+     4
+    ],
+    [
+     3,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set9_m3.mp3",
+   "evidence": "a/set9_s3.mp3",
+   "evidence_span": [
+    109.39,
+    115.76
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "eggs__noun",
+    "break__come_apart"
+   ],
+   "check": {
+    "words": [
+     "They",
+     "hatch,",
+     "or",
+     "break",
+     "out",
+     "of",
+     "eggs."
+    ],
+    "ids": [
+     1119,
+     25834,
+     11,
+     393,
+     2270,
+     503,
+     286,
+     9653,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 6,
+      "ids": [
+       1119,
+       25834,
+       11,
+       393,
+       2270,
+       503,
+       286,
+       355,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 6,
+      "ids": [
+       1119,
+       25834,
+       11,
+       393,
+       2270,
+       503,
+       286,
+       7405,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 6,
+      "ids": [
+       1119,
+       25834,
+       11,
+       393,
+       2270,
+       503,
+       286,
+       5935,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "tadpoles",
+   "text": "Tadpoles, or young frogs, hatch from the eggs.",
+   "words": [
+    "Tadpoles,",
+    "or",
+    "young",
+    "frogs,",
+    "hatch",
+    "from",
+    "the",
+    "eggs."
+   ],
+   "hl": [
+    [
+     0,
+     3,
+     7
+    ]
+   ],
+   "audio": "a/set9_m4.mp3",
+   "evidence": "a/set9_s4.mp3",
+   "evidence_span": [
+    173.85,
+    179.13
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "tadpoles__noun"
+   ],
+   "check": {
+    "words": [
+     "Tadpoles,",
+     "or",
+     "young",
+     "frogs,",
+     "hatch",
+     "from",
+     "the",
+     "eggs."
+    ],
+    "ids": [
+     50077,
+     79,
+     4316,
+     11,
+     393,
+     1862,
+     37475,
+     11,
+     25834,
+     422,
+     262,
+     9653,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11,
+      12
+     ]
+    ],
+    "alt": {
+     "ids": [
+      36264,
+      79,
+      4316,
+      393,
+      1862,
+      37475,
+      25834,
+      422,
+      262,
+      9653,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "adult",
+   "text": "Soon the tadpoles become adult frogs.",
+   "words": [
+    "Soon",
+    "the",
+    "tadpoles",
+    "become",
+    "adult",
+    "frogs."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     5
+    ]
+   ],
+   "audio": "a/set9_m5.mp3",
+   "evidence": "a/set9_s5.mp3",
+   "evidence_span": [
+    210.47,
+    217.32
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "adult__noun"
+   ],
+   "check": {
+    "words": [
+     "Soon",
+     "the",
+     "tadpoles",
+     "become",
+     "adult",
+     "frogs."
+    ],
+    "ids": [
+     15894,
+     262,
+     36264,
+     79,
+     4316,
+     1716,
+     4044,
+     37475,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "alt": {
+     "ids": [
+      15894,
+      11,
+      262,
+      36264,
+      79,
+      4316,
+      1716,
+      4044,
+      37475,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4,
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ]
+    },
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 4,
+      "ids": [
+       15894,
+       262,
+       36264,
+       79,
+       4316,
+       1716,
+       6490,
+       37475,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3,
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 4,
+      "ids": [
+       15894,
+       262,
+       36264,
+       79,
+       4316,
+       1716,
+       31587,
+       37475,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3,
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 4,
+      "ids": [
+       15894,
+       262,
+       36264,
+       79,
+       4316,
+       1716,
+       719,
+       37475,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2,
+        3,
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "live",
+   "text": "They move onto land where they live most of their lives.",
+   "words": [
+    "They",
+    "move",
+    "onto",
+    "land",
+    "where",
+    "they",
+    "live",
+    "most",
+    "of",
+    "their",
+    "lives."
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   "audio": "a/set9_m6.mp3",
+   "evidence": "a/set9_s6.mp3",
+   "evidence_span": [
+    216.87,
+    225.8
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "live__verb"
+   ],
+   "check": {
+    "words": [
+     "They",
+     "move",
+     "onto",
+     "land",
+     "where",
+     "they",
+     "live",
+     "most",
+     "of",
+     "their",
+     "lives."
+    ],
+    "ids": [
+     1119,
+     1445,
+     4291,
+     1956,
+     810,
+     484,
+     2107,
+     749,
+     286,
+     511,
+     3160,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10,
+      11
+     ]
+    ],
+    "ok": -2.71,
+    "rv": [
+     {
+      "i": 6,
+      "ids": [
+       1119,
+       1445,
+       4291,
+       1956,
+       810,
+       484,
+       588,
+       749,
+       286,
+       511,
+       3160,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 6,
+      "ids": [
+       1119,
+       1445,
+       4291,
+       1956,
+       810,
+       484,
+       1204,
+       749,
+       286,
+       511,
+       3160,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 6,
+      "ids": [
+       1119,
+       1445,
+       4291,
+       1956,
+       810,
+       484,
+       1842,
+       749,
+       286,
+       511,
+       3160,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 40,
+  "sentence_only": [],
+  "check_page": "check-set9.html",
+  "old_words": []
+ }
+}
