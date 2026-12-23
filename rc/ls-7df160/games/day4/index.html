@@ -146,6 +146,34 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 @keyframes flash{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}20%{transform:translate(-50%,-50%) scale(1.1);opacity:1}35%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 .shake{animation:shake .45s}
+/* ---------- ALL WRITE, THEN SHOW (shared) */
+.opt.mode{border:2px solid var(--p);background:var(--soft)}
+.turnbar.team{border-color:var(--p);background:linear-gradient(90deg,#fff,var(--soft))}
+.turnbar .avs{display:flex;flex:0 0 auto}
+.turnbar .avs .av{width:46px;height:46px;flex:0 0 46px;margin-right:-12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--pc);animation:pop .3s}
+.turnbar .avs .av:last-child{margin-right:4px}
+.wsteps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.wsteps span{display:inline-flex;align-items:center;gap:6px;background:#ffffff2a;border:2px solid #ffffff44;color:inherit;border-radius:999px;padding:3px 12px 3px 4px;font-weight:900;font-size:14px;opacity:.75}
+.wsteps span i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--p);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px}
+.wsteps span i svg{width:14px;height:14px}
+.wsteps span.on{opacity:1;background:var(--p);border-color:#fff;color:#fff;box-shadow:0 3px 0 #0003}
+.wsteps span.done{opacity:.95}
+.tickbox{background:#fff;color:var(--ink);border-radius:18px;padding:12px 14px;margin-top:12px;box-shadow:0 8px 20px #0003;animation:pop .3s}
+.tkl{font-weight:900;color:var(--p);font-size:17px;margin-bottom:8px}
+.ticks{display:flex;gap:8px;flex-wrap:wrap}
+.tk{display:flex;align-items:center;gap:8px;border:3px solid var(--pc);background:#fff;border-radius:16px;padding:6px 10px 6px 6px;font-size:18px;font-weight:900;color:var(--ink);transition:all .15s;min-width:140px}
+.tk .av{width:38px;height:38px;flex:0 0 38px}
+.tk b{flex:1;text-align:left}
+.tk i{width:28px;height:28px;border-radius:8px;border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;color:#fff}
+.tk i svg{width:20px;height:20px}
+.tk.on{background:var(--pc);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0003}
+.tk.on i{background:#fff;color:var(--pc);border-color:#fff}
+.tkc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:14px}
+.gclock{text-align:center}
+.gclock .gct{font-size:44px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--p);line-height:1}
+.gclock.low .gct{color:#d64545;animation:pulse 1s infinite}
+.gclock.off .gct{color:#bbb}
+.gclock .muted{font-size:13px;margin-top:4px}
 @media (max-width:900px){
  .gamegrid{grid-template-columns:1fr}
  .side{position:static}
@@ -172,6 +200,9 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
  .sbr .pts{font-size:24px}
  .sbr .nm{font-size:16px}
  .sbr .av{width:36px;height:36px;flex-basis:36px}
+ .turnbar .avs .av{width:34px;height:34px;flex-basis:34px}
+ .tk{min-width:0;font-size:16px}
+ .tk .av{width:30px;height:30px;flex-basis:30px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
@@ -223,6 +254,27 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 .follow{margin-top:10px}
 .fq{font-weight:800;margin:8px 0}
 @media (max-width:760px){.d4grid{grid-template-columns:1fr}.towerbox{max-width:200px;margin:0 auto}.log table{font-size:13px}}
+.sunset .wsteps span{background:#f3eef8;border-color:#e3d8ee;color:#6a1b9a}
+.sunset .wsteps span.on{background:var(--p);color:#fff}
+.closest{background:#ffffff26;border:2px solid #ffd54f;border-radius:14px;padding:8px 12px;text-align:center;font-size:18px;font-weight:700;margin-bottom:8px;animation:pop .35s}
+.closest b{color:#ffd54f}
+.eflex{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.grows{flex:1 1 260px;display:flex;flex-direction:column;gap:6px}
+.grow{display:grid;grid-template-columns:34px minmax(0,1fr) 150px;grid-template-rows:auto auto;column-gap:8px;align-items:center;border:3px solid #eee;border-radius:14px;padding:5px 8px;cursor:pointer;transition:all .15s}
+.grow.on{border-color:var(--pc);box-shadow:0 4px 12px #0002}
+.grow .av{width:34px;height:34px;grid-row:1/3}
+.grow b{font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.grow .gi{display:flex;align-items:center;gap:4px;background:#1d1b2b;border-radius:10px;padding:2px 8px;grid-row:1/3;grid-column:3}
+.grow input{width:100%;min-width:0;background:transparent;border:0;color:#ffd54f;font:900 24px inherit;font-family:inherit;text-align:right}
+.grow input:focus{outline:none}
+.grow em{color:#fff;font-style:normal;font-weight:900;font-size:14px}
+.grow small{font-size:12px;font-weight:800;color:var(--p);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pad.mini{flex:0 0 210px;margin:0;padding:8px;box-shadow:none;border:2px solid #f3eef8}
+.pad.mini .keys{gap:5px;margin-bottom:6px}
+.pad.mini .keys button{font-size:20px;padding:6px 0}
+.log .lg{display:flex;flex-wrap:wrap;gap:3px;margin-top:2px}
+.log .lg span{font-size:11px;font-weight:800;border-left:4px solid var(--pc);background:#f6f3f9;border-radius:4px;padding:0 4px;color:#555}
+@media (max-width:560px){.grow{grid-template-columns:30px minmax(0,1fr) 120px}.pad.mini{flex:1 1 100%}}
 
 </style>
 </head>
@@ -239,14 +291,16 @@ const CFG={day:4,name:'Crack the Frequency',page:16,maxPlayers:5,
  hook:'A secret sound is hiding somewhere between 100 and 30,000 hertz. Find it in ten guesses or fewer!',
  solo:'the computer (or the teacher) is the Signal Keeper first, then you swap: the child keeps a sound and the teacher guesses. Try to beat the teacher\'s number of guesses!',
  soloPartner:{name:'Teacher Omar',color:'#6a1b9a',av:'teacher'},
- five:'the guessers take turns; the log keeps everyone busy.',
- options:n=>n===1?`<div class="opt">Computer is the Keeper: <span class="seg" data-opt="cpu"><button data-v="1" class="on">yes, the computer picks</button><button data-v="0">no, the teacher types it</button></span></div>`:'',
- howto:`<ol><li>The <b>Signal Keeper</b> secretly chooses a frequency that ends in 00 (from 100 to 30,000, like 4,300) and what makes the sound (serious or silly!). The Keeper tells only the teacher, who types it in; it is hidden at once.</li>
- <li>Guessers take turns: "Is it 12,000 hertz?" Type the guess on the number pad.</li>
- <li>The app answers "Higher pitch!" or "Lower pitch!" (or "Cracked!").</li>
- <li>After every answer, EVERY child writes the new range in the log, and one child says it aloud: "So the range is now from 12,100 to 30,000."</li>
- <li>Cracked it? Name its zone with a reason. Then the Keeper reveals what made the sound. Ten guesses and still not found: the Keeper reveals it and scores 10.</li></ol>
- <div class="note"><b>Scoring:</b> cracker 3 points; Keeper 1 point for every guess the others needed (maximum 10). Most points when everyone has been Keeper wins. Insist on full numbers: "seventeen thousand four hundred hertz".</div>`};
+ five:'everyone writes a guess every round, so nobody waits; the log keeps everyone busy.',
+ options:n=>n>1?Core.modeOpt(n):n===1?`<div class="opt">Computer is the Keeper: <span class="seg" data-opt="cpu"><button data-v="1" class="on">yes, the computer picks</button><button data-v="0">no, the teacher types it</button></span></div>`:'',
+ howto:`<div class="note" style="margin:0 0 8px"><b>All write, then show (default).</b> Everyone writes a guess each round; the closest guess scores 1 point. The secret is always 100 to 30,000 Hz, so the answer zone is the human range or ultrasound (the tower shows infrasound only for teaching).</div>
+ <ol><li>The <b>Signal Keeper</b> secretly chooses a frequency that ends in 00 (from 100 to 30,000, like 4,300) and what makes the sound (serious or silly!). The Keeper tells only the teacher, who types it in; it is hidden at once.</li>
+ <li><b>Everyone writes</b> a guess: "Is it 12,000 hertz?" Pens down, then everyone <b>shows it together</b>.</li>
+ <li>The teacher types every guess. The app finds the <b>closest guess</b> (1 point) and answers "Higher pitch!" or "Lower pitch!" for that guess, so the range gets smaller.</li>
+ <li>EVERY child writes the new range in the log, and one child says it aloud: "So the range is now from 12,100 to 30,000."</li>
+ <li>An exact guess cracks it (3 points). Name its zone with a reason, then the Keeper reveals what made the sound. Ten rounds and still not found: the Keeper reveals it and scores 10.</li></ol>
+ <p style="margin:10px 0 4px"><b>One player at a time</b> (choose it on the start screen): guessers take turns, one guess each; the app answers every guess. Cracker 3 points.</p>
+ <div class="note"><b>Keeper points:</b> 1 point for every guess (or round) the others needed (maximum 10). Most points when everyone has been Keeper wins. Insist on full numbers: "seventeen thousand four hundred hertz".</div>`};
 
 /* ===== Teacher Omar's Discovery Camp - shared game core (inlined into every game) ===== */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
@@ -435,6 +489,18 @@ const Core={S:null,undoStack:[],
   const R=rank||this.ranking();
   modal(`${CFG.trophy||TROPHY}<h2>${title}</h2><p style="font-size:20px;margin:0">${sub||''}</p><div class="rank">${R.map((p,k)=>`<div class="sbr ${k==0?'on':''}" style="--pc:${p.color}"><div style="font-weight:900;width:26px;font-size:20px">${k+1}</div><div class="av">${avatar(p)}</div><div class="mid"><div class="nm">${esc(p.name)}</div></div><div class="pts">${pts?pts(p):p.score}</div></div>`).join('')}</div><div class="ctl" style="justify-content:center">${extraBtns}<button class="b big" data-m="_again">${ICON.reset} ${again}</button><button class="b ghost" data-m="_players">${ICON.people} New players</button></div>`,{cls:'win'})}
 };
+/* ---------- ALL WRITE, THEN SHOW helpers (shared by Days 1, 3, 4, 5, 6) */
+Object.assign(Core,{
+ andList(a){return a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:(a[0]||'')},
+ modeOpt(n){return n>1?`<div class="opt mode">How do they answer? <span class="seg" data-opt="mode"><button data-v="all" class="on">All write, then show</button><button data-v="turn">One player at a time</button></span></div>`:''},
+ isAll(S,o){return S.players.filter(p=>!p.bot).length>1&&(o.mode||'all')==='all'},
+ teambar(label,big,extra=''){const S=this.S;return `<div class="turnbar team"><div class="avs">${S.players.map(p=>`<div class="av" style="--pc:${p.color}">${avatar(p)}</div>`).join('')}</div><div class="who"><small>${label}</small>${big||'Everyone writes!'}</div><div class="sp"></div>${extra}<div id="tmr"></div><div class="tctl"><button class="b sm alt" id="tStart" title="Start the timer">${ICON.play}</button><button class="b sm ghost" id="tStop" title="Stop the timer">${ICON.pause}</button></div></div>`},
+ writeSteps(step){const L=['Everyone writes','Show together','Teacher marks'];return `<div class="wsteps">${L.map((l,i)=>`<span class="${i<step?'done':''} ${i===step?'on':''}"><i>${i<step?ICON.check:i+1}</i>${l}</span>`).join('')}</div>`},
+ tickRow(ticks,idxs,{label='Tick every player who got it right',note=''}={}){const S=this.S;
+  return `<div class="tickbox"><div class="tkl">${label}</div><div class="ticks">${idxs.map(i=>{const p=S.players[i],on=ticks.includes(i);return `<button class="tk ${on?'on':''}" data-tk="${i}" style="--pc:${p.color}" aria-pressed="${on}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b><i>${on?ICON.check:''}</i></button>`}).join('')}</div><div class="tkc"><button class="b sm ghost" data-tkall="1">All right</button><button class="b sm ghost" data-tkall="0">Clear</button>${note?`<span class="muted">${note}</span>`:''}</div></div>`},
+ bindTicks(ticks,idxs,after){$$('[data-tk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.tk,k=ticks.indexOf(i);if(k>=0){ticks.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12})}else{ticks.push(i);SFX.tone(880,.09,{type:'triangle',vol:.15})}after()});
+  $$('[data-tkall]').forEach(b=>b.onclick=()=>{ticks.length=0;if(b.dataset.tkall==='1')idxs.forEach(i=>ticks.push(i));SFX.pop();after()})}
+});
 Modal._no=()=>{};
 document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo();const a=e.target.closest('.ansbtn');if(a){const t=a.nextElementSibling;t.hidden=!t.hidden;a.innerHTML=t.hidden?ICON.eye+' '+a.dataset.lbl:'Hide answer';if(!t.hidden)SFX.reveal()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
@@ -450,19 +516,22 @@ const zoneOf=f=>f<20?'infrasound':f<=20000?'human range':'ultrasound';
 const Game={
  init(S,o){S.players.forEach(p=>{p.score=0;p.kept=null});const n=S.players.length;const bot=S.players.findIndex(p=>p.bot);
   S.order=[...Array(n).keys()];if(bot>=0){S.order=[bot,...S.order.filter(i=>i!==bot)]}
-  S.cpu=bot>=0&&o.cpu!=='0';S.k=0;S.tones=true;this.newRound(S)},
- newRound(S){S.keeper=S.order[S.k];S.secret=null;S.source='';S.lo=100;S.hi=30000;S.log=[];S.phase='keeper';S.gp=0;S.cracker=null;S.zoneSaid=null;S.entry='';
+  S.cpu=bot>=0&&o.cpu!=='0';S.mode=Core.isAll(S,o)?'all':'turn';S.k=0;S.tones=true;this.newRound(S)},
+ newRound(S){S.keeper=S.order[S.k];S.secret=null;S.source='';S.lo=100;S.hi=30000;S.log=[];S.phase='keeper';S.gp=0;S.cracker=null;S.crackers=[];S.zoneSaid=null;S.entry='';S.ents={};S.ent=null;S.lastMsg='';
   if(S.cpu&&S.players[S.keeper].bot){S.secret=(1+rnd(300))*100;S.source=SOURCES[rnd(SOURCES.length)];S.phase='guess'}},
  guessers(S){return S.players.map((p,i)=>i).filter(i=>i!==S.keeper)},
  curG(S){const g=this.guessers(S);return g[S.gp%g.length]},
  render(){const S=Core.S,kp=S.players[S.keeper];let h='';
-  if(S.phase==='guess')h+=Core.turnbar(S.players[this.curG(S)],'Guesser',`<div class="lights">${[...Array(10)].map((_,i)=>`<i class="${i<S.log.length?'on':''}"></i>`).join('')}<small>${S.log.length}/10 guesses</small></div>`);
+  const allP=S.mode==='all'&&['guess','enter'].includes(S.phase);
+  if(allP)h+=Core.teambar(`Guess ${S.log.length+1} of 10 · Keeper: ${esc(kp.name)}`,S.phase==='guess'?'Everyone writes!':'Show together!',`<div class="lights">${[...Array(10)].map((_,i)=>`<i class="${i<S.log.length?'on':''}"></i>`).join('')}<small>${S.log.length}/10 rounds</small></div>`);
+  else if(S.phase==='guess')h+=Core.turnbar(S.players[this.curG(S)],'Guesser',`<div class="lights">${[...Array(10)].map((_,i)=>`<i class="${i<S.log.length?'on':''}"></i>`).join('')}<small>${S.log.length}/10 guesses</small></div>`);
   else h+=Core.turnbar(kp,'Signal Keeper');
   h+=`<div class="stage sunset"><div class="d4grid"><div class="towerbox">${this.tower(S)}</div><div class="d4main">`;
   if(S.phase==='keeper'){h+=`<div class="info"><div class="it">Round ${S.k+1} of ${S.order.length}. <b>${esc(kp.name)}</b> is the Signal Keeper. Choose a secret frequency that ends in 00 and what makes the sound. Tell only the teacher!</div>
    <div class="secretbox"><label>Secret frequency (100 to 30,000 Hz)<input type="password" id="sf" inputmode="numeric" autocomplete="off" placeholder="e.g. 4300"></label><label>What makes the sound?<input type="password" id="ss" autocomplete="off" placeholder="e.g. my hamster's snoring"></label><button class="b" id="hide">Hide it and start</button></div>
    <div class="or"><button class="b sm ghost" id="cpuPick">Let the computer choose</button></div></div>`}
-  if(S.phase==='guess'){const last=S.log[S.log.length-1];
+  if(allP)h+=this.allMain(S);
+  if(S.phase==='guess'&&!allP){const last=S.log[S.log.length-1];
    h+=`<div class="answerbig ${last?(last.ans==='higher'?'up':'down'):''}" id="ab">${last?`<span>${last.ans==='higher'?'Higher pitch!':'Lower pitch!'}</span>`:'<span class="q">Is it ____ hertz?</span>'}</div>
    <div class="rangebig"><small>${S.log.length?'So the range is now':'The range is'}</small> from <b>${fmt(S.lo)}</b> to <b>${fmt(S.hi)}</b> hertz</div>
    ${S.k>0?`<div class="tip"><b>Thinking tip:</b> guess the middle of the range each time. Why is it the fastest way? <button class="b sm ghost" id="mid">Show the middle</button><span id="midv"></span></div>`:''}
@@ -470,18 +539,47 @@ const Game={
    <div class="keys">${[1,2,3,4,5,6,7,8,9].map(k=>`<button data-k="${k}">${k}</button>`).join('')}<button data-k="back" aria-label="Delete">&#9003;</button><button data-k="0">0</button><button data-k="00">00</button></div>
    <button class="b big" id="ask" style="width:100%">Ask the Keeper</button></div>`}
   if(S.phase==='zone'){const cr=S.cracker!=null?S.players[S.cracker]:null;
-   h+=`<div class="answerbig cracked"><span>${cr?'Cracked!':'Not found!'}</span></div><div class="info"><div class="it">${cr?`<b>${esc(cr.name)}</b>, name the zone with a reason.`:`${esc(kp.name)} reveals the secret and scores 10. Everyone: which zone is it in?`}</div>
+   h+=`<div class="answerbig cracked"><span>${cr?'Cracked!':'Not found!'}</span></div><div class="info"><div class="it">${cr?(S.mode==='all'?`<b>${Core.andList(S.crackers.map(i=>esc(S.players[i].name)))}</b> cracked it! Everyone: write the zone with a reason, then show it. Teacher taps the zone.`:`<b>${esc(cr.name)}</b>, name the zone with a reason.`):`${esc(kp.name)} reveals the secret and scores 10. Everyone: which zone is it in?`}</div>
     <div class="starter">It must be in the ____ zone because ...</div><div class="ctl"><button class="b alt" data-z="human range">Human range</button><button class="b" style="background:#6a1b9a" data-z="ultrasound">Ultrasound</button></div></div>`}
   if(S.phase==='reveal'){const z=zoneOf(S.secret);h+=`<div class="reveal"><div class="rv1">CRACKED IT!</div><div class="rvrow"><span>The secret frequency was</span><b>${fmt(S.secret)} Hz</b></div><div class="rvw">${words(S.secret)} hertz</div><div class="rvrow"><span>Its zone:</span><b>${z}</b></div><div class="rvrow"><span>What made the sound:</span><b>${esc(S.source||'(the Keeper tells us!)')}</b></div>
    <div class="follow"><div class="fq">Could YOU hear it? Could your grandparents?${Core.answer(z==='ultrasound'?'No. It is above 20,000 hertz, so it is ultrasound: too high for any human ear (p. 26).':`Probably yes, because it is in the human range (20 to 20,000 Hz). ${S.secret>=15000?'But many older people cannot: the highest sounds are the first to go (p. 28). The shop tone was about 17,400 Hz.':'Most grandparents could hear it too; only the highest sounds are the first to go (p. 28).'}`)}</div>
    <div class="fq">Which animal from the reading could hear it?${Core.answer(z==='ultrasound'?'Rats can hear ultrasound like this (p. 26).':(z==='infrasound'?'Elephants: part of their rumble is below 20 hertz (p. 27).':'People can hear it, so no special animal is needed. Bonus: which animal from p. 26 hears sounds too high for us? (rats)'))}</div></div>
    <div class="ctl"><button class="b big" id="nextK">${S.k+1>=S.order.length?'See the winner!':'Next Signal Keeper '+ICON.next}</button></div></div>`}
-  h+=`<div class="log"><h4>GUESS LOG</h4><table><tr><th>Guess</th><th>Our guess (Hz)</th><th>Higher or lower?</th><th>New range: from ... to ...</th></tr>${[...Array(10)].map((_,i)=>{const r=S.log[i];return `<tr class="${r?'':'empty'}"><td>${i+1}</td><td>${r?fmt(r.g):''}</td><td>${r?(r.ans==='cracked'?'<b>Cracked!</b>':r.ans==='higher'?'Higher pitch':'Lower pitch'):''}</td><td>${r&&r.ans!=='cracked'?fmt(r.lo)+' to '+fmt(r.hi):''}</td></tr>`}).join('')}</table></div>`;
+  h+=`<div class="log"><h4>GUESS LOG</h4><table><tr><th>${S.mode==='all'?'Round':'Guess'}</th><th>${S.mode==='all'?'Closest guess (Hz)':'Our guess (Hz)'}</th><th>Higher or lower?</th><th>New range: from ... to ...</th></tr>${[...Array(10)].map((_,i)=>{const r=S.log[i];if(r&&r.all)return `<tr><td>${i+1}</td><td>${r.marks.map(m=>fmt(m.g)).join(' / ')}<div class="lg">${r.guesses.map(x=>`<span style="--pc:${S.players[x.by].color}">${esc(S.players[x.by].name)} ${fmt(x.g)}</span>`).join('')}</div></td><td>${r.ans==='cracked'?'<b>Cracked!</b>':r.ans==='higher'?'Higher pitch':r.ans==='lower'?'Lower pitch':'Between them'}</td><td>${r.ans!=='cracked'?fmt(r.lo)+' to '+fmt(r.hi):''}</td></tr>`;return `<tr class="${r?'':'empty'}"><td>${i+1}</td><td>${r?fmt(r.g):''}</td><td>${r?(r.ans==='cracked'?'<b>Cracked!</b>':r.ans==='higher'?'Higher pitch':'Lower pitch'):''}</td><td>${r&&r.ans!=='cracked'?fmt(r.lo)+' to '+fmt(r.hi):''}</td></tr>`}).join('')}</table></div>`;
   h+=`</div></div></div>`;
-  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Scoreboard · round ${S.k+1}/${S.order.length}</h3>${Core.scoreboard({active:S.phase==='guess'?this.curG(S):S.keeper,sub:(p,i)=>i===S.keeper?'<b style="color:var(--p)">Signal Keeper</b>':(p.kept!=null?'was Keeper':'')})}</div>
-   <div class="panel">${Core.undoRow()}<div class="ctl">${S.phase==='guess'?`<button class="b ghost sm" id="skipG">${ICON.next} Next guesser</button>`:''}<button class="b ghost sm" id="tones">${S.tones?'Tones on':'Tones off'}</button></div></div>`;
+  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Scoreboard · round ${S.k+1}/${S.order.length}</h3>${Core.scoreboard({active:S.mode==='all'?(S.phase==='enter'&&S.ent!=null?S.ent:S.keeper):S.phase==='guess'?this.curG(S):S.keeper,sub:(p,i)=>i===S.keeper?'<b style="color:var(--p)">Signal Keeper</b>':(p.kept!=null?'was Keeper':'')})}</div>
+   <div class="panel">${Core.undoRow()}<div class="ctl">${S.phase==='guess'&&S.mode!=='all'?`<button class="b ghost sm" id="skipG">${ICON.next} Next guesser</button>`:''}<button class="b ghost sm" id="tones">${S.tones?'Tones on':'Tones off'}</button></div></div>`;
   $('#game').innerHTML=`<div class="gamegrid"><div>${h}</div><div class="side">${side}</div></div>`;
-  Core.refreshUndo();Core.mountTimer(30);this.bind()},
+  Core.refreshUndo();Core.mountTimer(S.mode==='all'?40:30,()=>{$('#showF')&&$('#showF').classList.add('shake')});this.bind()},
+ allMain(S){const last=S.log[S.log.length-1];let h=`<div class="answerbig ${last?(last.ans==='higher'?'up':last.ans==='lower'?'down':'up'):''}" id="ab">${last?`<span>${last.ans==='higher'?'Higher pitch!':last.ans==='lower'?'Lower pitch!':'In between!'}</span>`:'<span class="q">Is it ____ hertz?</span>'}</div>`;
+  if(S.lastMsg)h+=`<div class="closest">${S.lastMsg}</div>`;
+  h+=`<div class="rangebig"><small>${S.log.length?'So the range is now':'The range is'}</small> from <b>${fmt(S.lo)}</b> to <b>${fmt(S.hi)}</b> hertz</div>`;
+  if(S.k>0||S.log.length>1)h+=`<div class="tip"><b>Thinking tip:</b> guess the middle of the range each time. Why is it the fastest way? <button class="b sm ghost" id="mid">Show the middle</button><span id="midv"></span></div>`;
+  const G=this.guessers(S);
+  if(S.phase==='guess')return h+`<div class="info" style="margin-top:12px">${Core.writeSteps(0)}<div class="it"><b>Everyone</b> (not ${esc(S.players[S.keeper].name)}): write one guess from ${fmt(S.lo)} to ${fmt(S.hi)} that ends in 00.</div><div class="starter">Is it ____ hertz?</div><div class="ctl"><button class="b big" id="showF">${ICON.eye} Pens down: show together!</button></div></div>`;
+  return h+`<div class="info" style="margin-top:12px">${Core.writeSteps(2)}<div class="it">Teacher: tap a name, then type that guess (or use the number pad).</div><div class="eflex"><div class="grows">${G.map(i=>{const p=S.players[i],v=S.ents[i]||'';return `<label class="grow ${S.ent===i?'on':''}" style="--pc:${p.color}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b><span class="gi"><input data-gi="${i}" inputmode="numeric" autocomplete="off" value="${esc(v)}" placeholder="guess"><em>Hz</em></span><small id="gw${i}">${v?this.inw(v):'&nbsp;'}</small></label>`}).join('')}</div>
+   <div class="pad mini"><div class="keys">${[1,2,3,4,5,6,7,8,9].map(k=>`<button data-k="${k}">${k}</button>`).join('')}<button data-k="back" aria-label="Delete">&#9003;</button><button data-k="0">0</button><button data-k="00">00</button></div><button class="b sm ghost" id="nextRow" style="width:100%">Next name ${ICON.next}</button></div></div>
+   <div class="ctl"><button class="b big" id="askAll" style="flex:1">Ask the Keeper</button></div></div>`},
+ setEnt(S,i){S.ent=i;$$('.grow').forEach(r=>r.classList.toggle('on',+r.querySelector('input').dataset.gi===i))},
+ askAll(){const S=Core.S,G=this.guessers(S);const gs=[];
+  for(const i of G){const raw=String(S.ents[i]||'').trim();if(!raw)continue;const g=parseInt(raw,10),nm=S.players[i].name;
+   if(isNaN(g)||g<100||g>30000||g%100){SFX.wrong();toast(`${nm}: a number from 100 to 30,000 that ends in 00`,'bad');this.setEnt(S,i);const e=$(`[data-gi="${i}"]`);e&&e.focus();return}
+   if(g<S.lo||g>S.hi){SFX.wrong();toast(`${nm}: outside the range! From ${fmt(S.lo)} to ${fmt(S.hi)}.`,'bad');this.setEnt(S,i);const e=$(`[data-gi="${i}"]`);e&&e.focus();return}
+   gs.push({by:i,g})}
+  if(!gs.length){SFX.wrong();toast('Type at least one guess','bad');return}
+  Core.push('guesses');Timer.stop();const min=Math.min(...gs.map(x=>Math.abs(x.g-S.secret)));const cl=gs.filter(x=>Math.abs(x.g-S.secret)===min);
+  const names=Core.andList(cl.map(x=>esc(S.players[x.by].name)));
+  if(min===0){S.log.push({all:1,guesses:gs,marks:cl.map(x=>({g:x.g,ans:'cracked'})),ans:'cracked',lo:S.lo,hi:S.hi});S.crackers=cl.map(x=>x.by);S.cracker=S.crackers[0];
+   S.crackers.forEach(i=>S.players[i].score+=3);S.players[S.keeper].score+=Math.min(10,S.log.length);S.phase='zone';S.ents={};SFX.win();confetti(2500);flash('Cracked!','#ffd54f');this.render();return}
+  cl.forEach(x=>{if(x.g<S.secret)S.lo=Math.max(S.lo,x.g+100);else S.hi=Math.min(S.hi,x.g-100);S.players[x.by].score++});
+  const up=cl.every(x=>x.g<S.secret),down=cl.every(x=>x.g>S.secret),ans=up?'higher':down?'lower':'both';
+  S.log.push({all:1,guesses:gs,marks:cl.map(x=>({g:x.g,ans:x.g<S.secret?'higher':'lower'})),ans,lo:S.lo,hi:S.hi});
+  S.lastMsg=`<b>${names}</b> ${cl.length>1?'were':'was'} closest with <b>${cl.map(x=>fmt(x.g)).join(' and ')}</b>: +1 point! ${ans==='higher'?'Higher pitch than '+fmt(cl[0].g)+'.':ans==='lower'?'Lower pitch than '+fmt(cl[0].g)+'.':'The secret is between them.'}`;
+  if(S.tones)SFX.tone(up?330:660,.5,{type:'sine',vol:.07,to:up?660:330});else (up?SFX.correct:SFX.pop)();
+  flash(ans==='higher'?'Higher pitch!':ans==='lower'?'Lower pitch!':'In between!',up?'#b9f6ca':'#ffccbc');
+  S.ents={};S.ent=null;
+  if(S.log.length>=10){S.players[S.keeper].score+=10;S.cracker=null;S.crackers=[];S.phase='zone';setTimeout(()=>SFX.lose(),600);this.render();return}
+  S.phase='guess';this.render();setTimeout(()=>cl.forEach(x=>Core.bump(x.by)),60);Timer.start(40,()=>{$('#showF')&&$('#showF').classList.add('shake')})},
  inw(v){const n=parseInt(v,10);return isNaN(n)?'&nbsp;':(n>30000?'too big':words(n)+' hertz')},
  tower(S){const H=560,top=20,bot=540,ib=bot-34;// 1-100 Hz uses the bottom 34 px, then linear
   const y=f=>f<=100?bot-(Math.log10(Math.max(f,1))/2)*(bot-ib):ib-(f-100)/(29900)*(ib-top);
@@ -495,16 +593,23 @@ const Game={
   s+=`<text x="122" y="${(y(30000)+y(20000))/2-4}" font-size="12" font-weight="900" fill="#fff">ULTRA-</text><text x="122" y="${(y(30000)+y(20000))/2+10}" font-size="12" font-weight="900" fill="#fff">SOUND</text>`;
   s+=`<text x="122" y="${(y(20000)+y(20))/2}" font-size="12" font-weight="900" fill="#fff">HUMAN</text><text x="122" y="${(y(20000)+y(20))/2+14}" font-size="12" font-weight="900" fill="#fff">RANGE</text><text x="122" y="${(y(20000)+y(20))/2+28}" font-size="10" font-weight="800" fill="#ffe0b2">20 to 20,000</text>`;
   s+=`<text x="122" y="${bot-6}" font-size="10" font-weight="900" fill="#d1c4e9">INFRA below 20</text>`;
-  S.log.forEach((r,i)=>{if(r.ans==='cracked')return;const yy=y(r.g);s+=`<g class="gm"><line x1="64" y1="${yy}" x2="120" y2="${yy}" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/><circle cx="92" cy="${yy}" r="9" fill="${r.ans==='higher'?'#43a047':'#e53935'}" stroke="#fff" stroke-width="2"/><text x="92" y="${yy+4}" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">${i+1}</text></g>`});
+  S.log.forEach((r,i)=>{(r.marks||[r]).forEach(m=>{if(m.ans==='cracked')return;const yy=y(m.g);s+=`<g class="gm"><line x1="64" y1="${yy}" x2="120" y2="${yy}" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/><circle cx="92" cy="${yy}" r="9" fill="${m.ans==='higher'?'#43a047':'#e53935'}" stroke="#fff" stroke-width="2"/><text x="92" y="${yy+4}" font-size="10" font-weight="900" fill="#fff" text-anchor="middle">${i+1}</text></g>`})});
   if(S.phase==='reveal'||S.phase==='zone'){const yy=y(S.secret);s+=`<g class="secretmark"><circle cx="92" cy="${yy}" r="14" fill="#ffd54f" stroke="#fff" stroke-width="3"/><path d="M85 ${yy} l5 5 l9 -10" stroke="#3c1361" stroke-width="3" fill="none"/></g>`}
   s+=`<g transform="translate(170 ${bot-80})"><path d="M0 30 C0 10 14 4 30 6 C42 8 46 18 44 26 L44 36 L38 36 L38 30 L18 30 L18 36 L12 36 L12 28 C6 28 2 32 0 30Z" fill="#2a0d45" opacity=".85"/></g>`;
   s+=`<g transform="translate(140 ${top+6})" fill="#2a0d45"><path d="M18 8 C12 2 6 2 0 6 C4 8 4 10 4 12 C8 10 10 12 12 14 C14 12 16 12 18 13 C20 12 22 12 24 14 C26 12 28 10 32 12 C32 10 32 8 36 6 C30 2 24 2 18 8Z"/></g>`;
   return s+`</svg>`},
  bind(){const S=Core.S;
   const start=(f,src)=>{f=parseInt(String(f).replace(/[,\s]/g,''),10);if(isNaN(f)||f<100||f>30000||f%100){SFX.wrong();toast('A number from 100 to 30,000 that ends in 00','bad');return}
-   Core.push('secret');S.secret=f;S.source=src||'';S.phase='guess';SFX.reveal();toast('Secret hidden!');this.render();Timer.start(30)};
+   Core.push('secret');S.secret=f;S.source=src||'';S.phase='guess';SFX.reveal();toast('Secret hidden!');this.render();Timer.start(S.mode==='all'?40:30,()=>{$('#showF')&&$('#showF').classList.add('shake')})};
   $('#hide')&&($('#hide').onclick=()=>start($('#sf').value,$('#ss').value.trim()));
   $('#cpuPick')&&($('#cpuPick').onclick=()=>start((1+rnd(300))*100,SOURCES[rnd(SOURCES.length)]));
+  $('#showF')&&($('#showF').onclick=()=>{Core.push('show');Timer.stop();S.phase='enter';S.ents={};S.ent=this.guessers(S)[0];SFX.reveal();flash('Show it!','#ffd54f');this.render();const e=$(`[data-gi="${S.ent}"]`);e&&e.focus()});
+  if(S.phase==='enter'&&S.mode==='all'){const G=this.guessers(S);
+   $$('[data-gi]').forEach(inp=>{const i=+inp.dataset.gi;inp.onfocus=()=>this.setEnt(S,i);inp.oninput=()=>{inp.value=inp.value.replace(/\D/g,'').slice(0,5);S.ents[i]=inp.value;$('#gw'+i).innerHTML=inp.value?this.inw(inp.value):'&nbsp;'};
+    inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const k=G.indexOf(i);if(k<G.length-1){const n=$(`[data-gi="${G[k+1]}"]`);n.focus()}else this.askAll()}}});
+   $$('.pad.mini .keys button').forEach(b=>{b.onmousedown=e=>e.preventDefault();b.onclick=()=>{if(S.ent==null)this.setEnt(S,G[0]);const i=S.ent,k=b.dataset.k;let v=String(S.ents[i]||'');v=k==='back'?v.slice(0,-1):(v+k).slice(0,5);S.ents[i]=v;const inp=$(`[data-gi="${i}"]`);inp.value=v;$('#gw'+i).innerHTML=v?this.inw(v):'&nbsp;';SFX.tone(600+40*(+k||0),.05,{type:'triangle',vol:.08})}});
+   $('#nextRow').onmousedown=e=>e.preventDefault();$('#nextRow').onclick=()=>{const k=G.indexOf(S.ent);this.setEnt(S,G[(k+1)%G.length]);SFX.pop()};
+   $('#askAll').onclick=()=>this.askAll()}
   const gin=$('#gin');
   if(gin){gin.oninput=()=>{gin.value=gin.value.replace(/\D/g,'').slice(0,5);S.entry=gin.value;$('#inw').innerHTML=this.inw(S.entry)};gin.onkeydown=e=>{if(e.key==='Enter')this.ask()};
    $$('.keys button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;let v=S.entry;v=k==='back'?v.slice(0,-1):(v+k).slice(0,5);S.entry=v;gin.value=v;$('#inw').innerHTML=this.inw(v);SFX.tone(600+40*(+k||0),.05,{type:'triangle',vol:.08})})}
@@ -512,7 +617,7 @@ const Game={
   $('#mid')&&($('#mid').onclick=()=>{const m=Math.round((S.lo+S.hi)/200)*100;$('#midv').innerHTML=` <b>${fmt(m)}</b>`;SFX.pop()});
   $$('[data-z]').forEach(b=>b.onclick=()=>{const z=zoneOf(S.secret);const ok=b.dataset.z===z;if(ok){SFX.correct();flash('Right zone!','#ffd54f')}else{SFX.wrong();toast('Not quite: '+fmt(S.secret)+' Hz is in the '+z+(z==='ultrasound'?' (above 20,000 Hz)':' (20 to 20,000 Hz)'),'bad')}
    Core.push('zone');S.zoneSaid=b.dataset.z;S.phase='reveal';setTimeout(()=>{this.render()},ok?700:1600)});
-  $('#nextK')&&($('#nextK').onclick=()=>{S.players[S.keeper].kept=1;if(S.k+1>=S.order.length){this.end();return}Core.push('next keeper');S.k++;this.newRound(S);SFX.turn();this.render();if(S.phase==='guess')Timer.start(30)});
+  $('#nextK')&&($('#nextK').onclick=()=>{S.players[S.keeper].kept=1;if(S.k+1>=S.order.length){this.end();return}Core.push('next keeper');S.k++;this.newRound(S);SFX.turn();this.render();if(S.phase==='guess')Timer.start(S.mode==='all'?40:30)});
   $('#skipG')&&($('#skipG').onclick=()=>{S.gp++;SFX.turn();this.render();Timer.start(30)});
   $('#tones').onclick=()=>{S.tones=!S.tones;this.render()};
  },
@@ -527,7 +632,7 @@ const Game={
   flash(higher?'Higher pitch!':'Lower pitch!',higher?'#b9f6ca':'#ffccbc');
   if(S.log.length>=10){S.players[S.keeper].score+=10;S.cracker=null;S.phase='zone';setTimeout(()=>SFX.lose(),600);this.render();return}
   S.gp++;this.render();Timer.start(30)},
- end(){Core.winScreen({title:`${esc(Core.ranking()[0].name)} cracks the camp!`,sub:'Everyone fills in CRACKED IT! on page 16.'})}
+ end(){const R=Core.ranking(),top=R.filter(x=>x.score===R[0].score);Core.winScreen({title:top.length>1?`A tie! ${Core.andList(top.map(x=>esc(x.name)))} crack the camp!`:`${esc(R[0].name)} cracks the camp!`,sub:'Everyone fills in CRACKED IT! on page 16.'})}
 };
 
 Core.init();
