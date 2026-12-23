@@ -146,6 +146,34 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 @keyframes flash{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}20%{transform:translate(-50%,-50%) scale(1.1);opacity:1}35%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 .shake{animation:shake .45s}
+/* ---------- ALL WRITE, THEN SHOW (shared) */
+.opt.mode{border:2px solid var(--p);background:var(--soft)}
+.turnbar.team{border-color:var(--p);background:linear-gradient(90deg,#fff,var(--soft))}
+.turnbar .avs{display:flex;flex:0 0 auto}
+.turnbar .avs .av{width:46px;height:46px;flex:0 0 46px;margin-right:-12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--pc);animation:pop .3s}
+.turnbar .avs .av:last-child{margin-right:4px}
+.wsteps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.wsteps span{display:inline-flex;align-items:center;gap:6px;background:#ffffff2a;border:2px solid #ffffff44;color:inherit;border-radius:999px;padding:3px 12px 3px 4px;font-weight:900;font-size:14px;opacity:.75}
+.wsteps span i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--p);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px}
+.wsteps span i svg{width:14px;height:14px}
+.wsteps span.on{opacity:1;background:var(--p);border-color:#fff;color:#fff;box-shadow:0 3px 0 #0003}
+.wsteps span.done{opacity:.95}
+.tickbox{background:#fff;color:var(--ink);border-radius:18px;padding:12px 14px;margin-top:12px;box-shadow:0 8px 20px #0003;animation:pop .3s}
+.tkl{font-weight:900;color:var(--p);font-size:17px;margin-bottom:8px}
+.ticks{display:flex;gap:8px;flex-wrap:wrap}
+.tk{display:flex;align-items:center;gap:8px;border:3px solid var(--pc);background:#fff;border-radius:16px;padding:6px 10px 6px 6px;font-size:18px;font-weight:900;color:var(--ink);transition:all .15s;min-width:140px}
+.tk .av{width:38px;height:38px;flex:0 0 38px}
+.tk b{flex:1;text-align:left}
+.tk i{width:28px;height:28px;border-radius:8px;border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;color:#fff}
+.tk i svg{width:20px;height:20px}
+.tk.on{background:var(--pc);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0003}
+.tk.on i{background:#fff;color:var(--pc);border-color:#fff}
+.tkc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:14px}
+.gclock{text-align:center}
+.gclock .gct{font-size:44px;font-weight:900;font-variant-numeric:tabular-nums;color:var(--p);line-height:1}
+.gclock.low .gct{color:#d64545;animation:pulse 1s infinite}
+.gclock.off .gct{color:#bbb}
+.gclock .muted{font-size:13px;margin-top:4px}
 @media (max-width:900px){
  .gamegrid{grid-template-columns:1fr}
  .side{position:static}
@@ -172,6 +200,9 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
  .sbr .pts{font-size:24px}
  .sbr .nm{font-size:16px}
  .sbr .av{width:36px;height:36px;flex-basis:36px}
+ .turnbar .avs .av{width:34px;height:34px;flex-basis:34px}
+ .tk{min-width:0;font-size:16px}
+ .tk .av{width:30px;height:30px;flex-basis:30px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
@@ -207,6 +238,12 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 .res{text-align:center;font-size:24px;font-weight:900;margin:12px 0 0;color:#ffe082;animation:pop .4s}
 .violet .ctl{justify-content:center}
 @media (max-width:1100px){.d6grid{grid-template-columns:1fr}}
+.violet .wsteps{justify-content:flex-start;margin:4px 16px 4px;gap:4px}
+.violet .wsteps span{font-size:12px;padding:2px 8px 2px 3px}
+.violet .wsteps span i{width:18px;height:18px}
+.violet .wsteps span{background:#f6effa;border-color:#e7d6f0;color:#4a0f6e}
+.violet .wsteps span.on{background:var(--p);color:#fff}
+.violet .tickbox{margin-top:12px}
 
 </style>
 </head>
@@ -222,15 +259,16 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 const CFG={day:6,name:'The Great Echo Quiz',page:25,maxPlayers:5,
  hook:'The final challenge of the camp! Send out a click and see what comes back.',
  solo:'the child plays against a target score: 250 of the 360 points wins the Golden Echo. There is no Echo turn in solo mode.',
- five:'the next player always gets the Echo chance, so stay ready!',
- options:n=>`<div class="opt">Questions: <span class="seg" data-opt="qs"><button data-v="A" class="on">Set A (teacher guide)</button><button data-v="B">Set B (replay)</button></span></div>
+ five:'everyone writes every answer, so nobody waits. (One player at a time: the next player always gets the Echo chance.)',
+ options:n=>`${Core.modeOpt(n)}<div class="opt">Questions: <span class="seg" data-opt="qs"><button data-v="A" class="on">Set A (teacher guide)</button><button data-v="B">Set B (replay)</button></span></div>
   <div class="opt">Board: <span class="seg" data-opt="rings"><button data-v="all" class="on">all 18 spaces</button><button data-v="2030">little time: only 20 and 30</button></span></div>`,
- howto:`<ol><li>On your turn, choose a sector and a ring: <b>"Day 4 for 20, please!"</b> 10 = RECALL, 20 = EXPLAIN, 30 = APPLY.</li>
- <li>The teacher reads the question. Answer in a full sentence within 30 seconds: "I believe the answer is ____ because ..."</li>
- <li>Right? Win the points; everybody crosses out that space.</li>
- <li>Wrong? <b>ECHO!</b> The next player may answer for half the points ("Echo! I think ..."). One echo only; then the teacher gives the answer and the space is crossed out.</li>
+ howto:`<div class="note" style="margin:0 0 8px"><b>All write, then show (default).</b> Everyone writes before the reveal. The teacher ticks who was right, and each right player wins the points.</div>
+ <ol><li>The players take turns to choose a sector and a ring: <b>"Day 4 for 20, please!"</b> 10 = RECALL, 20 = EXPLAIN, 30 = APPLY.</li>
+ <li>The teacher reads the question. <b>Everyone writes</b> the answer in a full sentence: "I believe the answer is ____ because ..." Pens down, then everyone <b>shows it together</b>.</li>
+ <li>The teacher ticks every right answer. Each right player wins the points. The space is crossed out after its question, right or wrong.</li>
  <li>When every space is crossed out (or time is up), the highest score wins the <b>Golden Echo</b>.</li></ol>
- <div class="note">1 child: reach 250 of the 360 points to win the Golden Echo. Little time? Play only the 20 and 30 rings. Set B is a second list of 18 questions so the game can be replayed.</div>`};
+ <p style="margin:10px 0 4px"><b>One player at a time</b> (choose it on the start screen): the chooser answers within 30 seconds. Right? Win the points. Wrong? <b>ECHO!</b> The next player may answer for half the points ("Echo! I think ..."). One echo only; then the teacher gives the answer. The space is crossed out even after a failed echo.</p>
+ <div class="note">1 child: reach 250 of the 360 points to win the Golden Echo (no Echo turn). Little time? Play only the 20 and 30 rings. Set B is a second list of 18 questions so the game can be replayed.</div>`};
 
 /* ===== Teacher Omar's Discovery Camp - shared game core (inlined into every game) ===== */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
@@ -419,6 +457,18 @@ const Core={S:null,undoStack:[],
   const R=rank||this.ranking();
   modal(`${CFG.trophy||TROPHY}<h2>${title}</h2><p style="font-size:20px;margin:0">${sub||''}</p><div class="rank">${R.map((p,k)=>`<div class="sbr ${k==0?'on':''}" style="--pc:${p.color}"><div style="font-weight:900;width:26px;font-size:20px">${k+1}</div><div class="av">${avatar(p)}</div><div class="mid"><div class="nm">${esc(p.name)}</div></div><div class="pts">${pts?pts(p):p.score}</div></div>`).join('')}</div><div class="ctl" style="justify-content:center">${extraBtns}<button class="b big" data-m="_again">${ICON.reset} ${again}</button><button class="b ghost" data-m="_players">${ICON.people} New players</button></div>`,{cls:'win'})}
 };
+/* ---------- ALL WRITE, THEN SHOW helpers (shared by Days 1, 3, 4, 5, 6) */
+Object.assign(Core,{
+ andList(a){return a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:(a[0]||'')},
+ modeOpt(n){return n>1?`<div class="opt mode">How do they answer? <span class="seg" data-opt="mode"><button data-v="all" class="on">All write, then show</button><button data-v="turn">One player at a time</button></span></div>`:''},
+ isAll(S,o){return S.players.filter(p=>!p.bot).length>1&&(o.mode||'all')==='all'},
+ teambar(label,big,extra=''){const S=this.S;return `<div class="turnbar team"><div class="avs">${S.players.map(p=>`<div class="av" style="--pc:${p.color}">${avatar(p)}</div>`).join('')}</div><div class="who"><small>${label}</small>${big||'Everyone writes!'}</div><div class="sp"></div>${extra}<div id="tmr"></div><div class="tctl"><button class="b sm alt" id="tStart" title="Start the timer">${ICON.play}</button><button class="b sm ghost" id="tStop" title="Stop the timer">${ICON.pause}</button></div></div>`},
+ writeSteps(step){const L=['Everyone writes','Show together','Teacher marks'];return `<div class="wsteps">${L.map((l,i)=>`<span class="${i<step?'done':''} ${i===step?'on':''}"><i>${i<step?ICON.check:i+1}</i>${l}</span>`).join('')}</div>`},
+ tickRow(ticks,idxs,{label='Tick every player who got it right',note=''}={}){const S=this.S;
+  return `<div class="tickbox"><div class="tkl">${label}</div><div class="ticks">${idxs.map(i=>{const p=S.players[i],on=ticks.includes(i);return `<button class="tk ${on?'on':''}" data-tk="${i}" style="--pc:${p.color}" aria-pressed="${on}"><span class="av">${avatar(p)}</span><b>${esc(p.name)}</b><i>${on?ICON.check:''}</i></button>`}).join('')}</div><div class="tkc"><button class="b sm ghost" data-tkall="1">All right</button><button class="b sm ghost" data-tkall="0">Clear</button>${note?`<span class="muted">${note}</span>`:''}</div></div>`},
+ bindTicks(ticks,idxs,after){$$('[data-tk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.tk,k=ticks.indexOf(i);if(k>=0){ticks.splice(k,1);SFX.tone(420,.08,{type:'triangle',vol:.12})}else{ticks.push(i);SFX.tone(880,.09,{type:'triangle',vol:.15})}after()});
+  $$('[data-tkall]').forEach(b=>b.onclick=()=>{ticks.length=0;if(b.dataset.tkall==='1')idxs.forEach(i=>ticks.push(i));SFX.pop();after()})}
+});
 Modal._no=()=>{};
 document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo();const a=e.target.closest('.ansbtn');if(a){const t=a.nextElementSibling;t.hidden=!t.hidden;a.innerHTML=t.hidden?ICON.eye+' '+a.dataset.lbl:'Hide answer';if(!t.hidden)SFX.reveal()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
@@ -476,7 +526,7 @@ function board(S){let s=`<svg viewBox="0 0 700 700" class="radar" role="img" ari
    const op=rg===10?.55:rg===20?.75:.95;
    s+=`<g class="cell ${st?'x':''} ${S.sel===key?'sel':''}" data-c="${key}" tabindex="0" role="button" aria-label="Day ${si+1} for ${rg}"><path d="${cellPath(si,rg)}" fill="${sc[2]}" fill-opacity="${op}" stroke="#f9a825" stroke-width="2"/>`;
    s+=`<circle cx="${x}" cy="${y}" r="${rg===30?22:24}" fill="#fff"/><text x="${x}" y="${y+8}" text-anchor="middle" font-size="${rg===30?21:24}" font-weight="900" fill="${sc[2]}">${rg}</text>`;
-   if(st){s+=`<path d="M${x-18} ${y-18} L${x+18} ${y+18} M${x+18} ${y-18} L${x-18} ${y+18}" stroke="#1d1b2b" stroke-width="5" stroke-linecap="round"/>`;if(st.by!=null){const pc=S.players[st.by].color;s+=`<circle cx="${x+20}" cy="${y-20}" r="9" fill="${pc}" stroke="#fff" stroke-width="2"/>`}}
+   if(st){s+=`<path d="M${x-18} ${y-18} L${x+18} ${y+18} M${x+18} ${y-18} L${x-18} ${y+18}" stroke="#1d1b2b" stroke-width="5" stroke-linecap="round"/>`;if(st.all){st.all.forEach((pi,k)=>{s+=`<circle cx="${x-(st.all.length-1)*7+k*14}" cy="${y-27}" r="6.5" fill="${S.players[pi].color}" stroke="#fff" stroke-width="2"/>`})}else if(st.by!=null){const pc=S.players[st.by].color;s+=`<circle cx="${x+20}" cy="${y-20}" r="9" fill="${pc}" stroke="#fff" stroke-width="2"/>`}}
    s+=`</g>`})});
  // sector labels on the rim
  SECT.forEach((sc,si)=>{const a0=si*60+4,a1=si*60+56,r=R[3]+24,mid=si*60+30;const low=mid>90&&mid<270;const p=(a)=>pol(low?r+8:r,a).map(v=>v.toFixed(1)).join(' ');
@@ -485,35 +535,43 @@ function board(S){let s=`<svg viewBox="0 0 700 700" class="radar" role="img" ari
  s+=`<circle cx="${CX}" cy="${CY}" r="${R[0]-2}" fill="url(#gold)" stroke="#fff3" stroke-width="2"/><g transform="translate(${CX-22} ${CY-22}) scale(.44)" fill="#3d1466"><path d="M50 40 C40 30 26 28 8 36 C16 40 18 46 16 52 C22 48 28 50 30 56 C34 50 42 50 46 54Z M50 40 C60 30 74 28 92 36 C84 40 82 46 84 52 C78 48 72 50 70 56 C66 50 58 50 54 54Z"/><ellipse cx="50" cy="50" rx="8" ry="12"/><path d="M44 40 L42 32 L48 38 M56 40 L58 32 L52 38"/><path d="M30 72 Q50 84 70 72 M22 82 Q50 100 78 82" stroke="#3d1466" stroke-width="5" fill="none"/></g>`;
  return s+`</svg>`}
 const Game={
- init(S,o){S.qs=o.qs||'A';S.cells={};S.sel=null;S.phase='pick';S.echo=null;S.res=null;S.solo=S.players.length===1;S.only2030=o.rings==='2030';
+ init(S,o){S.qs=o.qs||'A';S.cells={};S.sel=null;S.phase='pick';S.echo=null;S.res=null;S.solo=S.players.length===1;S.only2030=o.rings==='2030';S.mode=Core.isAll(S,o)?'all':'turn';S.ticks=[];
   if(S.only2030)SECT.forEach((_,si)=>S.cells[si+'-10']={by:null,skip:1});S.players.forEach(p=>p.score=0)},
  echoIdx(S){return (S.turn+1)%S.players.length},
  render(){const S=Core.S,p=S.players[S.turn];let h='';
   const echoing=S.phase==='echo';const actor=echoing?S.players[this.echoIdx(S)]:p;
-  h+=Core.turnbar(actor,echoing?'ECHO! For half the points':"It's your turn");
+  const all=S.mode==='all';
+  if(all&&S.phase!=='pick')h+=Core.teambar(`${esc(p.name)} chose this question`,S.phase==='ask'?'Everyone writes!':S.phase==='mark'?'Show together!':'All write, then show');
+  else h+=Core.turnbar(actor,echoing?'ECHO! For half the points':all?`It's your turn to choose`:"It's your turn");
   h+=`<div class="stage violet"><div class="d6grid"><div class="bwrap">${board(S)}<div class="legend"><span>10 = RECALL</span><span>20 = EXPLAIN</span><span>30 = APPLY</span></div></div><div class="qside">`;
   if(S.phase==='pick'){h+=`<div class="pickcard"><div class="pk1">${esc(p.name)}, choose a space!</div><div class="starter">Day ____ for ____, please!</div><div class="muted" style="margin-top:8px">Tap a number on the board.</div></div>`;
    if(S.solo){const left=360-this.used(S);h+=`<div class="target"><div class="tl">Golden Echo target</div><div class="bar"><i style="width:${Math.min(100,p.score/250*100)}%"></i><b style="left:${250/360*100}%"></b></div><div class="tv2">${p.score} / 250 points</div><div class="muted">${left} points still on the board</div></div>`}}
   else{const [si,rg]=S.sel.split('-').map(Number);const q=QS[S.qs][si][rg/10-1],sc=SECT[si];
-   h+=`<div class="qc" style="--c:${sc[2]}"><div class="qh">DAY ${sc[0]} · ${sc[1]} <span>${rg} · ${RING[rg]}</span></div><div class="qt">${q[0]}</div><span class="starter">${echoing?'Echo! I think ...':'I believe the answer is ____ because ...'}</span>
+   h+=`<div class="qc" style="--c:${sc[2]}"><div class="qh">DAY ${sc[0]} · ${sc[1]} <span>${rg} · ${RING[rg]}</span></div><div class="qt">${q[0]}</div>${all&&S.phase==='ask'?Core.writeSteps(0):all&&S.phase==='mark'?Core.writeSteps(2):''}<span class="starter">${echoing?'Echo! I think ...':'I believe the answer is ____ because ...'}</span>
     ${S.phase==='after'?`<div class="anstext"><b>${q[1]}</b></div>`:Core.answer(`<b>${q[1]}</b>`)}</div>`;
-   if(S.phase==='ask')h+=`<div class="ctl"><button class="b ok big" id="right">${ICON.check} Right +${rg}</button><button class="b no big" id="wrong">${ICON.cross} ${S.solo?'Wrong':'Wrong → Echo'}</button></div>`;
+   if(all&&S.phase==='ask')h+=`<div class="ctl"><button class="b big" id="showQ">${ICON.eye} Pens down: show together!</button></div>`;
+   else if(all&&S.phase==='mark')h+=Core.tickRow(S.ticks,S.players.map((_,i)=>i),{label:`Tick every right answer · each wins ${rg} points`})+`<div class="ctl"><button class="b ok big" id="award">${ICON.check} ${S.ticks.length?`Award ${rg} points to ${S.ticks.length}`:'Nobody right: cross it out'}</button></div>`;
+   else if(S.phase==='ask')h+=`<div class="ctl"><button class="b ok big" id="right">${ICON.check} Right +${rg}</button><button class="b no big" id="wrong">${ICON.cross} ${S.solo?'Wrong':'Wrong → Echo'}</button></div>`;
    if(S.phase==='echo')h+=`<div class="ctl"><button class="b ok big" id="eright">${ICON.check} Echo right +${rg/2}</button><button class="b no big" id="ewrong">${ICON.cross} Echo wrong</button></div>`;
-   if(S.phase==='after')h+=`<div class="res">${S.res}</div><div class="ctl"><button class="b big" id="next">${ICON.next} Next player</button></div>`}
+   if(S.phase==='after')h+=`<div class="res">${S.res}</div><div class="ctl"><button class="b big" id="next">${ICON.next} ${S.mode==='all'?'Next chooser':'Next player'}</button></div>`}
   h+=`</div></div></div>`;
-  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Scoreboard</h3>${Core.scoreboard({active:echoing?this.echoIdx(S):S.turn})}</div>
+  const side=`<div class="panel"><h3>${ICON.star.replace('<svg','<svg width="18"')} Scoreboard</h3>${Core.scoreboard({active:all&&S.phase!=='pick'?-1:echoing?this.echoIdx(S):S.turn})}</div>
    <div class="panel">${Core.undoRow()}<div class="ctl"><button class="b ghost sm" id="endNow">Time is up: finish</button></div><div class="muted" style="font-size:14px;margin-top:6px">Question set ${S.qs} · ${18-Object.keys(S.cells).length} spaces left</div></div>`;
   $('#game').innerHTML=`<div class="gamegrid"><div>${h}</div><div class="side">${side}</div></div>`;
-  Core.refreshUndo();Core.mountTimer(30,()=>{($('#wrong')||$('#ewrong'))&&($('#wrong')||$('#ewrong')).classList.add('shake')});this.bind()},
+  Core.refreshUndo();Core.mountTimer(all?45:30,()=>{($('#wrong')||$('#ewrong'))&&($('#wrong')||$('#ewrong')).classList.add('shake')});this.bind()},
  used(S){return Object.entries(S.cells).reduce((a,[k,v])=>a+ +k.split('-')[1],0)},
  bind(){const S=Core.S;
-  $$('.cell').forEach(g=>{const go=()=>{if(S.phase!=='pick')return;const k=g.dataset.c;if(S.cells[k]){toast('That space is crossed out');return}Core.push('choose '+k);S.sel=k;S.phase='ask';SFX.reveal();this.render();Timer.start(30,()=>{$('#wrong')&&$('#wrong').classList.add('shake')})};g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')go()}});
+  $$('.cell').forEach(g=>{const go=()=>{if(S.phase!=='pick')return;const k=g.dataset.c;if(S.cells[k]){toast('That space is crossed out');return}Core.push('choose '+k);S.sel=k;S.phase='ask';S.ticks=[];SFX.reveal();this.render();if(S.mode==='all')Timer.start(45,()=>{$('#showQ')&&$('#showQ').classList.add('shake')});else Timer.start(30,()=>{$('#wrong')&&$('#wrong').classList.add('shake')})};g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')go()}});
   $('#right')&&($('#right').onclick=()=>{const rg=+S.sel.split('-')[1];Core.push('right');S.players[S.turn].score+=rg;S.cells[S.sel]={by:S.turn};S.res=`${esc(S.players[S.turn].name)} wins ${rg} points!`;S.phase='after';Timer.stop();SFX.correct();flash('+'+rg,'#ffd54f');this.render();Core.bump(S.turn)});
   $('#wrong')&&($('#wrong').onclick=()=>{Core.push('wrong');Timer.stop();SFX.wrong();if(S.solo){S.cells[S.sel]={by:null};S.res='Not this time. Here is the answer.';S.phase='after';this.render();return}
    S.phase='echo';flash('ECHO!','#e1bee7');this.echoFx();this.render();Timer.start(30,()=>{$('#ewrong')&&$('#ewrong').classList.add('shake')})});
   $('#eright')&&($('#eright').onclick=()=>{const rg=+S.sel.split('-')[1],e=this.echoIdx(S);Core.push('echo right');S.players[e].score+=rg/2;S.cells[S.sel]={by:e};S.res=`Echo! ${esc(S.players[e].name)} wins ${rg/2} points!`;S.phase='after';Timer.stop();SFX.correct();flash('+'+rg/2,'#ffd54f');this.render();Core.bump(e)});
   $('#ewrong')&&($('#ewrong').onclick=()=>{Core.push('echo wrong');S.cells[S.sel]={by:null};S.res='No points this time. Here is the answer.';S.phase='after';Timer.stop();SFX.wrong();this.render()});
   $('#next')&&($('#next').onclick=()=>{Core.push('next');S.sel=null;S.phase='pick';S.res=null;if(Object.keys(S.cells).length>=18){this.end();return}S.turn=(S.turn+1)%S.players.length;SFX.turn();this.render()});
+  $('#showQ')&&($('#showQ').onclick=()=>{Core.push('show');Timer.stop();S.phase='mark';S.ticks=[];SFX.reveal();flash('Show it!','#e1bee7');this.render()});
+  if(S.mode==='all'&&S.phase==='mark')Core.bindTicks(S.ticks,S.players.map((_,i)=>i),()=>this.render());
+  $('#award')&&($('#award').onclick=()=>{const rg=+S.sel.split('-')[1];Core.push('award');const T=S.ticks.slice().sort((a,b)=>a-b);T.forEach(i=>S.players[i].score+=rg);S.cells[S.sel]={by:null,all:T};
+   S.res=T.length?`${Core.andList(T.map(i=>esc(S.players[i].name)))} win${T.length>1?'':'s'} ${rg} points!`:'No points this time. Here is the answer.';S.phase='after';Timer.stop();if(T.length){SFX.correct();flash('+'+rg,'#ffd54f')}else SFX.wrong();this.render();T.forEach(i=>Core.bump(i))});
   $('#endNow').onclick=()=>confirmBox('Time is up? Finish the game now.','Finish',()=>this.end());
  },
  echoFx(){[0,.25,.5].forEach((a,i)=>SFX.tone(880,.25,{type:'sine',vol:.18*(1-i*.3),at:a}))},
