@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See It Move · Day 6 · Hearing Without Ears</title>
+<meta name="claude:search" content="An interactive science explainer for children about hearing through bone and echoes. Compare the two paths of your own voice, through the air and through the skull, and see why a phone recording sounds higher; send clicks into a dark place and watch the echoes come back to find the closest obstacle; and light up the vision area of the brain for an expert echo user, then follow 26 learners through ten weeks of training. Animated sound paths on a violet and gold background.">
+<style>
+:root{--mag:#6a1b9a;--acc2:#7b1fa2;--soft:#f6effa;--tagbg:#f9a825;--tagfg:#3e1a52;--ink:#1d1b2b;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#7b1fa2,#3d1466 55%,#1f0b3a);color:var(--ink);min-height:100vh}
+header{color:#fff;padding:18px 20px 8px;text-align:center}
+header .tag{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;border-radius:20px;padding:4px 14px;font-size:14px;letter-spacing:.5px}
+header h1{margin:8px 0 2px;font-size:clamp(24px,5vw,38px)}
+header p{margin:0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 10px}
+.tabs button{border:0;border-radius:22px;padding:10px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:#ffffff33;color:#fff}
+.tabs button.on{background:#fff;color:var(--mag)}
+main{max-width:980px;margin:0 auto;padding:0 12px 30px}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 10px 30px #0004;display:none}
+.card.on{display:block}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.row>*{flex:1 1 320px;min-width:0}
+h2{margin:0 0 6px;color:var(--mag)}
+.say{background:var(--soft);border-left:6px solid var(--mag);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.say b{color:var(--mag)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.btns button{border:0;border-radius:14px;padding:9px 14px;font:800 15px inherit;font-family:inherit;cursor:pointer;color:#fff;background:var(--acc2)}
+.btns button.sel{outline:3px solid var(--mag);outline-offset:2px}
+.btns button:disabled{opacity:.45;cursor:not-allowed}
+canvas,svg{width:100%;height:auto;display:block;border-radius:16px;background:#f7f7fb}
+label.sl{display:block;font-weight:800;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--mag);height:28px}
+.swatch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:8px 0}
+.swatch i{width:44px;height:44px;border-radius:50%;display:inline-block;border:3px solid #fff;box-shadow:0 0 0 2px #ccc;flex:none}
+.readout{font-weight:800;font-size:18px;margin:8px 0}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.challenge{margin-top:10px;padding:10px 14px;border-radius:12px;background:#fff8e1;border:2px dashed #f0b429;font-weight:700}
+.note{font-size:14px;opacity:.8;margin-top:8px}
+.win{color:#1b8a3a}
+footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:10px}
+@media (max-width:700px){.row>canvas,.row>.vis{order:-1;position:sticky;top:4px;z-index:3;box-shadow:0 6px 14px #0003}.row>.vis{background:#fff;border-radius:16px}}
+.ticks{position:relative;height:18px;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child:not(:first-child){transform:translateX(-70%)}
+
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">DAY 6 · SEE IT MOVE</span>
+  <h1>Hearing Without Ears</h1>
+  <p>Follow your voice. Click in the dark. Watch the brain "see" sound.</p>
+</header>
+<div class="tabs">
+  <button data-t="t1" class="on">1 · Your two voices</button>
+  <button data-t="t2">2 · Echolocation</button>
+  <button data-t="t3">3 · Seeing with sound</button>
+</div>
+<main>
+
+<!-- TAB 1 : paragraph 1 -->
+<section class="card on" id="t1">
+  <div class="row">
+    <div>
+      <h2>Two paths of your own voice</h2>
+      <div class="say">When you speak, your voice reaches your inner ear in <b>two ways</b>: through the <b>air</b> into your ears, and as vibrations through the bones of your <b>skull</b>. Your skull carries <b>low sounds</b> better than air does, so your voice sounds <b>deeper</b> to you. A phone records only the sound in the air, so it seems <b>higher</b>.</div>
+      <div class="btns"><button id="mYou" class="sel">What YOU hear</button><button id="mPhone">What the PHONE records</button><button id="mHead">Bone-conduction headphones</button></div>
+      <div class="readout" id="voiceTxt"></div>
+      <div class="challenge">Try it at home: record your voice and play it back. Does it sound higher than you expected? Now you know why!</div>
+    </div>
+    <canvas id="c1" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 2 : paragraph 4 -->
+<section class="card" id="t2">
+  <div class="row">
+    <div>
+      <h2>Echolocation: click and listen</h2>
+      <div class="say">Some blind people <b>navigate</b> with sound. They make a quick <b>click</b> and listen to the <b>echoes</b> that bounce back from walls, cars and trees. An echo from a <b>near</b> obstacle comes back <b>sooner</b>. A far one takes <b>longer</b>. With practice, echoes help people <b>detect obstacles</b>.</div>
+      <div class="btns"><button id="clk">👄 Click!</button><button id="newP" style="background:#546e7a">New place</button></div>
+      <div class="readout" id="echoTxt">It is dark. Click to find out what is around you.</div>
+      <div class="note">Sound travels about 343 metres each second in air, so echoes come back very quickly. The picture is slowed down.</div>
+      <div class="challenge">Challenge: which obstacle is the <b>closest</b>? Listen for the echo that comes back <b>first</b>.<br><span style="font-weight:600">Safety: never ride a bike or walk with your eyes closed.</span></div>
+    </div>
+    <canvas id="c2" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 3 : paragraph 6 -->
+<section class="card" id="t3">
+  <div class="row">
+    <div>
+      <h2>Seeing with sound: the brain and training</h2>
+      <div class="say">In 2011, scientists scanned the brains of <b>expert echo users</b> while they listened to their own clicks. The echoes made the brain's <b>vision</b> area work, as if they were using sound to see. Sighted people who heard the same recordings could not <b>perceive</b> the objects at all.</div>
+      <div class="btns"><button id="bExp" class="sel">Expert echo user</button><button id="bBeg">Sighted listener</button><button id="playRec" style="background:#f9a825;color:#3e1a52">▶ Play the click recording</button></div>
+      <label class="sl">2021 study: weeks of training: <span id="wkV"></span></label>
+      <input type="range" id="wk" min="0" max="10" value="0">
+      <div class="ends"><span>week 0</span><span>week 10</span></div>
+      <div class="challenge">Think: 26 people aged 21 to 79 trained for ten weeks. Some were blind and some could see. All learned to use clicks, and some matched experts on certain tests. Scientists are still trying to understand <b>exactly how</b> the brain does it.</div>
+    </div>
+    <canvas id="c3" width="520" height="420"></canvas>
+  </div>
+</section>
+</main>
+<footer>Teacher Omar's Discovery Camp · Winter 2027 · The Secret of Light &amp; Sound</footer>
+
+<script>
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();}}
+const $=id=>document.getElementById(id);
+let TAB='t1';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===b.dataset.t));
+  TAB=b.dataset.t;
+});
+function wl2rgb(w){let r=0,g=0,b=0;
+ if(w>=380&&w<440){r=-(w-440)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=-(w-510)/20}
+ else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=-(w-645)/65}else if(w<=780){r=1}
+ let f=1; if(w>700)f=.3+.7*(780-w)/80; if(w<420)f=.3+.7*(w-380)/40;
+ return [r,g,b].map(v=>Math.round(255*Math.pow(Math.max(0,v*f),.8)));}
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+const FONT='Nunito,"Trebuchet MS",sans-serif';
+function T(x,s,X,Y,col='#333',size=15,align='left',weight='bold'){x.fillStyle=col;x.font=`${weight} ${size}px ${FONT}`;x.textAlign=align;x.fillText(s,X,Y);x.textAlign='left';}
+function arrowHead(x,x1,y1,x2,y2,col,s=10){const a=Math.atan2(y2-y1,x2-x1);x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-.45),y2-s*Math.sin(a-.45));x.lineTo(x2-s*Math.cos(a+.45),y2-s*Math.sin(a+.45));x.closePath();x.fill();}
+function arrow(x,x1,y1,x2,y2,col,w=3,s=10){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();arrowHead(x,x1,y1,x2,y2,col,s);}
+function box(x,X,Y,W,H,fill='#fff',stroke='#ccc',r=14){x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=2;x.beginPath();x.roundRect(X,Y,W,H,r);x.fill();x.stroke();}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DRAW={};let FRAME=0;
+function loop(){FRAME++;const f=DRAW[TAB];if(f)f();requestAnimationFrame(loop);}
+
+// ================= TAB 1: two voice paths
+let vm='you',t1=0;
+[['mYou','you'],['mPhone','phone'],['mHead','head']].forEach(([id,m])=>$(id).onclick=()=>{vm=m;['mYou','mPhone','mHead'].forEach(b=>$(b).classList.toggle('sel',b===id));});
+function along(pts,p){ // point at fraction p on a polyline
+ let L=0;const seg=[];for(let i=1;i<pts.length;i++){const l=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(l);L+=l;}
+ let d=p*L;for(let i=0;i<seg.length;i++){if(d<=seg[i]){const f=d/seg[i];return [pts[i][0]+(pts[i+1][0]-pts[i][0])*f,pts[i][1]+(pts[i+1][1]-pts[i][1])*f];}d-=seg[i];}return pts[pts.length-1];}
+const MOUTH=[178,238],EAR=[318,196],INNER=[346,196];
+const AIR=[MOUTH,[130,250],[112,320],[200,372],[330,368],[420,300],[400,232],EAR];
+const AIRPH=[MOUTH,[130,240],[78,244]];
+const BONE=[[196,232],[240,214],[290,200],INNER];
+const PAD=[300,150],PADP=[PAD,[322,170],INNER];
+function head(x){x.fillStyle='#ffe0c7';x.strokeStyle='#8d6e63';x.lineWidth=3;
+ x.beginPath();x.moveTo(205,92);x.bezierCurveTo(250,40,380,40,420,120);x.bezierCurveTo(445,190,420,250,370,280);x.lineTo(360,330);x.lineTo(270,330);x.lineTo(262,292);
+ x.quadraticCurveTo(215,296,200,268);x.lineTo(196,250);x.lineTo(176,246);x.lineTo(184,234);x.lineTo(178,226);x.quadraticCurveTo(190,214,186,204);x.lineTo(166,190);x.quadraticCurveTo(170,176,186,170);x.quadraticCurveTo(186,124,205,92);x.closePath();x.fill();x.stroke();
+ // skull bone hint
+ x.strokeStyle='rgba(158,158,158,.55)';x.lineWidth=7;x.beginPath();x.moveTo(214,102);x.bezierCurveTo(255,58,375,58,406,124);x.bezierCurveTo(428,186,404,240,362,266);x.stroke();
+ x.beginPath();x.moveTo(214,102);x.quadraticCurveTo(196,150,206,200);x.quadraticCurveTo(214,250,262,280);x.stroke();
+ T(x,'skull',300,84,'#757575',13,'center');
+ // eye (cartoon), ear
+ x.fillStyle='#4e342e';x.beginPath();x.arc(212,152,5,0,7);x.fill();
+ x.fillStyle='#ffccb0';x.strokeStyle='#8d6e63';x.lineWidth=2.5;x.beginPath();x.ellipse(EAR[0],EAR[1],16,26,0.15,0,7);x.fill();x.stroke();x.beginPath();x.arc(EAR[0]+2,EAR[1],7,0,7);x.stroke();
+ // inner ear spiral
+ x.strokeStyle='#6a1b9a';x.lineWidth=2.5;x.beginPath();for(let a=0;a<12;a+=0.2){const r=2+a*0.8;x.lineTo(INNER[0]+r*Math.cos(a),INNER[1]+r*Math.sin(a));}x.stroke();
+ T(x,'inner ear',INNER[0]+18,INNER[1]-20,'#6a1b9a',12);}
+function dots(x,path,n,speed,col,r,off=0){for(let k=0;k<n;k++){const p=((t1*speed+k/n+off)%1);const [px,py]=along(path,p);x.fillStyle=col;x.beginPath();x.arc(px,py,r,0,7);x.fill();}}
+function line(x,path,col,dash){x.strokeStyle=col;x.lineWidth=3;x.setLineDash(dash||[]);x.beginPath();path.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.stroke();x.setLineDash([]);}
+DRAW.t1=function(){const c=$('c1'),x=c.getContext('2d');x.clearRect(0,0,520,420);t1+=0.004;
+ head(x);
+ if(vm!=='head'){T(x,'"Hello!"',150,214,'#6a1b9a',15,'center');}
+ // phone
+ x.fillStyle=vm==='phone'?'#263238':'#90a4ae';x.beginPath();x.roundRect(40,214,36,62,6);x.fill();x.fillStyle=vm==='phone'?'#e53935':'#cfd8dc';x.beginPath();x.arc(58,262,5,0,7);x.fill();T(x,'phone',58,296,'#455a64',12,'center');
+ if(vm==='you'){line(x,AIR,'rgba(255,143,0,.5)',[6,5]);dots(x,AIR,10,1,'#ff8f00',4);
+   line(x,BONE,'rgba(123,31,162,.45)');dots(x,BONE,4,0.6,'#7b1fa2',7);
+   T(x,'path 1: through the AIR',240,392,'#e65100',13,'center');T(x,'path 2: through the BONE',300,262,'#6a1b9a',12,'center');}
+ if(vm==='phone'){line(x,AIRPH,'rgba(255,143,0,.6)',[6,5]);dots(x,AIRPH,5,1,'#ff8f00',4);T(x,'only the sound in the AIR',100,330,'#e65100',13,'center');}
+ if(vm==='head'){x.fillStyle='#37474f';x.beginPath();x.roundRect(PAD[0]-18,PAD[1]-14,36,28,8);x.fill();x.strokeStyle='#37474f';x.lineWidth=5;x.beginPath();x.moveTo(PAD[0],PAD[1]-14);x.quadraticCurveTo(PAD[0]+30,40,PAD[0]+100,70);x.stroke();
+   line(x,PADP,'rgba(123,31,162,.45)');dots(x,PADP,4,0.8,'#7b1fa2',6);T(x,'headphone pad on the bone',PAD[0]-10,PAD[1]-24,'#37474f',12,'center');
+   T(x,'ear stays open',EAR[0],EAR[1]+46,'#2e7d32',13,'center');}
+ // sound mix panel
+ box(x,370,322,142,92,'#fff','#ddd',10);T(x,vm==='phone'?'phone records:':vm==='head'?'music goes:':'you hear:',380,340,'#333',12);
+ // picture of the idea only (no measured values): the bone adds mostly LOW sound
+ const mix=vm==='you'?[[0.5,0.4],[0.5,0.12],[0.5,0]]:vm==='phone'?[[0.5,0],[0.5,0],[0.5,0]]:[[0,0.5],[0,0.5],[0,0.5]];
+ ['low','middle','high'].forEach((lab,i)=>{const X=384+i*42;const [a,b]=mix[i];const H=44;x.fillStyle='#ffb74d';x.fillRect(X,404-a*H,26,a*H);x.fillStyle='#ab47bc';x.fillRect(X,404-a*H-b*H,26,b*H);T(x,lab,X+13,414,'#555',10,'center');});
+ x.fillStyle='#ffb74d';x.fillRect(380,348,10,8);T(x,'air',393,356,'#555',10);x.fillStyle='#ab47bc';x.fillRect(420,348,10,8);T(x,'bone',433,356,'#555',10);
+ $('voiceTxt').innerHTML=vm==='you'?'Air + bone: the bone adds extra <b>low</b> sound, so your voice sounds deeper and fuller to you.':vm==='phone'?'Air only: no extra low sound from the bone, so your recorded voice seems <b>higher</b>.':'Bone conduction: the sound travels through the bones of the head to the inner ear, while the ears stay open.';
+};
+// ================= TAB 2: echolocation
+const ME={x:46,y:210},V2=170,PXM=0.04; // px per second (slowed), metres per px
+let obs=[],wave=-1,log=[],tE=0;
+const KINDS=[['wall','#8d6e63'],['tree','#43a047'],['car','#1e88e5']];
+function newPlace(){const ds=[0,1,2].map(()=>0);const xs=[150+Math.random()*60,260+Math.random()*80,390+Math.random()*80].sort(()=>Math.random()-.5);
+ obs=KINDS.map((k,i)=>{const X=xs[i],Y=64+i*106+Math.random()*24-12;return {kind:k[0],col:k[1],x:X,y:Y,seen:false};});
+ obs.forEach(o=>{o.d=Math.hypot(o.x-ME.x,o.y-ME.y)-18;});wave=-1;log=[];$('echoTxt').textContent='It is dark. Click to find out what is around you.';}
+newPlace();
+$('newP').onclick=newPlace;
+$('clk').onclick=()=>{wave=0;log=[];obs.forEach(o=>o.seen=false);};
+function drawObs(x,o,a){x.globalAlpha=a;x.fillStyle=o.col;
+ if(o.kind==='wall'){x.fillRect(o.x-10,o.y-36,20,72);}
+ else if(o.kind==='tree'){x.fillStyle='#6d4c41';x.fillRect(o.x-4,o.y,8,22);x.fillStyle=o.col;x.beginPath();x.arc(o.x,o.y-4,20,0,7);x.fill();}
+ else{x.beginPath();x.roundRect(o.x-28,o.y-14,56,28,8);x.fill();x.fillStyle='#212121';x.beginPath();x.arc(o.x-16,o.y+14,6,0,7);x.arc(o.x+16,o.y+14,6,0,7);x.fill();}
+ x.globalAlpha=1;}
+DRAW.t2=function(){const c=$('c2'),x=c.getContext('2d');tE++;
+ x.fillStyle='#14102a';x.fillRect(0,0,520,420);
+ obs.forEach(o=>{if(o.seen)drawObs(x,o,1);else{x.strokeStyle='rgba(255,255,255,.15)';x.setLineDash([3,4]);x.beginPath();x.arc(o.x,o.y,26,0,7);x.stroke();x.setLineDash([]);T(x,'?',o.x,o.y+6,'rgba(255,255,255,.3)',18,'center');}});
+ // person (top view)
+ x.fillStyle='#f9a825';x.beginPath();x.arc(ME.x,ME.y,14,0,7);x.fill();x.fillStyle='#3e1a52';x.beginPath();x.moveTo(ME.x+18,ME.y);x.lineTo(ME.x+8,ME.y-6);x.lineTo(ME.x+8,ME.y+6);x.fill();T(x,'you',ME.x,ME.y+32,'#f9a825',13,'center');
+ if(wave>=0){wave+=V2/60;const r=wave;
+   if(r<560){x.strokeStyle=`rgba(249,168,37,${Math.max(0.15,1-r/560)})`;x.lineWidth=3;x.beginPath();x.arc(ME.x,ME.y,r,0,7);x.stroke();}
+   obs.forEach(o=>{if(r>o.d){const er=r-o.d;if(er<o.d+30){x.strokeStyle='rgba(206,147,216,.9)';x.lineWidth=2.5;x.beginPath();x.arc(o.x,o.y,er,0,7);x.stroke();}
+     if(er>=o.d&&!o.seen){o.seen=true;const m=o.d*PXM;log.push([o.kind,2*m/343,m]);}}});
+   if(r>2*Math.max(...obs.map(o=>o.d))+60)wave=-1;}
+ // log
+ box(x,300,338,212,76,'rgba(255,255,255,.95)','#ce93d8',10);T(x,'Echoes heard:',310,356,'#3e1a52',13);
+ log.forEach(([k,t,m],i)=>T(x,(i+1)+'. '+k+': about '+m.toFixed(0)+' m away',310,374+i*15,i===0?'#2e7d32':'#3e1a52',12));
+ if(log.length===3)$('echoTxt').innerHTML='<span class="win">The '+log[0][0]+' echo came back first, so the '+log[0][0]+' is the closest obstacle!</span>';
+ else if(wave>=0)$('echoTxt').textContent='Listening for echoes...';
+};
+// ================= TAB 3: brain
+let expert=true,rec=-1,t3=0;
+$('bExp').onclick=()=>{expert=true;$('bExp').classList.add('sel');$('bBeg').classList.remove('sel');rec=-1};
+$('bBeg').onclick=()=>{expert=false;$('bBeg').classList.add('sel');$('bExp').classList.remove('sel');rec=-1};
+$('playRec').onclick=()=>{rec=0};
+const PEOPLE=[...Array(26)].map((_,i)=>({cap:0.45+0.6*((i*0.618)%1)})); // dots are an illustration, not the study's scores
+function glow(x,X,Y,rx,ry,col,a){x.save();x.globalAlpha=a;const g=x.createRadialGradient(X,Y,2,X,Y,rx);g.addColorStop(0,col);g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.beginPath();x.ellipse(X,Y,rx,ry,0,0,7);x.fill();x.restore();}
+DRAW.t3=function(){const c=$('c3'),x=c.getContext('2d');x.clearRect(0,0,520,420);t3+=0.05;
+ if(rec>=0){rec+=1/60;if(rec>6)rec=-1;}
+ // brain
+ x.fillStyle='#f8bbd0';x.strokeStyle='#ad1457';x.lineWidth=3;x.beginPath();x.moveTo(110,150);x.bezierCurveTo(100,60,230,30,300,50);x.bezierCurveTo(380,40,450,90,440,160);x.bezierCurveTo(445,210,400,240,350,236);x.lineTo(330,270);x.lineTo(310,268);x.lineTo(306,236);x.bezierCurveTo(250,250,170,240,140,215);x.bezierCurveTo(115,200,108,175,110,150);x.closePath();x.fill();x.stroke();
+ x.strokeStyle='rgba(173,20,87,.35)';x.lineWidth=2;[[150,110,200,90],[220,70,250,120],[300,70,320,130],[360,90,400,120],[180,170,240,160],[260,150,330,170]].forEach(([a,b,cc,d])=>{x.beginPath();x.moveTo(a,b);x.quadraticCurveTo((a+cc)/2,(b+d)/2-20,cc,d);x.stroke();});
+ // areas
+ const hear=rec>0.5&&rec<5.5,see=expert&&rec>1.5&&rec<5.5;
+ x.setLineDash([5,4]);x.strokeStyle='#1565c0';x.lineWidth=2;x.beginPath();x.ellipse(250,200,52,24,0,0,7);x.stroke();x.strokeStyle='#e65100';x.beginPath();x.ellipse(405,160,34,46,0,0,7);x.stroke();x.setLineDash([]);
+ if(hear)glow(x,250,200,62,30,'#42a5f5',0.7+0.3*Math.sin(t3*4));
+ if(see)glow(x,405,160,44,56,'#ffb300',0.7+0.3*Math.sin(t3*4));
+ T(x,'hearing area',250,204,'#0d47a1',13,'center');T(x,'vision',405,156,'#bf360c',13,'center');T(x,'area',405,172,'#bf360c',13,'center');
+ T(x,'back',440,60,'#999',12);
+ // sound in
+ if(rec>=0&&rec<1.5){for(let k=0;k<3;k++){const r=((rec*40+k*12)%36)+4;x.strokeStyle=`rgba(21,101,192,${1-r/40})`;x.lineWidth=2;x.beginPath();x.arc(130,250,r,-1.2,0.3);x.stroke();}T(x,'click echoes',60,280,'#1565c0',12);}
+ // perceived picture
+ box(x,14,14,96,96,'#fff','#ddd',10);T(x,'perceives:',62,30,'#333',11,'center');
+ if(rec>2.2&&rec<5.5){if(expert){x.fillStyle='#6d4c41';x.fillRect(58,70,8,26);x.fillStyle='#43a047';x.beginPath();x.arc(62,62,18,0,7);x.fill();T(x,'a tree!',62,106,'#2e7d32',11,'center');}else T(x,'?',62,80,'#9e9e9e',36,'center');}
+ // training study
+ const wk=+$('wk').value;$('wkV').textContent=wk;
+ box(x,10,292,500,122,'#fff','#ddd',12);T(x,'2021 study: 26 learners',22,312,'#333',13);
+ const X0=40,X1=470;x.strokeStyle='#ccc';x.lineWidth=2;x.beginPath();x.moveTo(X0,374);x.lineTo(X1,374);x.stroke();
+ T(x,'skill →',X0,396,'#555',12);
+ const EXP=X0+(X1-X0)*0.9;x.strokeStyle='#f9a825';x.setLineDash([5,4]);x.beginPath();x.moveTo(EXP,324);x.lineTo(EXP,380);x.stroke();x.setLineDash([]);T(x,'experts',EXP,318,'#e65100',12,'center');
+ let match=0;PEOPLE.forEach((p,i)=>{const s=0.05+p.cap*(1-Math.exp(-wk/3.5))/(1-Math.exp(-10/3.5));const X=X0+(X1-X0)*Math.min(s,1)*0.92;if(s*0.92>=0.9)match++;
+   x.fillStyle='#7b1fa2';x.beginPath();x.arc(X,336+((i*7)%5)*7,5,0,7);x.fill();});
+ x.fillStyle='#7b1fa2';x.beginPath();x.arc(196,308,5,0,7);x.fill();T(x,'= one learner (picture only)',206,312,'#555',11);
+ T(x,wk===0?'week 0: before training':wk===10?'week 10: all learned; some matched experts on certain tests':'week '+wk,X1,396,'#2e7d32',12,'right');
+};
+window.__test={0:()=>{},1:()=>{$('clk').click();},2:()=>{$('playRec').click();$('wk').value=10;}};
+window.__extra=[()=>{document.querySelector('[data-t=t1]').click();$('mPhone').click();},()=>{$('mHead').click();},()=>{document.querySelector('[data-t=t2]').click();$('clk').click();},()=>{document.querySelector('[data-t=t3]').click();$('bBeg').click();$('playRec').click();$('wk').value=4;}];
+loop();
+</script>
+</body>
+</html>
