@@ -32,7 +32,18 @@ header p{margin:2px 0 0;color:var(--muted);font-size:14px}
 .page{position:relative;min-width:0}
 .page img{display:block;width:100%;height:auto;border-radius:4px;user-select:none;-webkit-user-select:none}
 .w{position:absolute;border-radius:3px;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.w.g{border-bottom:2px dotted var(--dot)}
+body.dots .w.g{border-bottom:2px dotted var(--dot)}
+.w.tap{background:var(--hl);box-shadow:0 0 0 2px var(--hl-line);transition:background .25s}
+.tiphint{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 10px;font-weight:700;font-size:15px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tiphint[hidden]{display:none}
+.mi{position:absolute;z-index:6;width:2.2%;min-width:17px;max-width:26px;aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid #f2b600;border-radius:50%;background:#ffd60a;color:#1d2430;font:800 clamp(10px,1.2vw,14px)/1 var(--display);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35);padding:0}
+.mi[aria-expanded="true"]{background:var(--accent);color:#fff}
+body.noideas .mi,body.noideas .mib{display:none}
+.mib{position:absolute;z-index:7;width:44%;background:var(--card);color:var(--ink);border:2px solid #ffd60a;border-radius:12px;padding:10px 32px 10px 12px;font:600 clamp(12px,1.25vw,15px)/1.4 var(--body);box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.mib b{display:block;font-family:var(--display);color:var(--accent);font-size:.9em;margin-bottom:2px}
+.mib .mx{position:absolute;top:4px;right:6px;border:0;background:none;font-size:18px;color:var(--muted);cursor:pointer}
+@media (max-width:700px){.mib{width:88%;font-size:13px}}
+
 .w.on{background:var(--hl);box-shadow:0 0 0 2px var(--hl-line)}
 .w:focus-visible{outline:3px solid var(--accent)}
 .nav{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:10px;font-family:var(--display);color:var(--muted)}
@@ -160,8 +171,9 @@ header p{margin:2px 0 0;color:var(--muted);font-size:14px}
       <h1>The Rise of Virtual Money</h1>
       <p>Read along · Reading Explorer&nbsp;4, Unit&nbsp;6B, pp.&nbsp;106&nbsp;to&nbsp;109</p>
     </div>
-    <div class="how"><span><b>▶ Play</b> and follow the yellow words</span><span><b>Tap a word</b> to hear it</span><span><b>Dotted words</b> have a meaning card</span></div>
+    <div class="how"><span><b>▶ Play</b> and follow the yellow words</span><span><b>Tap a word</b> to hear it</span><span><b>Every word</b> has a meaning card</span><span><b>📝 Yellow letters</b> (A, B, C…) show a paragraph's main idea. Tap again to hide</span></div>
   </header>
+  <div class="tiphint" id="tiphint" role="note">👆 Tap any word to hear it and see what it means. Tap a yellow letter for a paragraph's main idea 📝</div>
   <div class="spread" id="spread"></div>
   <div class="nav"><button id="prev" type="button">‹ Back</button><span id="pg">Pages</span><button id="next" type="button">Next ›</button></div>
 </div>
@@ -170,6 +182,8 @@ header p{margin:2px 0 0;color:var(--muted);font-size:14px}
   <button class="play" id="play" type="button" aria-label="Play">▶</button>
   <div class="bar"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position"><span class="tm" id="tm">0:00 / 0:00</span></div>
   <button class="tog" id="slow" type="button" aria-pressed="false">🐢 <span class="lg">Slow</span></button>
+  <button class="tog" id="ideasb" type="button" aria-pressed="true" title="Main ideas" aria-label="Show or hide the main idea buttons">📝 <span class="lg">Main ideas</span></button>
+  <button class="tog" id="dotsb" type="button" aria-pressed="false" title="Show tappable words" aria-label="Show tappable words">👆 <span class="lg">Show words</span></button>
   <button class="tog" id="mean" type="button" aria-pressed="true">💡 <span class="lg">Meanings</span></button>
   <a class="tog dlt" href="audio.mp3" download="The Rise of Virtual Money - Audio.mp3" aria-label="Download the full story audio (MP3)" title="Download the full story audio (MP3)">⬇ <span class="lg">MP3</span></a>
 </div></div>
@@ -200,6 +214,25 @@ header p{margin:2px 0 0;color:var(--muted);font-size:14px}
 </div>
 
 <audio id="au" src="audio.mp3" preload="auto"></audio>
+<script>(function(){var K="ra_tip_"+location.pathname;var h=document.getElementById("tiphint");try{if(localStorage.getItem(K)==="1"&&h)h.hidden=true}catch(e){}document.addEventListener("pointerdown",function(e){var w=e.target&&e.target.closest?e.target.closest(".w"):null;if(!w)return;w.classList.add("tap");setTimeout(function(){w.classList.remove("tap")},400);if(h&&!h.hidden){h.hidden=true;try{localStorage.setItem(K,"1")}catch(e){}}},true);var b=document.getElementById("dotsb");if(b)b.addEventListener("click",function(){var on=document.body.classList.toggle("dots");b.setAttribute("aria-pressed",on?"true":"false")});})();</script>
+<script>(function(){var IDEAS=[];
+function pageNo(pg){var im=pg.querySelector('img');if(!im)return 0;var m=(im.getAttribute('src')||'').match(/p(\d+)\.jpg/);return m?+m[1]:0}
+function closeAll(ex){document.querySelectorAll('.mib').forEach(function(b){if(b!==ex)b.remove()});document.querySelectorAll('.mi[aria-expanded="true"]').forEach(function(m){if(!ex||m!==ex._btn)m.setAttribute('aria-expanded','false')})}
+function open(btn,it){var pg=btn.parentNode;var was=btn.getAttribute('aria-expanded')==='true';closeAll();if(was)return;
+ var b=document.createElement('div');b.className='mib';b.setAttribute('role','note');b._btn=btn;
+ b.innerHTML='<b>Main idea · Paragraph '+it.L+'</b>'+it.t.replace(/</g,'&lt;')+'<button class="mx" type="button" aria-label="Hide main idea">×</button>';
+ pg.appendChild(b);var pw=pg.clientWidth,bw=b.offsetWidth;var left=it.x/100*pw-4;if(left+bw>pw-4)left=pw-bw-4;if(left<4)left=4;
+ b.style.left=left+'px';b.style.top=((it.y+it.h)/100*pg.clientHeight+6)+'px';
+ btn.setAttribute('aria-expanded','true');b.querySelector('.mx').addEventListener('click',function(e){e.stopPropagation();closeAll()});
+ b.addEventListener('pointerdown',function(e){e.stopPropagation()},true);}
+function decorate(){document.querySelectorAll('#spread .page').forEach(function(pg){if(pg.querySelector('.mi'))return;var n=pageNo(pg);
+ IDEAS.filter(function(it){return it.page===n}).forEach(function(it){var btn=document.createElement('button');btn.type='button';btn.className='mi';btn.textContent=it.L;
+  btn.setAttribute('aria-label','Main idea of paragraph '+it.L);btn.setAttribute('aria-expanded','false');btn.style.left=(it.x+it.w/2)+'%';btn.style.top=(it.y+it.h/2)+'%';
+  btn.addEventListener('pointerdown',function(e){e.stopPropagation()},true);
+  btn.addEventListener('click',function(e){e.stopPropagation();e.preventDefault();open(btn,it)});pg.appendChild(btn)})})}
+fetch('ideas.json').then(function(r){return r.json()}).then(function(d){IDEAS=d;decorate();var sp=document.getElementById('spread');if(sp)new MutationObserver(function(){decorate()}).observe(sp,{childList:true,subtree:true})}).catch(function(){});
+var tb=document.getElementById('ideasb');if(tb)tb.addEventListener('click',function(){var off=document.body.classList.toggle('noideas');tb.setAttribute('aria-pressed',off?'false':'true');if(off)closeAll()});
+})();</script>
 <script src="ra.js?v=1"></script>
 
 </body>
