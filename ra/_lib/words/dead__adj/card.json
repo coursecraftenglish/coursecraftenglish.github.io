@@ -1,0 +1,21 @@
+{
+ "key": "dead__adj",
+ "word": "dead",
+ "exact_form": "dead",
+ "headword": "dead",
+ "part_of_speech": "adj",
+ "definition": "not living anymore",
+ "example": "The dead leaves fell from the tree.",
+ "sense_note": "Meaning: not living anymore",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along foodchains-e1e995 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-26"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along foodchains-e1e995 word clip (Omar V2, ElevenLabs), promoted 2026-12-26, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

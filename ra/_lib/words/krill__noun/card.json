@@ -1,0 +1,21 @@
+{
+ "key": "krill__noun",
+ "word": "krill",
+ "exact_form": "krill",
+ "headword": "krill",
+ "part_of_speech": "noun",
+ "definition": "very small sea animals that look like tiny shrimp",
+ "example": "Whales eat krill.",
+ "sense_note": "Meaning: very small sea animals that look like tiny shrimp",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along foodchains-e1e995 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-26"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along foodchains-e1e995 word clip (Omar V2, ElevenLabs), promoted 2026-12-26, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,21 @@
+{
+ "key": "plankton__noun",
+ "word": "plankton",
+ "exact_form": "plankton",
+ "headword": "plankton",
+ "part_of_speech": "noun",
+ "definition": "very tiny plants and animals that float in the sea",
+ "example": "Plankton is food for many sea animals.",
+ "sense_note": "Meaning: very tiny plants and animals that float in the sea",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along foodchains-e1e995 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-26"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along foodchains-e1e995 word clip (Omar V2, ElevenLabs), promoted 2026-12-26, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

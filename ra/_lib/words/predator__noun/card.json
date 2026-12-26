@@ -1,0 +1,21 @@
+{
+ "key": "predator__noun",
+ "word": "predator",
+ "exact_form": "predator",
+ "headword": "predator",
+ "part_of_speech": "noun",
+ "definition": "an animal that hunts other animals for food",
+ "example": "The lion is a predator.",
+ "sense_note": "Meaning: an animal that hunts other animals for food",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along foodchains-e1e995 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-26"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along foodchains-e1e995 word clip (Omar V2, ElevenLabs), promoted 2026-12-26, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

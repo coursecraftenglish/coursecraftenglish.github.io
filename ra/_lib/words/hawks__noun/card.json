@@ -1,0 +1,21 @@
+{
+ "key": "hawks__noun",
+ "word": "hawks",
+ "exact_form": "hawks",
+ "headword": "hawks",
+ "part_of_speech": "noun",
+ "definition": "more than one hawk; big birds that hunt small animals",
+ "example": "Hawks have very good eyes.",
+ "sense_note": "Meaning: more than one hawk; big birds that hunt small animals",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along foodchains-e1e995 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-26"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along foodchains-e1e995 word clip (Omar V2, ElevenLabs), promoted 2026-12-26, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
