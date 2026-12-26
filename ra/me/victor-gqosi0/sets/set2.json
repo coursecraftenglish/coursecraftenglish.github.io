@@ -1,0 +1,278 @@
+{
+ "id": "2026-12-26-food-chains",
+ "title": "Chapter 3 Lesson 2 · Food Chains and Food Webs",
+ "book": "A Closer Look G2 (pgs. 96-97)",
+ "date": "2026-12-26",
+ "recording": "2026-12-26 Food Chains and Food Webs (ACL G2 Ch3 L2, pgs. 96-97) parts 2-3",
+ "lesson": "A Closer Look G2 Ch3 L2",
+ "made": "2026-12-26",
+ "show": 8,
+ "words": [
+  "food__noun",
+  "sun__noun",
+  "essential__adj",
+  "krill__noun",
+  "plankton__noun",
+  "horse__noun",
+  "dead__adj",
+  "lizard__noun"
+ ],
+ "why": {
+  "food__noun": "food: 3/3 (par=\"of\", ctc=\"of\", zip=\"of\"); clip re-check missed it (0:34)",
+  "sun__noun": "sun: 3/3 (par=\"song\", ctc=\"song\", zip=\"song\"); clip re-check missed it (0:37)",
+  "essential__adj": "essential: 3/3 (par=\"and\", ctc=\"to\", zip=\"incentau\"); RESTART; clip re-check missed it (0:06)",
+  "krill__noun": "krill: 3/3 (par=\"crow\", ctc=\"c\", zip=\"planting\"); HELP? quiet voice 94.8-95.0s (\"oh oh come\"); clip re-check missed it (1:35)",
+  "plankton__noun": "plankton: 3/3 (par=\"planton\", ctc=\"plantum\", zip=\"plantung\"); clip re-check missed it (1:32)",
+  "horse__noun": "horse: 3/3 (par=\"war\", ctc=\"more\", zip=\"war\"); clip re-check missed it (1:40)",
+  "dead__adj": "dead: 3/3 (par=\"died\", ctc=\"deed\", zip=\"dagged\"); clip re-check missed it (2:21)",
+  "lizard__noun": "lizard: 2/3 (par=\"leather\", zip=\"intact\"); HELP? quiet voice 85.4-85.7s (\"hamile\"); clip re-check missed it (1:26)"
+ },
+ "queue": [
+  "grow__verb",
+  "plants__noun",
+  "eats__verb",
+  "read__verb",
+  "called__verb",
+  "animals__noun",
+  "animal__noun",
+  "things__noun",
+  "insect__noun",
+  "chain__noun",
+  "predator__noun"
+ ],
+ "sound": {
+  "id": "final-s",
+  "row": 11,
+  "title": "Keep the s at the end",
+  "how": "When a word ends in s, say the s! trees, helps, parts.",
+  "tip": "Tongue tip just behind your top teeth, then let a tiny snake sound out at the very end: sss (in trees it buzzes a little: zzz).",
+  "audio": "../../_lib/sounds/final-s.mp3",
+  "big": "-s",
+  "words": [
+   "plants__noun",
+   "animals__noun",
+   "things__noun",
+   "helps__verb",
+   "eats__verb",
+   "pieces__noun"
+  ],
+  "why": "pattern -s on 4 doubted words: plants, hunts, animals, animal"
+ },
+ "sentence": null,
+ "evidence": {
+  "food__noun": "a/set2_s1.mp3",
+  "sun__noun": "a/set2_s1.mp3",
+  "krill__noun": "a/set2_s4.mp3",
+  "plankton__noun": "a/set2_s3.mp3",
+  "horse__noun": "a/set2_s5.mp3",
+  "dead__adj": "a/set2_s6.mp3",
+  "lizard__noun": "a/set2_s2.mp3",
+  "essential__adj": "a/set2_w_essential.mp3",
+  "grow__verb": "a/set2_q_grow.mp3",
+  "plants__noun": "a/set2_q_plants.mp3",
+  "eats__verb": "a/set2_q_eats.mp3",
+  "read__verb": "a/set2_q_read.mp3",
+  "called__verb": "a/set2_q_called.mp3",
+  "animals__noun": "a/set2_q_animals.mp3",
+  "animal__noun": "a/set2_q_animal.mp3",
+  "things__noun": "a/set2_q_things.mp3",
+  "insect__noun": "a/set2_q_insect.mp3",
+  "chain__noun": "a/set2_q_chain.mp3",
+  "predator__noun": "a/set2_q_predator.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "food · sun",
+   "text": "Most food chains start with the Sun.",
+   "words": [
+    "Most",
+    "food",
+    "chains",
+    "start",
+    "with",
+    "the",
+    "Sun."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     4
+    ],
+    [
+     6,
+     0,
+     3
+    ]
+   ],
+   "audio": "a/set2_m1.mp3",
+   "evidence": "a/set2_s1.mp3",
+   "evidence_span": [
+    33.49,
+    38.34
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "food__noun",
+    "sun__noun"
+   ],
+   "check": {"words":["Most","food","chains","start","with","the","Sun."],"ids":[4042,2057,14659,923,351,262,3825,13],"wm":[[0],[1],[2],[3],[4],[5],[]],"alt":{"ids":[4042,2057,14659,923,351,262,4252,13],"wm":[[0],[1],[2],[3],[4],[5],[]]},"ok":-2.5,"rv":[{"i":1,"ids":[4042,18396,14659,923,351,262,3825,13],"wm":[[0],[1],[2],[3],[4],[5],[]]},{"i":1,"ids":[4042,3745,14659,923,351,262,3825,13],"wm":[[0],[1],[2],[3],[4],[5],[]]},{"i":1,"ids":[4042,11672,14659,923,351,262,3825,13],"wm":[[0],[1],[2],[3],[4],[5],[]]}]}
+  },
+  {
+   "label": "lizard",
+   "text": "The lizard eats the insect.",
+   "words": [
+    "The",
+    "lizard",
+    "eats",
+    "the",
+    "insect."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set2_m2.mp3",
+   "evidence": "a/set2_s2.mp3",
+   "evidence_span": [
+    84.65,
+    89.74
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lizard__noun"
+   ],
+   "check": {"words":["The","lizard","eats","the","insect."],"ids":[383,42406,25365,262,12833,13],"wm":[[0],[1],[2],[3],[4,5]],"ok":-2.5,"rv":[{"i":1,"ids":[383,300,14124,25365,262,12833,13],"wm":[[0],[1,2],[3],[4],[5,6]]},{"i":1,"ids":[383,18731,25365,262,12833,13],"wm":[[0],[1],[2],[3],[4,5]]},{"i":1,"ids":[383,698,16191,25365,262,12833,13],"wm":[[0],[1,2],[3],[4],[5,6]]}]}
+  },
+  {
+   "label": "plankton",
+   "text": "The Sun helps plankton grow.",
+   "words": [
+    "The",
+    "Sun",
+    "helps",
+    "plankton",
+    "grow."
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "audio": "a/set2_m3.mp3",
+   "evidence": "a/set2_s3.mp3",
+   "evidence_span": [
+    90.01,
+    95.22
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plankton__noun"
+   ],
+   "check": {"words":["The","Sun","helps","plankton","grow."],"ids":[383,3825,5419,39599,1122,1663,13],"wm":[[0],[],[2],[3,4],[5,6]],"ok":-2.5,"rv":[{"i":3,"ids":[383,3825,5419,3357,1663,13],"wm":[[0],[],[2],[3],[4,5]]}]}
+  },
+  {
+   "label": "krill",
+   "text": "Krill eat plankton.",
+   "words": [
+    "Krill",
+    "eat",
+    "plankton."
+   ],
+   "hl": [
+    [
+     0,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set2_m4.mp3",
+   "evidence": "a/set2_s4.mp3",
+   "evidence_span": [
+    95.25,
+    99.78
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "krill__noun"
+   ],
+   "check": {"words":["Krill","eat","plankton."],"ids":[13685,359,4483,39599,1122,13],"wm":[[0,1],[2],[3,4,5]],"alt":{"ids":[13685,359,27574,1345,962,1122,1],"wm":[[0,1],[2],[3,4,5,6]]},"ok":-5.0,"rv":[{"i":0,"ids":[5180,4483,39599,1122,13],"wm":[[0],[1],[2,3,4]]},{"i":0,"ids":[44153,4483,39599,1122,13],"wm":[[0],[1],[2,3,4]]},{"i":0,"ids":[46350,4483,39599,1122,13],"wm":[[0],[1],[2,3,4]]}]}
+  },
+  {
+   "label": "horse",
+   "text": "A sea horse eats the krill.",
+   "words": [
+    "A",
+    "sea",
+    "horse",
+    "eats",
+    "the",
+    "krill."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set2_m5.mp3",
+   "evidence": "a/set2_s5.mp3",
+   "evidence_span": [
+    99.49,
+    101.64
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "horse__noun"
+   ],
+   "check": {"words":["A","sea","horse","eats","the","krill."],"ids":[317,5417,8223,25365,262,479,20190,13],"wm":[[0],[1],[2],[3],[4],[5,6,7]],"alt":{"ids":[317,5417,8223,25365,262,5462,13],"wm":[[0],[1],[2],[3],[4],[5,6]]},"ok":-2.5,"rv":[{"i":2,"ids":[317,5417,1781,25365,262,479,20190,13],"wm":[[0],[1],[2],[3],[4],[5,6,7]]},{"i":2,"ids":[317,5417,2700,25365,262,479,20190,13],"wm":[[0],[1],[2],[3],[4],[5,6,7]]},{"i":2,"ids":[317,5417,2723,25365,262,479,20190,13],"wm":[[0],[1],[2],[3],[4],[5,6,7]]}]}
+  },
+  {
+   "label": "dead",
+   "text": "Some animals eat plants and animals that are dead.",
+   "words": [
+    "Some",
+    "animals",
+    "eat",
+    "plants",
+    "and",
+    "animals",
+    "that",
+    "are",
+    "dead."
+   ],
+   "hl": [
+    [
+     8,
+     1,
+     3
+    ]
+   ],
+   "audio": "a/set2_m6.mp3",
+   "evidence": "a/set2_s6.mp3",
+   "evidence_span": [
+    132.6,
+    142.65
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dead__adj"
+   ],
+   "check": {"words":["Some","animals","eat","plants","and","animals","that","are","dead."],"ids":[2773,4695,4483,6134,290,4695,326,389,2636,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8,9]],"ok":-2.5,"rv":[{"i":8,"ids":[2773,4695,4483,6134,290,4695,326,389,531,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8,9]]},{"i":8,"ids":[2773,4695,4483,6134,290,4695,326,389,750,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8,9]]},{"i":8,"ids":[2773,4695,4483,6134,290,4695,326,389,1100,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8,9]]}]}
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 39,
+  "sentence_only": [],
+  "check_page": "check-set2.html",
+  "old_words": []
+ }
+}

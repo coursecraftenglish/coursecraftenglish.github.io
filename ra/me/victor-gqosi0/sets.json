@@ -4,6 +4,13 @@
  "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
  "sets": [
   {
+   "id": "2026-12-26-food-chains",
+   "title": "Chapter 3 Lesson 2 · Food Chains and Food Webs",
+   "book": "A Closer Look G2 (pgs. 96-97)",
+   "date": "2026-12-26",
+   "file": "sets/set2.json"
+  },
+  {
    "id": "2026-12-15-places-to-live",
    "title": "Chapter 3 Lesson 1 · Places to Live",
    "book": "A Closer Look G2 (pgs. 88-90)",
