@@ -1,0 +1,299 @@
+{
+ "id": "2026-12-26-food-chains",
+ "title": "Chapter 3 Lesson 2 · Food Chains and Food Webs",
+ "book": "A Closer Look G2 (pgs. 94-101)",
+ "date": "2026-12-26",
+ "recording": "2026-12-26 Food Chains and Food Webs (ACL G2 Ch3 L2, pgs. 94-101)",
+ "lesson": "A Closer Look G2 Ch3 L2",
+ "made": "2026-12-26",
+ "show": 8,
+ "words": [
+  "chain__noun",
+  "chicken__noun",
+  "lunch__noun",
+  "predator__noun",
+  "plankton__noun",
+  "krill__noun",
+  "hawks__noun",
+  "lettuce__noun"
+ ],
+ "why": {
+  "chain__noun": "chain: 3/3 (par=\"change\", ctc=\"tens\", zip=\"ten\"); clip re-check missed it (3:26)",
+  "chicken__noun": "chicken: 3/3 (par=\"ch\", ctc=\"the\", zip=\"tatin\"); RESTART; clip re-check missed it (5:18)",
+  "lunch__noun": "lunch: 3/3 (par=\"land\", ctc=\"laugh\", zip=\"full\"); clip re-check missed it (4:45)",
+  "predator__noun": "predator: 3/3 (par=\"precedent\", ctc=\"presented\", zip=\"did\"); clip re-check missed it (2:58)",
+  "plankton__noun": "plankton: 3/3 (par=\"-\", ctc=\"plantano\", zip=\"-\"); clip re-check missed it (2:28)",
+  "krill__noun": "krill: 3/3 (par=\"-\", ctc=\"through\", zip=\"-\"); clip re-check missed it (2:28)",
+  "hawks__noun": "hawks: 3/3 (par=\"hells\", ctc=\"healths\", zip=\"hails\"); clip re-check missed it (4:01)",
+  "lettuce__noun": "lettuce: 3/3 (par=\"the\", ctc=\"taton\", zip=\"lartars\"); clip re-check missed it (5:19)"
+ },
+ "queue": [
+  "essential__adj",
+  "act__do",
+  "eat__verb",
+  "plants__noun",
+  "grow__verb",
+  "animals__noun",
+  "communicate__verb",
+  "animal__noun",
+  "quick__adj",
+  "ate__verb",
+  "helps__verb",
+  "lizard__noun",
+  "fish__noun",
+  "kind__noun"
+ ],
+ "sound": {
+  "id": "r70-ch",
+  "row": 70,
+  "title": "ch, like in chair",
+  "how": "ch (and tch) say ch, not sh or t: chairs, change, hatch, children.",
+  "tip": "Lips forward, tongue taps the roof of your mouth, then a puff: ch.",
+  "audio": "../../_lib/sounds/r70-ch.mp3",
+  "big": "ch",
+  "words": [
+   "chain__noun",
+   "chicken__noun",
+   "lunch__noun",
+   "such__det"
+  ],
+  "why": "pattern ch on 5 doubted words: chain, chicken, lunch, chains, such"
+ },
+ "sentence": null,
+ "evidence": {
+  "chain__noun": "a/set13_s3.mp3",
+  "chicken__noun": "a/set13_s6.mp3",
+  "lunch__noun": "a/set13_s5.mp3",
+  "predator__noun": "a/set13_s2.mp3",
+  "plankton__noun": "a/set13_s1.mp3",
+  "krill__noun": "a/set13_s1.mp3",
+  "hawks__noun": "a/set13_s4.mp3",
+  "lettuce__noun": "a/set13_s6.mp3",
+  "essential__adj": "a/set13_q_essential.mp3",
+  "act__do": "a/set13_q_act.mp3",
+  "eat__verb": "a/set13_q_eat.mp3",
+  "plants__noun": "a/set13_q_plants.mp3",
+  "grow__verb": "a/set13_q_grow.mp3",
+  "animals__noun": "a/set13_q_animals.mp3",
+  "communicate__verb": "a/set13_q_communicate.mp3",
+  "animal__noun": "a/set13_q_animal.mp3",
+  "quick__adj": "a/set13_q_quick.mp3",
+  "ate__verb": "a/set13_q_ate.mp3",
+  "helps__verb": "a/set13_q_helps.mp3",
+  "lizard__noun": "a/set13_q_lizard.mp3",
+  "fish__noun": "a/set13_q_fish.mp3",
+  "kind__noun": "a/set13_q_kind.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "plankton · krill",
+   "text": "Krill eat plankton.",
+   "words": [
+    "Krill",
+    "eat",
+    "plankton."
+   ],
+   "hl": [
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     0,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set13_m1.mp3",
+   "evidence": "a/set13_s1.mp3",
+   "evidence_span": [
+    147.67,
+    149.88
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "plankton__noun",
+    "krill__noun"
+   ],
+   "check": {"words":["Krill","eat","plankton."],"ids":[13685,359,4483,39599,1122,13],"wm":[[0,1],[2],[3,4,5]],"alt":{"ids":[13685,359,27574,1345,962,1122,1],"wm":[[0,1],[2],[3,4,5,6]]},"ok":-5.0,"rv":[{"i":2,"ids":[13685,359,4483,3357,13],"wm":[[0,1],[2],[3,4]]},{"i":0,"ids":[5180,4483,39599,1122,13],"wm":[[0],[1],[2,3,4]]},{"i":0,"ids":[44153,4483,39599,1122,13],"wm":[[0],[1],[2,3,4]]},{"i":0,"ids":[46350,4483,39599,1122,13],"wm":[[0],[1],[2,3,4]]}]}
+  },
+  {
+   "label": "predator",
+   "text": "An animal that hunts other animals for food is a predator.",
+   "words": [
+    "An",
+    "animal",
+    "that",
+    "hunts",
+    "other",
+    "animals",
+    "for",
+    "food",
+    "is",
+    "a",
+    "predator."
+   ],
+   "hl": [
+    [
+     10,
+     3,
+     8
+    ]
+   ],
+   "audio": "a/set13_m2.mp3",
+   "evidence": "a/set13_s2.mp3",
+   "evidence_span": [
+    172.33,
+    180.22
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "predator__noun"
+   ],
+   "check": {"words":["An","animal","that","hunts","other","animals","for","food","is","a","predator."],"ids":[1052,5044,326,42984,584,4695,329,2057,318,257,30135,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9],[10,11]],"ok":-2.5,"rv":[{"i":10,"ids":[1052,5044,326,42984,584,4695,329,2057,318,257,23311,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9],[10,11]]},{"i":10,"ids":[1052,5044,326,42984,584,4695,329,2057,318,257,45848,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9],[10,11]]},{"i":10,"ids":[1052,5044,326,42984,584,4695,329,2057,318,257,14186,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9],[10,11]]}]}
+  },
+  {
+   "label": "chain",
+   "text": "Act out a food chain with puppets.",
+   "words": [
+    "Act",
+    "out",
+    "a",
+    "food",
+    "chain",
+    "with",
+    "puppets."
+   ],
+   "hl": [
+    [
+     4,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set13_m3.mp3",
+   "evidence": "a/set13_s3.mp3",
+   "evidence_span": [
+    202.81,
+    208.46
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "chain__noun"
+   ],
+   "check": {"words":["Act","out","a","food","chain","with","puppets."],"ids":[2191,503,257,2057,6333,351,13595,1039,13],"wm":[[0],[1],[2],[3],[4],[5],[6,7,8]],"ok":-2.83,"rv":[{"i":4,"ids":[2191,503,257,2057,14659,351,13595,1039,13],"wm":[[0],[1],[2],[3],[4],[5],[6,7,8]]},{"i":4,"ids":[2191,503,257,2057,40682,351,13595,1039,13],"wm":[[0],[1],[2],[3],[4],[5],[6,7,8]]},{"i":4,"ids":[2191,503,257,2057,1487,351,13595,1039,13],"wm":[[0],[1],[2],[3],[4],[5],[6,7,8]]}]}
+  },
+  {
+   "label": "hawks",
+   "text": "Mice are eaten by hawks, owls, and snakes.",
+   "words": [
+    "Mice",
+    "are",
+    "eaten",
+    "by",
+    "hawks,",
+    "owls,",
+    "and",
+    "snakes."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     4
+    ]
+   ],
+   "audio": "a/set13_m4.mp3",
+   "evidence": "a/set13_s4.mp3",
+   "evidence_span": [
+    239.43,
+    244.83
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "hawks__noun"
+   ],
+   "check": {"words":["Mice","are","eaten","by","hawks,","owls,","and","snakes."],"ids":[337,501,389,17065,416,23185,591,11,12334,7278,11,290,26042,13],"wm":[[0,1],[2],[3],[4],[5,6,7],[8,9,10],[11],[12,13]],"ok":-2.5,"rv":[{"i":4,"ids":[337,501,389,17065,416,48710,11,12334,7278,11,290,26042,13],"wm":[[0,1],[2],[3],[4],[5,6],[7,8,9],[10],[11,12]]},{"i":4,"ids":[337,501,389,17065,416,8223,11,12334,7278,11,290,26042,13],"wm":[[0,1],[2],[3],[4],[5,6],[7,8,9],[10],[11,12]]},{"i":4,"ids":[337,501,389,17065,416,6130,11,12334,7278,11,290,26042,13],"wm":[[0,1],[2],[3],[4],[5,6],[7,8,9],[10],[11,12]]}]}
+  },
+  {
+   "label": "lunch",
+   "text": "Think of a healthful lunch.",
+   "words": [
+    "Think",
+    "of",
+    "a",
+    "healthful",
+    "lunch."
+   ],
+   "hl": [
+    [
+     4,
+     1,
+     4
+    ]
+   ],
+   "audio": "a/set13_m5.mp3",
+   "evidence": "a/set13_s5.mp3",
+   "evidence_span": [
+    282.61,
+    286.18
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "lunch__noun"
+   ],
+   "check": {"words":["Think","of","a","healthful","lunch."],"ids":[11382,286,257,1535,913,9965,13],"wm":[[0],[1],[2],[3,4],[5,6]],"ok":-2.5,"rv":[{"i":4,"ids":[11382,286,257,1535,913,14678,2052,13],"wm":[[0],[1],[2],[3,4],[5,6,7]]},{"i":4,"ids":[11382,286,257,1535,913,4219,13],"wm":[[0],[1],[2],[3,4],[5,6]]},{"i":4,"ids":[11382,286,257,1535,913,7684,13],"wm":[[0],[1],[2],[3,4],[5,6]]}]}
+  },
+  {
+   "label": "chicken · lettuce",
+   "text": "Explain how Emma, the chicken, lettuce, and wheat form a food web.",
+   "words": [
+    "Explain",
+    "how",
+    "Emma,",
+    "the",
+    "chicken,",
+    "lettuce,",
+    "and",
+    "wheat",
+    "form",
+    "a",
+    "food",
+    "web."
+   ],
+   "hl": [
+    [
+     4,
+     2,
+     7
+    ],
+    [
+     5,
+     0,
+     7
+    ]
+   ],
+   "audio": "a/set13_m6.mp3",
+   "evidence": "a/set13_s6.mp3",
+   "evidence_span": [
+    314.99,
+    324.72
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "chicken__noun",
+    "lettuce__noun"
+   ],
+   "check": {"words":["Explain","how","Emma,","the","chicken,","lettuce,","and","wheat","form","a","food","web."],"ids":[48605,703,18966,11,262,9015,11,39406,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8],[9],[10],[11],[12],[13],[14,15]],"alt":{"ids":[48605,703,18966,262,9015,11,39406,11,290,17135,11,1296,257,2057,3992,13],"wm":[[0],[1],[],[3],[4,5],[6,7],[8],[9,10],[11],[12],[13],[14,15]]},"ok":-2.5,"rv":[{"i":4,"ids":[48605,703,18966,11,262,25972,11,39406,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8],[9],[10],[11],[12],[13],[14,15]]},{"i":4,"ids":[48605,703,18966,11,262,780,11,39406,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8],[9],[10],[11],[12],[13],[14,15]]},{"i":4,"ids":[48605,703,18966,11,262,1813,11,39406,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8],[9],[10],[11],[12],[13],[14,15]]},{"i":5,"ids":[48605,703,18966,11,262,9015,11,8781,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8],[9],[10],[11],[12],[13],[14,15]]},{"i":5,"ids":[48605,703,18966,11,262,9015,11,1256,385,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8,9],[10],[11],[12],[13],[14],[15,16]]},{"i":5,"ids":[48605,703,18966,11,262,9015,11,47240,501,11,290,17135,1296,257,2057,3992,13],"wm":[[0],[1],[],[4],[5,6],[7,8,9],[10],[11],[12],[13],[14],[15,16]]}]}
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 128,
+  "sentence_only": [],
+  "check_page": "check-set13.html",
+  "old_words": []
+ }
+}
