@@ -206,6 +206,15 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+/* level selector */
+.lvsel{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px;padding:0 0 14px;border-bottom:2px dashed #e6e2ee}
+.lvsel .lbl{font-weight:800;margin-right:6px;font-size:18px}
+.lvsel button{min-width:112px;border-radius:16px;border:3px solid var(--p);background:#fff;color:var(--p);font-size:20px;font-weight:900;padding:6px 14px 5px;display:flex;flex-direction:column;align-items:center;line-height:1.1;transition:transform .12s}
+.lvsel button small{font-size:12px;font-weight:800;opacity:.85}
+.lvsel button.on{background:var(--p);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0002}
+.lvsel button:disabled{border-color:#c9c6d3;color:#9b97a8;background:#f4f3f7;cursor:not-allowed}
+@media (max-width:600px){.lvsel button{min-width:0;flex:1;font-size:17px;padding:6px 6px 5px}.lvsel .lbl{width:100%}}
+
 .violet{background:radial-gradient(circle at 30% 30%,#5b1f8a,#2a0c4a 70%);color:#fff}
 .d6grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:18px;align-items:center}
 .bwrap{max-width:600px;margin:0 auto;width:100%}
@@ -352,6 +361,7 @@ const ICON={
  next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>'
 };
 
@@ -390,32 +400,48 @@ const Timer=(()=>{let el=null,total=30,left=30,iv=null,onEnd=null,run=false;
  function set(sec){stop();total=left=sec;draw()}
  return {mount,start,stop,pause,resume,set,get running(){return run},get left(){return left}}})();
 
+/* ---------- level (Young / Middle / Old). ?level=middle|old in the URL wins, then the last choice (localStorage) */
+const LEVELS=[{id:'young',name:'Young',off:true,note:'coming soon'},{id:'middle',name:'Middle'},{id:'old',name:'Older'}];
+const LVNAME={middle:'Middle',old:'Older'};
+function readLevel(){let q=null;try{q=new URLSearchParams(location.search).get('level')}catch(e){}
+ if(q){q=String(q).toLowerCase();if(q==='middle'||q==='old'){store.set('camp_level',q);return q}}
+ const s=store.get('camp_level','middle');return s==='old'?'old':'middle'}
 /* ---------- core game shell */
-const Core={S:null,undoStack:[],
+const Core={S:null,undoStack:[],level:readLevel(),
  setupPlayers:store.get('camp_players',null),
  count:store.get('camp_count_'+CFG.day,Math.min(3,CFG.maxPlayers||5)),
  opts:{},
  init(){
   if(!this.setupPlayers||this.setupPlayers.length<5){this.setupPlayers=[0,1,2,3,4].map(i=>({name:'Player '+(i+1),color:COLORS[[4,0,3,5,1][i]],av:AVS[i]}))}
   document.body.insertAdjacentHTML('beforeend','<div id="toast"></div><canvas id="confetti"></canvas>');
-  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)}</span>
-   <div class="tools"><a class="tbtn" href="../index.html" style="text-decoration:none"><span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
+  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)} · <b id="lvTag"></b></span>
+   <div class="tools"><a class="tbtn" id="bHub" href="../index.html" style="text-decoration:none" aria-label="All games">${ICON.home}<span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
   this.paintMute();
   $('#bMute').onclick=()=>{SFX.setMuted(!SFX.muted);this.paintMute();if(!SFX.muted)SFX.pop()};
   $('#bHow').onclick=()=>{const d=$('#how');d.open=!d.open;if(d.open)d.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'})};
   $('#bReset').onclick=()=>confirmBox('Reset the game? Same players, scores back to the start.','Reset',()=>this.start(true));
   $('#bPlayers').onclick=()=>confirmBox('Go back to the players screen? This game will end.','Change players',()=>this.showSetup());
-  $('#how').innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;
+  CFG._base={hook:CFG.hook,howto:CFG.howto,solo:CFG.solo,five:CFG.five};
+  this.applyLevel();
   this.showSetup();
   window.addEventListener('beforeunload',()=>this.savePlayers());
  },
+ applyLevel(){const l=this.level;Object.assign(CFG,CFG._base,(CFG.lv&&CFG.lv[l])||{});
+  if(typeof useLevel==='function')useLevel(l);
+  document.body.classList.toggle('lv-old',l==='old');document.body.dataset.level=l;
+  const t=$('#lvTag');if(t)t.textContent=LVNAME[l]+' group';const hb=$('#bHub');if(hb)hb.setAttribute('href','../index.html?level='+l);
+  const d=$('#how');if(d){const o=d.open;d.innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · ${LVNAME[l]} group · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;d.open=o}},
+ setLevel(l){if(l!=='middle'&&l!=='old')return;if(l===this.level)return;this.level=l;store.set('camp_level',l);
+  try{const u=new URL(location.href);u.searchParams.set('level',l);history.replaceState(null,'',u.href)}catch(e){}
+  this.applyLevel();this.renderSetup();toast(LVNAME[l]+' group questions loaded')},
+ levelPicker(){return `<div class="lvsel" role="group" aria-label="Level"><span class="lbl">Level:</span>${LEVELS.map(v=>`<button data-lv="${v.id}" class="${v.id===this.level?'on':''}" ${v.off?'disabled aria-disabled="true"':''} aria-pressed="${v.id===this.level}">${v.name}<small>${v.off?v.note:v.id===this.level?'selected':'&nbsp;'}</small></button>`).join('')}</div>`},
  paintMute(){$('#bMute').innerHTML=(SFX.muted?ICON.mute:ICON.sound)+`<span>${SFX.muted?'Sound off':'Sound on'}</span>`;$('#bMute').setAttribute('aria-pressed',SFX.muted)},
  savePlayers(){store.set('camp_players',this.setupPlayers);store.set('camp_count_'+CFG.day,this.count)},
  showSetup(){Timer.stop();closeModal();$('#game').hidden=true;$('#setup').hidden=false;$('#bReset').hidden=$('#bPlayers').hidden=true;this.renderSetup();scrollTo(0,0)},
  renderSetup(){const n=this.count,P=this.setupPlayers;
   const max=CFG.maxPlayers||5,min=CFG.minPlayers||1;
-  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">Workbook page ${CFG.page}</span></div>
-  <div class="card setup"><h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
+  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">${LVNAME[this.level]} group · Workbook page ${CFG.page}</span></div>
+  <div class="card setup">${this.levelPicker()}<h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
   for(let i=min;i<=max;i++)h+=`<button data-n="${i}" class="${i==n?'on':''}" aria-label="${i} player${i>1?'s':''}">${i}</button>`;
   h+=`</div><div class="plist">`;
   for(let i=0;i<n;i++){const p=P[i];h+=`<div class="pcard" style="--pc:${p.color}"><button class="av" data-av="${i}" title="Tap to change the character" aria-label="Change character">${avatar(p)}</button><div class="f"><input data-nm="${i}" value="${esc(p.name)}" maxlength="14" aria-label="Name of player ${i+1}"><div class="sw">${COLORS.map(c=>`<button data-col="${i}" data-c="${c}" class="${c==p.color?'on':''}" style="background:${c}" aria-label="Colour"></button>`).join('')}</div></div></div>`}
@@ -425,6 +451,7 @@ const Core={S:null,undoStack:[],
   if(CFG.options)h+=`<div class="opts">${CFG.options(n)}</div>`;
   h+=`<button class="go" id="goBtn">Start the game!</button></div>`;
   $('#setup').innerHTML=h;
+  $$('#setup [data-lv]').forEach(b=>b.onclick=()=>{if(b.disabled)return;SFX.pop();this.setLevel(b.dataset.lv)});
   $$('#setup [data-n]').forEach(b=>b.onclick=()=>{this.count=+b.dataset.n;SFX.pop();this.savePlayers();this.renderSetup()});
   $$('#setup [data-nm]').forEach(inp=>inp.oninput=()=>{P[+inp.dataset.nm].name=inp.value;this.savePlayers()});
   $$('#setup [data-av]').forEach(b=>b.onclick=()=>{const p=P[+b.dataset.av];p.av=AVS[(AVS.indexOf(p.av)+1)%AVS.length];b.innerHTML=avatar(p);SFX.pop();this.savePlayers()});
@@ -477,7 +504,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.c
 const SECT=[['1','COLOUR','#c2185b'],['2','EYES','#0b6e99'],['3','INVISIBLE','#2e7d32'],['4','SECRET SOUNDS','#ef6c00'],['5','PUSHING SOUND','#c62828'],['6','HEARING','#7b1fa2']];
 const RING={10:'RECALL',20:'EXPLAIN',30:'APPLY'};
 /* Question lists: QS.X[sector 0-5] = [[q10,a10],[q20,a20],[q30,a30]]. Edit or add a set here. */
-const QS={A:[
+const QS_M={A:[
  [['What do we call a material that gives something its colour, like the colour in paint?','A pigment (p. 6).'],
   ["Explain why a blue jay's feather looks blue although it has no blue pigment.",'Tiny pockets of air inside the feather are a very precise size, so they send back mainly blue light (p. 7).'],
   ['A toy bird in a sunny shop window was bright blue two summers ago. Now it is grey. Was its blue made by pigment or by structure? How do you know?','By pigment, because pigments break down if they stay in the sun too long, but structural colour is far more permanent (p. 9).']],
@@ -515,6 +542,46 @@ B:[
  [['What do we call a sound that bounces back to you from a wall?','An echo (p. 39).'],
   ['Explain how expert echo users can find their way with clicks.','They make clicks and listen to the echoes that come back from the things around them; the echoes build a picture of the space (pp. 39-40).'],
   ['You crunch a crisp. It sounds very loud to you but quiet to your friend. Why?','The crunch reaches your inner ear as vibrations through the bones of your skull (bone conduction), as well as through the air; your friend only hears the sound that travels through the air (p. 38).']]]};
+/* OLD group question lists (same layout). para.  = paragraph of that day's reading. */
+const QS_O={A:[
+ [['What do scientists call colour that comes from an object\'s shape rather than from a pigment?','Structural colour (Day 1, para. 3).'],
+  ["Explain why the gap between the tiny air pockets in a blue jay's feather decides its colour.",'Light waves bouncing off the pockets overlap. Each colour has its own wavelength, so the gap decides which colour\'s waves reinforce each other (blue, in the blue jay) and which cancel out (Day 1, para. 3).'],
+  ['A paint company wants a pure, strong red made by structure that looks the same from every angle. What would you warn them, and why?','That nature has never built one: a 2020 Cambridge computer model suggested that in structures of this kind unwanted blue light always gets mixed in and spoils the red, so they may have to invent something new (Day 1, para. 6).']],
+ [['In the 2008 experiment, what was the scallop "watching" on a screen beside its tank?','Dots drifting by like specks of food (Day 2, para. 1).'],
+  ["Explain why the crystals in a scallop's mirror surprised scientists.",'Each is an almost perfect square, lying edge to edge like a chessboard, but crystals of the same substance grown in a laboratory do not form neat squares, so the scallop must control how its crystals grow (Day 2, para. 3).'],
+  ['A friend says: "Mantis shrimps have twelve kinds of colour cell and we have three, so they must see colours far better than us." How would you respond?','That is only an assumption. In 2014, trained shrimps started to fail while the difference between two colours was still obvious to a human, so twelve lost to three (Day 2, para. 5).']],
+ [['Where does a sleeping glass frog pack nearly 90 per cent of its red blood cells?','In its liver, under a mirror-like cover (Day 3, para. 2).'],
+  ['Explain why certain kinds of glass vanish when you lower them into cooking oil.','Light travels at almost the same speed in the glass and the oil, so it hardly bends or reflects at the surface: the difference between the glass and its surroundings has been eliminated (Day 3, para. 4).'],
+  ['You need a window that barely flashes, even when it is seen from the side. What could you copy from nature, and why?','The glasswing butterfly\'s microscopic pillars of random heights: they keep the reflection to 2 to 5 per cent, compared with at least 8 per cent for a pane of glass, even from the side (Day 3, para. 5).']],
+ [['What do we call sound with a frequency below 20 hertz?','Infrasound (Day 4, para. 2).'],
+  ['Explain why the Mosquito can drive away teenagers while most older customers hear nothing.','It buzzes at about 17,400 hertz. The hair cells that respond to the highest notes are usually the first to deteriorate, and they do not grow back, so most adults lose the top of their hearing (Day 4, para. 5-6).'],
+  ['An animal must call a relative two kilometres away through a thick forest. Should it use a high call or a very low one? Why?','A very low call, because leaves and the air soak up high sounds quickly, whereas a deep call can carry for two or three kilometres, like an elephant\'s rumble (Day 4, para. 2).']],
+ [['Between which two frequencies did the George Mason students\' fires finally begin to die?','Between 30 and 60 hertz (Day 5, para. 2).'],
+  ['Explain how a low note can put out a flame.','Each push of a low note lasts longer and carries the air further. Repeated blasts disrupt the steady mixing of fuel gas and oxygen at the base of the flame, and a flame deprived of its supplies cannot survive (Day 5, para. 3).'],
+  ['A company shows you one video of its sound machine putting out a kitchen fire. Why should you stay sceptical?','A demonstration only shows that something can work once, in conditions chosen by the person who wants you to believe it. You need consistent results, tested by others, and sound neither cools hot surfaces nor wets the fuel, so the fire could start again (Day 5, para. 6-7).']],
+ [['What is the name for sound that travels through the bones of the skull to the inner ear?','Bone conduction (Day 6, para. 2).'],
+  ['Explain why your recorded voice sounds different from the voice you know.','The recording captures only the sound that travelled through the air. When you speak, you also hear a version conducted through your skull, and low notes pass through bone more easily, so your own voice sounds richer and deeper (Day 6, para. 1).'],
+  ['Why was the 2024 Durham study more convincing than the 2011 study of two experts?','The 2011 study had only two people who had practised for years. Durham trained 26 people, blind and sighted, for ten weeks and scanned them before and after: echoes activated the main visual area more strongly by the end (Day 6, para. 5-6).']]],
+B:[
+ [['Which animal can alter its structural colour within a couple of minutes?','The panther chameleon (Day 1, para. 5).'],
+  ["Explain how the morpho butterfly's wings reflect a brilliant blue without blue pigment.",'Ridges shaped like microscopic Christmas trees reflect the blue: it is structural colour (Day 1, para. 4).'],
+  ['An excited chameleon changes colour and its crystals spread apart at the same time. Why did that not prove the cause, and how did the 2015 Geneva test solve it?','Two changes happening together do not prove that one causes the other. The scientists put pale skin in saltier and saltier water, which squeezed the crystals together with no mood involved, and the colour moved towards blue (Day 1, para. 5).']],
+ [['Up to how many eyes can there be around the edge of a scallop\'s body?','200 (Day 2, para. 2).'],
+  ["Explain how a scallop's eye focuses light, although its lens is too weak.",'A curved mirror at the back of the eye, made of millions of square crystals, does the work instead (Day 2, para. 3).'],
+  ['In 2022, mantis shrimps easily told very pale colours from grey. Why is that a problem for the "barcode" idea?','Very pale colours and grey should produce almost the same pattern, so a simple barcode system ought to confuse them, yet the shrimps told them apart easily (Day 2, para. 6).']],
+ [['In which year did researchers report a way to monitor sleeping glass frogs without disturbing them?','2022 (Day 3, para. 2).'],
+  ['Explain how a laser revealed where the frog\'s red blood cells were hiding.','The red blood cells absorbed the laser light and gave out tiny sound waves, which revealed where they were (Day 3, para. 2).'],
+  ['Your friend wants a perfect cloak that lets every ray of light pass straight through them. What is the catch?','They would be completely blind: eyes work by absorbing light, so if every ray passed straight through, their eyes would have nothing to work with (Day 3, para. 7).']],
+ [['Who felt a throbbing in the air near the elephants at a zoo in Portland in 1984?','Katy Payne (Day 4, para. 1).'],
+  ['Explain how weather stations around the world detected the Krakatoa wave, although people far away could not hear it.','They were recording air pressure, and roughly every 34 hours their readings jumped again as the wave came round the planet (Day 4, para. 3).'],
+  ['In 2024, a computer guessed which elephant a call was meant for in almost 28 per cent of cases. Why is that impressive, although it sounds poor?','Luck alone would have scored only 8 per cent, so the rumbles must contain subtle patterns, perhaps something like names (Day 4, para. 4).']],
+ [['How many miniature loudspeakers made up the sonic tractor beam?','64 (Day 5, para. 4).'],
+  ['Explain why the tractor beam was completely silent to the people watching.','It worked at 40,000 hertz, which is ultrasound, far above the roughly 20,000 hertz that human ears can manage (Day 5, para. 4; Day 4, para. 2).'],
+  ['A ball floating in the tractor beam begins to slip sideways out of its pocket. What happens next, and why?','The stronger sound surrounding the calm pocket nudges it back in, so it stays suspended (Day 5, para. 4).']],
+ [['Which percussionist, profoundly deaf since the age of twelve, often performs barefoot?','Evelyn Glennie (Day 6, para. 3).'],
+  ['Explain how Daniel Kish finds his way without sight.','He clicks his tongue and listens to the echoes that return from walls, trees and parked cars, building a mental picture detailed enough for hiking and even cycling (Day 6, para. 4).'],
+  ['Why did the 2011 scientists make a second set of recordings that matched the first in every way except the echoes?','So that the echoes were the only difference: the extra activity in the visual area could then be explained by the echoes, not by the clicks or anything else (Day 6, para. 5).']]]};
+let QS=QS_M;function useLevel(l){QS=l==='old'?QS_O:QS_M}
 const CX=350,CY=350,R=[40,105,175,245];// ring radii: centre disc, 30, 20, 10
 function pol(r,a){a=(a-90)*Math.PI/180;return [CX+r*Math.cos(a),CY+r*Math.sin(a)]}
 function cellPath(s,ring){const a0=s*60,a1=a0+60;const [ri,ro]=ring===30?[R[0],R[1]]:ring===20?[R[1],R[2]]:[R[2],R[3]];
