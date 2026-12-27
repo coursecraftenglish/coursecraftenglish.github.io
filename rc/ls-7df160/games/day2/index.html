@@ -206,6 +206,15 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+/* level selector */
+.lvsel{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px;padding:0 0 14px;border-bottom:2px dashed #e6e2ee}
+.lvsel .lbl{font-weight:800;margin-right:6px;font-size:18px}
+.lvsel button{min-width:112px;border-radius:16px;border:3px solid var(--p);background:#fff;color:var(--p);font-size:20px;font-weight:900;padding:6px 14px 5px;display:flex;flex-direction:column;align-items:center;line-height:1.1;transition:transform .12s}
+.lvsel button small{font-size:12px;font-weight:800;opacity:.85}
+.lvsel button.on{background:var(--p);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0002}
+.lvsel button:disabled{border-color:#c9c6d3;color:#9b97a8;background:#f4f3f7;cursor:not-allowed}
+@media (max-width:600px){.lvsel button{min-width:0;flex:1;font-size:17px;padding:6px 6px 5px}.lvsel .lbl{width:100%}}
+
 .gallery{background:linear-gradient(180deg,#0b5a80,#0a4466 70%,#08324d);border-bottom:10px solid #ff6f61;color:#fff}
 .strip{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:12px}
 .mini{background:#ffffff1f;border:2px solid #ffffff40;border-radius:10px;padding:4px 10px;font-weight:800;font-size:14px;display:flex;align-items:center;gap:6px}
@@ -358,6 +367,7 @@ const ICON={
  next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>'
 };
 
@@ -396,32 +406,48 @@ const Timer=(()=>{let el=null,total=30,left=30,iv=null,onEnd=null,run=false;
  function set(sec){stop();total=left=sec;draw()}
  return {mount,start,stop,pause,resume,set,get running(){return run},get left(){return left}}})();
 
+/* ---------- level (Young / Middle / Old). ?level=middle|old in the URL wins, then the last choice (localStorage) */
+const LEVELS=[{id:'young',name:'Young',off:true,note:'coming soon'},{id:'middle',name:'Middle'},{id:'old',name:'Older'}];
+const LVNAME={middle:'Middle',old:'Older'};
+function readLevel(){let q=null;try{q=new URLSearchParams(location.search).get('level')}catch(e){}
+ if(q){q=String(q).toLowerCase();if(q==='middle'||q==='old'){store.set('camp_level',q);return q}}
+ const s=store.get('camp_level','middle');return s==='old'?'old':'middle'}
 /* ---------- core game shell */
-const Core={S:null,undoStack:[],
+const Core={S:null,undoStack:[],level:readLevel(),
  setupPlayers:store.get('camp_players',null),
  count:store.get('camp_count_'+CFG.day,Math.min(3,CFG.maxPlayers||5)),
  opts:{},
  init(){
   if(!this.setupPlayers||this.setupPlayers.length<5){this.setupPlayers=[0,1,2,3,4].map(i=>({name:'Player '+(i+1),color:COLORS[[4,0,3,5,1][i]],av:AVS[i]}))}
   document.body.insertAdjacentHTML('beforeend','<div id="toast"></div><canvas id="confetti"></canvas>');
-  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)}</span>
-   <div class="tools"><a class="tbtn" href="../index.html" style="text-decoration:none"><span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
+  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)} · <b id="lvTag"></b></span>
+   <div class="tools"><a class="tbtn" id="bHub" href="../index.html" style="text-decoration:none" aria-label="All games">${ICON.home}<span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
   this.paintMute();
   $('#bMute').onclick=()=>{SFX.setMuted(!SFX.muted);this.paintMute();if(!SFX.muted)SFX.pop()};
   $('#bHow').onclick=()=>{const d=$('#how');d.open=!d.open;if(d.open)d.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'})};
   $('#bReset').onclick=()=>confirmBox('Reset the game? Same players, scores back to the start.','Reset',()=>this.start(true));
   $('#bPlayers').onclick=()=>confirmBox('Go back to the players screen? This game will end.','Change players',()=>this.showSetup());
-  $('#how').innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;
+  CFG._base={hook:CFG.hook,howto:CFG.howto,solo:CFG.solo,five:CFG.five};
+  this.applyLevel();
   this.showSetup();
   window.addEventListener('beforeunload',()=>this.savePlayers());
  },
+ applyLevel(){const l=this.level;Object.assign(CFG,CFG._base,(CFG.lv&&CFG.lv[l])||{});
+  if(typeof useLevel==='function')useLevel(l);
+  document.body.classList.toggle('lv-old',l==='old');document.body.dataset.level=l;
+  const t=$('#lvTag');if(t)t.textContent=LVNAME[l]+' group';const hb=$('#bHub');if(hb)hb.setAttribute('href','../index.html?level='+l);
+  const d=$('#how');if(d){const o=d.open;d.innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · ${LVNAME[l]} group · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;d.open=o}},
+ setLevel(l){if(l!=='middle'&&l!=='old')return;if(l===this.level)return;this.level=l;store.set('camp_level',l);
+  try{const u=new URL(location.href);u.searchParams.set('level',l);history.replaceState(null,'',u.href)}catch(e){}
+  this.applyLevel();this.renderSetup();toast(LVNAME[l]+' group questions loaded')},
+ levelPicker(){return `<div class="lvsel" role="group" aria-label="Level"><span class="lbl">Level:</span>${LEVELS.map(v=>`<button data-lv="${v.id}" class="${v.id===this.level?'on':''}" ${v.off?'disabled aria-disabled="true"':''} aria-pressed="${v.id===this.level}">${v.name}<small>${v.off?v.note:v.id===this.level?'selected':'&nbsp;'}</small></button>`).join('')}</div>`},
  paintMute(){$('#bMute').innerHTML=(SFX.muted?ICON.mute:ICON.sound)+`<span>${SFX.muted?'Sound off':'Sound on'}</span>`;$('#bMute').setAttribute('aria-pressed',SFX.muted)},
  savePlayers(){store.set('camp_players',this.setupPlayers);store.set('camp_count_'+CFG.day,this.count)},
  showSetup(){Timer.stop();closeModal();$('#game').hidden=true;$('#setup').hidden=false;$('#bReset').hidden=$('#bPlayers').hidden=true;this.renderSetup();scrollTo(0,0)},
  renderSetup(){const n=this.count,P=this.setupPlayers;
   const max=CFG.maxPlayers||5,min=CFG.minPlayers||1;
-  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">Workbook page ${CFG.page}</span></div>
-  <div class="card setup"><h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
+  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">${LVNAME[this.level]} group · Workbook page ${CFG.page}</span></div>
+  <div class="card setup">${this.levelPicker()}<h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
   for(let i=min;i<=max;i++)h+=`<button data-n="${i}" class="${i==n?'on':''}" aria-label="${i} player${i>1?'s':''}">${i}</button>`;
   h+=`</div><div class="plist">`;
   for(let i=0;i<n;i++){const p=P[i];h+=`<div class="pcard" style="--pc:${p.color}"><button class="av" data-av="${i}" title="Tap to change the character" aria-label="Change character">${avatar(p)}</button><div class="f"><input data-nm="${i}" value="${esc(p.name)}" maxlength="14" aria-label="Name of player ${i+1}"><div class="sw">${COLORS.map(c=>`<button data-col="${i}" data-c="${c}" class="${c==p.color?'on':''}" style="background:${c}" aria-label="Colour"></button>`).join('')}</div></div></div>`}
@@ -431,6 +457,7 @@ const Core={S:null,undoStack:[],
   if(CFG.options)h+=`<div class="opts">${CFG.options(n)}</div>`;
   h+=`<button class="go" id="goBtn">Start the game!</button></div>`;
   $('#setup').innerHTML=h;
+  $$('#setup [data-lv]').forEach(b=>b.onclick=()=>{if(b.disabled)return;SFX.pop();this.setLevel(b.dataset.lv)});
   $$('#setup [data-n]').forEach(b=>b.onclick=()=>{this.count=+b.dataset.n;SFX.pop();this.savePlayers();this.renderSetup()});
   $$('#setup [data-nm]').forEach(inp=>inp.oninput=()=>{P[+inp.dataset.nm].name=inp.value;this.savePlayers()});
   $$('#setup [data-av]').forEach(b=>b.onclick=()=>{const p=P[+b.dataset.av];p.av=AVS[(AVS.indexOf(p.av)+1)%AVS.length];b.innerHTML=avatar(p);SFX.pop();this.savePlayers()});
@@ -480,6 +507,12 @@ document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo(
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
 
 
+const TX_M={prompt:'Are they <b>identical</b> or <b>different</b>?',bet:'I bet ____ points that they are ____ because ...',expl:'My eyes said ____, but the ruler revealed ____.',kw:'detect · process · identical · distinguish · precise',
+ debrief:'Our eyes detect the light correctly, but our brain processes the picture by comparing each part with the shapes around it, so it can be fooled. People distinguish colours by COMPARING signals (p. 14). A ruler is more precise. Scientists tested the mantis shrimp instead of guessing (p. 15), and so did we.'};
+const TX_O={prompt:'Are they <b>identical</b> or <b>different</b>? Assess them with your eyes only.',bet:'I\'m willing to bet ____ points that they are ____, because ...',expl:'My assumption was ____, but the ruler showed ____.',kw:'assess · assumption · accuracy · sophisticated · coordinate',
+ debrief:'Even a sophisticated eye only collects the light; the brain has to assess the picture, and it compares each part with the shapes around it, so it can be fooled. A ruler gives far more accuracy. In 2014 scientists in Australia tested the natural assumption that twelve kinds of colour cell must mean better colour vision, and the shrimps failed while the difference was still obvious to a human (Day 2 reading, para. 5). We did the same: we tested our assumption instead of trusting it.'};
+let TX=TX_M;function useLevel(l){TX=l==='old'?TX_O:TX_M}
+CFG.lv={old:{hook:'Your eyes collect the light, but your brain has to assess it. Is your first assumption right?',howto:CFG.howto.replace('(detect, process, identical, distinguish, precise)','(assess, assumption, accuracy, sophisticated, coordinate)').replace('"My eyes said ___, but the ruler revealed ___."','"My assumption was ___, but the ruler showed ___."')}};
 const FW=400,FH=280,RED='#D7263D',GREY='#777777';
 const FR=[{n:'ARROWS',what:'two lines',fool:'the fins make one line look longer'},
  {n:'RINGS',what:'two circles',fool:'big neighbours make a circle look small'},
@@ -521,17 +554,17 @@ const Game={
   let h=`<div class="turnbar d2bar"><div class="who"><small>Frame ${S.frame+1} of 5 · ${stageName}</small>${S.frame+1} · ${F.n}</div><div class="sp"></div><div id="tmr"></div><div class="tctl"><button class="b sm alt" id="tStart" title="Start the timer">${ICON.play}</button><button class="b sm ghost" id="tStop" title="Stop">${ICON.pause}</button></div></div>`;
   h+=`<div class="stage gallery"><div class="strip">${FR.map((f,i)=>`<div class="mini ${i===S.frame?'on':''} ${i<S.frame?'done':''}"><span>${i+1}</span>${f.n}</div>`).join('')}</div>
    <div class="gwrap"><div class="spot"></div><div class="gold"><div class="inner">${figure(S.frame,P,'fig')}</div></div><div class="brass">${S.frame+1} · ${F.n}</div></div>
-   <div class="prompt">Look at the two <b style="color:${RED}">RED</b> parts (${F.what}). Are they <b>identical</b> or <b>different</b>?</div>
+   <div class="prompt">Look at the two <b style="color:${RED}">RED</b> parts (${F.what}). ${TX.prompt}</div>
    <div id="readout"></div>`;
   // controls by stage
   if(S.stage==='look')h+=`<div class="ctl center"><button class="b big alt" id="lookGo">${ICON.eye} LOOK: 10 seconds</button><button class="b big" id="toBet">Make your bets ${ICON.next}</button></div>`;
   if(S.stage==='bet'||S.stage==='reveal'){h+=`<div class="bets">${S.players.map((p,i)=>{const b=S.bets[i],ready=b.claim&&b.bet;
     if(S.stage==='reveal')return `<div class="betrow rev" style="--pc:${p.color}"><div class="av">${avatar(p)}</div><b class="bn">${esc(p.name)}</b><div class="flip">${ready?`<span class="claim ${b.claim}">${b.claim.toUpperCase()}</span><span class="betn">bet ${b.bet}</span>`:'<span class="muted">no bet</span>'}</div></div>`;
     return `<div class="betrow" style="--pc:${p.color}"><div class="av">${avatar(p)}</div><b class="bn">${esc(p.name)}</b>${ready?`<div class="locked">${ICON.check} Bet locked in <button class="b sm ghost" data-chg="${i}">change</button></div>`:`<div class="pick"><span class="seg"><button data-cl="${i}" data-v="identical">identical</button><button data-cl="${i}" data-v="different">different</button></span><span class="seg">${[1,2,3].map(v=>`<button data-bt="${i}" data-v="${v}">${v}</button>`).join('')}</span><span class="part">${b.claim||b.bet?'<i>half chosen</i>':''}</span></div>`}</div>`}).join('')}</div>
-   <div class="starter" style="margin:10px 0 0">I bet ____ points that they are ____ because ...</div>
+   <div class="starter" style="margin:10px 0 0">${TX.bet}</div>
    <div class="ctl center">${S.stage==='bet'?`<button class="b big alt" id="reveal">${ICON.eye} Reveal bets</button>`:`<button class="b big" id="measure">Rulers out! Measure</button>`}</div>`}
   if(S.stage==='measured'){const t=truth(P);h+=`<div class="results">${S.players.map((p,i)=>{const b=S.bets[i],hh=p.hist[S.frame]||{};return `<div class="betrow rev" style="--pc:${p.color}"><div class="av">${avatar(p)}</div><b class="bn">${esc(p.name)}</b><div class="flip">${b.claim?`<span class="claim ${b.claim}">${b.claim.toUpperCase()}</span><span class="betn">bet ${b.bet}</span><span class="delta ${hh.d>0?'up':'down'}">${hh.d>0?'+':''}${hh.d}</span>`:'<span class="muted">no bet</span>'}</div><button class="b sm ${S.expl[i]?'ghost':'ok'}" data-ex="${i}" ${S.expl[i]?'disabled':''}>${S.expl[i]?'explained +1':'+1 explained it'}</button></div>`}).join('')}</div>
-   <div class="starter" style="margin-top:10px">My eyes said ____, but the ruler revealed ____.</div> <span class="muted" style="font-size:15px">Key words: detect · process · identical · distinguish · precise</span>
+   <div class="starter" style="margin-top:10px">${TX.expl}</div> <span class="muted" style="font-size:15px">Key words: ${TX.kw}</span>
    ${Core.answer(`<b>${t.toUpperCase()}.</b> What fools the brain: ${FR[S.frame].fool}.`,'Teacher note')}
    <div class="ctl center"><button class="b big" id="nextF">${S.frame<4?'Next frame '+ICON.next:'See the winner!'}</button></div>`}
   h+=`</div>`;
@@ -574,7 +607,7 @@ const Game={
  rulerSVG(la,lb){const s=560/FW;let t='';for(let i=0;i<=10;i++)t+=`<line x1="${20+i*FW*s/10}" y1="0" x2="${20+i*FW*s/10}" y2="${i%5?10:16}" stroke="#7a5b00" stroke-width="2"/><text x="${20+i*FW*s/10}" y="30" font-size="12" text-anchor="middle" fill="#7a5b00" font-weight="700">${i}</text>`;
   return `<svg viewBox="0 0 600 82" class="rsvg"><rect x="8" y="0" width="584" height="36" rx="6" fill="#ffe8a3" stroke="#c9a227" stroke-width="2"/>${t}<rect x="20" y="46" width="${la*s}" height="12" rx="3" fill="${RED}"/><rect x="20" y="64" width="${lb*s}" height="12" rx="3" fill="${RED}" opacity=".75"/></svg>`},
  end(){const S=Core.S;Core.winScreen({title:'Most points after frame 5!',sub:`<b>DEBRIEF:</b> Why can't we always trust our eyes?`,again:'Play again',
-   extraBtns:`<div style="width:100%;text-align:left;margin-bottom:6px">${Core.answer('Our eyes detect the light correctly, but our brain processes the picture by comparing each part with the shapes around it, so it can be fooled. People distinguish colours by COMPARING signals (p. 14). A ruler is more precise. Scientists tested the mantis shrimp instead of guessing (p. 15), and so did we.','Sample debrief answer')}</div>`})}
+   extraBtns:`<div style="width:100%;text-align:left;margin-bottom:6px">${Core.answer(TX.debrief,'Sample debrief answer')}</div>`})}
 };
 
 Core.init();
