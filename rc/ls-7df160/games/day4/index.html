@@ -206,6 +206,15 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+/* level selector */
+.lvsel{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px;padding:0 0 14px;border-bottom:2px dashed #e6e2ee}
+.lvsel .lbl{font-weight:800;margin-right:6px;font-size:18px}
+.lvsel button{min-width:112px;border-radius:16px;border:3px solid var(--p);background:#fff;color:var(--p);font-size:20px;font-weight:900;padding:6px 14px 5px;display:flex;flex-direction:column;align-items:center;line-height:1.1;transition:transform .12s}
+.lvsel button small{font-size:12px;font-weight:800;opacity:.85}
+.lvsel button.on{background:var(--p);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0002}
+.lvsel button:disabled{border-color:#c9c6d3;color:#9b97a8;background:#f4f3f7;cursor:not-allowed}
+@media (max-width:600px){.lvsel button{min-width:0;flex:1;font-size:17px;padding:6px 6px 5px}.lvsel .lbl{width:100%}}
+
 .sunset{background:linear-gradient(180deg,#3c1361 0%,#7b2d6b 55%,#e8722b 100%);color:#fff}
 .d4grid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px;align-items:start}
 .tower{width:100%;height:auto;display:block}
@@ -384,6 +393,7 @@ const ICON={
  next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>'
 };
 
@@ -422,32 +432,48 @@ const Timer=(()=>{let el=null,total=30,left=30,iv=null,onEnd=null,run=false;
  function set(sec){stop();total=left=sec;draw()}
  return {mount,start,stop,pause,resume,set,get running(){return run},get left(){return left}}})();
 
+/* ---------- level (Young / Middle / Old). ?level=middle|old in the URL wins, then the last choice (localStorage) */
+const LEVELS=[{id:'young',name:'Young',off:true,note:'coming soon'},{id:'middle',name:'Middle'},{id:'old',name:'Older'}];
+const LVNAME={middle:'Middle',old:'Older'};
+function readLevel(){let q=null;try{q=new URLSearchParams(location.search).get('level')}catch(e){}
+ if(q){q=String(q).toLowerCase();if(q==='middle'||q==='old'){store.set('camp_level',q);return q}}
+ const s=store.get('camp_level','middle');return s==='old'?'old':'middle'}
 /* ---------- core game shell */
-const Core={S:null,undoStack:[],
+const Core={S:null,undoStack:[],level:readLevel(),
  setupPlayers:store.get('camp_players',null),
  count:store.get('camp_count_'+CFG.day,Math.min(3,CFG.maxPlayers||5)),
  opts:{},
  init(){
   if(!this.setupPlayers||this.setupPlayers.length<5){this.setupPlayers=[0,1,2,3,4].map(i=>({name:'Player '+(i+1),color:COLORS[[4,0,3,5,1][i]],av:AVS[i]}))}
   document.body.insertAdjacentHTML('beforeend','<div id="toast"></div><canvas id="confetti"></canvas>');
-  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)}</span>
-   <div class="tools"><a class="tbtn" href="../index.html" style="text-decoration:none"><span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
+  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)} · <b id="lvTag"></b></span>
+   <div class="tools"><a class="tbtn" id="bHub" href="../index.html" style="text-decoration:none" aria-label="All games">${ICON.home}<span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
   this.paintMute();
   $('#bMute').onclick=()=>{SFX.setMuted(!SFX.muted);this.paintMute();if(!SFX.muted)SFX.pop()};
   $('#bHow').onclick=()=>{const d=$('#how');d.open=!d.open;if(d.open)d.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'})};
   $('#bReset').onclick=()=>confirmBox('Reset the game? Same players, scores back to the start.','Reset',()=>this.start(true));
   $('#bPlayers').onclick=()=>confirmBox('Go back to the players screen? This game will end.','Change players',()=>this.showSetup());
-  $('#how').innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;
+  CFG._base={hook:CFG.hook,howto:CFG.howto,solo:CFG.solo,five:CFG.five};
+  this.applyLevel();
   this.showSetup();
   window.addEventListener('beforeunload',()=>this.savePlayers());
  },
+ applyLevel(){const l=this.level;Object.assign(CFG,CFG._base,(CFG.lv&&CFG.lv[l])||{});
+  if(typeof useLevel==='function')useLevel(l);
+  document.body.classList.toggle('lv-old',l==='old');document.body.dataset.level=l;
+  const t=$('#lvTag');if(t)t.textContent=LVNAME[l]+' group';const hb=$('#bHub');if(hb)hb.setAttribute('href','../index.html?level='+l);
+  const d=$('#how');if(d){const o=d.open;d.innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · ${LVNAME[l]} group · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;d.open=o}},
+ setLevel(l){if(l!=='middle'&&l!=='old')return;if(l===this.level)return;this.level=l;store.set('camp_level',l);
+  try{const u=new URL(location.href);u.searchParams.set('level',l);history.replaceState(null,'',u.href)}catch(e){}
+  this.applyLevel();this.renderSetup();toast(LVNAME[l]+' group questions loaded')},
+ levelPicker(){return `<div class="lvsel" role="group" aria-label="Level"><span class="lbl">Level:</span>${LEVELS.map(v=>`<button data-lv="${v.id}" class="${v.id===this.level?'on':''}" ${v.off?'disabled aria-disabled="true"':''} aria-pressed="${v.id===this.level}">${v.name}<small>${v.off?v.note:v.id===this.level?'selected':'&nbsp;'}</small></button>`).join('')}</div>`},
  paintMute(){$('#bMute').innerHTML=(SFX.muted?ICON.mute:ICON.sound)+`<span>${SFX.muted?'Sound off':'Sound on'}</span>`;$('#bMute').setAttribute('aria-pressed',SFX.muted)},
  savePlayers(){store.set('camp_players',this.setupPlayers);store.set('camp_count_'+CFG.day,this.count)},
  showSetup(){Timer.stop();closeModal();$('#game').hidden=true;$('#setup').hidden=false;$('#bReset').hidden=$('#bPlayers').hidden=true;this.renderSetup();scrollTo(0,0)},
  renderSetup(){const n=this.count,P=this.setupPlayers;
   const max=CFG.maxPlayers||5,min=CFG.minPlayers||1;
-  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">Workbook page ${CFG.page}</span></div>
-  <div class="card setup"><h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
+  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">${LVNAME[this.level]} group · Workbook page ${CFG.page}</span></div>
+  <div class="card setup">${this.levelPicker()}<h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
   for(let i=min;i<=max;i++)h+=`<button data-n="${i}" class="${i==n?'on':''}" aria-label="${i} player${i>1?'s':''}">${i}</button>`;
   h+=`</div><div class="plist">`;
   for(let i=0;i<n;i++){const p=P[i];h+=`<div class="pcard" style="--pc:${p.color}"><button class="av" data-av="${i}" title="Tap to change the character" aria-label="Change character">${avatar(p)}</button><div class="f"><input data-nm="${i}" value="${esc(p.name)}" maxlength="14" aria-label="Name of player ${i+1}"><div class="sw">${COLORS.map(c=>`<button data-col="${i}" data-c="${c}" class="${c==p.color?'on':''}" style="background:${c}" aria-label="Colour"></button>`).join('')}</div></div></div>`}
@@ -457,6 +483,7 @@ const Core={S:null,undoStack:[],
   if(CFG.options)h+=`<div class="opts">${CFG.options(n)}</div>`;
   h+=`<button class="go" id="goBtn">Start the game!</button></div>`;
   $('#setup').innerHTML=h;
+  $$('#setup [data-lv]').forEach(b=>b.onclick=()=>{if(b.disabled)return;SFX.pop();this.setLevel(b.dataset.lv)});
   $$('#setup [data-n]').forEach(b=>b.onclick=()=>{this.count=+b.dataset.n;SFX.pop();this.savePlayers();this.renderSetup()});
   $$('#setup [data-nm]').forEach(inp=>inp.oninput=()=>{P[+inp.dataset.nm].name=inp.value;this.savePlayers()});
   $$('#setup [data-av]').forEach(b=>b.onclick=()=>{const p=P[+b.dataset.av];p.av=AVS[(AVS.indexOf(p.av)+1)%AVS.length];b.innerHTML=avatar(p);SFX.pop();this.savePlayers()});
@@ -511,7 +538,9 @@ function w99(n){return n<20?ONES[n]:TENS[Math.floor(n/10)]+(n%10?'-'+ONES[n%10]:
 function w999(n){const h=Math.floor(n/100),r=n%100;return (h?ONES[h]+' hundred':'')+(h&&r?' and ':'')+(r||!h?w99(r):'')}
 function words(n){if(n===0)return 'zero';const t=Math.floor(n/1000),r=n%1000;return [(t?w999(t)+' thousand':''),(r?((t&&r<100)?'and ':'')+w999(r):'')].filter(Boolean).join(' ')}
 const fmt=n=>n.toLocaleString('en-GB');
-const SOURCES=["a robot's sneeze","a singing teapot","a tiny alien's doorbell","my hamster's snoring","a squeaky trainer","a dolphin's secret joke","a dancing fridge","a whistling kettle","a sleepy dragon's hiccup","a mouse's birthday party","a laughing lamp","a moon rabbit's phone"];
+const SOURCES_M=["a robot's sneeze","a singing teapot","a tiny alien's doorbell","my hamster's snoring","a squeaky trainer","a dolphin's secret joke","a dancing fridge","a whistling kettle","a sleepy dragon's hiccup","a mouse's birthday party","a laughing lamp","a moon rabbit's phone"];
+const SOURCES_O=["a sceptical robot clearing its throat","a teapot rehearsing an opera","an alien doorbell that nobody answers","a hamster's dramatic snoring","a fridge complaining about its job","a dolphin's very subtle joke","a vending machine that refuses to cooperate","a kettle with stage fright","a dragon with a persistent hiccup","a lamp that laughs at its own jokes","a submarine humming to itself","a moon rabbit's ringtone"];
+let SOURCES=SOURCES_M,LVO=false;function useLevel(l){LVO=l==='old';SOURCES=LVO?SOURCES_O:SOURCES_M}
 const zoneOf=f=>f<20?'infrasound':f<=20000?'human range':'ultrasound';
 const Game={
  init(S,o){S.players.forEach(p=>{p.score=0;p.kept=null});const n=S.players.length;const bot=S.players.findIndex(p=>p.bot);
@@ -542,8 +571,8 @@ const Game={
    h+=`<div class="answerbig cracked"><span>${cr?'Cracked!':'Not found!'}</span></div><div class="info"><div class="it">${cr?(S.mode==='all'?`<b>${Core.andList(S.crackers.map(i=>esc(S.players[i].name)))}</b> cracked it! Everyone: write the zone with a reason, then show it. Teacher taps the zone.`:`<b>${esc(cr.name)}</b>, name the zone with a reason.`):`${esc(kp.name)} reveals the secret and scores 10. Everyone: which zone is it in?`}</div>
     <div class="starter">It must be in the ____ zone because ...</div><div class="ctl"><button class="b alt" data-z="human range">Human range</button><button class="b" style="background:#6a1b9a" data-z="ultrasound">Ultrasound</button></div></div>`}
   if(S.phase==='reveal'){const z=zoneOf(S.secret);h+=`<div class="reveal"><div class="rv1">CRACKED IT!</div><div class="rvrow"><span>The secret frequency was</span><b>${fmt(S.secret)} Hz</b></div><div class="rvw">${words(S.secret)} hertz</div><div class="rvrow"><span>Its zone:</span><b>${z}</b></div><div class="rvrow"><span>What made the sound:</span><b>${esc(S.source||'(the Keeper tells us!)')}</b></div>
-   <div class="follow"><div class="fq">Could YOU hear it? Could your grandparents?${Core.answer(z==='ultrasound'?'No. It is above 20,000 hertz, so it is ultrasound: too high for any human ear (p. 26).':`Probably yes, because it is in the human range (20 to 20,000 Hz). ${S.secret>=15000?'But many older people cannot: the highest sounds are the first to go (p. 28). The shop tone was about 17,400 Hz.':'Most grandparents could hear it too; only the highest sounds are the first to go (p. 28).'}`)}</div>
-   <div class="fq">Which animal from the reading could hear it?${Core.answer(z==='ultrasound'?'Rats can hear ultrasound like this (p. 26).':(z==='infrasound'?'Elephants: part of their rumble is below 20 hertz (p. 27).':'People can hear it, so no special animal is needed. Bonus: which animal from p. 26 hears sounds too high for us? (rats)'))}</div></div>
+   <div class="follow">${LVO?this.followOld(S,z):`<div class="fq">Could YOU hear it? Could your grandparents?${Core.answer(z==='ultrasound'?'No. It is above 20,000 hertz, so it is ultrasound: too high for any human ear (p. 26).':`Probably yes, because it is in the human range (20 to 20,000 Hz). ${S.secret>=15000?'But many older people cannot: the highest sounds are the first to go (p. 28). The shop tone was about 17,400 Hz.':'Most grandparents could hear it too; only the highest sounds are the first to go (p. 28).'}`)}</div>
+   <div class="fq">Which animal from the reading could hear it?${Core.answer(z==='ultrasound'?'Rats can hear ultrasound like this (p. 26).':(z==='infrasound'?'Elephants: part of their rumble is below 20 hertz (p. 27).':'People can hear it, so no special animal is needed. Bonus: which animal from p. 26 hears sounds too high for us? (rats)'))}</div>`}</div>
    <div class="ctl"><button class="b big" id="nextK">${S.k+1>=S.order.length?'See the winner!':'Next Signal Keeper '+ICON.next}</button></div></div>`}
   h+=`<div class="log"><h4>GUESS LOG</h4><table><tr><th>${S.mode==='all'?'Round':'Guess'}</th><th>${S.mode==='all'?'Closest guess (Hz)':'Our guess (Hz)'}</th><th>Higher or lower?</th><th>New range: from ... to ...</th></tr>${[...Array(10)].map((_,i)=>{const r=S.log[i];if(r&&r.all)return `<tr><td>${i+1}</td><td>${r.marks.map(m=>fmt(m.g)).join(' / ')}<div class="lg">${r.guesses.map(x=>`<span style="--pc:${S.players[x.by].color}">${esc(S.players[x.by].name)} ${fmt(x.g)}</span>`).join('')}</div></td><td>${r.ans==='cracked'?'<b>Cracked!</b>':r.ans==='higher'?'Higher pitch':r.ans==='lower'?'Lower pitch':'Between them'}</td><td>${r.ans!=='cracked'?fmt(r.lo)+' to '+fmt(r.hi):''}</td></tr>`;return `<tr class="${r?'':'empty'}"><td>${i+1}</td><td>${r?fmt(r.g):''}</td><td>${r?(r.ans==='cracked'?'<b>Cracked!</b>':r.ans==='higher'?'Higher pitch':'Lower pitch'):''}</td><td>${r&&r.ans!=='cracked'?fmt(r.lo)+' to '+fmt(r.hi):''}</td></tr>`}).join('')}</table></div>`;
   h+=`</div></div></div>`;
@@ -580,6 +609,14 @@ const Game={
   S.ents={};S.ent=null;
   if(S.log.length>=10){S.players[S.keeper].score+=10;S.cracker=null;S.crackers=[];S.phase='zone';setTimeout(()=>SFX.lose(),600);this.render();return}
   S.phase='guess';this.render();setTimeout(()=>cl.forEach(x=>Core.bump(x.by)),60);Timer.start(40,()=>{$('#showF')&&$('#showF').classList.add('shake')})},
+ followOld(S,z){const f=S.secret;
+  const a1=z==='ultrasound'?'No. It is above 20,000 hertz, so it is ultrasound: human ears manage only roughly 20 to 20,000 hertz (Day 4 reading, para. 2).':
+   f>=15000?'You probably could, but many adults could not. The hair cells near the wide entrance of the cochlea respond to the highest notes, and they are usually the first to deteriorate; they do not grow back (para. 5). The Mosquito buzz, at about 17,400 hertz, works the same way (para. 6).':
+   'Yes. It is well inside the human range of roughly 20 to 20,000 hertz (para. 2), so most teachers could hear it too; only the very highest notes are usually lost with age (para. 5).';
+  const a2=z==='ultrasound'?`The sonic tractor beam: its 40,000 hertz was completely silent to the people watching (Day 5 reading, para. 4). The George Mason students also tried 20,000 hertz or more first (Day 5, para. 2).`:
+   f>=15000?'The Mosquito, which plays an irritating buzz at about 17,400 hertz, so teenagers hear it but most older customers do not (para. 6).':
+   'Most everyday sounds, and the parts of an elephant rumble above 20 hertz (para. 2). Bonus: which sound in the reading is too low for us? (part of the elephant rumble, below 20 hertz, called infrasound)';
+  return `<div class="fq">Could YOU hear it? Could your teacher?${Core.answer(a1)}</div><div class="fq">Which sound from this week's readings is in the same zone?${Core.answer(a2)}</div>`},
  inw(v){const n=parseInt(v,10);return isNaN(n)?'&nbsp;':(n>30000?'too big':words(n)+' hertz')},
  tower(S){const H=560,top=20,bot=540,ib=bot-34;// 1-100 Hz uses the bottom 34 px, then linear
   const y=f=>f<=100?bot-(Math.log10(Math.max(f,1))/2)*(bot-ib):ib-(f-100)/(29900)*(ib-top);
