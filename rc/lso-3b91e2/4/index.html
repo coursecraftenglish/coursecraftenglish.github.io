@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See It Move · Day 4 · Secret Sounds · Older Group</title>
+<meta name="claude:search" content="An interactive science explainer for students aged 11 to 14 about hidden sounds. Slide along a hearing-range ruler from infrasound to ultrasound, speed up an elephant recording, play a short quiet test tone, watch the Krakatoa pressure wave circle the Earth again and again while a weather station's readings jump, and make a listener older to see the hair cells for the highest notes deteriorate. Animated sound waves on a sunset-orange and purple background.">
+<style>
+:root{--mag:#d84315;--acc2:#6a1b9a;--soft:#fff3e0;--tagbg:#7b1fa2;--tagfg:#fff;--ink:#1d1b2b;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#f57c00,#8e3b72 55%,#3c1361);color:var(--ink);min-height:100vh}
+header{color:#fff;padding:18px 20px 8px;text-align:center}
+header .tag{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;border-radius:20px;padding:4px 14px;font-size:14px;letter-spacing:.5px}
+header h1{margin:8px 0 2px;font-size:clamp(24px,5vw,38px)}
+header p{margin:0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 10px}
+.tabs button{border:0;border-radius:22px;padding:10px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:#ffffff33;color:#fff}
+.tabs button.on{background:#fff;color:var(--mag)}
+main{max-width:980px;margin:0 auto;padding:0 12px 30px}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 10px 30px #0004;display:none}
+.card.on{display:block}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.row>*{flex:1 1 320px;min-width:0}
+h2{margin:0 0 6px;color:var(--mag)}
+.say{background:var(--soft);border-left:6px solid var(--mag);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.say b{color:var(--mag)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.btns button{border:0;border-radius:14px;padding:9px 14px;font:800 15px inherit;font-family:inherit;cursor:pointer;color:#fff;background:var(--acc2)}
+.btns button.sel{outline:3px solid var(--mag);outline-offset:2px}
+.btns button:disabled{opacity:.45;cursor:not-allowed}
+canvas,svg{width:100%;height:auto;display:block;border-radius:16px;background:#f7f7fb}
+label.sl{display:block;font-weight:800;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--mag);height:28px}
+.swatch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:8px 0}
+.swatch i{width:44px;height:44px;border-radius:50%;display:inline-block;border:3px solid #fff;box-shadow:0 0 0 2px #ccc;flex:none}
+.readout{font-weight:800;font-size:18px;margin:8px 0}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.challenge{margin-top:10px;padding:10px 14px;border-radius:12px;background:#fff8e1;border:2px dashed #f0b429;font-weight:700}
+.note{font-size:14px;opacity:.8;margin-top:8px}
+.win{color:#1b8a3a}
+footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:10px}
+@media (max-width:700px){.row>canvas,.row>.vis{order:-1;position:sticky;top:4px;z-index:3;box-shadow:0 6px 14px #0003}.row>.vis{background:#fff;border-radius:16px}}
+.ticks{position:relative;height:18px;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child:not(:first-child){transform:translateX(-70%)}
+.warn{margin-top:8px;padding:8px 12px;border-radius:10px;background:#ffebee;border:2px solid #e53935;color:#b71c1c;font-weight:800;font-size:15px}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">DAY 4 · SEE IT MOVE</span>
+  <h1>Secret Sounds</h1>
+  <p>Find the sounds you cannot hear. Follow a wave around the planet.</p>
+</header>
+<div class="tabs">
+  <button data-t="t1" class="on">1 · Frequency &amp; hearing range</button>
+  <button data-t="t2">2 · Krakatoa's wave</button>
+  <button data-t="t3">3 · Inside the cochlea</button>
+</div>
+<main>
+
+<!-- TAB 1 : paragraphs 0-1 -->
+<section class="card on" id="t1">
+  <div class="row">
+    <div>
+      <h2>Frequency and the hearing range</h2>
+      <div class="say">Every sound is a <b>vibration</b> that travels as a <b>wave of pressure</b>. The number of vibrations per second is its <b>frequency</b>, measured in <b>hertz</b>: the higher the frequency, the higher the note. Human ears manage roughly <b>20 to 20,000 hertz</b>. Lower is <b>infrasound</b>; higher is <b>ultrasound</b>. Part of an elephant's rumble lies <b>below 20 hertz</b>.</div>
+      <label class="sl">Choose a frequency: <span id="f2V"></span></label>
+      <input type="range" id="f2" min="0" max="500" value="290">
+      <div class="ends"><span>1 Hz</span><span>100,000 Hz</span></div>
+      <div class="readout" id="carryTxt"></div>
+      <div class="readout" id="zoneTxt"></div>
+      <div class="btns"><button id="play">▶ Play tone (2 seconds)</button><button id="tape" style="background:#6a1b9a">Speed up Katy Payne’s tape</button></div>
+      <label class="sl">Volume (kept low):</label>
+      <input type="range" id="vol" min="1" max="10" value="2">
+      <div class="warn">⚠ Keep the volume LOW. Never hold the phone or headphones close to your ear. Ask an adult first. Small speakers cannot play very low sounds, so you may hear nothing. Do NOT turn the volume up.</div>
+      <div class="challenge">Try it: in 1984, Katy Payne felt a throbbing near the elephants but heard nothing. Speeding up a tape raises every note. Press the tape button: where does the rumble move to?</div>
+    </div>
+    <canvas id="c1" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 2 : paragraph 2 -->
+<section class="card" id="t2">
+  <div class="row">
+    <div>
+      <h2>Krakatoa's wave goes round the world</h2>
+      <div class="say">In <b>1883</b>, the volcano <b>Krakatoa</b> exploded in Indonesia. On <b>Rodrigues</b>, about <b>4,800 kilometres</b> away, people thought they heard distant guns. Further away, the wave was too faint for ears, but not for instruments. Weather stations were recording air pressure, and roughly <b>every 34 hours</b> their readings jumped again as the wave came round the planet.</div>
+      <div class="btns"><button id="kB" class="sel">Krakatoa, 1883</button><button id="tB">Tonga, 2022</button><button id="go" style="background:#d84315">💥 Erupt!</button></div>
+      <div class="readout" id="krTxt"></div>
+      <div class="note">Sped up: many hours pass every second. The globe is a picture only.</div>
+      <div class="challenge" id="ch2">Watch the weather station's readings. Why does the same wave reach it again and again?</div>
+    </div>
+    <canvas id="c2" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 3 : paragraphs 4-5 -->
+<section class="card" id="t3">
+  <div class="row">
+    <div>
+      <h2>Inside the cochlea</h2>
+      <div class="say">Deep in the inner ear, tiny <b>hair cells</b> turn vibrations into signals and <b>transmit</b> them to the brain. Those near the <b>wide entrance</b> of the snail-shaped <b>cochlea</b> respond to the <b>highest notes</b>. These are usually the first to <b>deteriorate</b>, and human hair cells do not grow back. A ten-year-old can hear notes that are silent to a teacher.</div>
+      <label class="sl">Sound: <span id="f3V"></span></label>
+      <input type="range" id="f3" min="0" max="300" value="250">
+      <div class="ends"><span>low</span><span>high</span></div>
+      <label class="sl">The listener: <span id="ageV"></span></label>
+      <input type="range" id="age" min="0" max="100" value="5">
+      <div class="ends"><span>younger</span><span>older</span></div>
+      <div class="btns"><button id="mosq">The Mosquito: about 17,400 hertz</button></div>
+      <div class="readout" id="hearTxt"></div>
+      <div class="challenge">Try it: in 2005, a British inventor made the Mosquito to <b>exploit</b> this. Press its button for a ten-year-old, then make the listener older. Who can still hear it?<br><span style="font-weight:600">Everyone's ears are different. This picture shows the idea, not exact ages. No sound is played here.</span></div>
+    </div>
+    <canvas id="c3" width="520" height="420"></canvas>
+  </div>
+</section>
+</main>
+<footer><span class="brand">Teacher Omar's Discovery Camp · Winter 2027 · <span class="grp">Older Group</span></span><br>The Secret of Light &amp; Sound</footer>
+
+<script>
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();}}
+const $=id=>document.getElementById(id);
+let TAB='t1';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===b.dataset.t));
+  TAB=b.dataset.t;
+});
+function wl2rgb(w){let r=0,g=0,b=0;
+ if(w>=380&&w<440){r=-(w-440)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=-(w-510)/20}
+ else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=-(w-645)/65}else if(w<=780){r=1}
+ let f=1; if(w>700)f=.3+.7*(780-w)/80; if(w<420)f=.3+.7*(w-380)/40;
+ return [r,g,b].map(v=>Math.round(255*Math.pow(Math.max(0,v*f),.8)));}
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+const FONT='Nunito,"Trebuchet MS",sans-serif';
+function T(x,s,X,Y,col='#333',size=15,align='left',weight='bold'){x.fillStyle=col;x.font=`${weight} ${size}px ${FONT}`;x.textAlign=align;x.fillText(s,X,Y);x.textAlign='left';}
+function arrowHead(x,x1,y1,x2,y2,col,s=10){const a=Math.atan2(y2-y1,x2-x1);x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-.45),y2-s*Math.sin(a-.45));x.lineTo(x2-s*Math.cos(a+.45),y2-s*Math.sin(a+.45));x.closePath();x.fill();}
+function arrow(x,x1,y1,x2,y2,col,w=3,s=10){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();arrowHead(x,x1,y1,x2,y2,col,s);}
+function box(x,X,Y,W,H,fill='#fff',stroke='#ccc',r=14){x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=2;x.beginPath();x.roundRect(X,Y,W,H,r);x.fill();x.stroke();}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DRAW={};let FRAME=0;
+function loop(){FRAME++;const f=DRAW[TAB];if(f)f();requestAnimationFrame(loop);}
+
+const fmt=n=>n>=100?Math.round(n).toLocaleString('en-GB'):(n>=10?Math.round(n)+'':n.toFixed(1));
+// ================= TAB 1: frequency and the hearing range
+const X0=40,X1=490,lg=v=>X0+(Math.log10(v)/5)*(X1-X0);
+// [from, to, label, colour, label above?]  Wide bands = 'roughly here', no exact numbers. Only the shop buzzer (about 17,400 Hz, from the passage) is a point.
+const MARK=[[12,32,'elephant rumble','#6a1b9a',1],[17400,17400,'the Mosquito','#e65100',0]]; // the rumble band is a picture: the passage says only that part of it lies below 20 Hz
+function freq2(){return Math.pow(10,+$('f2').value/100);}
+let fast=false;$('tape').onclick=()=>{fast=!fast;$('tape').classList.toggle('sel',fast);$('tape').textContent=fast?'Back to normal speed':'Speed up Katy Payne\u2019s tape';};
+let actx=null,osc=null,gainN=null,stopT=null,playing=false,tw2=0;
+function stopTone(){if(osc){try{const t=actx.currentTime;gainN.gain.cancelScheduledValues(t);gainN.gain.setValueAtTime(gainN.gain.value,t);gainN.gain.linearRampToValueAtTime(0,t+0.05);osc.stop(t+0.08);}catch(e){}osc=null;}playing=false;clearTimeout(stopT);$('play').textContent='▶ Play tone (2 seconds)';}
+$('play').onclick=()=>{if(playing){stopTone();return;}const f=freq2();if(f<20||f>15000)return;
+ actx=actx||new (window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();
+ osc=actx.createOscillator();gainN=actx.createGain();osc.type='sine';osc.frequency.value=f;
+ const g=0.004*(+$('vol').value);const t=actx.currentTime;gainN.gain.setValueAtTime(0,t);gainN.gain.linearRampToValueAtTime(g,t+0.08);gainN.gain.setValueAtTime(g,t+1.9);gainN.gain.linearRampToValueAtTime(0,t+2);
+ osc.connect(gainN).connect(actx.destination);osc.start(t);osc.stop(t+2.05);playing=true;$('play').textContent='■ Stop';stopT=setTimeout(stopTone,2000);};
+$('f2').oninput=()=>{if(playing)stopTone();};
+DRAW.t1=function(){const c=$('c1'),x=c.getContext('2d');x.clearRect(0,0,520,420);tw2+=0.05;
+ const f=freq2();const Y=200;
+ // zones
+ const z=[[1,20,'#ede7f6','INFRASOUND','#6a1b9a'],[20,20000,'#fff3e0','HUMANS CAN HEAR','#e65100'],[20000,100000,'#e3f2fd','ULTRASOUND','#1565c0']];
+ z.forEach(([a,b,bg,lab,col])=>{x.fillStyle=bg;x.fillRect(lg(a),40,lg(b)-lg(a),300);T(x,lab,lab==='ULTRASOUND'?474:(lg(a)+lg(b))/2,62,col,lab.length>12?14:12,'center');});
+ T(x,'too low for us',lg(4.5),80,'#6a1b9a',12,'center');T(x,'too high for us',474,80,'#1565c0',12,'center');
+ // ruler
+ x.strokeStyle='#333';x.lineWidth=3;x.beginPath();x.moveTo(X0,Y);x.lineTo(X1,Y);x.stroke();
+ [1,10,100,1000,10000,100000].forEach(v=>{x.lineWidth=2;x.beginPath();x.moveTo(lg(v),Y-8);x.lineTo(lg(v),Y+8);x.stroke();T(x,v.toLocaleString('en-GB'),lg(v),Y+26,'#333',12,'center');});
+ [20,20000].forEach(v=>{x.strokeStyle='#d84315';x.lineWidth=2;x.setLineDash([5,4]);x.beginPath();x.moveTo(lg(v),40);x.lineTo(lg(v),340);x.stroke();x.setLineDash([]);T(x,fmt(v)+' Hz',lg(v),356,'#d84315',13,'center');});
+ T(x,'hertz (vibrations each second)',316,Y+44,'#555',12,'center');
+ // markers
+ MARK.forEach(([a,b,lab,col,up])=>{const X=(lg(a)+lg(b))/2;x.fillStyle=col;if(a===b){x.beginPath();x.arc(X,Y,6,0,7);x.fill();}else{x.globalAlpha=.75;x.beginPath();x.roundRect(lg(a),Y-6,lg(b)-lg(a),12,6);x.fill();x.globalAlpha=1;}const ty=up?Y-60:Y+80;
+   x.strokeStyle=col;x.lineWidth=1.5;x.beginPath();x.moveTo(X,Y+(up?-6:6));x.lineTo(X,ty+(up?6:-14));x.stroke();
+   box(x,X-56,ty-12+(up?-10:-6),112,24,'#fff',col,8);T(x,lab,X,ty+(up?-12:-6)+16-12,col,12,'center');});
+ // pointer
+ const P=lg(f);x.fillStyle='#d32f2f';x.beginPath();x.moveTo(P,Y-14);x.lineTo(P-9,Y-30);x.lineTo(P+9,Y-30);x.fill();
+ if(playing){for(let k=0;k<3;k++){const r=((tw2*30+k*14)%42)+4;x.strokeStyle=`rgba(211,47,47,${1-r/46})`;x.lineWidth=2;x.beginPath();x.arc(P,Y-40,r,Math.PI*1.15,Math.PI*1.85);x.stroke();}}
+ box(x,10,372,500,40,'#fff','#ddd',10);
+ const zone=f<20?'Infrasound: humans cannot hear it.':f<=20000?'Inside the human hearing range.':'Ultrasound: humans cannot hear it.';
+ T(x,fmt(f)+' Hz: '+zone,260,398,f<20?'#6a1b9a':f<=20000?'#e65100':'#1565c0',15,'center');
+ $('f2V').textContent=fmt(f)+' Hz';
+ if(fast){const a=12*8,b=32*8;x.fillStyle='#6a1b9a';x.globalAlpha=.35;x.beginPath();x.roundRect(lg(a),Y-6,lg(b)-lg(a),12,6);x.fill();x.globalAlpha=1;x.setLineDash([4,4]);x.strokeStyle='#6a1b9a';x.lineWidth=2;x.beginPath();x.moveTo(lg(22),Y-14);x.quadraticCurveTo(lg(70),Y-50,lg(170),Y-14);x.stroke();x.setLineDash([]);arrowHead(x,lg(120),Y-30,lg(170),Y-14,'#6a1b9a',8);box(x,lg(140)-70,Y+40,140,36,'#fff','#6a1b9a',8);T(x,'the tape played fast',lg(140),Y+55,'#6a1b9a',12,'center');T(x,'(picture only)',lg(140),Y+70,'#6a1b9a',11,'center');}
+ const can=f>=20&&f<=15000;$('play').disabled=!can&&!playing;
+ $('carryTxt').innerHTML=f<20?'Infrasound. A deep call like this can carry for <b>two or three kilometres</b>.':f<200?'A low sound: it travels a long way.':f<=20000?(f>2000?'A high sound: leaves and the air <b>soak it up quickly</b>.':'A middle sound.'):'Ultrasound: leaves and the air soak up high sounds quickly.';
+ $('zoneTxt').innerHTML=can?'You can play this tone.':(f<20?'Too low to play here, and too low for your ears!':f<=20000?'Very high sounds are not played here, to keep your ears safe.':'Too high to play here, and too high for your ears!');
+};
+
+// ================= TAB 2: Krakatoa pressure wave
+const G={x:260,y:188,R:124},LAP=34; // LAP: the passage's "roughly every 34 hours"
+let site='k',hrs=0,run=true;
+$('kB').onclick=()=>{site='k';$('kB').classList.add('sel');$('tB').classList.remove('sel');hrs=0;run=true;};
+$('tB').onclick=()=>{site='t';$('tB').classList.add('sel');$('kB').classList.remove('sel');hrs=0;run=true;};
+$('go').onclick=()=>{hrs=0;run=true;};
+const ST=20*Math.PI/180; // weather station position: picture only
+const thetaAt=h=>{const p=(h%LAP)/LAP;return p<0.5?p*2*Math.PI:(1-p)*2*Math.PI;};
+function ringPt(th,t0){const rx=G.R*Math.sin(th),ry=rx*0.3;return [G.x+rx*Math.cos(t0),G.y-G.R*Math.cos(th)+ry*Math.sin(t0)];}
+function pressureAt(h){let v=0;for(let k=0;k<5;k++){[k*LAP+LAP*ST/(2*Math.PI),(k+1)*LAP-LAP*ST/(2*Math.PI)].forEach(t=>{const a=Math.pow(0.72,k);v+=a*Math.exp(-((h-t)**2)/0.9);});}return v;}
+DRAW.t2=function(){const x=$('c2').getContext('2d');x.clearRect(0,0,520,420);
+ if(run){hrs+=LAP/420;if(hrs>=122){hrs=122;run=false;}}
+ // globe
+ const gg=x.createRadialGradient(G.x-40,G.y-50,20,G.x,G.y,G.R);gg.addColorStop(0,'#81d4fa');gg.addColorStop(1,'#0d47a1');
+ x.fillStyle=gg;x.beginPath();x.arc(G.x,G.y,G.R,0,7);x.fill();
+ x.fillStyle='rgba(129,199,132,.55)';[[-50,-40,40,26],[30,10,52,30],[-20,60,34,20],[60,-70,30,18]].forEach(([a,b,c,d])=>{x.beginPath();x.ellipse(G.x+a,G.y+b,c,d,0.4,0,7);x.fill();});
+ // ring
+ const th=thetaAt(hrs),lap=Math.floor(hrs/LAP),fade=Math.pow(0.72,lap);
+ if(hrs>0&&hrs<122){const rx=G.R*Math.sin(th),ry=rx*0.3,cy=G.y-G.R*Math.cos(th);
+   x.strokeStyle=`rgba(255,235,59,${0.35*fade})`;x.lineWidth=3;x.setLineDash([5,5]);x.beginPath();x.ellipse(G.x,cy,Math.max(rx,0.1),Math.max(ry,0.1),0,Math.PI,2*Math.PI);x.stroke();x.setLineDash([]);
+   x.strokeStyle=`rgba(255,213,79,${0.4+0.6*fade})`;x.lineWidth=5;x.beginPath();x.ellipse(G.x,cy,Math.max(rx,0.1),Math.max(ry,0.1),0,0,Math.PI);x.stroke();}
+ // source
+ const sp=[G.x,G.y-G.R];x.fillStyle='#e53935';x.beginPath();x.moveTo(sp[0]-10,sp[1]+4);x.lineTo(sp[0],sp[1]-12);x.lineTo(sp[0]+10,sp[1]+4);x.fill();
+ box(x,sp[0]+14,sp[1]-26,150,22,'rgba(255,255,255,.92)','#e53935',8);T(x,site==='k'?'Krakatoa, Indonesia':'undersea volcano, Tonga',sp[0]+89,sp[1]-10,'#b71c1c',12,'center');
+ // places
+ const place=(thp,t0,lab1,lab2,col,lx)=>{const [px,py]=ringPt(thp,t0);x.fillStyle=col;x.strokeStyle='#fff';x.lineWidth=2;x.beginPath();x.arc(px,py,6,0,7);x.fill();x.stroke();
+   const bx=lx;box(x,bx,py-20,158,lab2?36:22,'rgba(255,255,255,.95)',col,8);T(x,lab1,bx+79,py-4,col,12,'center');if(lab2)T(x,lab2,bx+79,py+11,col,11,'center');x.strokeStyle=col;x.lineWidth=1.5;x.beginPath();x.moveTo(px,py);x.lineTo(bx+(bx>px?0:158),py-2);x.stroke();};
+ if(site==='k')place(4800/40000*2*Math.PI,1.0,'Rodrigues: about 4,800 km','people heard "distant guns"','#6a1b9a',352);
+ else place(Math.PI/2,0.9,'Alaska: nearly 10,000 km','people heard booms','#6a1b9a',352);
+ place(ST,2.3,'weather station','(picture only)','#00695c',10);
+ // counter
+ box(x,8,8,170,50,'#fff','#ddd',10);
+ if(site==='k'){T(x,'hours since the eruption:',16,26,'#333',12);T(x,Math.floor(hrs)+' h',16,48,'#d84315',18);}
+ else{T(x,'2022: the same',16,26,'#333',12);T(x,'phenomenon',16,46,'#d84315',16);}
+ box(x,342,6,170,24,'#fff','#ddd',10);T(x,'times round the planet: '+lap,427,23,'#333',12,'center');
+ // pressure graph
+ box(x,10,316,500,98,'#fff','#ddd',12);T(x,'air pressure at the weather station',22,334,'#333',12);
+ const X0=30,X1=496,ty=392,sc=h=>X0+(X1-X0)*h/122;
+ x.strokeStyle='#ccc';x.lineWidth=1;x.beginPath();x.moveTo(X0,ty);x.lineTo(X1,ty);x.stroke();
+ if(site==='k'){[0,34,68,102].forEach(h=>{x.strokeStyle='#e0e0e0';x.beginPath();x.moveTo(sc(h),340);x.lineTo(sc(h),ty);x.stroke();T(x,h+' h',sc(h),408,'#777',11,'center');});}
+ else T(x,'time →',X1,408,'#777',11,'right');
+ x.strokeStyle='#d84315';x.lineWidth=2.5;x.beginPath();for(let h=0;h<=hrs;h+=0.25){const y=ty-44*pressureAt(h);h===0?x.moveTo(sc(h),y):x.lineTo(sc(h),y);}x.stroke();
+ x.fillStyle='#d84315';x.beginPath();x.arc(sc(hrs),ty-44*pressureAt(hrs),3.5,0,7);x.fill();
+ const far=th>4800/40000*2*Math.PI;
+ $('krTxt').innerHTML=site==='k'?(hrs<1?'The explosion sends out a pressure wave...':far?'Too faint for human ears now, but the instruments still record it.':'Close to Krakatoa, people can still hear the wave.'):'2022: the undersea volcano in Tonga erupted. People heard booms in <b>Alaska</b>, nearly 10,000 kilometres away.';
+ $('ch2').innerHTML=lap>=2?'<span class="win">The wave keeps coming round the planet, so the readings jump again and again, roughly every 34 hours.</span>':'Watch the weather station\u2019s readings. Why does the same wave reach it again and again?';
+};
+// ================= TAB 3: cochlea
+// Qualitative only: with age, damage spreads from the wide (high-sound) end. No age-to-hertz table.
+function deadCount(v){return v<35?0:Math.round((v-35)/65*8);} // how many hair-cell groups at the wide end are drawn as damaged
+const NEAR=17400;
+function freq3(){return 20*Math.pow(1000,+$('f3').value/300);}
+$('mosq').onclick=()=>{$('f3').value=Math.round(300*Math.log10(17400/20)/3);};
+let tw3=0;
+function spiral(s){const th=s*2.3*2*Math.PI,r=140*Math.pow(1-s,0.85)+14;return [256+r*Math.cos(th+Math.PI),196+r*Math.sin(th+Math.PI)*0.92,th];}
+DRAW.t3=function(){const c=$('c3'),x=c.getContext('2d');x.clearRect(0,0,520,420);tw3+=0.25;
+ const f=freq3(),age=+$('age').value,nDead=deadCount(age);
+ $('f3V').textContent=Math.abs(Math.log10(f/NEAR))<0.02?'about 17,400 hertz (the Mosquito)':f<200?'low':f<2500?'middle':f<12000?'high':'very high';$('ageV').textContent=age<25?'a ten-year-old':age<45?'a teenager':age<75?'a teacher (adult)':'an older adult';
+ // tube
+ const N=160;for(let i=0;i<N;i++){const s0=i/N,s1=(i+1)/N;const [ax,ay]=spiral(s0),[bx,by]=spiral(s1);x.strokeStyle='#f8bbd0';x.lineCap='round';x.lineWidth=40*(1-s0)+10;x.beginPath();x.moveTo(ax,ay);x.lineTo(bx,by);x.stroke();}
+ for(let i=0;i<N;i++){const s0=i/N,s1=(i+1)/N;const [ax,ay]=spiral(s0),[bx,by]=spiral(s1);x.strokeStyle='#fce4ec';x.lineWidth=(40*(1-s0)+10)*0.55;x.beginPath();x.moveTo(ax,ay);x.lineTo(bx,by);x.stroke();}
+ x.lineCap='butt';
+ // hair cells
+ const NH=46;let activeDamaged=false,activeOk=false;
+ for(let i=0;i<NH;i++){const s=0.02+i/NH*0.9;const fc=20000*Math.pow(1000,-(s-0.02)/0.9);const [px,py]=spiral(s);const [qx,qy]=spiral(s+0.004);
+   const tx=qx-px,ty=qy-py,L=Math.hypot(tx,ty)||1,nx=-ty/L,ny=tx/L;const dead=i<nDead;const act=Math.abs(Math.log10(fc/f))<0.09;
+   if(act){dead?activeDamaged=true:activeOk=true;}
+   const len=10*(1-s*0.5);
+   for(let h=-1;h<=1;h++){const bx=px+tx/L*h*3,by=py+ty/L*h*3;let ex,ey;
+     if(dead){ex=bx+tx/L*len*0.8;ey=by+ty/L*len*0.8;x.strokeStyle='#9e9e9e';}
+     else{const wig=act?Math.sin(tw3+h)*4:0;ex=bx+nx*len+tx/L*wig;ey=by+ny*len+ty/L*wig;x.strokeStyle=act?'#d84315':'#6a1b9a';}
+     x.lineWidth=act&&!dead?3:2;x.beginPath();x.moveTo(bx,by);x.lineTo(ex,ey);x.stroke();}
+   if(act&&!dead){x.fillStyle='rgba(255,193,7,.35)';x.beginPath();x.arc(px,py,14,0,7);x.fill();}}
+ // labels
+ const [wx,wy]=spiral(0);T(x,'wide entrance:',wx-6,wy+44,'#d84315',13,'center');T(x,'HIGHEST notes',wx-6,wy+60,'#d84315',13,'center');
+ arrow(x,wx-60,wy-60,wx-18,wy-18,'#6a1b9a',3,10);T(x,'vibrations in',wx-44,wy-68,'#6a1b9a',13,'center');
+ const [tx_,ty_]=spiral(0.97);T(x,'narrow end:',tx_+4,ty_-18,'#6a1b9a',12,'center');T(x,'lower notes',tx_+4,ty_-4,'#6a1b9a',12,'center');
+ // brain signal
+ box(x,370,14,140,62,'#fff','#ddd',10);T(x,'signal to brain',440,34,'#333',13,'center');
+ const heard=activeOk;
+ if(heard){for(let k=0;k<4;k++){const p=((tw3*0.04+k/4)%1);x.fillStyle='#ff6f00';x.beginPath();x.arc(390+p*100,56,4,0,7);x.fill();}}else{T(x,'no signal',440,60,'#9e9e9e',14,'center');}
+ // legend
+ box(x,10,360,500,52,'#fff','#ddd',10);
+ x.strokeStyle='#6a1b9a';x.lineWidth=2;x.beginPath();x.moveTo(26,392);x.lineTo(26,378);x.stroke();T(x,'healthy hair cell',36,390,'#6a1b9a',13);
+ x.strokeStyle='#9e9e9e';x.beginPath();x.moveTo(170,390);x.lineTo(184,388);x.stroke();T(x,'damaged hair cell',192,390,'#757575',13);
+ T(x,'Cells for the highest notes are usually the first to deteriorate.',26,406,'#333',12);
+ $('hearTxt').innerHTML=heard?'<span class="win">The hair cells for this sound are healthy. They transmit a signal to the brain: the listener hears it!</span>':'<span style="color:#c62828">The hair cells for this sound have deteriorated. No signal: this listener does <b>not</b> hear it. Human hair cells do not grow back.</span>';
+};
+
+window.__test={0:()=>{$('f2').value=115;},1:()=>{for(let i=0;i<500;i++)DRAW.t2();},2:()=>{$('mosq').click();$('age').value=65;}};
+window.__extra=[()=>{document.querySelector('[data-t=t1]').click();$('f2').value=330;$('f2').oninput();$('tape').click();$('play').click();},()=>{document.querySelector('[data-t=t2]').click();$('tB').click();},()=>{document.querySelector('[data-t=t3]').click();$('mosq').click();$('age').value=5;}];
+loop();
+</script>
+</body>
+</html>
