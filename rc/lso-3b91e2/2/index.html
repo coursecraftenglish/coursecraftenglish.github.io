@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See It Move · Day 2 · 200 Eyes and a Colour Scanner · Older Group</title>
+<meta name="claude:search" content="An interactive science explainer for students aged 11 to 14 about eyes. Change the size and speed of dots on a screen and watch a scallop decide whether to open, switch a scallop eye's curved mirror of square crystals on and off and compare it with messy lab-grown crystals, and test the barcode idea of mantis shrimp colour vision against two real experiments. Animated light rays on an ocean-blue and coral background.">
+<style>
+:root{--mag:#d9472f;--acc2:#0b6e99;--soft:#fff1ee;--tagbg:#ff6f61;--tagfg:#fff;--ink:#1d1b2b;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#0a6a96,#0a3d62 60%,#062844);color:var(--ink);min-height:100vh}
+header{color:#fff;padding:18px 20px 8px;text-align:center}
+header .tag{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;border-radius:20px;padding:4px 14px;font-size:14px;letter-spacing:.5px}
+header h1{margin:8px 0 2px;font-size:clamp(24px,5vw,38px)}
+header p{margin:0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 10px}
+.tabs button{border:0;border-radius:22px;padding:10px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:#ffffff33;color:#fff}
+.tabs button.on{background:#fff;color:var(--mag)}
+main{max-width:980px;margin:0 auto;padding:0 12px 30px}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 10px 30px #0004;display:none}
+.card.on{display:block}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.row>*{flex:1 1 320px;min-width:0}
+h2{margin:0 0 6px;color:var(--mag)}
+.say{background:var(--soft);border-left:6px solid var(--mag);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.say b{color:var(--mag)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.btns button{border:0;border-radius:14px;padding:9px 14px;font:800 15px inherit;font-family:inherit;cursor:pointer;color:#fff;background:var(--acc2)}
+.btns button.sel{outline:3px solid var(--mag);outline-offset:2px}
+.btns button:disabled{opacity:.45;cursor:not-allowed}
+canvas,svg{width:100%;height:auto;display:block;border-radius:16px;background:#f7f7fb}
+label.sl{display:block;font-weight:800;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--mag);height:28px}
+.swatch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:8px 0}
+.swatch i{width:44px;height:44px;border-radius:50%;display:inline-block;border:3px solid #fff;box-shadow:0 0 0 2px #ccc;flex:none}
+.readout{font-weight:800;font-size:18px;margin:8px 0}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.challenge{margin-top:10px;padding:10px 14px;border-radius:12px;background:#fff8e1;border:2px dashed #f0b429;font-weight:700}
+.note{font-size:14px;opacity:.8;margin-top:8px}
+.win{color:#1b8a3a}
+footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:10px}
+@media (max-width:700px){.row>canvas,.row>.vis{order:-1;position:sticky;top:4px;z-index:3;box-shadow:0 6px 14px #0003}.row>.vis{background:#fff;border-radius:16px}}
+.ticks{position:relative;height:18px;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child:not(:first-child){transform:translateX(-70%)}
+
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">DAY 2 · SEE IT MOVE</span>
+  <h1>200 Eyes and a Colour Scanner</h1>
+  <p>Show a scallop some television. Bounce light off a crystal mirror. Test the barcode idea.</p>
+</header>
+<div class="tabs">
+  <button data-t="t1" class="on">1 · Scallop TV</button>
+  <button data-t="t2">2 · The crystal mirror</button>
+  <button data-t="t3">3 · Compare or barcode?</button>
+</div>
+<main>
+
+<!-- TAB 1 : paragraphs 0-1 -->
+<section class="card on" id="t1">
+  <div class="row">
+    <div>
+      <h2>A scallop watches television</h2>
+      <div class="say">A scallop has up to <b>200 eyes</b> around the edge of its body. Scientists believed they existed mainly to spot approaching <b>enemies</b>. In an experiment published in <b>2008</b>, a scallop watched dots drift by on a screen. When the dots were <b>large and slow</b>, it was more likely to open up. It may also use its eyes to <b>assess</b> whether the water is worth filtering.</div>
+      <label class="sl">Size of the dots: <span id="szV"></span></label>
+      <input type="range" id="sz" min="0" max="100" value="20">
+      <div class="ends"><span>small</span><span>large</span></div>
+      <label class="sl">Speed of the dots: <span id="spV"></span></label>
+      <input type="range" id="sp" min="0" max="100" value="80">
+      <div class="ends"><span>slow</span><span>fast</span></div>
+      <div class="readout" id="tvTxt"></div>
+      <div class="challenge" id="ch1">Challenge: make the scallop open up, <b>as if dinner were on its way</b>.<br><span style="font-weight:600">Scallops never hunt. They filter tiny pieces of food out of the water.</span></div>
+    </div>
+    <canvas id="c1" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 2 : paragraph 2 -->
+<section class="card" id="t2">
+  <div class="row">
+    <div>
+      <h2>The scallop's crystal mirror</h2>
+      <div class="say">Each eye is only about <b>a millimetre</b> wide, yet it is astonishingly <b>sophisticated</b>. The scallop's <b>lens</b> is too weak to focus light, so a <b>curved mirror</b> at the back does the work. In <b>2017</b>, an electron microscope showed that the mirror is made of <b>millions of crystals</b>. Each is an almost perfect <b>square</b>, edge to edge like a chessboard.</div>
+      <div class="btns"><button id="mOn" class="sel">Mirror ON</button><button id="mOff">Mirror OFF: lens only</button></div>
+      <label class="sl">Move the starfish:</label>
+      <input type="range" id="ang" min="-32" max="32" value="0">
+      <div class="ends"><span>from one side</span><span>in front</span><span>from the other side</span></div>
+      <div class="btns"><button id="zS" class="sel" style="background:#455a64">Zoom: scallop crystals</button><button id="zL" style="background:#455a64">Zoom: crystals grown in a lab</button></div>
+      <div class="readout" id="mirTxt"></div>
+      <div class="challenge">Think: crystals of the same substance grown in a laboratory do not form neat squares. What does that tell you about the scallop?</div>
+    </div>
+    <canvas id="c2" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 3 : paragraphs 4-5 -->
+<section class="card" id="t3">
+  <div class="row">
+    <div>
+      <h2>Mantis shrimp: compare or barcode?</h2>
+      <div class="btns"><button id="eA" class="sel">2014 test: two colours</button><button id="eB">Eight years later: pale colour vs grey</button></div>
+      <div class="say">We tell colours apart by <b>comparing</b> signals from <b>3 kinds</b> of colour cell. Some mantis shrimps have <b>12</b>. In <b>2014</b>, the shrimps started to fail while the difference was still obvious to a human. One idea: the shrimp reads the whole pattern in one step, like a supermarket till reads a <b>barcode</b>. It would <b>sacrifice</b> some <b>accuracy</b> for speed. Its punch can be over in <b>three thousandths of a second</b>.</div>
+      <div id="ctlA">
+        <label class="sl">How different are the two colours?</label>
+        <input type="range" id="diff" min="1" max="40" value="30">
+        <div class="ends"><span>almost the same</span><span>very different</span></div>
+        <div class="btns"><button id="race">Race! Who answers first?</button></div>
+      </div>
+      <div class="challenge" id="ch3">Challenge: make the colours so alike that the <b>shrimp fails</b>, but <b>you</b> can still tell them apart. Twelve loses to three!</div>
+    </div>
+    <canvas id="c3" width="520" height="440"></canvas>
+  </div>
+</section>
+</main>
+<footer><span class="brand">Teacher Omar's Discovery Camp · Winter 2027 · <span class="grp">Older Group</span></span><br>The Secret of Light &amp; Sound</footer>
+
+<script>
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();}}
+const $=id=>document.getElementById(id);
+let TAB='t1';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===b.dataset.t));
+  TAB=b.dataset.t;
+});
+function wl2rgb(w){let r=0,g=0,b=0;
+ if(w>=380&&w<440){r=-(w-440)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=-(w-510)/20}
+ else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=-(w-645)/65}else if(w<=780){r=1}
+ let f=1; if(w>700)f=.3+.7*(780-w)/80; if(w<420)f=.3+.7*(w-380)/40;
+ return [r,g,b].map(v=>Math.round(255*Math.pow(Math.max(0,v*f),.8)));}
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+const FONT='Nunito,"Trebuchet MS",sans-serif';
+function T(x,s,X,Y,col='#333',size=15,align='left',weight='bold'){x.fillStyle=col;x.font=`${weight} ${size}px ${FONT}`;x.textAlign=align;x.fillText(s,X,Y);x.textAlign='left';}
+function arrowHead(x,x1,y1,x2,y2,col,s=10){const a=Math.atan2(y2-y1,x2-x1);x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-.45),y2-s*Math.sin(a-.45));x.lineTo(x2-s*Math.cos(a+.45),y2-s*Math.sin(a+.45));x.closePath();x.fill();}
+function arrow(x,x1,y1,x2,y2,col,w=3,s=10){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();arrowHead(x,x1,y1,x2,y2,col,s);}
+function box(x,X,Y,W,H,fill='#fff',stroke='#ccc',r=14){x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=2;x.beginPath();x.roundRect(X,Y,W,H,r);x.fill();x.stroke();}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DRAW={};let FRAME=0;
+function loop(){FRAME++;const f=DRAW[TAB];if(f)f();requestAnimationFrame(loop);}
+
+// ================= TAB 1: scallop TV
+let gape=0.1,tv=0;
+const DOTS=[...Array(7)].map((_,i)=>({x:(i*0.37)%1,y:0.15+((i*0.53)%1)*0.7}));
+DRAW.t1=function(){const x=$('c1').getContext('2d');x.clearRect(0,0,520,420);tv++;
+ const s=+$('sz').value/100,v=+$('sp').value/100;
+ const like=clamp(0.08+0.92*s*(1-v),0,1); // picture of the idea: large + slow = more likely to open
+ gape+=(like-gape)*0.03;
+ // tank
+ const wg=x.createLinearGradient(0,40,0,340);wg.addColorStop(0,'#b3e5fc');wg.addColorStop(1,'#4fc3f7');
+ x.fillStyle=wg;x.fillRect(14,40,290,300);x.strokeStyle='#90a4ae';x.lineWidth=4;x.strokeRect(14,40,290,300);
+ x.fillStyle='#e0c58f';x.fillRect(16,312,286,26);
+ T(x,'tank',30,62,'#01579b',13);
+ // water flow
+ for(let k=0;k<4;k++){const fx=((tv*0.8+k*80)%300)+14;x.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=2;x.beginPath();x.moveTo(fx,90+k*14);x.lineTo(fx+30,90+k*14);x.stroke();arrowHead(x,fx,90+k*14,fx+30,90+k*14,'rgba(255,255,255,.8)',6);}
+ T(x,'water flows gently past',170,150,'#01579b',12,'center');
+ // holder
+ x.fillStyle='#78909c';x.fillRect(60,170,10,120);x.fillRect(60,280,50,10);T(x,'fixed in place',66,164,'#37474f',12,'center');
+ // scallop: bottom shell + top shell hinged at left
+ const H={x:100,y:270},ang=gape*0.55;
+ const shellPath=(up)=>{x.beginPath();x.moveTo(0,0);x.ellipse(80,0,80,up?44:38,0,Math.PI,up?2*Math.PI:0,!up);x.closePath();};
+ x.save();x.translate(H.x,H.y);x.fillStyle='#ffcc80';x.strokeStyle='#e65100';x.lineWidth=2.5;
+ shellPath(false);x.fill();x.stroke();
+ // mantle edge with eyes (visible when open)
+ x.save();x.rotate(-ang/2);for(let k=1;k<=16;k++){const px=k*9.5;x.fillStyle='#0d47a1';x.beginPath();x.arc(px,-2,2.6,0,7);x.fill();}x.restore();
+ x.rotate(-ang);x.fillStyle='#ffb74d';shellPath(true);x.fill();x.stroke();
+ for(let k=0;k<6;k++){const a=Math.PI*(1.15+k*0.14);x.beginPath();x.moveTo(0,0);x.lineTo(80+Math.cos(a)*78,Math.sin(a)*42);x.stroke();}
+ x.restore();
+ T(x,'scallop',180,306,'#bf360c',13,'center');
+ // TV screen
+ box(x,320,60,190,150,'#263238','#111',12);x.fillStyle='#0d1b2a';x.fillRect(332,72,166,126);
+ const r=3+s*12,spd=0.6+v*5;
+ x.save();x.beginPath();x.rect(332,72,166,126);x.clip();
+ DOTS.forEach(d=>{d.x+=spd/166;if(d.x>1.1)d.x-=1.2;x.fillStyle='#c5e1a5';x.beginPath();x.arc(332+d.x*166,72+d.y*126,r,0,7);x.fill();});x.restore();
+ x.fillStyle='#455a64';x.fillRect(405,210,20,16);x.fillRect(380,226,70,6);
+ T(x,'a screen beside the tank',415,250,'#333',12,'center');
+ // eyes looking
+ x.strokeStyle='rgba(13,71,161,.35)';x.setLineDash([4,5]);x.lineWidth=1.5;x.beginPath();x.moveTo(250,250);x.lineTo(330,140);x.stroke();x.setLineDash([]);
+ // meter
+ box(x,10,352,500,60,'#fff','#ddd',10);T(x,'How likely is the scallop to open up?',22,372,'#333',13);
+ x.fillStyle='#eee';x.fillRect(22,382,476,16);x.fillStyle=like>0.55?'#43a047':'#ff8a65';x.fillRect(22,382,476*like,16);
+ T(x,'less likely',22,410,'#777',11);T(x,'more likely',498,410,'#777',11,'right');
+ $('szV').textContent=s<0.35?'small':s<0.7?'medium':'large';$('spV').textContent=v<0.35?'slow':v<0.7?'medium':'fast';
+ const open=like>0.55;
+ $('tvTxt').innerHTML=open?'Large, slow dots: <b>like specks of food</b>. The scallop opens up.':'The scallop stays mostly closed.';
+ $('ch1').innerHTML=open?'<span class="win">It opened! The scallop seems to assess whether the water is worth filtering.</span><br><span style="font-weight:600">Scallops never hunt. They filter tiny pieces of food out of the water.</span>':'Challenge: make the scallop open up, <b>as if dinner were on its way</b>.<br><span style="font-weight:600">Scallops never hunt. They filter tiny pieces of food out of the water.</span>';
+};
+// ================= TAB 2: scallop mirror eye
+const C2={x:270,y:200},R2=150,LX2=C2.x-108,angS=$('ang');let tw=0,mirror=true,labZ=false;
+$('mOn').onclick=()=>{mirror=true;$('mOn').classList.add('sel');$('mOff').classList.remove('sel')};
+$('mOff').onclick=()=>{mirror=false;$('mOff').classList.add('sel');$('mOn').classList.remove('sel')};
+$('zS').onclick=()=>{labZ=false;$('zS').classList.add('sel');$('zL').classList.remove('sel')};
+$('zL').onclick=()=>{labZ=true;$('zL').classList.add('sel');$('zS').classList.remove('sel')};
+function starfish(x,X,Y,s,rot){x.save();x.translate(X,Y);x.rotate(rot);x.fillStyle='#ff7043';x.strokeStyle='#bf360c';x.lineWidth=2;x.beginPath();
+ for(let k=0;k<10;k++){const a=k/10*Math.PI*2-Math.PI/2,rr=k%2?s*0.42:s;x.lineTo(Math.cos(a)*rr,Math.sin(a)*rr);}x.closePath();x.fill();x.stroke();x.restore();}
+const LAB=[...Array(30)].map((_,i)=>({x:(i%10)*26+((i*7)%9),y:Math.floor(i/10)*22+((i*5)%7),w:8+((i*13)%14),h:6+((i*11)%12),r:((i*37)%10)/10}));
+DRAW.t2=function(){const x=$('c2').getContext('2d');x.clearRect(0,0,520,420);tw+=0.03;
+ const th=(+angS.value)*Math.PI/180,d={x:Math.cos(th),y:Math.sin(th)},n={x:-d.y,y:d.x};
+ // eye body
+ x.fillStyle='#e3f2fd';x.strokeStyle='#90caf9';x.lineWidth=2;x.beginPath();x.arc(C2.x,C2.y,R2+8,-1.05,1.05);x.lineTo(C2.x-80,C2.y+80);x.quadraticCurveTo(C2.x-140,C2.y,C2.x-80,C2.y-80);x.closePath();x.fill();x.stroke();
+ // seeing cells
+ const rf=0.52;x.strokeStyle='#ab47bc';x.globalAlpha=.35;x.lineWidth=12;x.beginPath();x.arc(C2.x,C2.y,R2*rf,-0.75,0.75);x.stroke();x.globalAlpha=1;
+ for(let k=-9;k<=9;k++){const a=k*0.08;x.fillStyle='#ab47bc';x.beginPath();x.arc(C2.x+R2*rf*Math.cos(a),C2.y+R2*rf*Math.sin(a),2.6,0,7);x.fill();}
+ // mirror tiles
+ for(let k=-18;k<=18;k++){const a=k*0.056;const mx=C2.x+R2*Math.cos(a),my=C2.y+R2*Math.sin(a);x.save();x.translate(mx,my);x.rotate(a);x.globalAlpha=mirror?1:0.25;
+   x.fillStyle=k%2?'#cfd8dc':'#eceff1';x.strokeStyle='#78909c';x.lineWidth=1;x.fillRect(0,-4.6,9,9.2);x.strokeRect(0,-4.6,9,9.2);x.restore();}
+ x.globalAlpha=1;
+ // weak lens
+ x.fillStyle='rgba(129,212,250,.5)';x.strokeStyle='#0288d1';x.lineWidth=2;x.beginPath();x.ellipse(LX2,C2.y,9,40,0,0,7);x.fill();x.stroke();
+ // rays
+ const F={x:C2.x+R2*rf*d.x,y:C2.y+R2*rf*d.y};
+ for(let o=-32;o<=32;o+=16){const P0={x:LX2+o*n.x-140*d.x,y:C2.y+o*n.y-140*d.y};
+   const dx=P0.x-C2.x,dy=P0.y-C2.y,b=dx*d.x+dy*d.y,cc=dx*dx+dy*dy-R2*R2;const t=-b+Math.sqrt(b*b-cc);
+   const Hh={x:P0.x+t*d.x,y:P0.y+t*d.y};
+   if(mirror){x.strokeStyle='rgba(255,179,0,.9)';x.lineWidth=2.5;x.beginPath();x.moveTo(P0.x,P0.y);x.lineTo(Hh.x,Hh.y);x.stroke();
+     x.strokeStyle='rgba(255,111,0,.95)';x.beginPath();x.moveTo(Hh.x,Hh.y);x.lineTo(F.x,F.y);x.stroke();arrowHead(x,Hh.x,Hh.y,(Hh.x+F.x)/2,(Hh.y+F.y)/2,'#ff6f00',8);}
+   else{const bend=-o*0.0009; // weak lens: hardly bends the light
+     const d2={x:d.x-bend*n.x*0,y:d.y},end={x:P0.x+(t+60)*d.x+o*0.12*n.x,y:P0.y+(t+60)*d.y+o*0.12*n.y};
+     x.strokeStyle='rgba(255,179,0,.8)';x.lineWidth=2.5;x.beginPath();x.moveTo(P0.x,P0.y);x.lineTo(end.x,end.y);x.stroke();}}
+ if(mirror){x.fillStyle='#fff59d';x.strokeStyle='#ff6f00';x.lineWidth=2;x.beginPath();x.arc(F.x,F.y,6+Math.sin(tw*5),0,7);x.fill();x.stroke();}
+ starfish(x,LX2-160*d.x,C2.y-160*d.y,20,tw*0.3);
+ T(x,'weak lens',LX2,C2.y+60,'#0277bd',13,'center');T(x,'seeing cells',C2.x+50,C2.y+100,'#7b1fa2',13,'center');
+ T(x,'curved mirror',C2.x+128,C2.y-150,mirror?'#455a64':'#b0bec5',14,'center');T(x,mirror?'(square crystals)':'(switched off)',C2.x+128,C2.y-135,'#607d8b',12,'center');
+ // zoom
+ box(x,8,330,320,84,'#fff','#ccc',10);T(x,labZ?'ZOOM: crystals grown in a laboratory':'ZOOM: the scallop\u2019s mirror crystals',18,348,'#333',12);
+ x.save();x.beginPath();x.rect(14,354,308,56);x.clip();
+ if(!labZ){for(let r=0;r<5;r++)for(let k=0;k<30;k++){x.fillStyle=(r+k)%2?'#b0bec5':'#eceff1';x.strokeStyle='#78909c';x.lineWidth=1;x.fillRect(18+k*11,356+r*11,11,11);x.strokeRect(18+k*11,356+r*11,11,11);}}
+ else{LAB.forEach(c=>{x.save();x.translate(22+c.x,360+c.y);x.rotate(c.r*2);x.fillStyle='#cfd8dc';x.strokeStyle='#78909c';x.beginPath();x.moveTo(0,0);x.lineTo(c.w,c.h*0.3);x.lineTo(c.w*0.7,c.h);x.lineTo(-c.w*0.2,c.h*0.8);x.closePath();x.fill();x.stroke();x.restore();});}
+ x.restore();
+ // mini scallop
+ x.save();x.translate(438,340);x.fillStyle='#ffe0b2';x.strokeStyle='#e65100';x.lineWidth=2;x.beginPath();x.arc(0,8,38,Math.PI*1.05,Math.PI*1.95);x.lineTo(0,34);x.closePath();x.fill();x.stroke();
+ for(let k=0;k<14;k++){const a=Math.PI*(1.05+k*0.065);x.fillStyle='#1565c0';x.beginPath();x.arc(Math.cos(a)*42,10+Math.sin(a)*42,2.8,0,7);x.fill();}
+ x.restore();T(x,'up to 200 eyes,',438,392,'#0d47a1',13,'center');T(x,'each about a',438,405,'#0d47a1',11,'center');T(x,'millimetre wide',438,417,'#0d47a1',11,'center');
+ $('mirTxt').innerHTML=mirror?'The curved mirror reflects the light to a <b>sharp point</b> on the seeing cells.':'Lens only: the light passes through and is <b>not focused</b>. The lens is too weak.';
+};
+// ================= TAB 3: compare vs barcode
+const diffS=$('diff');const WA=510;let raceT=-1,expB=false;
+$('eA').onclick=()=>{expB=false;$('eA').classList.add('sel');$('eB').classList.remove('sel');$('ctlA').style.display='';};
+$('eB').onclick=()=>{expB=true;$('eB').classList.add('sel');$('eA').classList.remove('sel');$('ctlA').style.display='none';raceT=-1;};
+const g=(w,c,s)=>Math.exp(-((w-c)**2)/(2*s*s));
+const bin=w=>Math.floor((w-400)/25);
+const HUM=[[440,30,'#1e88e5'],[535,40,'#43a047'],[565,45,'#e53935']];
+$('race').onclick=()=>{raceT=0};
+DRAW.t3=function(){const x=$('c3').getContext('2d');x.clearRect(0,0,520,440);
+ const d=+diffS.value,WB=WA+d;
+ const humanOK=expB?true:d>=2, barOK=expB?false:bin(WB)!==bin(WA);
+ T(x,expB?'Grey':'Colour A',150,26,'#333',14,'center');T(x,expB?'Very pale colour':'Colour B',370,26,'#333',14,'center');
+ if(expB){x.fillStyle='#bdbdbd';x.strokeStyle='#fff';x.lineWidth=4;x.beginPath();x.roundRect(60,34,180,46,14);x.fill();x.stroke();x.fillStyle='#c9bdd8';x.beginPath();x.roundRect(280,34,180,46,14);x.fill();x.stroke();}
+ else [[150,WA],[370,WB]].forEach(([X,w])=>{x.fillStyle=rgb(wl2rgb(w));x.strokeStyle='#fff';x.lineWidth=4;x.beginPath();x.roundRect(X-90,34,180,46,14);x.fill();x.stroke();});
+ // HUMAN
+ box(x,8,92,248,250,'#fff','#ddd');T(x,'YOU: 3 kinds of colour cell',132,114,'#333',14,'center');
+ const humBars=(w,X,grey,pale)=>HUM.forEach(([cw,s,col],i)=>{const h=grey?70:pale?(i===0?84:i===1?66:72):g(w,cw,s)*130;x.fillStyle=col;x.fillRect(X+i*26,310-h,20,h);});
+ humBars(WA,30,expB,false);humBars(WB,140,false,expB);T(x,'A',68,326,'#555',14,'center');T(x,'B',178,326,'#555',14,'center');
+ x.strokeStyle='#999';x.beginPath();x.moveTo(20,310);x.lineTo(244,310);x.stroke();
+ T(x,'compare the signals',132,140,'#6d4c41',13,'center');arrow(x,100,150,160,150,'#8d6e63',2,7);arrowHead(x,160,150,100,150,'#8d6e63',7);
+ // SHRIMP
+ box(x,264,92,248,250,'#fff','#ddd');T(x,'MANTIS SHRIMP: 12 kinds',388,114,'#333',14,'center');
+ [[WA,170,expB?'g':''],[WB,250,expB?'p':'']].forEach(([w,Y,k],j)=>{T(x,j?'B':'A',280,Y+6,'#555',14);
+   for(let q=0;q<12;q++){const cx=304+q*17;let on,col;
+     if(k){on=true;col=k==='p'&&q===4?'#b39ddb':'#d6d6d6';}else{on=q===bin(w);col=on?rgb(wl2rgb(412+q*25)):'#e0e0e0';}
+     x.fillStyle=col;x.beginPath();x.arc(cx,Y,7,0,7);x.fill();if(!k&&on){x.strokeStyle='#333';x.lineWidth=2;x.stroke();}}});
+ T(x,'the barcode idea: the whole',388,206,'#6d4c41',13,'center');T(x,'pattern is read in one step',388,222,'#6d4c41',13,'center');
+ const v=(ok,X,txt)=>{x.fillStyle=ok?'#e8f5e9':'#ffebee';x.beginPath();x.roundRect(X,286,232,46,10);x.fill();T(x,txt,X+116,315,ok?'#1b8a3a':'#c62828',expB&&X>200?13:16,'center');};
+ v(humanOK,16,humanOK?'✓ "They are different!"':'✗ "They look the same."');
+ v(barOK,272,expB?'✗ Barcode predicts: "the same"':barOK?'✓ "They are different!"':'✗ "They look the same."');
+ box(x,8,352,504,80,'#fafafa','#ddd');
+ if(expB){T(x,'What really happened:',20,374,'#333',14);
+   T(x,'The shrimp easily told very pale colours from grey.',20,398,'#1b8a3a',14);
+   T(x,'So a simple barcode system cannot be the whole answer.',20,420,'#c62828',14);}
+ else{T(x,'Who answers first? (a picture of the idea, not real times)',20,374,'#333',13);
+   if(raceT>=0)raceT+=1/90;const p=raceT<0?1:raceT;const hp=clamp(p/1.0,0,1),sp=clamp(p/0.25,0,1);
+   x.fillStyle='#e0e0e0';x.fillRect(80,384,190,14);x.fillRect(80,408,190,14);
+   x.fillStyle='#5c6bc0';x.fillRect(80,384,190*hp,14);x.fillStyle='#ff7043';x.fillRect(80,408,190*sp,14);
+   T(x,'you',20,396,'#3949ab',13);T(x,'shrimp',20,420,'#e64a19',13);
+   T(x,hp>=1?'slower, more accurate':'comparing...',280,396,'#3949ab',13);T(x,sp>=1?'faster, less accurate':'reading the barcode...',280,420,'#e64a19',13);
+   if(raceT>1.4)raceT=-1;}
+ $('ch3').innerHTML=expB?'Think: design an experiment to test the barcode idea. What result would make you give the idea up?':(humanOK&&!barOK)?'<span class="win">Yes! You can still tell them apart, but the shrimp cannot. Twelve had lost to three, just as in the 2014 test.</span>':'Challenge: make the colours so alike that the <b>shrimp fails</b>, but <b>you</b> can still tell them apart. Twelve loses to three!';
+};
+window.__test={0:()=>{$('sz').value=95;$('sp').value=5;},1:()=>{$('ang').value=24;$('zL').click();},2:()=>{$('diff').value=8;$('race').click();}};
+window.__extra=[()=>{document.querySelector('[data-t=t2]').click();$('mOff').click();$('zS').click();},()=>{document.querySelector('[data-t=t3]').click();$('eB').click();}];
+loop();
+</script>
+</body>
+</html>
