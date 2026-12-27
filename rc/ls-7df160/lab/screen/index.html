@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Water-Drop Microscope · Teacher Omar's Discovery Camp</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:"Nunito","Trebuchet MS","Segoe UI",system-ui,sans-serif;background:linear-gradient(160deg,#0b6e99,#0a3d62 60%,#062743);color:#fff;-webkit-tap-highlight-color:transparent}
+header{text-align:center;padding:20px 14px 6px}.tag{display:inline-block;background:#fff;color:#0a3d62;font-weight:900;border-radius:999px;padding:6px 16px;font-size:13px}
+h1{font-size:clamp(28px,7vw,44px);margin:10px 0 4px}header p{max-width:560px;margin:0 auto;font-size:17px}
+main{max-width:560px;margin:0 auto;padding:12px}
+.warn{background:#fff4cc;color:#3a2a00;border:3px solid #f5b400;border-radius:16px;padding:10px 14px;font-weight:800;margin:10px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{font:inherit;font-weight:900;font-size:22px;border:0;border-radius:20px;height:110px;cursor:pointer;box-shadow:0 6px 0 #0004;color:#222}
+#full{position:fixed;inset:0;z-index:10;display:none;align-items:flex-end;justify-content:center}
+#full span{margin-bottom:24px;background:#0008;color:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:15px}
+p.small{font-size:14px;opacity:.85}
+footer{text-align:center;opacity:.8;font-size:13px;padding:10px 0 24px}
+</style></head><body>
+<header><span class="tag">DAY 2 · LAB · 200 Eyes and a Colour Scanner</span><h1>The Water-Drop Microscope</h1>
+<p>Workbook page 7. Tap a colour to fill the whole screen. Put ONE tiny drop of water on the screen and look very closely.</p></header>
+<main>
+<div class="warn">⚠️ Use a drop no bigger than a grain of rice. Wipe the screen dry afterwards.</div>
+<div class="grid">
+<button style="background:#fff" data-c="#ffffff">White</button>
+<button style="background:#ffff00" data-c="#ffff00">Yellow</button>
+<button style="background:#00ffff" data-c="#00ffff">Light blue</button>
+<button style="background:#ff00ff" data-c="#ff00ff">Pink</button>
+</div>
+<p class="small">Tips: double-tap the colour screen (or press ✕) to come back here. Turn night mode / eye-comfort mode OFF. Turn the brightness up. An older phone or tablet shows the dots more clearly. If the drop spreads out flat, dry the screen and try a smaller drop.</p>
+</main>
+<div id="full"><button id="back" style="position:absolute;top:12px;right:12px;height:auto;font-size:15px;padding:8px 14px;border-radius:999px;background:#0007;color:#fff;box-shadow:none">✕ Back</button><span>Double-tap or press ✕ to go back</span></div>
+<footer>Teacher Omar's Discovery Camp · Winter 2027 · The Secret of Light &amp; Sound</footer>
+<script>
+const full=document.getElementById('full');
+document.querySelectorAll('button[data-c]').forEach(b=>b.addEventListener('click',()=>{full.style.background=b.dataset.c;full.style.display='flex';
+ try{(document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen||function(){}).call(document.documentElement)}catch(e){}
+ setTimeout(()=>{const s=full.querySelector('span');s.style.opacity=0;s.style.transition='opacity 1s'},1500);}));
+function back(){full.style.display='none';full.querySelector('span').style.opacity=1;try{document.exitFullscreen&&document.fullscreenElement&&document.exitFullscreen()}catch(e){}}
+full.addEventListener('dblclick',back);document.getElementById('back').addEventListener('click',e=>{e.stopPropagation();back();});
+</script></body></html>
