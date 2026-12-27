@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Old Are Your Ears? · Teacher Omar's Discovery Camp</title>
+<style>
+*{box-sizing:border-box}
+html{min-height:100%;background:linear-gradient(160deg,#f57c00,#8e3b8f 55%,#3b1d4f);background-color:#1d1b2b}
+body{margin:0;font-family:"Nunito","Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#1d1b2b;-webkit-tap-highlight-color:transparent}
+header{text-align:center;color:#fff;padding:22px 16px 6px}
+.tag{display:inline-block;background:#fff;color:#3b1d4f;font-weight:900;border-radius:999px;padding:6px 16px;font-size:13px}
+h1{font-size:clamp(28px,7vw,46px);margin:10px 0 4px;text-shadow:0 3px 0 #0003}
+header p{margin:0 auto;max-width:560px;font-size:17px;opacity:.95}
+main{max-width:600px;margin:0 auto;padding:14px}
+.card{background:#fff;border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 10px 26px #0005}
+.card h2{margin:0 0 8px;font-size:20px;color:#7b2fa0}
+.warn{background:#fff4cc;border:3px solid #f5b400;border-radius:16px;padding:10px 14px;font-weight:800;font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+button{font:inherit;font-weight:900;font-size:19px;border:0;border-radius:16px;padding:14px 10px;cursor:pointer;flex:1 1 140px;background:#efeaf7;color:#2b2140;box-shadow:0 4px 0 #0002}
+button.on{background:#7b2fa0;color:#fff;box-shadow:0 0 0 4px #fff,0 0 0 8px #7b2fa0}
+button.stop{background:#e53935;color:#fff}
+label{font-weight:800}
+input[type=range]{width:100%;height:34px}
+.big{font-size:44px;font-weight:900;text-align:center;color:#7b2fa0;margin:6px 0}
+.small{font-size:14px;opacity:.75}
+footer{text-align:center;color:#fff;opacity:.8;font-size:13px;padding:10px 0 24px}
+</style></head><body>
+<header><span class="tag">DAY 4 · LAB · Secret Sounds</span><h1>How Old Are Your Ears?</h1><p>Workbook page 15. Wear headphones. Test yourself, then test a grown-up.</p></header>
+<main>
+<div class="warn">⚠️ Put on headphones. Start with the volume LOW. If a sound hurts, stop.</div>
+<div class="card"><h2>1. Set the volume</h2>
+<p>Tap the check sound. Make it quiet but clear, using this slider and the device's own buttons.</p>
+<div class="row"><button class="f" data-f="1000" data-s="2">Check sound (1,000 Hz)</button></div>
+<p><label for="vol">Volume</label><input id="vol" type="range" min="0" max="100" value="25"></p></div>
+<div class="card"><h2>2. Test each sound</h2>
+<p>The <b>listener closes their eyes</b>. The partner presses a button. The listener puts a hand up if they hear the sound. Mix in the <b>Trick</b> button: it plays nothing! Do NOT turn the volume up between sounds.</p>
+<div class="row">
+<button class="f" data-f="8000">8,000 Hz</button><button class="f" data-f="12000">12,000 Hz</button><button class="f" data-f="15000">15,000 Hz</button><button class="f" data-f="17400">17,400 Hz</button><button class="f" data-f="19000">19,000 Hz</button><button class="f" data-f="0">Trick (silent)</button></div>
+<p class="big" id="now">—</p>
+<div class="row"><button class="stop">Stop</button></div>
+<p class="small">iPhone: switch the silent switch OFF, or you will hear nothing. This is a game, not a medical test. Tip: some phone and laptop speakers cannot play the very highest sounds at all, so headphones give a fairer test. Older ears usually lose the highest sounds first, because tiny hair cells in the cochlea get damaged over the years.</p></div>
+</main>
+<footer>Teacher Omar's Discovery Camp · Winter 2027 · The Secret of Light &amp; Sound</footer>
+<script>
+let ctx,osc,gain,timer;
+function ac(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();}if(ctx.state==='suspended')ctx.resume();return ctx;}
+function vol(){return Math.pow(+document.getElementById('vol').value/100,2)*0.5;}
+function stop(){clearTimeout(timer);if(osc){const t=ctx.currentTime;gain.gain.cancelScheduledValues(t);gain.gain.setValueAtTime(gain.gain.value,t);gain.gain.linearRampToValueAtTime(0,t+0.08);const o=osc;setTimeout(()=>{try{o.stop()}catch(e){}},120);osc=null;}
+ document.querySelectorAll('button.f').forEach(b=>b.classList.remove('on'));const s=document.getElementById('now');if(s)s.textContent='—';}
+function play(f,btn,secs){stop();const c=ac();if(!f){if(btn)btn.classList.add('on');const s=document.getElementById('now');if(s)s.textContent='…';timer=setTimeout(stop,secs*1000);return;}osc=c.createOscillator();gain=c.createGain();osc.type='sine';osc.frequency.value=f;
+ gain.gain.setValueAtTime(0,c.currentTime);gain.gain.linearRampToValueAtTime(vol(),c.currentTime+0.15);osc.connect(gain).connect(c.destination);osc.start();
+ if(btn)btn.classList.add('on');const s=document.getElementById('now');if(s)s.textContent=f.toLocaleString('en-GB')+' Hz';
+ timer=setTimeout(stop,secs*1000);}
+document.getElementById('vol').addEventListener('input',()=>{if(osc&&gain)gain.gain.setTargetAtTime(vol(),ctx.currentTime,0.05);});
+document.querySelectorAll('button.f').forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('on')){stop();return;}play(+b.dataset.f,b,+b.dataset.s||3);}));
+document.querySelectorAll('button.stop').forEach(b=>b.addEventListener('click',stop));
+</script></body></html>
