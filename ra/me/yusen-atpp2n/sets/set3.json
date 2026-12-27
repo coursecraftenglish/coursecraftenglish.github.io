@@ -1,0 +1,1008 @@
+{
+ "id": "2026-12-27-vote",
+ "title": "Reading 9 · Vote!",
+ "book": "Wonders G3 Anthology (pgs. 146-165)",
+ "date": "2026-12-27",
+ "recording": "2026-12-27 Vote! (Wonders G3 L9, pgs. 146-165)",
+ "lesson": "Vote!, Reading 9",
+ "made": "2026-12-27",
+ "show": 8,
+ "words": [
+  "vote__verb",
+  "voters__noun",
+  "candidate__noun",
+  "campaign__noun",
+  "ballots__noun",
+  "political__adj",
+  "register__verb",
+  "estimate__verb"
+ ],
+ "why": {
+  "vote__verb": "vote: 2/3 (ctc=\"rote\", zip=\"walk\"); clip re-check missed it (7:55)",
+  "voters__noun": "voters: 3/3 (par=\"would\", ctc=\"would\", zip=\"would\"); clip re-check missed it (8:23)",
+  "candidate__noun": "candidate: 3/3 (par=\"guys\", ctc=\"guys\", zip=\"god\"); RESTART; clip re-check missed it (5:52)",
+  "campaign__noun": "campaign: 3/3 (par=\"cake\", ctc=\"ca\", zip=\"no\"); RESTART; clip re-check missed it (5:29)",
+  "ballots__noun": "ballots: 3/3 (par=\"pay\", ctc=\"fails\", zip=\"bathe\"); RESTART; clip re-check missed it (9:24)",
+  "political__adj": "political: 3/3 (par=\"during\", ctc=\"te\", zip=\"drewn\"); RESTART; clip re-check missed it (2:53)",
+  "register__verb": "register: 3/3 (par=\"restrict\", ctc=\"re\", zip=\"withstaff\"); clip re-check missed it (2:25)",
+  "estimate__verb": "estimate: 3/3 (par=\"they\", ctc=\"they\", zip=\"they\"); RESTART; clip re-check missed it (4:22)"
+ },
+ "queue": [
+  "place__noun",
+  "voting__verb",
+  "elected__verb",
+  "four__num",
+  "ask__verb",
+  "make__verb",
+  "away__adv",
+  "votes__noun",
+  "citizens__noun",
+  "space__noun",
+  "win__verb",
+  "help__verb",
+  "possible__adj",
+  "wrote__verb",
+  "rallies__noun"
+ ],
+ "sound": {
+  "id": "r54-v",
+  "row": 54,
+  "title": "The v sound",
+  "how": "Say a clear v, not w or b: give, move, live, leaves.",
+  "tip": "Top teeth on your bottom lip, voice on, it buzzes: vvv.",
+  "audio": "../../_lib/sounds/r54-v.mp3",
+  "big": "v",
+  "words": [
+   "vote__verb",
+   "voting__verb",
+   "voters__noun",
+   "votes__noun"
+  ],
+  "why": "pattern v on 4 doubted words: vote, voting, voters, votes"
+ },
+ "sentence": null,
+ "evidence": {
+  "vote__verb": "a/set3_s5.mp3",
+  "candidate__noun": "a/set3_s4.mp3",
+  "campaign__noun": "a/set3_s3.mp3",
+  "ballots__noun": "a/set3_s6.mp3",
+  "political__adj": "a/set3_s2.mp3",
+  "register__verb": "a/set3_s1.mp3",
+  "voters__noun": "a/set3_w_voters.mp3",
+  "estimate__verb": "a/set3_w_estimate.mp3",
+  "place__noun": "a/set3_q_place.mp3",
+  "voting__verb": "a/set3_q_voting.mp3",
+  "elected__verb": "a/set3_q_elected.mp3",
+  "four__num": "a/set3_q_four.mp3",
+  "ask__verb": "a/set3_q_ask.mp3",
+  "make__verb": "a/set3_q_make.mp3",
+  "away__adv": "a/set3_q_away.mp3",
+  "votes__noun": "a/set3_q_votes.mp3",
+  "citizens__noun": "a/set3_q_citizens.mp3",
+  "space__noun": "a/set3_q_space.mp3",
+  "win__verb": "a/set3_q_win.mp3",
+  "help__verb": "a/set3_q_help.mp3",
+  "possible__adj": "a/set3_q_possible.mp3",
+  "wrote__verb": "a/set3_q_wrote.mp3",
+  "rallies__noun": "a/set3_q_rallies.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "register",
+   "text": "If you want to vote, you need to register.",
+   "words": [
+    "If",
+    "you",
+    "want",
+    "to",
+    "vote,",
+    "you",
+    "need",
+    "to",
+    "register."
+   ],
+   "hl": [
+    [
+     8,
+     2,
+     8
+    ]
+   ],
+   "audio": "a/set3_m1.mp3",
+   "evidence": "a/set3_s1.mp3",
+   "evidence_span": [
+    141.01,
+    147.19
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "register__verb"
+   ],
+   "check": {
+    "words": [
+     "If",
+     "you",
+     "want",
+     "to",
+     "vote,",
+     "you",
+     "need",
+     "to",
+     "register."
+    ],
+    "ids": [
+     1002,
+     345,
+     765,
+     284,
+     3015,
+     11,
+     345,
+     761,
+     284,
+     7881,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "political",
+   "text": "Do you want to join a political party?",
+   "words": [
+    "Do",
+    "you",
+    "want",
+    "to",
+    "join",
+    "a",
+    "political",
+    "party?"
+   ],
+   "hl": [
+    [
+     6,
+     1,
+     6
+    ]
+   ],
+   "audio": "a/set3_m2.mp3",
+   "evidence": "a/set3_s2.mp3",
+   "evidence_span": [
+    167.39,
+    177.95
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "political__adj"
+   ],
+   "check": {
+    "words": [
+     "Do",
+     "you",
+     "want",
+     "to",
+     "join",
+     "a",
+     "political",
+     "party?"
+    ],
+    "ids": [
+     2141,
+     345,
+     765,
+     284,
+     4654,
+     257,
+     1964,
+     2151,
+     30
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "campaign",
+   "text": "You might want to donate a few dollars to your favorite candidate’s campaign.",
+   "words": [
+    "You",
+    "might",
+    "want",
+    "to",
+    "donate",
+    "a",
+    "few",
+    "dollars",
+    "to",
+    "your",
+    "favorite",
+    "candidate’s",
+    "campaign."
+   ],
+   "hl": [
+    [
+     12,
+     2,
+     8
+    ]
+   ],
+   "audio": "a/set3_m3.mp3",
+   "evidence": "a/set3_s3.mp3",
+   "evidence_span": [
+    319.47,
+    330.83
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "campaign__noun"
+   ],
+   "check": {
+    "words": [
+     "You",
+     "might",
+     "want",
+     "to",
+     "donate",
+     "a",
+     "few",
+     "dollars",
+     "to",
+     "your",
+     "favorite",
+     "candidate’s",
+     "campaign."
+    ],
+    "ids": [
+     921,
+     1244,
+     765,
+     284,
+     16565,
+     257,
+     1178,
+     5054,
+     284,
+     534,
+     4004,
+     4540,
+     338,
+     1923,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      13,
+      14
+     ]
+    ],
+    "ok": -4.46
+   }
+  },
+  {
+   "label": "candidate",
+   "text": "If you donate lots of money, maybe the candidate will listen to you more than to other voters.",
+   "words": [
+    "If",
+    "you",
+    "donate",
+    "lots",
+    "of",
+    "money,",
+    "maybe",
+    "the",
+    "candidate",
+    "will",
+    "listen",
+    "to",
+    "you",
+    "more",
+    "than",
+    "to",
+    "other",
+    "voters."
+   ],
+   "hl": [
+    [
+     8,
+     3,
+     9
+    ]
+   ],
+   "audio": "a/set3_m4.mp3",
+   "evidence": "a/set3_s4.mp3",
+   "evidence_span": [
+    346.85,
+    357.94
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "candidate__noun"
+   ],
+   "check": {
+    "words": [
+     "If",
+     "you",
+     "donate",
+     "lots",
+     "of",
+     "money,",
+     "maybe",
+     "the",
+     "candidate",
+     "will",
+     "listen",
+     "to",
+     "you",
+     "more",
+     "than",
+     "to",
+     "other",
+     "voters."
+    ],
+    "ids": [
+     1002,
+     345,
+     16565,
+     6041,
+     286,
+     1637,
+     11,
+     3863,
+     262,
+     4540,
+     481,
+     6004,
+     284,
+     345,
+     517,
+     621,
+     284,
+     584,
+     4446,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11
+     ],
+     [
+      12
+     ],
+     [
+      13
+     ],
+     [
+      14
+     ],
+     [
+      15
+     ],
+     [
+      16
+     ],
+     [
+      17
+     ],
+     [
+      18,
+      19
+     ]
+    ],
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "vote",
+   "text": "You can’t go back and vote again!",
+   "words": [
+    "You",
+    "can’t",
+    "go",
+    "back",
+    "and",
+    "vote",
+    "again!"
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set3_m5.mp3",
+   "evidence": "a/set3_s5.mp3",
+   "evidence_span": [
+    474.73,
+    477.14
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "vote__verb"
+   ],
+   "check": {
+    "words": [
+     "You",
+     "can’t",
+     "go",
+     "back",
+     "and",
+     "vote",
+     "again!"
+    ],
+    "ids": [
+     921,
+     460,
+     470,
+     467,
+     736,
+     290,
+     3015,
+     757,
+     0
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ]
+    ],
+    "alt": {
+     "ids": [
+      921,
+      460,
+      470,
+      467,
+      736,
+      290,
+      3015,
+      757,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ]
+    },
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 5,
+      "ids": [
+       921,
+       460,
+       470,
+       467,
+       736,
+       290,
+       5690,
+       757,
+       0
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 5,
+      "ids": [
+       921,
+       460,
+       470,
+       467,
+       736,
+       290,
+       7052,
+       757,
+       0
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     },
+     {
+      "i": 5,
+      "ids": [
+       921,
+       460,
+       470,
+       467,
+       736,
+       290,
+       3465,
+       757,
+       0
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "ballots",
+   "text": "Then it could take a few days or longer to carefully recount the ballots and find out who really won.",
+   "words": [
+    "Then",
+    "it",
+    "could",
+    "take",
+    "a",
+    "few",
+    "days",
+    "or",
+    "longer",
+    "to",
+    "carefully",
+    "recount",
+    "the",
+    "ballots",
+    "and",
+    "find",
+    "out",
+    "who",
+    "really",
+    "won."
+   ],
+   "hl": [
+    [
+     13,
+     2,
+     7
+    ]
+   ],
+   "audio": "a/set3_m6.mp3",
+   "evidence": "a/set3_s6.mp3",
+   "evidence_span": [
+    555.79,
+    567.92
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ballots__noun"
+   ],
+   "check": {
+    "words": [
+     "Then",
+     "it",
+     "could",
+     "take",
+     "a",
+     "few",
+     "days",
+     "or",
+     "longer",
+     "to",
+     "carefully",
+     "recount",
+     "the",
+     "ballots",
+     "and",
+     "find",
+     "out",
+     "who",
+     "really",
+     "won."
+    ],
+    "ids": [
+     3244,
+     340,
+     714,
+     1011,
+     257,
+     1178,
+     1528,
+     393,
+     2392,
+     284,
+     7773,
+     16369,
+     262,
+     20103,
+     290,
+     1064,
+     503,
+     508,
+     1107,
+     1839,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11
+     ],
+     [
+      12
+     ],
+     [
+      13
+     ],
+     [
+      14
+     ],
+     [
+      15
+     ],
+     [
+      16
+     ],
+     [
+      17
+     ],
+     [
+      18
+     ],
+     [
+      19,
+      20
+     ]
+    ],
+    "alt": {
+     "ids": [
+      3244,
+      11,
+      340,
+      714,
+      1011,
+      257,
+      1178,
+      1528,
+      393,
+      2392,
+      284,
+      7773,
+      16369,
+      262,
+      20103,
+      290,
+      1064,
+      503,
+      508,
+      1107,
+      1839,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20,
+       21
+      ]
+     ]
+    },
+    "ok": -2.5
+   }
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 173,
+  "sentence_only": [],
+  "check_page": "check-set3.html",
+  "old_words": []
+ }
+}

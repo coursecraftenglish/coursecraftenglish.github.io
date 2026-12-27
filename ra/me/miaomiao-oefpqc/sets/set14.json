@@ -1,0 +1,1310 @@
+{
+ "id": "2026-12-27-castle-on-hester-street",
+ "title": "Reading 8 · The Castle on Hester Street",
+ "book": "Wonders G3 Anthology (pgs. 124-139)",
+ "date": "2026-12-27",
+ "recording": "2026-12-27 The Castle on Hester Street (Wonders G3 L8, pgs. 124-139)",
+ "lesson": "The Castle on Hester Street, Reading 8",
+ "made": "2026-12-27",
+ "show": 8,
+ "words": [
+  "castle__noun",
+  "closet__noun",
+  "carved__verb",
+  "crossing__verb",
+  "carry__verb",
+  "wagon__noun",
+  "truth__noun",
+  "stitches__noun"
+ ],
+ "why": {
+  "castle__noun": "castle: 2/3 (ctc=\"taszled\", zip=\"tassel\"); clip re-check missed it (5:53)",
+  "closet__noun": "closet: 3/3 (par=\"toast\", ctc=\"toast\", zip=\"tossed\"); clip re-check missed it (5:41)",
+  "carved__verb": "carved: 3/3 (par=\"turned\", ctc=\"tired\", zip=\"-\"); clip re-check missed it (7:27)",
+  "crossing__verb": "crossing: 3/3 (par=\"tossing\", ctc=\"thsing\", zip=\"drossy\"); clip re-check missed it (3:30)",
+  "carry__verb": "carry: 3/3 (par=\"tell\", ctc=\"tear\", zip=\"tarry\"); HELP? quiet voice 368.4-368.6s (\"to tab to tatter\"); clip re-check missed it (6:08)",
+  "wagon__noun": "wagon: 3/3 (par=\"and\", ctc=\"wg\", zip=\"unwon\"); RESTART; clip re-check missed it (2:17)",
+  "truth__noun": "truth: 3/3 (par=\"those\", ctc=\"true\", zip=\"true\"); RESTART; clip re-check missed it (12:06)",
+  "stitches__noun": "stitches: 3/3 (par=\"sun\", ctc=\"santel\", zip=\"sudden\"); RESTART; clip re-check missed it (9:41)"
+ },
+ "queue": [
+  "grandfather__noun",
+  "grandparents__noun",
+  "jump__verb",
+  "nibbling__verb",
+  "life__noun",
+  "essential__adj",
+  "others__adj",
+  "fireflies__noun",
+  "quietly__adv",
+  "thank__verb",
+  "hear__verb",
+  "buttons__noun",
+  "across__prep",
+  "come__verb",
+  "gold__noun"
+ ],
+ "sound": {
+  "id": "r04-hard-c",
+  "row": 4,
+  "title": "c says /k/",
+  "how": "In cat, cold and cut, the c says /k/, not /t/.",
+  "tip": "Keep your tongue tip down. Lift the BACK of your tongue, then let a puff of air out: k.",
+  "audio": "../../_lib/sounds/r04-hard-c.mp3",
+  "big": "c",
+  "words": [
+   "castle__noun",
+   "closet__noun",
+   "carved__verb",
+   "crossing__verb",
+   "came__verb",
+   "carry__verb"
+  ],
+  "why": "pattern c on 7 doubted words: castle, closet, carved, crossing, came, carry, cardboard"
+ },
+ "sentence": null,
+ "evidence": {
+  "castle__noun": "a/set14_s2.mp3",
+  "closet__noun": "a/set14_s1.mp3",
+  "carved__verb": "a/set14_s4.mp3",
+  "carry__verb": "a/set14_s3.mp3",
+  "truth__noun": "a/set14_s6.mp3",
+  "stitches__noun": "a/set14_s5.mp3",
+  "crossing__verb": "a/set14_w_crossing.mp3",
+  "wagon__noun": "a/set14_w_wagon.mp3",
+  "grandfather__noun": "a/set14_q_grandfather.mp3",
+  "grandparents__noun": "a/set14_q_grandparents.mp3",
+  "jump__verb": "a/set14_q_jump.mp3",
+  "nibbling__verb": "a/set14_q_nibbling.mp3",
+  "life__noun": "a/set14_q_life.mp3",
+  "essential__adj": "a/set14_q_essential.mp3",
+  "others__adj": "a/set14_q_others.mp3",
+  "fireflies__noun": "a/set14_q_fireflies.mp3",
+  "quietly__adv": "a/set14_q_quietly.mp3",
+  "thank__verb": "a/set14_q_thank.mp3",
+  "hear__verb": "a/set14_q_hear.mp3",
+  "buttons__noun": "a/set14_q_buttons.mp3",
+  "across__prep": "a/set14_q_across.mp3",
+  "come__verb": "a/set14_q_come.mp3",
+  "gold__noun": "a/set14_q_gold.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "closet",
+   "text": "Then she went to the closet.",
+   "words": [
+    "Then",
+    "she",
+    "went",
+    "to",
+    "the",
+    "closet."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set14_m1.mp3",
+   "evidence": "a/set14_s1.mp3",
+   "evidence_span": [
+    339.83,
+    343.0
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "closet__noun"
+   ],
+   "check": {
+    "words": [
+     "Then",
+     "she",
+     "went",
+     "to",
+     "the",
+     "closet."
+    ],
+    "ids": [
+     3244,
+     673,
+     1816,
+     284,
+     262,
+     21615,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 5,
+      "ids": [
+       3244,
+       673,
+       1816,
+       284,
+       262,
+       3542,
+       1039,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6,
+        7
+       ]
+      ]
+     },
+     {
+      "i": 5,
+      "ids": [
+       3244,
+       673,
+       1816,
+       284,
+       262,
+       1309,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 5,
+      "ids": [
+       3244,
+       673,
+       1816,
+       284,
+       262,
+       1282,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "castle",
+   "text": "Julie’s grandfather leaned closer and whispered to Julie, “Everyone who came here was given a castle.",
+   "words": [
+    "Julie’s",
+    "grandfather",
+    "leaned",
+    "closer",
+    "and",
+    "whispered",
+    "to",
+    "Julie,",
+    "“Everyone",
+    "who",
+    "came",
+    "here",
+    "was",
+    "given",
+    "a",
+    "castle."
+   ],
+   "hl": [
+    [
+     15,
+     0,
+     6
+    ]
+   ],
+   "audio": "a/set14_m2.mp3",
+   "evidence": "a/set14_s2.mp3",
+   "evidence_span": [
+    343.19,
+    354.62
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "castle__noun"
+   ],
+   "check": {
+    "words": [
+     "Julie’s",
+     "grandfather",
+     "leaned",
+     "closer",
+     "and",
+     "whispered",
+     "to",
+     "Julie,",
+     "“Everyone",
+     "who",
+     "came",
+     "here",
+     "was",
+     "given",
+     "a",
+     "castle."
+    ],
+    "ids": [
+     21946,
+     338,
+     17695,
+     23831,
+     5699,
+     290,
+     25029,
+     284,
+     21946,
+     11,
+     11075,
+     508,
+     1625,
+     994,
+     373,
+     1813,
+     257,
+     16669,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ],
+     [],
+     [
+      10
+     ],
+     [
+      11
+     ],
+     [
+      12
+     ],
+     [
+      13
+     ],
+     [
+      14
+     ],
+     [
+      15
+     ],
+     [
+      16
+     ],
+     [
+      17,
+      18
+     ]
+    ],
+    "alt": {
+     "ids": [
+      21946,
+      338,
+      17695,
+      23831,
+      5699,
+      290,
+      25029,
+      284,
+      21946,
+      13,
+      11075,
+      508,
+      1625,
+      994,
+      373,
+      1813,
+      257,
+      16669,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17,
+       18
+      ]
+     ]
+    },
+    "ok": -2.5
+   }
+  },
+  {
+   "label": "carry",
+   "text": "I had to carry them there.”",
+   "words": [
+    "I",
+    "had",
+    "to",
+    "carry",
+    "them",
+    "there.”"
+   ],
+   "hl": [
+    [
+     3,
+     0,
+     1
+    ]
+   ],
+   "audio": "a/set14_m3.mp3",
+   "evidence": "a/set14_s3.mp3",
+   "evidence_span": [
+    367.37,
+    370.62
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carry__verb"
+   ],
+   "check": {
+    "words": [
+     "I",
+     "had",
+     "to",
+     "carry",
+     "them",
+     "there.”"
+    ],
+    "ids": [
+     314,
+     550,
+     284,
+     3283,
+     606,
+     612,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 3,
+      "ids": [
+       314,
+       550,
+       284,
+       845,
+       606,
+       612,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       314,
+       550,
+       284,
+       1337,
+       606,
+       612,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     },
+     {
+      "i": 3,
+      "ids": [
+       314,
+       550,
+       284,
+       285,
+       560,
+       606,
+       612,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        5
+       ],
+       [
+        6,
+        7
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "carved",
+   "text": "Buttons carved from diamonds, emeralds, and rubies.",
+   "words": [
+    "Buttons",
+    "carved",
+    "from",
+    "diamonds,",
+    "emeralds,",
+    "and",
+    "rubies."
+   ],
+   "hl": [
+    [
+     1,
+     0,
+     4
+    ]
+   ],
+   "audio": "a/set14_m4.mp3",
+   "evidence": "a/set14_s4.mp3",
+   "evidence_span": [
+    446.17,
+    453.23
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "carved__verb"
+   ],
+   "check": {
+    "words": [
+     "Buttons",
+     "carved",
+     "from",
+     "diamonds,",
+     "emeralds,",
+     "and",
+     "rubies."
+    ],
+    "ids": [
+     887,
+     27288,
+     23470,
+     422,
+     30984,
+     11,
+     3165,
+     1940,
+     82,
+     11,
+     290,
+     6437,
+     444,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      7,
+      8,
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11,
+      12,
+      13
+     ]
+    ],
+    "ok": -2.78,
+    "rv": [
+     {
+      "i": 1,
+      "ids": [
+       887,
+       27288,
+       36717,
+       422,
+       30984,
+       11,
+       3165,
+       1940,
+       82,
+       11,
+       290,
+       6437,
+       444,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6,
+        7,
+        8,
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11,
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       887,
+       27288,
+       2657,
+       422,
+       30984,
+       11,
+       3165,
+       1940,
+       82,
+       11,
+       290,
+       6437,
+       444,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6,
+        7,
+        8,
+        9
+       ],
+       [
+        10
+       ],
+       [
+        11,
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "ids": [
+       887,
+       27288,
+       1097,
+       332,
+       422,
+       30984,
+       11,
+       3165,
+       1940,
+       82,
+       11,
+       290,
+       6437,
+       444,
+       13
+      ],
+      "wm": [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        4
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        7,
+        8,
+        9,
+        10
+       ],
+       [
+        11
+       ],
+       [
+        12,
+        13,
+        14
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "stitches",
+   "text": "She made stitches so small, they couldn’t be seen.",
+   "words": [
+    "She",
+    "made",
+    "stitches",
+    "so",
+    "small,",
+    "they",
+    "couldn’t",
+    "be",
+    "seen."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     8
+    ]
+   ],
+   "audio": "a/set14_m5.mp3",
+   "evidence": "a/set14_s5.mp3",
+   "evidence_span": [
+    578.95,
+    588.1
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "stitches__noun"
+   ],
+   "check": {
+    "words": [
+     "She",
+     "made",
+     "stitches",
+     "so",
+     "small,",
+     "they",
+     "couldn’t",
+     "be",
+     "seen."
+    ],
+    "ids": [
+     1375,
+     925,
+     28096,
+     523,
+     1402,
+     11,
+     484,
+     3521,
+     470,
+     307,
+     1775,
+     13
+    ],
+    "wm": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      9
+     ],
+     [
+      10,
+      11
+     ]
+    ],
+    "alt": {
+     "ids": [
+      1375,
+      925,
+      28096,
+      523,
+      1402,
+      484,
+      3521,
+      470,
+      307,
+      1775,
+      13
+     ],
+     "wm": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    "ok": -2.5,
+    "rv": [
+     {
+      "i": 2,
+      "ids": [
+       1375,
+       925,
+       24695,
+       523,
+       1402,
+       11,
+       484,
+       3521,
+       470,
+       307,
+       1775,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       1375,
+       925,
+       18225,
+       523,
+       1402,
+       11,
+       484,
+       3521,
+       470,
+       307,
+       1775,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     },
+     {
+      "i": 2,
+      "ids": [
+       1375,
+       925,
+       48945,
+       523,
+       1402,
+       11,
+       484,
+       3521,
+       470,
+       307,
+       1775,
+       13
+      ],
+      "wm": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        6
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "label": "truth",
+   "text": "“That’s the truth, Rose, dear,” Julie’s grandfather said.",
+   "words": [
+    "“That’s",
+    "the",
+    "truth,",
+    "Rose,",
+    "dear,”",
+    "Julie’s",
+    "grandfather",
+    "said."
+   ],
+   "hl": [
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set14_m6.mp3",
+   "evidence": "a/set14_s6.mp3",
+   "evidence_span": [
+    724.07,
+    729.13
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "truth__noun"
+   ],
+   "check": {
+    "words": [
+     "“That’s",
+     "the",
+     "truth,",
+     "Rose,",
+     "dear,”",
+     "Julie’s",
+     "grandfather",
+     "said."
+    ],
+    "ids": [
+     1320,
+     338,
+     262,
+     3872,
+     11,
+     8049,
+     11,
+     13674,
+     11,
+     21946,
+     338,
+     17695,
+     531,
+     13
+    ],
+    "wm": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [],
+     [
+      7,
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      11
+     ],
+     [
+      12,
+      13
+     ]
+    ],
+    "alt": {
+     "ids": [
+      1320,
+      338,
+      262,
+      3872,
+      11,
+      8049,
+      13674,
+      21946,
+      338,
+      17695,
+      531,
+      13
+     ],
+     "wm": [
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [],
+      [
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ]
+    },
+    "ok": -3.96
+   }
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 250,
+  "sentence_only": [],
+  "check_page": "check-set14.html",
+  "old_words": []
+ }
+}
