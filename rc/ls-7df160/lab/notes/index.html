@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salt That Dances: Bonus Notes · Teacher Omar's Discovery Camp</title>
+<style>
+*{box-sizing:border-box}
+html{min-height:100%;background:linear-gradient(160deg,#b71c1c,#1a3a7a 60%,#0d1b3d);background-color:#1d1b2b}
+body{margin:0;font-family:"Nunito","Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#1d1b2b;-webkit-tap-highlight-color:transparent}
+header{text-align:center;color:#fff;padding:22px 16px 6px}
+.tag{display:inline-block;background:#fff;color:#3b1d4f;font-weight:900;border-radius:999px;padding:6px 16px;font-size:13px}
+h1{font-size:clamp(28px,7vw,46px);margin:10px 0 4px;text-shadow:0 3px 0 #0003}
+header p{margin:0 auto;max-width:560px;font-size:17px;opacity:.95}
+main{max-width:600px;margin:0 auto;padding:14px}
+.card{background:#fff;border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 10px 26px #0005}
+.card h2{margin:0 0 8px;font-size:20px;color:#c62828}
+.warn{background:#fff4cc;border:3px solid #f5b400;border-radius:16px;padding:10px 14px;font-weight:800;font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+button{font:inherit;font-weight:900;font-size:19px;border:0;border-radius:16px;padding:14px 10px;cursor:pointer;flex:1 1 140px;background:#efeaf7;color:#2b2140;box-shadow:0 4px 0 #0002}
+button.on{background:#c62828;color:#fff;box-shadow:0 0 0 4px #fff,0 0 0 8px #c62828}
+button.stop{background:#e53935;color:#fff}
+label{font-weight:800}
+input[type=range]{width:100%;height:34px}
+.big{font-size:44px;font-weight:900;text-align:center;color:#c62828;margin:6px 0}
+.small{font-size:14px;opacity:.75}
+footer{text-align:center;color:#fff;opacity:.8;font-size:13px;padding:10px 0 24px}
+</style></head><body>
+<header><span class="tag">DAY 5 · LAB · Sound That Pushes</span><h1>Salt That Dances: Bonus Notes</h1><p>Workbook page 19, bonus test. Put this phone (or a Bluetooth speaker) in a big bowl, speaker up, with cling film stretched tightly over the top and a little fine salt on the film.</p></header>
+<main>
+<div class="warn">⚠️ Keep the volume comfortable, and never hold the phone to your ear.</div>
+<div class="card"><h2>Play one note at a time</h2>
+<p>Each note plays for 10 seconds. Watch the salt and give it a score from 0 to 3. Tap the note again to stop it early.</p>
+<div class="row">
+<button class="f" data-f="100">100 Hz<br><span class="small">very deep</span></button><button class="f" data-f="200">200 Hz</button><button class="f" data-f="400">400 Hz</button><button class="f" data-f="800">800 Hz</button><button class="f" data-f="1600">1,600 Hz<br><span class="small">high</span></button></div>
+<p class="big" id="now">—</p>
+<p><label for="vol">Volume</label><input id="vol" type="range" min="0" max="100" value="70"></p>
+<div class="row"><button class="stop">Stop</button></div></div>
+<div class="card"><h2>Explore more (bonus)</h2>
+<p>Slide to find the note that makes the salt jump highest.</p>
+<p><label for="fr">Note: <span id="frv">150</span> Hz</label><input id="fr" type="range" min="50" max="1000" value="150"></p>
+<div class="row"><button id="sw">Play this note</button></div>
+<p class="small">Tips: tighter cling film works better. If nothing moves, turn the volume up a little and make the film tighter. A phone's small speaker is weak at the very deepest notes, so a Bluetooth speaker under the film gives bigger jumps. Your own voice singing a loud 'OOO' through a tube is often the strongest of all!</p></div>
+</main>
+<footer>Teacher Omar's Discovery Camp · Winter 2027 · The Secret of Light &amp; Sound</footer>
+<script>
+let ctx,osc,gain,timer;
+function ac(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();}if(ctx.state==='suspended')ctx.resume();return ctx;}
+function vol(){return Math.pow(+document.getElementById('vol').value/100,2)*0.9;}
+function stop(){clearTimeout(timer);if(osc){const t=ctx.currentTime;gain.gain.cancelScheduledValues(t);gain.gain.setValueAtTime(gain.gain.value,t);gain.gain.linearRampToValueAtTime(0,t+0.08);const o=osc;setTimeout(()=>{try{o.stop()}catch(e){}},120);osc=null;}
+ document.querySelectorAll('button.f').forEach(b=>b.classList.remove('on'));const _sw=document.getElementById('sw');if(_sw){_sw.classList.remove('on');_sw.textContent='Play this note';}const s=document.getElementById('now');if(s)s.textContent='—';}
+function play(f,btn,secs){stop();const c=ac();osc=c.createOscillator();gain=c.createGain();osc.type='sine';osc.frequency.value=f;
+ gain.gain.setValueAtTime(0,c.currentTime);gain.gain.linearRampToValueAtTime(vol(),c.currentTime+0.15);osc.connect(gain).connect(c.destination);osc.start();
+ if(btn)btn.classList.add('on');const s=document.getElementById('now');if(s)s.textContent=f.toLocaleString('en-GB')+' Hz';
+ timer=setTimeout(stop,secs*1000);}
+document.getElementById('vol').addEventListener('input',()=>{if(osc&&gain)gain.gain.setTargetAtTime(vol(),ctx.currentTime,0.05);});
+document.querySelectorAll('button.f').forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('on')){stop();return;}play(+b.dataset.f,b,+b.dataset.s||10);}));
+document.querySelectorAll('button.stop').forEach(b=>b.addEventListener('click',stop));
+const fr=document.getElementById('fr'),frv=document.getElementById('frv'),sw=document.getElementById('sw');
+fr.addEventListener('input',()=>{frv.textContent=fr.value;if(osc&&sw.classList.contains('on'))osc.frequency.setTargetAtTime(+fr.value,ctx.currentTime,0.03);});
+sw.addEventListener('click',()=>{if(sw.classList.contains('on')){stop();return;}play(+fr.value,null,30);sw.classList.add('on');sw.textContent='Stop';setTimeout(()=>{if(!osc){sw.classList.remove('on');sw.textContent='Play this note';}},30200);});
+</script></body></html>
