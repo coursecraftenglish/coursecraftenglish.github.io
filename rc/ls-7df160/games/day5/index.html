@@ -206,6 +206,15 @@ footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:14px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+/* level selector */
+.lvsel{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px;padding:0 0 14px;border-bottom:2px dashed #e6e2ee}
+.lvsel .lbl{font-weight:800;margin-right:6px;font-size:18px}
+.lvsel button{min-width:112px;border-radius:16px;border:3px solid var(--p);background:#fff;color:var(--p);font-size:20px;font-weight:900;padding:6px 14px 5px;display:flex;flex-direction:column;align-items:center;line-height:1.1;transition:transform .12s}
+.lvsel button small{font-size:12px;font-weight:800;opacity:.85}
+.lvsel button.on{background:var(--p);color:#fff;transform:translateY(-2px);box-shadow:0 5px 0 #0002}
+.lvsel button:disabled{border-color:#c9c6d3;color:#9b97a8;background:#f4f3f7;cursor:not-allowed}
+@media (max-width:600px){.lvsel button{min-width:0;flex:1;font-size:17px;padding:6px 6px 5px}.lvsel .lbl{width:100%}}
+
 .arcade{background:linear-gradient(#0d2a6bcc,#0a1f4fcc),repeating-linear-gradient(0deg,#ffffff10 0 1px,transparent 1px 22px),repeating-linear-gradient(90deg,#ffffff10 0 1px,transparent 1px 22px),#0a1f4f;color:#fff;border:8px solid #c62828;box-shadow:inset 0 0 0 3px #ff8a65,0 14px 40px #0006}
 .safety{background:#ffffff1a;border:2px dashed #ffffff55;border-radius:12px;padding:5px 12px;font-size:14px;font-weight:800;text-align:center;margin-bottom:12px}
 .d5grid{display:grid;grid-template-columns:110px minmax(0,1fr) 110px;gap:16px;align-items:stretch}
@@ -384,6 +393,7 @@ const ICON={
  next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>'
 };
 
@@ -422,32 +432,48 @@ const Timer=(()=>{let el=null,total=30,left=30,iv=null,onEnd=null,run=false;
  function set(sec){stop();total=left=sec;draw()}
  return {mount,start,stop,pause,resume,set,get running(){return run},get left(){return left}}})();
 
+/* ---------- level (Young / Middle / Old). ?level=middle|old in the URL wins, then the last choice (localStorage) */
+const LEVELS=[{id:'young',name:'Young',off:true,note:'coming soon'},{id:'middle',name:'Middle'},{id:'old',name:'Older'}];
+const LVNAME={middle:'Middle',old:'Older'};
+function readLevel(){let q=null;try{q=new URLSearchParams(location.search).get('level')}catch(e){}
+ if(q){q=String(q).toLowerCase();if(q==='middle'||q==='old'){store.set('camp_level',q);return q}}
+ const s=store.get('camp_level','middle');return s==='old'?'old':'middle'}
 /* ---------- core game shell */
-const Core={S:null,undoStack:[],
+const Core={S:null,undoStack:[],level:readLevel(),
  setupPlayers:store.get('camp_players',null),
  count:store.get('camp_count_'+CFG.day,Math.min(3,CFG.maxPlayers||5)),
  opts:{},
  init(){
   if(!this.setupPlayers||this.setupPlayers.length<5){this.setupPlayers=[0,1,2,3,4].map(i=>({name:'Player '+(i+1),color:COLORS[[4,0,3,5,1][i]],av:AVS[i]}))}
   document.body.insertAdjacentHTML('beforeend','<div id="toast"></div><canvas id="confetti"></canvas>');
-  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)}</span>
-   <div class="tools"><a class="tbtn" href="../index.html" style="text-decoration:none"><span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
+  $('#hdr').innerHTML=`<span class="tag">Teacher Omar's Discovery Camp · Day ${CFG.day} · ${esc(CFG.name)} · <b id="lvTag"></b></span>
+   <div class="tools"><a class="tbtn" id="bHub" href="../index.html" style="text-decoration:none" aria-label="All games">${ICON.home}<span>All games</span></a><button class="tbtn" id="bHow">${ICON.help}<span>How to play</span></button><button class="tbtn" id="bMute"></button><button class="tbtn" id="bReset" hidden>${ICON.reset}<span>Reset</span></button><button class="tbtn" id="bPlayers" hidden>${ICON.people}<span>Players</span></button></div>`;
   this.paintMute();
   $('#bMute').onclick=()=>{SFX.setMuted(!SFX.muted);this.paintMute();if(!SFX.muted)SFX.pop()};
   $('#bHow').onclick=()=>{const d=$('#how');d.open=!d.open;if(d.open)d.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'})};
   $('#bReset').onclick=()=>confirmBox('Reset the game? Same players, scores back to the start.','Reset',()=>this.start(true));
   $('#bPlayers').onclick=()=>confirmBox('Go back to the players screen? This game will end.','Change players',()=>this.showSetup());
-  $('#how').innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;
+  CFG._base={hook:CFG.hook,howto:CFG.howto,solo:CFG.solo,five:CFG.five};
+  this.applyLevel();
   this.showSetup();
   window.addEventListener('beforeunload',()=>this.savePlayers());
  },
+ applyLevel(){const l=this.level;Object.assign(CFG,CFG._base,(CFG.lv&&CFG.lv[l])||{});
+  if(typeof useLevel==='function')useLevel(l);
+  document.body.classList.toggle('lv-old',l==='old');document.body.dataset.level=l;
+  const t=$('#lvTag');if(t)t.textContent=LVNAME[l]+' group';const hb=$('#bHub');if(hb)hb.setAttribute('href','../index.html?level='+l);
+  const d=$('#how');if(d){const o=d.open;d.innerHTML=`<summary>${ICON.help.replace('<svg','<svg width="24" height="24"')} How to play · ${LVNAME[l]} group · Workbook page ${CFG.page}<span class="chev">${ICON.chev}</span></summary><div class="body">${CFG.howto}</div>`;d.open=o}},
+ setLevel(l){if(l!=='middle'&&l!=='old')return;if(l===this.level)return;this.level=l;store.set('camp_level',l);
+  try{const u=new URL(location.href);u.searchParams.set('level',l);history.replaceState(null,'',u.href)}catch(e){}
+  this.applyLevel();this.renderSetup();toast(LVNAME[l]+' group questions loaded')},
+ levelPicker(){return `<div class="lvsel" role="group" aria-label="Level"><span class="lbl">Level:</span>${LEVELS.map(v=>`<button data-lv="${v.id}" class="${v.id===this.level?'on':''}" ${v.off?'disabled aria-disabled="true"':''} aria-pressed="${v.id===this.level}">${v.name}<small>${v.off?v.note:v.id===this.level?'selected':'&nbsp;'}</small></button>`).join('')}</div>`},
  paintMute(){$('#bMute').innerHTML=(SFX.muted?ICON.mute:ICON.sound)+`<span>${SFX.muted?'Sound off':'Sound on'}</span>`;$('#bMute').setAttribute('aria-pressed',SFX.muted)},
  savePlayers(){store.set('camp_players',this.setupPlayers);store.set('camp_count_'+CFG.day,this.count)},
  showSetup(){Timer.stop();closeModal();$('#game').hidden=true;$('#setup').hidden=false;$('#bReset').hidden=$('#bPlayers').hidden=true;this.renderSetup();scrollTo(0,0)},
  renderSetup(){const n=this.count,P=this.setupPlayers;
   const max=CFG.maxPlayers||5,min=CFG.minPlayers||1;
-  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">Workbook page ${CFG.page}</span></div>
-  <div class="card setup"><h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
+  let h=`<div class="title"><h1>${esc(CFG.name)}</h1><p>${CFG.hook}</p><span class="pg">${LVNAME[this.level]} group · Workbook page ${CFG.page}</span></div>
+  <div class="card setup">${this.levelPicker()}<h2>Who is playing today?</h2><div class="count"><span class="lbl">Players:</span>`;
   for(let i=min;i<=max;i++)h+=`<button data-n="${i}" class="${i==n?'on':''}" aria-label="${i} player${i>1?'s':''}">${i}</button>`;
   h+=`</div><div class="plist">`;
   for(let i=0;i<n;i++){const p=P[i];h+=`<div class="pcard" style="--pc:${p.color}"><button class="av" data-av="${i}" title="Tap to change the character" aria-label="Change character">${avatar(p)}</button><div class="f"><input data-nm="${i}" value="${esc(p.name)}" maxlength="14" aria-label="Name of player ${i+1}"><div class="sw">${COLORS.map(c=>`<button data-col="${i}" data-c="${c}" class="${c==p.color?'on':''}" style="background:${c}" aria-label="Colour"></button>`).join('')}</div></div></div>`}
@@ -457,6 +483,7 @@ const Core={S:null,undoStack:[],
   if(CFG.options)h+=`<div class="opts">${CFG.options(n)}</div>`;
   h+=`<button class="go" id="goBtn">Start the game!</button></div>`;
   $('#setup').innerHTML=h;
+  $$('#setup [data-lv]').forEach(b=>b.onclick=()=>{if(b.disabled)return;SFX.pop();this.setLevel(b.dataset.lv)});
   $$('#setup [data-n]').forEach(b=>b.onclick=()=>{this.count=+b.dataset.n;SFX.pop();this.savePlayers();this.renderSetup()});
   $$('#setup [data-nm]').forEach(inp=>inp.oninput=()=>{P[+inp.dataset.nm].name=inp.value;this.savePlayers()});
   $$('#setup [data-av]').forEach(b=>b.onclick=()=>{const p=P[+b.dataset.av];p.av=AVS[(AVS.indexOf(p.av)+1)%AVS.length];b.innerHTML=avatar(p);SFX.pop();this.savePlayers()});
@@ -506,7 +533,7 @@ document.addEventListener('click',e=>{if(e.target.closest('.undoBtn'))Core.undo(
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();Core.undo()}});
 
 
-const DECK={
+const DECK_M={
  direct:{name:'DIRECT IT',line:'Finish your teacher\'s sentence.',st:'The missing word is ____.',c:'#1e63c4',q:[
   ['A fire needs both fuel and ...','oxygen','p. 32'],['A push or a pull is called a ...','force','p. 31'],['The students directed the sound at the ... of the flame.','base','p. 32'],['The sonic tractor beam was built from 64 tiny ...','speakers','p. 33'],
   ['The number of vibrations each second is called the ...','frequency','p. 26'],['Sounds that are too high for people to hear are called ...','ultrasound','p. 26'],['The plastic balls that floated were smaller than a ...','pea','p. 33'],['Sound is a moving wave of ...','pressure','p. 34']]},
@@ -528,6 +555,38 @@ const DECK={
   ['What if you carried your rice bowl into the next room and someone banged the pot?','The rice would move much less, or not at all, because the pressure wave gets weaker as it spreads out.','workbook p. 19'],
   ["What if the 'button' machine focused its sound on two spots in the air?",'Your hand would feel two buttons, because the waves press on your skin wherever the sound is focused.','p. 33'],
   ['What if somebody made the fire-fighting sound a hundred times louder to stop a big wildfire?','It might create dangerous noise; nobody yet knows whether sound can be made strong enough for big fires without that.','p. 34']]}};
+const DECK_O={
+ direct:{name:'DIRECT IT',line:'Finish your teacher\'s sentence.',st:'The missing word is ____.',c:'#1e63c4',q:[
+  ['The George Mason students only put the fires out with sounds between 30 and ... hertz.','60','para. 2'],
+  ['Music did not work, because the job called for one steady ...','tone','para. 2'],
+  ['At the base of a flame, hot gas from the fuel has to mix steadily with ...','oxygen','para. 3'],
+  ['The sonic tractor beam was made from 64 miniature ...','loudspeakers','para. 4'],
+  ['Inside each invisible shape there is a calm ... where the sound is very weak.','pocket','para. 4'],
+  ['At 40,000 hertz, the tractor beam was completely ... to the people watching.','silent','para. 4'],
+  ['In 2020, a sound device steered a tiny glass ball inside a living ...','pig','para. 5'],
+  ['In 2026, the American company put out a fire in a test kitchen using ..., which is too low for anyone to hear.','infrasound','para. 6']]},
+ force:{name:'FORCE FIELD',line:'Explain why or how.',st:'It happens because ...',c:'#e0a100',q:[
+  ['Why does a low note succeed where a high one fails?','Each push of a low note lasts longer and carries the air further, so repeated blasts disrupt the steady mixing of fuel gas and oxygen at the base of the flame.','para. 3'],
+  ['Why did sounds of 20,000 hertz or more fail to put the flames out?','They only made the flames shake: their pushes were too short to carry the air far enough to disrupt the mixing of fuel and oxygen.','para. 2-3'],
+  ['Why did music fail as a fire extinguisher?','Its notes are always changing, and the job called for one steady tone.','para. 2'],
+  ['How does the tractor beam keep a ball suspended in mid-air?','The timing of the 64 speakers is adjusted so that the waves combine into invisible shapes; if the ball slips out of the calm pocket, the stronger sound around it nudges it back in.','para. 4'],
+  ['How could sound let you feel a button where there is only air?','Similar equipment can press gently on your fingertips with sound, so you feel a button where there is only air.','para. 5'],
+  ['Why are several fire experts sceptical about the 2026 system?','Sound may knock down a small flame, but it neither cools hot surfaces nor wets the fuel, so the fire could start again; and the full test results have not been made public.','para. 6'],
+  ['Why is one demonstration not enough to convince a scientist?','It only shows that something can work once, in conditions chosen by the person who wants you to believe it; science asks whether the results are consistent, for a stranger, on a bad day.','para. 7'],
+  ['How might a beam like this help doctors one day?','Doctors might guide capsules of medicine through the body without cutting the patient open.','para. 5']]},
+ whatif:{name:'WHAT IF?',line:'Predict what would happen.',st:'I predict that ____ because ...',c:'#d32f2f',q:[
+  ["What if the tractor beam's speakers played at 10,000 hertz instead of 40,000?",'The people watching would hear it, because 10,000 hertz is inside the human range of roughly 20 to 20,000 hertz.','para. 4; Day 4 para. 2'],
+  ['What if nobody adjusted the timing of the 64 speakers?','The waves would not combine into the invisible shapes, so there would be no calm pocket and the ball would probably fall.','para. 4'],
+  ['What if you tried to suspend a ball much bigger and heavier than a pea?','It would probably fall, because only balls smaller than a pea stayed suspended in the experiment; a heavier ball would need a far stronger push.','para. 4'],
+  ['What if the sound system knocked down a fire next to a very hot cooker?','The fire could simply start again, because sound neither cools hot surfaces nor wets the fuel.','para. 6'],
+  ['What if independent testers repeated the 2026 test and the fire kept coming back?','The results would not be consistent, so the sceptics would be right and the machine could not yet replace sprinklers.','para. 6-7'],
+  ['What if the students had played a song full of changing notes between 30 and 60 hertz?','It would probably work badly, because the job needs one steady tone, not notes that keep changing.','para. 2'],
+  ['What if the hot gas at the base of a flame could not mix with oxygen at all?','The flame would die, because a flame deprived of its supplies cannot survive.','para. 3'],
+  ['What if a hospital wanted to steer medicine capsules inside human patients with sound tomorrow?','It would not be ready yet: a device steered a glass ball inside a pig in 2020, but helping human patients is still some way off.','para. 5']]}};
+let DECK=DECK_M,KW='force · pressure · generate · combine · direct · oxygen · extinguish',SAFE='(p. 34)';
+function useLevel(l){const o=l==='old';DECK=o?DECK_O:DECK_M;KW=o?'disrupt · suspend · manipulate · potential · demonstrate · sceptical · consistent':'force · pressure · generate · combine · direct · oxygen · extinguish';SAFE=o?'(Day 5 safety note)':'(p. 34)'}
+const refTxt=r=>r.startsWith('para.')?'Day 5 reading, '+r:r;
+CFG.lv={old:{howto:CFG.howto.replace('(student book p. 34)','(Day 5 safety note)')}};
 const TYPE=n=>n<=2?'direct':n<=4?'force':'whatif';
 function dieSVG(n,col='#fff',pip='#1d1b2b'){const P={1:[[50,50]],2:[[28,28],[72,72]],3:[[26,26],[50,50],[74,74]],4:[[28,28],[72,28],[28,72],[72,72]],5:[[26,26],[74,26],[50,50],[26,74],[74,74]],6:[[28,24],[72,24],[28,50],[72,50],[28,76],[72,76]]}[n]||[];
  return `<svg viewBox="0 0 100 100"><rect x="4" y="4" width="92" height="92" rx="20" fill="${col}" stroke="#0002" stroke-width="3"/>${P.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" fill="${pip}"/>`).join('')}</svg>`}
@@ -542,14 +601,14 @@ const Game={
   const all=S.mode==='all';
   if(all)h+=Core.teambar(S.phase==='roll'?`${esc(p.name)} rolls for the team`:S.comboNow&&S.phase==='mission'?'COMBINE! Discuss for 30 seconds, then write':'All write, then show',S.phase==='mark'?'Show together!':S.phase==='mission'?'Everyone writes!':'One team!',`<button class="b alt combo" id="combo" ${S.combine||S.phase!=='mission'?'disabled':''}>${S.combine?'Combine! used':'Combine!'}</button>`);
   else h+=Core.turnbar(p,S.comboNow?'COMBINE! The whole team':'It\'s your turn',`<button class="b alt combo" id="combo" ${S.combine||S.phase!=='mission'?'disabled':''}>${S.combine?'Combine! used':'Combine!'}</button>`);
-  h+=`<div class="stage arcade"><div class="safety">Story game: we never play with fire, and nobody makes loud sounds near ears (p. 34).</div><div class="d5grid">`;
+  h+=`<div class="stage arcade"><div class="safety">Story game: we never play with fire, and nobody makes loud sounds near ears ${SAFE}.</div><div class="d5grid">`;
   h+=`<div class="meterbox"><div class="mlbl">POWER</div><div class="power">${[...Array(10)].map((_,i)=>`<i class="${9-i<S.power?'on':''}"><span>${10-i}</span></i>`).join('')}</div><div class="spkw">${speakerSVG(S.power?'live':'')}</div><div class="mfoot">${S.power}/10</div></div>`;
   h+=`<div class="centre">`;
   if(S.phase==='safety'){h+=`<div class="intro"><div class="alarm">KITCHEN FIRE ALERT!</div><p>Work as ONE team. Charge the Sonic Speaker to <b>10 POWER</b> before the Flame Meter reaches <b>${S.maxF} FLAMES</b>.</p><p class="sl">Teacher, say aloud: <b>This is a story game. We never play with fire, and nobody makes loud sounds near ears.</b></p><button class="b big" id="begin">${ICON.play} Start the mission</button></div>`}
   if(S.phase==='roll'){h+=`<div class="dicebox"><div id="die" class="die">${dieSVG(S.roll||5)}</div><button class="b big" id="roll">Roll the dice</button></div><div class="mtypes">${['direct','force','whatif'].map((k,i)=>`<div class="mt" style="--c:${DECK[k].c}"><span class="dd">${dieSVG(2*i+1,'#fff')}${dieSVG(2*i+2,'#fff')}</span><b>${DECK[k].name}</b><small>${DECK[k].line}</small></div>`).join('')}</div>`}
   if(S.phase==='mission'||S.phase==='after'||S.phase==='mark'){const d=DECK[S.cur.type],q=d.q[S.cur.i];
-   h+=`<div class="mcard" style="--c:${d.c}"><div class="mhead"><span class="dd1">${dieSVG(S.roll,'#fff')}</span>${d.name}<small>${d.line}</small></div><div class="mq">${q[0]}</div><span class="starter">${d.st}</span>${S.kw&&S.cur.type==='force'?'<div class="kwnote">Strong group: use a key word! force · pressure · generate · combine · direct · oxygen · extinguish</div>':''}
-    ${S.phase==='after'?`<div class="anstext">${S.cur.type==='whatif'?'Sample: ':''}<b>${q[1]}</b> (${q[2]})</div>`:Core.answer(`${S.cur.type==='whatif'?'Accept any prediction with a reason that fits the science. Sample: ':''}<b>${q[1]}</b> (${q[2]})`)}</div>`;
+   h+=`<div class="mcard" style="--c:${d.c}"><div class="mhead"><span class="dd1">${dieSVG(S.roll,'#fff')}</span>${d.name}<small>${d.line}</small></div><div class="mq">${q[0]}</div><span class="starter">${d.st}</span>${S.kw&&S.cur.type==='force'?'<div class="kwnote">Strong group: use a key word! ${KW}</div>':''}
+    ${S.phase==='after'?`<div class="anstext">${S.cur.type==='whatif'?'Sample: ':''}<b>${q[1]}</b> (${refTxt(q[2])})</div>`:Core.answer(`${S.cur.type==='whatif'?'Accept any prediction with a reason that fits the science. Sample: ':''}<b>${q[1]}</b> (${refTxt(q[2])})`)}</div>`;
    if(all&&S.phase==='mission')h+=`<div class="ctl center"><button class="b big" id="showW">${ICON.eye} Pens down: show together!</button></div>`;
    else if(all&&S.phase==='mark'){const nd=this.need(S);h+=Core.tickRow(S.ticks,S.players.map((_,i)=>i),{label:`Tick every right answer · ${nd} of ${S.players.length} needed for POWER`})+`<div class="ctl center"><button class="b big ${S.ticks.length>=nd?'ok':'no'}" id="check">${S.ticks.length>=nd?ICON.check:ICON.cross} ${S.ticks.length} of ${S.players.length} right: ${S.ticks.length>=nd?'+1 POWER':'+1 FLAME'}</button></div>`}
    else if(all&&S.phase==='after')h+=`<div class="res ${S.last}">${S.resTxt}</div><div class="ctl center">${this.over(S)?'':`<button class="b big" id="next">${ICON.next} Next mission</button>`}</div>`;
