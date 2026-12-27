@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See It Move · Day 1 · Colour Without Paint · Older Group</title>
+<meta name="claude:search" content="An interactive science explainer for students aged 11 to 14 about structural colour. Watch a pigment absorb part of the spectrum, run the crush and backlight tests on a blue jay feather, change the gap between air pockets and see returning light waves reinforce or cancel each other, and squeeze a panther chameleon's skin crystals with mood or with salty water. Animated light waves on a teal and plum background.">
+<style>
+:root{--mag:#c2185b;--acc2:#12777d;--soft:#fdf3f7;--tagbg:#c2185b;--tagfg:#fff;--ink:#1d1b2b;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Trebuchet MS",system-ui,sans-serif;background:linear-gradient(160deg,#0f5e63,#173f55 60%,#3b1d4f);color:var(--ink);min-height:100vh}
+header{color:#fff;padding:18px 20px 8px;text-align:center}
+header .tag{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;border-radius:20px;padding:4px 14px;font-size:14px;letter-spacing:.5px}
+header h1{margin:8px 0 2px;font-size:clamp(24px,5vw,38px)}
+header p{margin:0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 10px}
+.tabs button{border:0;border-radius:22px;padding:10px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:#ffffff33;color:#fff}
+.tabs button.on{background:#fff;color:var(--mag)}
+main{max-width:980px;margin:0 auto;padding:0 12px 30px}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 10px 30px #0004;display:none}
+.card.on{display:block}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.row>*{flex:1 1 320px;min-width:0}
+h2{margin:0 0 6px;color:var(--mag)}
+.say{background:var(--soft);border-left:6px solid var(--mag);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.say b{color:var(--mag)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.btns button{border:0;border-radius:14px;padding:9px 14px;font:800 15px inherit;font-family:inherit;cursor:pointer;color:#fff;background:var(--acc2)}
+.btns button.sel{outline:3px solid var(--mag);outline-offset:2px}
+.btns button:disabled{opacity:.45;cursor:not-allowed}
+canvas,svg{width:100%;height:auto;display:block;border-radius:16px;background:#f7f7fb}
+label.sl{display:block;font-weight:800;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--mag);height:28px}
+.swatch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:8px 0}
+.swatch i{width:44px;height:44px;border-radius:50%;display:inline-block;border:3px solid #fff;box-shadow:0 0 0 2px #ccc;flex:none}
+.readout{font-weight:800;font-size:18px;margin:8px 0}
+.ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.challenge{margin-top:10px;padding:10px 14px;border-radius:12px;background:#fff8e1;border:2px dashed #f0b429;font-weight:700}
+.note{font-size:14px;opacity:.8;margin-top:8px}
+.win{color:#1b8a3a}
+footer{color:#fff;text-align:center;opacity:.8;font-size:13px;padding:10px}
+@media (max-width:700px){.row>canvas,.row>.vis{order:-1;position:sticky;top:4px;z-index:3;box-shadow:0 6px 14px #0003}.row>.vis{background:#fff;border-radius:16px}}
+.ticks{position:relative;height:18px;font-size:13px;font-weight:700;opacity:.75;margin-top:-4px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child:not(:first-child){transform:translateX(-70%)}
+
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">DAY 1 · SEE IT MOVE</span>
+  <h1>Colour Without Paint</h1>
+  <p>Test a hypothesis. Make waves reinforce or cancel. Alter a chameleon.</p>
+</header>
+<div class="tabs">
+  <button data-t="t1" class="on">1 · Pigment or shape?</button>
+  <button data-t="t2">2 · Waves reinforce or cancel</button>
+  <button data-t="t3">3 · Chameleon crystals</button>
+</div>
+<main>
+
+<!-- TAB 1 : paragraphs 0-1 -->
+<section class="card on" id="t1">
+  <div class="row">
+    <div>
+      <h2>Pigment or shape? Test the hypothesis</h2>
+      <div class="say">Sunlight contains a whole <b>spectrum</b> of colours. A <b>pigment</b> absorbs some of them and reflects the rest. But the blue jay makes <b>no blue pigment</b>: the main pigment in its blue feathers is a <b>brown</b> one. The clues point to a surprising <b>hypothesis</b>: the colour comes from the feather's <b>shape</b>.</div>
+      <p style="margin:6px 0"><b>1. Choose a pigment:</b></p>
+      <div class="btns" id="pigBtns"></div>
+      <div class="swatch">Your eye sees: <i id="pigSw"></i><span id="pigName"></span></div>
+      <p style="margin:6px 0"><b>2. Run a test:</b></p>
+      <div class="btns">
+        <button id="tBrick" style="background:#b23a2a">Crush a red brick</button>
+        <button id="tCrush" style="background:#1e63c4">Crush a blue jay feather</button>
+        <button id="tBack" style="background:#5d4037">Light the feather from behind</button>
+      </div>
+      <div class="readout" id="testTxt"></div>
+      <div class="challenge">Think: if there were blue pigment inside the feather, some blue would still come through when it is lit from behind. What do the tests tell you?</div>
+    </div>
+    <canvas id="c1" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 2 : paragraph 2 -->
+<section class="card" id="t2">
+  <div class="row">
+    <div>
+      <h2>Waves that reinforce or cancel</h2>
+      <div class="say">Picture light as a wave with <b>high points</b> and <b>low points</b>. Light bounces off many tiny air pockets, and the returning waves overlap. <b>High meets high:</b> the waves <b>reinforce</b> each other and the colour grows brighter. <b>High meets low:</b> they <b>cancel out</b> and the colour fades. The <b>gap</b> between the pockets decides which colour is reinforced. This is <b>structural</b> colour.</div>
+      <label class="sl">Gap between the air pockets: <span id="dVal"></span></label>
+      <input type="range" id="d" min="150" max="270" value="160">
+      <div class="ends"><span>smaller</span><span>bigger</span></div>
+      <p style="margin:6px 0"><b>Look closely at one colour's waves:</b></p>
+      <div class="btns">
+        <button id="iR" style="background:#d32f2f">Red</button>
+        <button id="iG" style="background:#2e7d32">Green</button>
+        <button id="iB" class="sel" style="background:#1e63c4">Blue</button>
+      </div>
+      <div class="swatch">Colour reinforced: <i id="sw2"></i><span id="cName"></span></div>
+      <div class="btns">
+        <button id="crush" style="background:#7a4a24">Crush the feather</button>
+        <button id="fix" style="background:var(--acc2)">Fix it</button>
+      </div>
+      <div class="challenge" id="ch2">Challenge: set the gap so the feather is <b>blue</b>, like a real blue jay. Then look at the <b>red</b> waves. Do they reinforce or cancel?</div>
+      <div class="note">Picture only: the gaps and waves are drawn much bigger than in real life.</div>
+    </div>
+    <canvas id="c2" width="520" height="420"></canvas>
+  </div>
+</section>
+
+<!-- TAB 3 : paragraph 4 -->
+<section class="card" id="t3">
+  <div class="row">
+    <div>
+      <h2>The chameleon alters its colour</h2>
+      <div class="btns"><button id="mLive" class="sel">Living chameleon</button><button id="mSalt">Geneva test (2015): skin in salty water</button></div>
+      <div id="liveCtl">
+        <div class="say">The panther chameleon <b>alters</b> its <b>structural</b> colour within a couple of minutes. Its skin has <b>crystals</b>. Calm: they sit <b>close together</b>. Excited: they <b>spread apart</b>, and the colour shifts from blue towards yellow or red.</div>
+        <label class="sl">Calm &nbsp;⟵ mood ⟶&nbsp; Excited</label>
+        <input type="range" id="mood" min="0" max="100" value="0">
+      </div>
+      <div id="saltCtl" style="display:none">
+        <div class="say">Mood and colour change <b>together</b>, but that does not prove that one causes the other. So scientists put tiny samples of <b>pale skin</b> in <b>saltier and saltier</b> water. The salt squeezed the crystals together. <b>No mood was involved</b>, yet the colour moved towards <b>blue</b>.</div>
+        <label class="sl">Salt in the water: <span id="saltV"></span></label>
+        <input type="range" id="salt" min="0" max="100" value="0">
+        <div class="ends"><span>less salt</span><span>more salt</span></div>
+      </div>
+      <div class="swatch">Skin colour: <i id="sw3"></i><span id="mName"></span></div>
+      <div class="challenge" id="ch3">Think: the scientists tested pieces of skin as well as living animals. Why does the salt test make the evidence stronger?</div>
+    </div>
+    <canvas id="c3" width="520" height="420"></canvas>
+  </div>
+</section>
+</main>
+<footer><span class="brand">Teacher Omar's Discovery Camp · Winter 2027 · <span class="grp">Older Group</span></span><br>The Secret of Light &amp; Sound</footer>
+
+<script>
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();}}
+const $=id=>document.getElementById(id);
+let TAB='t1';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===b.dataset.t));
+  TAB=b.dataset.t;
+});
+function wl2rgb(w){let r=0,g=0,b=0;
+ if(w>=380&&w<440){r=-(w-440)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=-(w-510)/20}
+ else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=-(w-645)/65}else if(w<=780){r=1}
+ let f=1; if(w>700)f=.3+.7*(780-w)/80; if(w<420)f=.3+.7*(w-380)/40;
+ return [r,g,b].map(v=>Math.round(255*Math.pow(Math.max(0,v*f),.8)));}
+const rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+const FONT='Nunito,"Trebuchet MS",sans-serif';
+function T(x,s,X,Y,col='#333',size=15,align='left',weight='bold'){x.fillStyle=col;x.font=`${weight} ${size}px ${FONT}`;x.textAlign=align;x.fillText(s,X,Y);x.textAlign='left';}
+function arrowHead(x,x1,y1,x2,y2,col,s=10){const a=Math.atan2(y2-y1,x2-x1);x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-.45),y2-s*Math.sin(a-.45));x.lineTo(x2-s*Math.cos(a+.45),y2-s*Math.sin(a+.45));x.closePath();x.fill();}
+function arrow(x,x1,y1,x2,y2,col,w=3,s=10){x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();arrowHead(x,x1,y1,x2,y2,col,s);}
+function box(x,X,Y,W,H,fill='#fff',stroke='#ccc',r=14){x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=2;x.beginPath();x.roundRect(X,Y,W,H,r);x.fill();x.stroke();}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DRAW={};let FRAME=0;
+function loop(){FRAME++;const f=DRAW[TAB];if(f)f();requestAnimationFrame(loop);}
+
+function cname(w){if(w<380||w>740)return 'no clear colour';if(w<450)return 'violet';if(w<495)return 'blue';if(w<520)return 'blue-green';if(w<565)return 'green';if(w<590)return 'yellow';if(w<625)return 'orange';return 'red';}
+const RAYS=[['red',650,'#e53935'],['orange',600,'#fb8c00'],['yellow',575,'#fdd835'],['green',530,'#43a047'],['blue',470,'#1e88e5'],['violet',420,'#8e24aa']];
+// ================= TAB 1: pigment + tests
+const PIG={red:['red'],yellow:['red','orange','yellow','green'],green:['green'],blue:['blue','violet'],brown:['red','orange']};
+const PIGCOL={red:'#d32f2f',yellow:'#fbc02d',green:'#388e3c',blue:'#1e63c4',brown:'#6d4c2e'};
+let pig='red',t1=0,test=null,tt=0;
+Object.keys(PIG).forEach(k=>{const b=document.createElement('button');b.textContent=k[0].toUpperCase()+k.slice(1);b.style.background=PIGCOL[k];if(k==='yellow')b.style.color='#333';b.onclick=()=>{pig=k;t1=0;upd1()};$('pigBtns').appendChild(b)});
+function upd1(){const keep=PIG[pig];$('pigSw').style.background=PIGCOL[pig];
+ $('pigName').textContent=pig==='brown'?'brown (only a little red and orange reflected)':pig+' (mainly '+keep.join(', ')+' reflected)';
+ [...$('pigBtns').children].forEach((b,i)=>b.classList.toggle('sel',Object.keys(PIG)[i]===pig));}
+upd1();
+const TESTS={brick:'A crushed red brick gives <b>red dust</b>: the red belongs to the material itself.',crush:'The blue <b>disappears</b>, leaving only dull, dark bits. So the blue was not a pigment.',back:'Lit from behind, the feather simply looks <b>brown</b>. No blue comes through, so there is no blue pigment inside.'};
+[['tBrick','brick'],['tCrush','crush'],['tBack','back']].forEach(([id,k])=>$(id).onclick=()=>{test=k;tt=0;['tBrick','tCrush','tBack'].forEach(b=>$(b).classList.toggle('sel',b===id));$('testTxt').innerHTML=TESTS[k];});
+function featherShape(x,cx,cy,s,col,rot=-0.5){x.save();x.translate(cx,cy);x.rotate(rot);x.fillStyle=col;x.beginPath();x.moveTo(0,-s);x.quadraticCurveTo(s*0.45,-s*0.2,0,s);x.quadraticCurveTo(-s*0.45,-s*0.2,0,-s);x.fill();x.strokeStyle='#5d4037';x.lineWidth=3;x.beginPath();x.moveTo(0,-s);x.lineTo(0,s*1.25);x.stroke();x.restore();}
+const BITS=[...Array(40)].map((_,i)=>({x:((i*73)%100)/100,y:((i*37)%100)/100,r:2+(i%4)}));
+DRAW.t1=function(){const x=$('c1').getContext('2d');t1+=0.012;if(t1>1.6)t1=0;tt=Math.min(1,tt+0.02);x.clearRect(0,0,520,420);
+ x.fillStyle='#ffd54f';x.beginPath();x.arc(66,56,30,0,7);x.fill();T(x,'sunlight',36,106,'#333',14);
+ x.fillStyle=PIGCOL[pig];x.fillRect(150,214,300,36);T(x,pig.toUpperCase()+' PIGMENT',300,238,'#fff',15,'center');
+ x.fillStyle='#fff';x.strokeStyle='#333';x.lineWidth=3;x.beginPath();x.ellipse(460,60,34,20,0,0,7);x.fill();x.stroke();x.fillStyle='#4e342e';x.beginPath();x.arc(460,60,10,0,7);x.fill();T(x,'your eye',460,100,'#333',14,'center');
+ const keep=PIG[pig];
+ RAYS.forEach((r,i)=>{const sx=92+i*6,sy=80+i*4,ex=230+i*28,ey=214;const p=Math.min(t1,1);
+   x.strokeStyle=r[2];x.lineWidth=5;x.beginPath();x.moveTo(sx,sy);x.lineTo(sx+(ex-sx)*p,sy+(ey-sy)*p);x.stroke();
+   if(t1>1){const q=(t1-1)/0.6;
+     if(keep.includes(r[0])){x.globalAlpha=pig==='brown'?0.45:1;x.beginPath();x.moveTo(ex,ey);x.lineTo(ex+(450-ex)*q,ey+(80-ey)*q);x.stroke();x.globalAlpha=1;}
+     else{x.globalAlpha=Math.max(0,1-q*1.5);x.fillStyle=r[2];x.beginPath();x.arc(ex,ey+8,6+q*6,0,7);x.fill();x.globalAlpha=1;}}});
+ T(x,'the spectrum: red, orange, yellow, green, blue, violet',20,140,'#555',12);
+ T(x,'absorbed: '+RAYS.filter(r=>!keep.includes(r[0])).map(r=>r[0]).join(', '),20,274,'#333',13);
+ // test panel
+ box(x,10,288,500,124,'#fff','#ccc',14);
+ if(!test){T(x,'TEST PANEL: choose a test',260,340,'#888',15,'center');T(x,'Crush it? Light it from behind?',260,362,'#888',13,'center');return;}
+ T(x,'TEST',26,308,'#c2185b',13);
+ if(test==='brick'){x.fillStyle='#b23a2a';x.fillRect(60,330,110,50);x.strokeStyle='#e0b4a8';x.lineWidth=2;x.strokeRect(60,330,110,50);x.beginPath();x.moveTo(60,355);x.lineTo(170,355);x.moveTo(115,330);x.lineTo(115,355);x.moveTo(90,355);x.lineTo(90,380);x.moveTo(140,355);x.lineTo(140,380);x.stroke();T(x,'red brick',115,402,'#555',12,'center');
+   arrow(x,190,355,280,355,'#555',3,10);T(x,'crush',235,345,'#555',12,'center');
+   BITS.forEach(b=>{x.fillStyle='#c0392b';x.beginPath();x.arc(320+b.x*120*tt,380-b.y*30*tt,b.r,0,7);x.fill();});T(x,'red dust: still red!',380,402,'#b23a2a',13,'center');}
+ else if(test==='crush'){featherShape(x,110,352,44,'#1e63c4',-1.2);T(x,'blue feather',110,404,'#555',12,'center');
+   arrow(x,190,355,280,355,'#555',3,10);T(x,'crush',235,345,'#555',12,'center');
+   BITS.forEach(b=>{x.fillStyle=b.r%2?'#4e3b2c':'#2f2a28';x.beginPath();x.arc(320+b.x*120*tt,380-b.y*30*tt,b.r*0.8,0,7);x.fill();});T(x,'dull, dark bits: blue gone!',380,402,'#4e342e',13,'center');}
+ else{x.fillStyle='#fff59d';x.beginPath();x.arc(80,352,22,0,7);x.fill();T(x,'lamp',80,394,'#555',12,'center');
+   for(let k=-2;k<=2;k++){x.strokeStyle='rgba(255,193,7,.8)';x.lineWidth=3;x.beginPath();x.moveTo(104,352+k*6);x.lineTo(200,352+k*12);x.stroke();}
+   featherShape(x,250,352,46,'#6d4c2e',-1.4);
+   x.fillStyle='#fff';x.strokeStyle='#333';x.lineWidth=2;x.beginPath();x.ellipse(420,352,26,15,0,0,7);x.fill();x.stroke();x.fillStyle='#4e342e';x.beginPath();x.arc(412,352,7,0,7);x.fill();
+   T(x,'light behind the feather',250,312,'#555',12,'center');T(x,'you see: brown',420,394,'#6d4c2e',13,'center');}
+};
+// ================= TAB 2: interference
+const N=1.3;let crushed=false,t2=0,insp='blue';const dS=$('d');
+const COLS={red:[650,'#d32f2f','Red'],green:[530,'#2e7d32','Green'],blue:[470,'#1e63c4','Blue']};
+[['iR','red'],['iG','green'],['iB','blue']].forEach(([id,k])=>$(id).onclick=()=>{insp=k;['iR','iG','iB'].forEach(b=>$(b).classList.toggle('sel',b===id));upd2();});
+function lam(){return 2*N*(+dS.value);} // internal only: which colour the gap suits
+function shift(lc){if(crushed)return Math.PI*(0.6+0.4*Math.sin(t2*1.3+lc));const ph=2*Math.PI*(lam()/lc);let dp=((ph%(2*Math.PI))+3*Math.PI)%(2*Math.PI)-Math.PI;return clamp(dp*3,-Math.PI,Math.PI);} // exaggerated so the picture is clear
+const strength=lc=>crushed?0.12:Math.abs(Math.cos(shift(lc)/2));
+DRAW.t2=function(){const x=$('c2').getContext('2d');t2+=0.04;x.clearRect(0,0,520,420);
+ const w=lam(),col=crushed?'#7a5230':rgb(wl2rgb(w));
+ featherShape(x,80,92,74,col);T(x,'the feather',80,190,'#333',13,'center');
+ // zoom
+ x.strokeStyle='#999';x.setLineDash([6,5]);x.lineWidth=1.5;x.beginPath();x.moveTo(110,70);x.lineTo(180,14);x.moveTo(110,110);x.lineTo(180,188);x.stroke();x.setLineDash([]);
+ box(x,180,8,332,184,'#fff','#bbb',14);T(x,'ZOOM: air pockets in a feather branch',194,28,'#333',13);
+ const gap=crushed?8:14+(+dS.value-150)/120*22;const top=60;
+ for(let r=0;r<3;r++){const y=top+r*gap+12;for(let k=0;k<7;k++){const cx=210+k*30+(crushed?Math.sin(k*3+r)*8:0),cy=y+(crushed?Math.cos(k*2+r*3)*5:0);x.fillStyle='#e3f2fd';x.strokeStyle='#8d6e63';x.lineWidth=2;x.beginPath();x.ellipse(cx,cy,crushed?6:11,crushed?3:5,0,0,7);x.fill();x.stroke();}}
+ const ic=COLS[insp];
+ if(!crushed){x.strokeStyle='#666';x.lineWidth=1.5;x.beginPath();x.moveTo(436,top+12);x.lineTo(436,top+12+gap);x.stroke();arrowHead(x,436,top+12+gap/2,436,top+12+gap,'#666',6);arrowHead(x,436,top+12+gap/2,436,top+12,'#666',6);T(x,'gap',446,top+16+gap/2,'#666',12);
+  // incoming and returning rays
+  arrow(x,250,40,300,top+12,'#ffb300',3,8);arrow(x,300,top+12,350,42,ic[1],3,8);
+  x.strokeStyle='#ffb300';x.lineWidth=3;x.beginPath();x.moveTo(300,top+12);x.lineTo(320,top+12+gap);x.stroke();arrow(x,320,top+12+gap,372,42,ic[1],3,8);x.setLineDash([]);
+  T(x,'light in',226,54,'#e65100',11,'center');T(x,'waves return',380,52,ic[1],11);}
+ T(x,crushed?'pockets squashed!':+dS.value<190?'small gap':+dS.value<230?'medium gap':'big gap',194,182,'#333',13);
+ // strengths
+ T(x,'brightness of each colour coming back:',12,212,'#333',13);
+ ['red','green','blue'].forEach((k,i)=>{const s=strength(COLS[k][0]);x.fillStyle='#eee';x.fillRect(80+i*150,220,110,12);x.fillStyle=COLS[k][1];x.fillRect(80+i*150,220,110*s,12);T(x,COLS[k][2],74+i*150,231,COLS[k][1],12,'right');});
+ // wave panel
+ box(x,10,242,500,170,'#fafafa','#ddd',12);
+ const Lp=ic[0]/650*120,dp=shift(ic[0]);
+ T(x,ic[2]+' light: the wave from one pocket (solid) and from the next pocket (dashed)',22,260,'#333',12);
+ const wy=310,sy=372;
+ x.lineWidth=2.5;x.strokeStyle=ic[1];x.beginPath();for(let X=30;X<=490;X+=2){const y=wy-20*Math.sin(2*Math.PI*(X-30)/Lp-t2);X===30?x.moveTo(X,y):x.lineTo(X,y);}x.stroke();
+ x.setLineDash([7,5]);x.globalAlpha=.75;x.beginPath();for(let X=30;X<=490;X+=2){const y=wy-20*Math.sin(2*Math.PI*(X-30)/Lp-t2+dp);X===30?x.moveTo(X,y):x.lineTo(X,y);}x.stroke();x.setLineDash([]);x.globalAlpha=1;
+ // wavelength marker: from one high point to the next
+ const c0=30+Lp*(((0.25+t2/(2*Math.PI))%1));
+ x.strokeStyle='#555';x.lineWidth=1.5;x.beginPath();x.moveTo(c0,wy-26);x.lineTo(c0+Lp,wy-26);x.stroke();arrowHead(x,c0+Lp/2,wy-26,c0+Lp,wy-26,'#555',6);arrowHead(x,c0+Lp/2,wy-26,c0,wy-26,'#555',6);
+ box(x,c0+Lp/2-40,wy-44,80,16,'#fafafa','#fafafa',4);T(x,'wavelength',c0+Lp/2,wy-32,'#555',11,'center');
+ // sum
+ T(x,'together:',22,sy-28,'#333',12);
+ x.lineWidth=4;x.strokeStyle=ic[1];x.beginPath();for(let X=30;X<=490;X+=2){const a=2*Math.PI*(X-30)/Lp-t2;const y=sy-12*(crushed?0.3:1)*(Math.sin(a)+Math.sin(a+dp));X===30?x.moveTo(X,y):x.lineTo(X,y);}x.stroke();
+ const s=strength(ic[0]);
+ const verdict=crushed?'No neat gaps any more, so no colour is reinforced.':s>0.75?'High points meet high points: the waves REINFORCE. Brighter!':s>0.35?'High points partly meet low points: a little weaker.':'High points meet low points: the waves CANCEL. The colour fades.';
+ T(x,verdict,260,406,s>0.75&&!crushed?'#1b8a3a':'#c62828',13,'center');
+};
+function upd2(){const w=lam(),dv=+dS.value;$('dVal').textContent=dv<190?'small':dv<230?'medium':'big';
+ if(crushed){$('sw2').style.background='#7a5230';$('cName').textContent='none: only the brown pigment is left';}
+ else{$('sw2').style.background=rgb(wl2rgb(w));$('cName').textContent=cname(w);}
+ const blue=!crushed&&w>=450&&w<495;
+ $('ch2').innerHTML=blue?(insp==='red'?'<span class="win">Yes! With this gap, blue is reinforced and red cancels out. Scientists call this structural colour.</span>':'<span class="win">Blue, with no blue pigment! Now click <b>Red</b>. Do the red waves reinforce or cancel?</span>'):'Challenge: set the gap so the feather is <b>blue</b>, like a real blue jay. Then look at the <b>red</b> waves. Do they reinforce or cancel?';}
+dS.oninput=upd2;$('crush').onclick=()=>{crushed=true;upd2()};$('fix').onclick=()=>{crushed=false;upd2()};upd2();
+// ================= TAB 3: chameleon
+let mode3='live',t3=0;
+$('mLive').onclick=()=>{mode3='live';$('mLive').classList.add('sel');$('mSalt').classList.remove('sel');$('liveCtl').style.display='';$('saltCtl').style.display='none';};
+$('mSalt').onclick=()=>{mode3='salt';$('mSalt').classList.add('sel');$('mLive').classList.remove('sel');$('liveCtl').style.display='none';$('saltCtl').style.display='';};
+function chameleon(x,col){x.strokeStyle='#5d4037';x.lineWidth=14;x.lineCap='round';x.beginPath();x.moveTo(20,215);x.lineTo(500,200);x.stroke();
+ x.lineCap='butt';x.lineWidth=16;x.strokeStyle=col;x.beginPath();x.moveTo(110,150);x.quadraticCurveTo(40,150,45,105);x.stroke();
+ x.beginPath();x.arc(72,105,27,Math.PI,Math.PI*2.6);x.stroke();x.beginPath();x.arc(78,110,12,Math.PI*0.6,Math.PI*2.2);x.stroke();
+ x.lineWidth=3;x.strokeStyle='#2e2e2e';x.fillStyle=col;
+ [[150,175],[205,178],[270,178],[320,175]].forEach(([lx,ly])=>{x.beginPath();x.moveTo(lx-8,ly-10);x.lineTo(lx+2,ly+28);x.lineTo(lx+14,ly+28);x.lineTo(lx+8,ly-10);x.closePath();x.fill();x.stroke();});
+ x.beginPath();x.moveTo(100,150);x.quadraticCurveTo(140,70,230,72);x.quadraticCurveTo(320,70,350,120);x.quadraticCurveTo(330,185,230,182);x.quadraticCurveTo(130,185,100,150);x.closePath();x.fill();x.stroke();
+ for(let k=0;k<7;k++){const bx=140+k*28,by=78-Math.sin(k/6*Math.PI)*8;x.beginPath();x.moveTo(bx-8,by+6);x.lineTo(bx,by-6);x.lineTo(bx+8,by+6);x.fill();x.stroke();}
+ x.strokeStyle='rgba(255,255,255,.45)';x.lineWidth=5;for(let k=0;k<5;k++){x.beginPath();x.moveTo(160+k*35,90);x.lineTo(150+k*35,170);x.stroke();}
+ x.strokeStyle='#2e2e2e';x.lineWidth=3;x.beginPath();x.moveTo(340,95);x.quadraticCurveTo(380,62,430,90);x.lineTo(450,128);x.quadraticCurveTo(410,160,345,150);x.closePath();x.fill();x.stroke();
+ x.beginPath();x.arc(400,112,17,0,7);x.fill();x.stroke();x.fillStyle='#222';x.beginPath();x.arc(400+Math.sin(t3)*6,112+Math.cos(t3*1.3)*3,5,0,7);x.fill();
+ x.strokeStyle='#2e2e2e';x.beginPath();x.moveTo(420,138);x.quadraticCurveTo(435,142,448,132);x.stroke();}
+const GRAINS=[...Array(60)].map((_,i)=>({x:((i*61)%100)/100,y:((i*29)%100)/100}));
+DRAW.t3=function(){const x=$('c3').getContext('2d');t3+=0.02;x.clearRect(0,0,520,420);
+ let m;
+ if(mode3==='live'){m=+$('mood').value/100;}
+ else{const s=+$('salt').value/100;m=0.55*(1-s);$('saltV').textContent=s<0.2?'a little':s<0.6?'more':'a lot';}
+ const w=470+m*(630-470),col=rgb(wl2rgb(w));
+ if(mode3==='live')chameleon(x,col);
+ else{x.fillStyle='#e1f5fe';x.strokeStyle='#90a4ae';x.lineWidth=3;x.beginPath();x.ellipse(260,140,200,80,0,0,7);x.fill();x.stroke();
+   const s=+$('salt').value/100;const n=Math.round(s*60);for(let i=0;i<n;i++){const g=GRAINS[i];x.fillStyle='#fff';x.strokeStyle='#b0bec5';x.lineWidth=1;x.beginPath();x.rect(90+g.x*340,90+g.y*100,4,4);x.fill();x.stroke();}
+   x.fillStyle=col;x.strokeStyle='#555';x.lineWidth=2;x.beginPath();x.roundRect(200,116,120,48,10);x.fill();x.stroke();
+   T(x,'tiny sample of pale skin',260,104,'#333',13,'center');T(x,'salty water',260,206,'#0277bd',13,'center');T(x,'no animal, no mood',260,238,'#c2185b',14,'center');}
+ box(x,60,250,400,150,'#fff','#bbb',18);T(x,'ZOOM: crystals in the skin',80,272,'#333',14);
+ const g=18+m*22,per=Math.round(12-m*6);for(let r=0;r<3;r++)for(let k=0;k<per;k++){const sp=(16+g*0.55);const cx=90+k*sp+Math.sin(t3+k)*1.2,cy=296+r*(22+m*12);if(cx>440)continue;x.fillStyle='#b0bec5';x.strokeStyle='#607d8b';x.lineWidth=2;x.beginPath();x.moveTo(cx,cy-8);x.lineTo(cx+7,cy);x.lineTo(cx,cy+8);x.lineTo(cx-7,cy);x.closePath();x.fill();x.stroke();}
+ T(x,m<0.3?'close together':m<0.65?'spreading apart...':'spread apart',80,392,'#333',14);
+ $('sw3').style.background=col;
+ $('mName').textContent=mode3==='live'?(m<0.3?'calm: ':m<0.65?'getting excited: ':'excited: ')+cname(w):(m<0.12?'moved towards blue: ':'pale skin: ')+cname(w);
+ $('ch3').innerHTML=mode3==='salt'&&m<0.12?'<span class="win">The salt squeezed the crystals together and the colour moved towards blue, with no mood involved. So the spacing really was the cause.</span>':'Think: the scientists tested pieces of skin as well as living animals. Why does the salt test make the evidence stronger?';
+};
+window.__test={0:()=>{$('tCrush').click();},1:()=>{$('d').value=180;$('d').oninput();$('iR').click();},2:()=>{$('mood').value=90;}};
+window.__extra=[()=>{document.querySelector('[data-t=t1]').click();$('pigBtns').children[4].click();$('tBack').click();},()=>{document.querySelector('[data-t=t2]').click();$('iB').click();},()=>{$('crush').click();},()=>{document.querySelector('[data-t=t3]').click();$('mSalt').click();$('salt').value=100;}];
+loop();
+</script>
+</body>
+</html>
