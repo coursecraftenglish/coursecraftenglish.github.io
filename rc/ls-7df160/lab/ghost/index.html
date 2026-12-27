@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>The Ghost in a Glass · Teacher Omar's Discovery Camp</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#000;overflow:hidden}
+body{font-family:"Nunito","Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+#menu{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(160deg,#1e6e3c,#0d3b22 60%,#05170d);padding:20px;text-align:center}
+.tag{background:#fff;color:#1e6e3c;font-weight:900;border-radius:999px;padding:6px 16px;font-size:13px}
+h1{font-size:clamp(28px,7vw,44px);margin:12px 0 6px}p{max-width:480px;font-size:17px;margin:6px auto}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+button{font:inherit;font-weight:900;font-size:20px;border:0;border-radius:18px;padding:16px 22px;cursor:pointer;background:#fff;color:#0d3b22;box-shadow:0 5px 0 #0005}
+.small{font-size:14px;opacity:.85}
+#hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-size:13px;opacity:.55;pointer-events:none}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="menu">
+<span class="tag">DAY 3 · LAB · How to Become Invisible</span>
+<h1>The Ghost in a Glass</h1>
+<p>Workbook page 11. Turn the brightness UP and the room lights OFF. Choose a ghost. Lay the phone flat with its top pointing AWAY from you, then put your cup over the picture with the low end of the plastic ramp nearest you.</p>
+<div class="row"><button id="drawbtn" style="background:#ffd84d">✏️ Draw my own</button><button data-o="jelly">Jellyfish</button><button data-o="planet">Planet</button><button data-o="fly">Butterfly</button></div>
+<p class="small"><label style="font-weight:800"><input type="checkbox" id="four"> I made a 4-sided pyramid instead</label><br>Double-tap the screen to come back here. Lay the phone flat and keep it still.</p>
+</div>
+<div id="hint"></div>
+<div id="draw" style="position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#0b1a12;padding:12px">
+<div style="font-weight:900;font-size:20px">Draw your ghost with your finger</div>
+<canvas id="pad" style="position:static;width:auto;height:auto;background:#000;border:3px solid #fff;border-radius:14px;touch-action:none"></canvas>
+<div class="row" style="margin-top:4px">
+<button class="col" data-c="#59f3ff" style="background:#59f3ff">&nbsp;</button><button class="col" data-c="#ff6ef0" style="background:#ff6ef0">&nbsp;</button><button class="col" data-c="#ffe14d" style="background:#ffe14d">&nbsp;</button><button class="col" data-c="#7dff6b" style="background:#7dff6b">&nbsp;</button><button class="col" data-c="#ffffff" style="background:#fff">&nbsp;</button></div>
+<div class="row"><button id="undo">Undo</button><button id="clear">Clear</button><button id="float" style="background:#ffd84d">Make it float!</button></div>
+<div class="small">Draw big, with bright lines. Black parts stay invisible.</div></div>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d'),menu=document.getElementById('menu');
+let obj=null,t0=0,dpr=Math.min(2,window.devicePixelRatio||1);
+function size(){cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;}
+addEventListener('resize',size);size();
+function glow(c,b){ctx.shadowColor=c;ctx.shadowBlur=b;}
+function jelly(t,s){ // local coords: up = -y, centred at 0,0, size s
+  const p=Math.sin(t*2.2)*0.08;
+  ctx.save();ctx.translate(0,Math.sin(t*1.1)*s*0.05);
+  const g=ctx.createRadialGradient(0,-s*0.15,s*0.05,0,-s*0.1,s*0.55);g.addColorStop(0,'rgba(255,120,240,0.95)');g.addColorStop(1,'rgba(80,60,255,0.15)');
+  glow('#ff6ef0',s*0.25);ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(0,-s*0.1,s*(0.42+p),s*(0.32-p*0.6),0,Math.PI,0);ctx.quadraticCurveTo(0,s*0.02,-s*(0.42+p),-s*0.1);ctx.fill();
+  ctx.lineWidth=s*0.025;ctx.lineCap='round';
+  for(let i=0;i<7;i++){const x=(i-3)*s*0.11;ctx.strokeStyle=`hsla(${280+i*12},100%,70%,0.85)`;ctx.beginPath();ctx.moveTo(x,-s*0.07);
+    for(let k=1;k<=10;k++){const y=-s*0.07+k*s*0.06;ctx.lineTo(x+Math.sin(t*3+k*0.7+i)*s*0.05*k/10,y);}ctx.stroke();}
+  ctx.restore();}
+function planet(t,s){glow('#4fc3ff',s*0.3);const g=ctx.createRadialGradient(-s*0.12,-s*0.15,s*0.05,0,0,s*0.35);g.addColorStop(0,'#bff3ff');g.addColorStop(0.5,'#2f8cff');g.addColorStop(1,'#10205a');
+  ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,s*0.3,0,Math.PI*2);ctx.fill();
+  ctx.save();ctx.rotate(-0.35);glow('#ffd36e',s*0.2);ctx.strokeStyle='rgba(255,210,110,0.9)';ctx.lineWidth=s*0.04;ctx.beginPath();ctx.ellipse(0,0,s*0.5,s*0.12,0,0,Math.PI*2);ctx.stroke();ctx.restore();
+  const a=t*1.3;glow('#fff',s*0.15);ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(Math.cos(a)*s*0.6,Math.sin(a)*s*0.18,s*0.05,0,Math.PI*2);ctx.fill();}
+function fly(t,s){const f=Math.abs(Math.sin(t*5))*0.8+0.2;glow('#3ad7ff',s*0.3);
+  for(const sd of [-1,1]){ctx.save();ctx.scale(sd*f,1);const g=ctx.createLinearGradient(0,0,s*0.5,0);g.addColorStop(0,'#0b4dff');g.addColorStop(1,'#3af0ff');ctx.fillStyle=g;
+    ctx.beginPath();ctx.moveTo(0,-s*0.02);ctx.bezierCurveTo(s*0.25,-s*0.45,s*0.55,-s*0.3,s*0.45,-s*0.02);ctx.bezierCurveTo(s*0.5,s*0.25,s*0.2,s*0.3,0,s*0.05);ctx.fill();ctx.restore();}
+  ctx.fillStyle='#e6f7ff';ctx.beginPath();ctx.ellipse(0,0,s*0.035,s*0.2,0,0,Math.PI*2);ctx.fill();}
+const F={jelly,planet,fly};
+function frame(ts){if(!obj)return;const t=ts/1000;const W=cv.width,H=cv.height,m=Math.min(W,H);
+  ctx.setTransform(1,0,0,1,0,0);ctx.shadowBlur=0;ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);
+  const mm=Math.min(m,390*dpr);const cx=W/2,cy=H/2,s=mm*0.24,dist=mm*0.27;
+  if(document.getElementById('four').checked){ctx.strokeStyle='rgba(255,255,255,0.35)';ctx.lineWidth=2*dpr;ctx.beginPath();ctx.moveTo(cx-m*0.04,cy);ctx.lineTo(cx+m*0.04,cy);ctx.moveTo(cx,cy-m*0.04);ctx.lineTo(cx,cy+m*0.04);ctx.stroke();}
+  if(document.getElementById('four').checked){for(let k=0;k<4;k++){ctx.save();ctx.translate(cx,cy);ctx.rotate(k*Math.PI/2);ctx.translate(0,-dist);F[obj](t,s);ctx.restore();}}else{ctx.save();ctx.translate(cx,cy);ctx.scale(-1,1);F[obj](t,s*1.5);ctx.restore();}
+  requestAnimationFrame(frame);}
+document.querySelectorAll('button[data-o]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();obj=b.dataset.o;menu.style.display='none';
+  try{(document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen||function(){}).call(document.documentElement)}catch(_){}
+  requestAnimationFrame(frame);try{navigator.wakeLock&&navigator.wakeLock.request('screen').catch(()=>{})}catch(_){} }));
+
+const pad=document.getElementById('pad'),pc=pad.getContext('2d'),drawUI=document.getElementById('draw');
+let strokes=[],cur=null,col='#59f3ff',PS=300;
+function padSize(){PS=Math.min(innerWidth-40,innerHeight-260,520);pad.width=PS*dpr;pad.height=PS*dpr;pad.style.width=PS+'px';pad.style.height=PS+'px';redrawPad();}
+function paint(c,list,cx,cy,sz,lw,gl){c.lineCap='round';c.lineJoin='round';for(const st of list){if(st.p.length<1)continue;c.strokeStyle=st.c;c.shadowColor=st.c;c.shadowBlur=gl;c.lineWidth=lw;c.beginPath();st.p.forEach((q,i)=>{const x=cx+q[0]*sz,y=cy+q[1]*sz;i?c.lineTo(x,y):c.moveTo(x,y)});if(st.p.length==1)c.lineTo(cx+st.p[0][0]*sz+0.1,cy+st.p[0][1]*sz);c.stroke();}c.shadowBlur=0;}
+function redrawPad(){pc.setTransform(1,0,0,1,0,0);pc.fillStyle='#000';pc.fillRect(0,0,pad.width,pad.height);paint(pc,strokes,pad.width/2,pad.height/2,pad.width,6*dpr,10*dpr);}
+function pt(e){const r=pad.getBoundingClientRect();return[(e.clientX-r.left)/r.width-0.5,(e.clientY-r.top)/r.height-0.5];}
+pad.addEventListener('pointerdown',e=>{e.preventDefault();pad.setPointerCapture(e.pointerId);cur={c:col,p:[pt(e)]};strokes.push(cur);redrawPad();});
+pad.addEventListener('pointermove',e=>{if(!cur)return;cur.p.push(pt(e));redrawPad();});
+addEventListener('pointerup',()=>{cur=null;});
+document.querySelectorAll('button.col').forEach(b=>b.addEventListener('click',()=>{col=b.dataset.c;document.querySelectorAll('button.col').forEach(x=>x.style.outline='');b.style.outline='4px solid #fff';}));
+document.getElementById('undo').addEventListener('click',()=>{strokes.pop();redrawPad();});
+document.getElementById('clear').addEventListener('click',()=>{strokes=[];redrawPad();});
+document.getElementById('drawbtn').addEventListener('click',e=>{e.stopPropagation();menu.style.display='none';drawUI.style.display='flex';padSize();});
+document.getElementById('float').addEventListener('click',()=>{if(!strokes.length)return;drawUI.style.display='none';obj='mine';
+  try{(document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen||function(){}).call(document.documentElement)}catch(_){}
+  try{navigator.wakeLock&&navigator.wakeLock.request('screen').catch(()=>{})}catch(_){}requestAnimationFrame(frame);});
+F.mine=function(t,s){ctx.save();ctx.translate(0,Math.sin(t*1.4)*s*0.04);paint(ctx,strokes,0,0,s*1.15,s*0.035,s*0.18);ctx.restore();};
+addEventListener('resize',()=>{if(drawUI.style.display=='flex')padSize();});
+
+cv.addEventListener('dblclick',()=>{obj=null;menu.style.display='flex';try{document.fullscreenElement&&document.exitFullscreen()}catch(_){}});
+</script></body></html>
