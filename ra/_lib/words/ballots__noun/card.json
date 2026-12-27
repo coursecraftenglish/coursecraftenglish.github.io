@@ -1,0 +1,21 @@
+{
+ "key": "ballots__noun",
+ "word": "ballots",
+ "exact_form": "ballots",
+ "headword": "ballots",
+ "part_of_speech": "noun",
+ "definition": "papers you mark to vote",
+ "example": "The workers count the ballots.",
+ "sense_note": "Meaning: papers you mark to vote",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along vote-7816d7 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-27"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along vote-7816d7 word clip (Omar V2, ElevenLabs), promoted 2026-12-27, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

@@ -1,0 +1,21 @@
+{
+ "key": "candidate__noun",
+ "word": "candidate",
+ "exact_form": "candidate",
+ "headword": "candidate",
+ "part_of_speech": "noun",
+ "definition": "a person who wants to be chosen in a vote",
+ "example": "Mia is a candidate for class leader.",
+ "sense_note": "Meaning: a person who wants to be chosen in a vote",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along vote-7816d7 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-27"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along vote-7816d7 word clip (Omar V2, ElevenLabs), promoted 2026-12-27, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

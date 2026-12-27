@@ -1,0 +1,21 @@
+{
+ "key": "votes__noun",
+ "word": "votes",
+ "exact_form": "votes",
+ "headword": "votes",
+ "part_of_speech": "noun",
+ "definition": "choices people make when they vote",
+ "example": "Chris got the most votes.",
+ "sense_note": "Meaning: choices people make when they vote",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along vote-7816d7 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-27"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along vote-7816d7 word clip (Omar V2, ElevenLabs), promoted 2026-12-27, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

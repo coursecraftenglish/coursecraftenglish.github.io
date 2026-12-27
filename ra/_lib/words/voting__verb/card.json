@@ -1,0 +1,21 @@
+{
+ "key": "voting__verb",
+ "word": "voting",
+ "exact_form": "voting",
+ "headword": "voting",
+ "part_of_speech": "verb",
+ "definition": "choosing by marking a paper or raising your hand",
+ "example": "Voting is a way to choose.",
+ "sense_note": "Meaning: choosing by marking a paper or raising your hand",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along vote-7816d7 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-27"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along vote-7816d7 word clip (Omar V2, ElevenLabs), promoted 2026-12-27, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}

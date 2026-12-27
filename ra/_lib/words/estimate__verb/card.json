@@ -1,0 +1,21 @@
+{
+ "key": "estimate__verb",
+ "word": "estimate",
+ "exact_form": "estimate",
+ "headword": "estimate",
+ "part_of_speech": "verb",
+ "definition": "to make a good guess about a number",
+ "example": "I estimate there are 50 jelly beans.",
+ "sense_note": "Meaning: to make a good guess about a number",
+ "tier": "content",
+ "picture": {
+  "file": "picture.jpg",
+  "source": "read-along vote-7816d7 pics (Nano Banana Pro + Unlimited), promoted to the library 2026-12-27"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source": "read-along vote-7816d7 word clip (Omar V2, ElevenLabs), promoted 2026-12-27, checked by Parakeet",
+  "voice": "Omar V2"
+ },
+ "say": null
+}
