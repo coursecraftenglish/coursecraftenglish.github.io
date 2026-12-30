@@ -175,3 +175,15 @@ dialog.lb p a{padding:10px 4px}
 .products>.prod:first-child:nth-last-child(odd)>.cover{grid-row:1/span 7}}
 footer.site .links a{padding:9px 0}
 .products>.prod:first-child:nth-last-child(odd)>.btn{justify-self:start}
+
+/* PHASE 2 (2026-12-30): every-product lists and section pages (plain; the visual redesign comes later) */
+.catlist{list-style:none;margin:8px 0 18px;padding:0;display:grid;gap:8px}
+@media (min-width:720px){.catlist{grid-template-columns:1fr 1fr}}
+.cat{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;background:#fff;border:1px solid #e2d6c4;border-radius:6px;padding:8px 10px}
+.cat img{width:72px;height:72px;border:1px solid #e2d6c4}
+.cat a{color:var(--navy);font-weight:600;font-size:.95rem;line-height:1.35;padding:11px 0}
+.cat .price{font:700 1rem var(--serif);color:var(--navy);white-space:nowrap}
+.cat .price s,.prod .price s{font:400 .9rem var(--sans);color:var(--muted)}
+.prod .std{font-size:.85rem;color:var(--muted)}
+.prod.free{border-top-color:var(--rust)}
+.cat .price{display:block;margin-top:2px}
