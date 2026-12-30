@@ -46,7 +46,7 @@ p{margin:.6em 0}
 .mast nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px;font-weight:600}
 .mast nav a{color:#fff;text-decoration:none;border-bottom:3px solid transparent;padding:10px 0 8px;display:inline-block}
 .mast nav a:hover,.mast nav a[aria-current]{border-bottom-color:var(--gold)}
-@media (max-width:760px){.brand img{height:40px}.mast .wide{padding-top:4px;padding-bottom:0;gap:0}.mast nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:0 16px;font-size:14.5px;scrollbar-width:none;margin:0 -18px;padding:0 18px}.mast nav::-webkit-scrollbar{display:none}.mast nav a{white-space:nowrap}}
+@media (max-width:760px){.brand img{height:40px}.mast .wide{padding-top:4px;padding-bottom:0;gap:0}.mast nav{width:100%;flex-wrap:wrap;gap:0 14px;font-size:14.5px;padding-bottom:2px}.mast nav a{white-space:nowrap;padding:9px 0 7px}}
 
 
 /* buttons */
@@ -291,3 +291,4 @@ dialog.lb a.full{display:block}
 .facts .src{white-space:normal}
 @media (max-width:420px){.keyfacts{padding:14px 12px}.facts th,.facts td{padding-left:8px;padding-right:8px}.stats b{font-size:20px}}
 @media (max-width:480px){.findtest{padding:4px 8px 10px}.findtest table{min-width:0;font-size:14px}.findtest th,.findtest td{padding:6px 3px}.findtest thead th{font-size:10.5px;letter-spacing:.03em}.findtest caption{font-size:13px}}
+.sep{font-size:13px;font-weight:600;color:var(--muted)}
