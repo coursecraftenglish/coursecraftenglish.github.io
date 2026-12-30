@@ -1,4 +1,4 @@
-/* CourseCraft English · site styles v2 (2026-12-30, REVIEW_1 fixes) */
+/* CourseCraft English · site styles v3 (2026-12-30, REVIEW_1 + REVIEW_2 fixes) */
 :root{
   --paper:#fffaf3; --ink:#1f2a37; --muted:#5b6675; --navy:#163a55; --navy-2:#0f2c42;
   --rust:#b5401f; --rust-dk:#8f3117; --gold:#e3a72f; --rule:#eadfce; --sheet:#ffffff;
@@ -17,7 +17,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 /* masthead: the navy band the product covers use */
 .mast{background:var(--navy);color:#fff}
 .mast .wide{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;padding-top:12px;padding-bottom:12px}
-.brand{color:#fff;text-decoration:none;font:600 1.15rem/1.2 var(--serif);letter-spacing:.01em}
+.brand{color:#fff;text-decoration:none;font:600 1.15rem/1.2 var(--serif);letter-spacing:.01em;display:inline-block;padding:11px 0}
 .mast nav{display:flex;flex-wrap:wrap;gap:0 20px;font-size:.95rem}
 .mast nav a{color:#fff;text-decoration:none;border-bottom:2px solid transparent;padding:11px 0;display:inline-block}
 .mast nav a:hover,.mast nav a[aria-current]{border-bottom-color:var(--gold)}
@@ -33,7 +33,7 @@ p{margin:.6em 0}
 .crumb a{color:var(--muted)}
 .small{font-size:.9rem;color:var(--muted)}
 .src{font-size:.88rem;color:var(--muted);white-space:nowrap}
-.src a{color:var(--muted);padding:6px 2px;display:inline-block}
+.src a{color:var(--muted);padding:6px 2px;display:inline}
 
 /* buttons */
 .btn{display:inline-block;font-weight:700;text-decoration:none;border-radius:8px;padding:12px 18px;line-height:1.25;margin:6px 8px 6px 0}
@@ -67,6 +67,9 @@ table.facts{width:100%;border-collapse:collapse;margin:14px 0;font-size:.98rem;b
 @media (prefers-reduced-motion:reduce){.sheet a{transition:none}.sheet a:hover{transform:none}}
 .hint{font-size:.85rem;color:var(--muted)}
 @media (min-width:760px){.hint{display:none}}
+@media (min-width:760px){.strip{grid-template-columns:repeat(4,1fr)}}
+/* phones: the .wrap inside section.wide must not add a second 18 px indent (issue 17) */
+@media (max-width:776px){section.wide>.wrap{padding:0}}
 
 /* free-test call to action */
 .freebox{background:#fff;border:2px solid var(--rust);border-left-width:10px;border-radius:6px;padding:16px 18px;margin:22px 0}
@@ -80,6 +83,7 @@ table.facts{width:100%;border-collapse:collapse;margin:14px 0;font-size:.98rem;b
 .prod{background:#fff;border:1px solid #e2d6c4;border-top:6px solid var(--navy);padding:14px 16px 12px;display:flex;flex-direction:column}
 .prod.bundle{border-top-color:var(--gold)}
 .prod .cover{width:100%;max-width:300px;height:auto;aspect-ratio:1;border:1px solid #e2d6c4;margin:2px 0 10px}
+@media (max-width:520px){.prod .cover{max-width:160px}}
 .prod h3{margin:.1em 0 .3em;font-size:1.08rem}
 .prod p{font-size:.95rem;margin:.3em 0}
 .prod .price{font:700 1.3rem/1.2 var(--serif);color:var(--navy);margin:.4em 0 .2em}
@@ -119,7 +123,7 @@ details p{margin:.7em 0}
 .door-body{padding:6px 16px 14px}
 .row{display:block;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule);padding:12px 0}
 .row:last-child{border-bottom:0}
-.rowlink{text-decoration:none;display:block}
+.rowlink{text-decoration:none;display:block;padding:8px 0}
 .rowlink:hover b{text-decoration:underline}
 .row span a{color:var(--rust)}
 .row b{color:var(--navy);font-size:1.05rem}
@@ -135,8 +139,10 @@ details p{margin:.7em 0}
 footer.site{background:var(--navy-2);color:#cfdbe6;margin-top:48px;padding:22px 0 30px;font-size:.92rem}
 footer.site a{color:#fff}
 footer.site p{margin:.35em 0}
-.prod .free-link a,.freebox li a,footer.site .links a,main ul li a{display:inline-block;padding:8px 0}
-footer.site p:not(.links) a{padding:8px 0}
+.prod .free-link a,.freebox li a,footer.site .links a,main ul li a{display:inline;padding:8px 0}
+footer.site .links{display:flex;flex-wrap:wrap;gap:0 18px}
+/* tap targets of at least 40 px (issue 21) */
+.crumb a,a.small,.story a,footer.site p:not(.links) a{display:inline-block;padding:12px 0}
 
 /* sample answers (TELPAS scoring section) */
 .sample{background:#fff;border:1px solid var(--rule);border-left:6px solid var(--navy);border-radius:6px;margin:12px 0;padding:10px 14px}
