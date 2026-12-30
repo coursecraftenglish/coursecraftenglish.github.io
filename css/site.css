@@ -142,7 +142,8 @@ footer.site p{margin:.35em 0}
 .prod .free-link a,.freebox li a,footer.site .links a,main ul li a{display:inline;padding:8px 0}
 footer.site .links{display:flex;flex-wrap:wrap;gap:0 18px}
 /* tap targets of at least 40 px (issue 21) */
-.crumb a,a.small,.story a,footer.site p:not(.links) a{display:inline-block;padding:12px 0}
+.crumb a,a.small,.story a{display:inline-block;padding:12px 0}
+footer.site p:not(.links) a{display:inline;padding:11px 0}
 
 /* sample answers (TELPAS scoring section) */
 .sample{background:#fff;border:1px solid var(--rule);border-left:6px solid var(--navy);border-radius:6px;margin:12px 0;padding:10px 14px}
@@ -160,3 +161,16 @@ dialog.lb button{position:fixed;top:12px;right:12px;font:700 1rem var(--sans);ba
 dialog.lb p{color:#fff;text-align:center;font-size:.9rem;margin:8px 0 0}
 dialog.lb p a{color:#fff;display:inline-block;padding:8px 4px}
 dialog.lb a.full{display:block}
+
+/* REVIEW_3: tap targets of at least 40 px per line box, all still inline so bullets and line spacing stay put (checked by scripts/qa.py) */
+.src a{padding:12px 0}
+.prod .free-link a,.sources a,p.small a{padding:12px 0}
+.freebox li a,main ul li a,.facts td>a,details p a,.author a,.row span a{padding:11px 0}
+.sources li{margin:.6em 0}
+dialog.lb p a{padding:10px 4px}
+.mono{border:2px solid var(--rule)}
+/* REVIEW_3 #8: odd card count on desktop: the first card spans the row, the rest pair up */
+@media (min-width:720px){.products>.prod:first-child:nth-last-child(odd){grid-column:1/-1;display:grid;grid-template-columns:300px 1fr;column-gap:18px;align-content:start}
+.products>.prod:first-child:nth-last-child(odd)>.cover{grid-row:1/span 7}}
+footer.site .links a{padding:9px 0}
+.products>.prod:first-child:nth-last-child(odd)>.btn{justify-self:start}
