@@ -1,0 +1,41 @@
+# coursecraftenglish.com
+# Everything is open to crawlers. Private class pages use a noindex tag instead of a block,
+# because a crawler has to read the page to see noindex.
+User-agent: *
+Allow: /
+
+# Search and AI answer engines: welcome
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://coursecraftenglish.com/sitemap.xml

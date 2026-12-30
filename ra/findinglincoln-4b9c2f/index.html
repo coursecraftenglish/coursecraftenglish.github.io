@@ -154,7 +154,7 @@ header p{margin:2px 0 0;color:var(--muted);font-size:14px}
 </style>
 
 <div class="wrap">
-  <nav class="dlbar" id="dlbar" aria-label="Downloads and search"><div class="in"><button class="sbtn" id="sbtn" type="button" aria-label="Search a vocabulary word" aria-expanded="false" title="Search a word">🔍</button><span class="lab">Downloads</span><a class="dlb" href="passage.pdf" download="Finding Lincoln - Passage (pgs. 220-235).pdf"><span class="ic">📄</span><span>Passage<small>pgs. 220-235 · PDF</small></span></a><a class="dlb" href="worksheet.pdf" download="Finding Lincoln - Worksheet.pdf"><span class="ic">📝</span><span>Worksheet<small>PDF</small></span></a><a class="dlb" href="audio.mp3" download="Finding Lincoln - Audio.mp3"><span class="ic">🎧</span><span>Audio<small>MP3</small></span></a></div><form class="sform" id="sform" role="search" hidden autocomplete="off"><span class="mag" aria-hidden="true">🔍</span><input id="sq" type="search" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Search a vocabulary word here" aria-label="Search a vocabulary word" aria-controls="sugg" aria-autocomplete="list"><button type="button" class="sx" id="sx" aria-label="Close search">✕</button></form><div class="sugg" id="sugg" role="listbox" hidden></div></nav><div class="tlist" id="tlist" hidden></div>
+  <nav class="dlbar" id="dlbar" aria-label="Downloads and search"><div class="in"><button class="sbtn" id="sbtn" type="button" aria-label="Search a vocabulary word" aria-expanded="false" title="Search a word">🔍</button><span class="lab">Downloads</span><a class="dlb" href="passage.pdf" download="Finding Lincoln - Passage (pgs. 220-235).pdf"><span class="ic">📄</span><span>Passage<small>pgs. 220-235 · PDF</small></span></a><a class="dlb" id="wsb" style="display:none" href="worksheet.pdf" download="Finding Lincoln - Worksheet.pdf"><span class="ic">📝</span><span>Worksheet<small>PDF</small></span></a><a class="dlb" href="audio.mp3" download="Finding Lincoln - Audio.mp3"><span class="ic">🎧</span><span>Audio<small>MP3</small></span></a></div><form class="sform" id="sform" role="search" hidden autocomplete="off"><span class="mag" aria-hidden="true">🔍</span><input id="sq" type="search" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Search a vocabulary word here" aria-label="Search a vocabulary word" aria-controls="sugg" aria-autocomplete="list"><button type="button" class="sx" id="sx" aria-label="Close search">✕</button></form><div class="sugg" id="sugg" role="listbox" hidden></div></nav><div class="tlist" id="tlist" hidden></div>
   <header>
     <div>
       <h1>Finding Lincoln</h1>
@@ -202,5 +202,6 @@ header p{margin:2px 0 0;color:var(--muted);font-size:14px}
 <audio id="au" src="audio.mp3" preload="auto"></audio>
 <script src="ra.js?v=1"></script>
 
+<script>/* worksheet button shows only when worksheet.pdf exists */fetch("worksheet.pdf",{method:"HEAD"}).then(function(r){if(r.ok){var b=document.getElementById("wsb");if(b)b.style.display=""}}).catch(function(){});</script>
 </body>
 </html>
