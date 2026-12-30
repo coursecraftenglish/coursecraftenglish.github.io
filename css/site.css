@@ -66,7 +66,8 @@ table.facts{width:100%;border-collapse:collapse;margin:14px 0;font-size:.98rem;b
 @media (min-width:760px){.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));overflow:visible;margin:0;padding:8px 0 0}.sheet{max-width:none}}
 @media (prefers-reduced-motion:reduce){.sheet a{transition:none}.sheet a:hover{transform:none}}
 .hint{font-size:.85rem;color:var(--muted)}
-@media (min-width:760px){.hint{display:none}}
+.hint .click{display:none}
+@media (min-width:760px){.hint .tap{display:none}.hint .click{display:inline}}  /* REVIEW_4 #11: desktop gets a click cue */
 @media (min-width:760px){.strip{grid-template-columns:repeat(4,1fr)}}
 /* phones: the .wrap inside section.wide must not add a second 18 px indent (issue 17) */
 @media (max-width:776px){section.wide>.wrap{padding:0}}
