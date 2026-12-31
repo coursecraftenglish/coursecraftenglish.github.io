@@ -1,0 +1,36 @@
+{
+ "key": "flock__noun",
+ "word": "flock",
+ "exact_form": "flock",
+ "headword": "flock",
+ "part_of_speech": "noun",
+ "definition": "a group of birds that live and fly together",
+ "example": "A flock of birds flew over the lake.",
+ "sense_note": "Meaning: a group of birds that live and fly together",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "whoopingcranes-c9e9c8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/whoopingcranes-c9e9c8/pics/flock__noun.jpg",
+  "source_site": "whoopingcranes-c9e9c8",
+  "checked": "checked when its site was built (Dec 19, 2026)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/whoopingcranes-c9e9c8/w/flock__noun.mp3",
+  "source_site": "whoopingcranes-c9e9c8",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "build_say.py Dec 31, 2026 (Remy+Mark refs + library clip)"
+ },
+ "added": "2026-12-31 (Ethan set6, harvested from the Whooping Cranes read-along)"
+}
