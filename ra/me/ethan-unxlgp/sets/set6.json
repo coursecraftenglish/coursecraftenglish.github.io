@@ -1,0 +1,317 @@
+{
+ "id": "2026-12-31-whooping-cranes",
+ "title": "Reading 10 · Whooping Cranes in Danger",
+ "book": "Wonders G3 Anthology (pgs. 172-180, part)",
+ "date": "2026-12-31",
+ "recording": "2026-12-31 Whooping Cranes in Danger (part)",
+ "lesson": "Whooping Cranes in Danger, Reading 10",
+ "analysis": {
+  "accuracy": 84.2,
+  "wcpm": 66
+ },
+ "made": "2026-12-31",
+ "show": 8,
+ "words": [
+  "cranes__noun",
+  "whoopers__noun",
+  "flock__noun",
+  "puppets__noun",
+  "ultralight__noun",
+  "spring__season",
+  "dreadful__adj",
+  "treats__noun"
+ ],
+ "why": {
+  "cranes__noun": "cranes: 3/3 (par=\"craze\", ctc=\"a\", zip=\"ring\"); clip re-check missed it (0:37)",
+  "whoopers__noun": "whoopers: 3/3 (par=\"hoopers\", ctc=\"w\", zip=\"hoop\"); clip re-check missed it (3:35)",
+  "flock__noun": "flock: 3/3 (par=\"flop\", ctc=\"flow\", zip=\"flog\"); clip re-check missed it (3:40)",
+  "puppets__noun": "puppets: 3/3 (par=\"purposed\", ctc=\"pued\", zip=\"purposed\"); clip re-check missed it (5:28)",
+  "ultralight__noun": "ultralight: 2/3 (ctc=\"oliite\", zip=\"archa\"); clip re-check missed it (7:30)",
+  "spring__season": "spring: 3/3 (par=\"screen\", ctc=\"rain\", zip=\"ring\"); PAUSE 1.2s; clip re-check missed it (7:24)",
+  "dreadful__adj": "dreadful: 3/3 (par=\"threefold\", ctc=\"threefd\", zip=\"threefold\"); clip re-check missed it (0:28)",
+  "treats__noun": "treats: 3/3 (par=\"trees\", ctc=\"trees\", zip=\"trees\"); clip re-check missed it (7:56)"
+ },
+ "queue": [
+  "catch__verb",
+  "same__adj",
+  "meant__verb",
+  "government__noun",
+  "decided__verb",
+  "used__verb",
+  "places__noun",
+  "birds__noun",
+  "days__noun",
+  "fall__noun",
+  "engines__noun",
+  "came__verb",
+  "led__verb"
+ ],
+ "sound": {
+  "id": "past-ed",
+  "row": 42,
+  "title": "Say the -ed at the end",
+  "how": "When a word ends in -ed, say the ending! It can sound like t (wrapped), d (stayed) or id (patted).",
+  "tip": "Do not stop before the end of the word. Finish with a tiny t, d or id sound: wrap-t, stay-d, pat-id.",
+  "audio": "../../_lib/sounds/past-ed.mp3",
+  "big": "-ed",
+  "words": [
+   "played__verb",
+   "helped__verb",
+   "rolled__verb",
+   "looked__verb",
+   "stayed__verb",
+   "learned__verb"
+  ],
+  "why": "pattern -ed dropped on 2+ recognisers: decided, played, helped (helping), migrated, used, looked, rolled, swooped, stayed (also learned, rushed, returned on 1 recogniser)"
+ },
+ "sentence": null,
+ "evidence": {
+  "cranes__noun": "a/set6_s2.mp3",
+  "whoopers__noun": "a/set6_s3.mp3",
+  "flock__noun": "a/set6_s3.mp3",
+  "puppets__noun": "a/set6_s4.mp3",
+  "ultralight__noun": "a/set6_s5.mp3",
+  "dreadful__adj": "a/set6_s1.mp3",
+  "treats__noun": "a/set6_s6.mp3",
+  "spring__season": "a/set6_w_spring.mp3",
+  "catch__verb": "a/set6_q_catch.mp3",
+  "same__adj": "a/set6_q_same.mp3",
+  "meant__verb": "a/set6_q_meant.mp3",
+  "government__noun": "a/set6_q_government.mp3",
+  "decided__verb": "a/set6_q_decided.mp3",
+  "used__verb": "a/set6_q_used.mp3",
+  "places__noun": "a/set6_q_places.mp3",
+  "birds__noun": "a/set6_q_birds.mp3",
+  "days__noun": "a/set6_q_days.mp3",
+  "fall__noun": "a/set6_q_fall.mp3",
+  "engines__noun": "a/set6_q_engines.mp3",
+  "came__verb": "a/set6_q_came.mp3",
+  "led__verb": "a/set6_q_led.mp3"
+ },
+ "nosay": [],
+ "sentences": [
+  {
+   "label": "dreadful",
+   "text": "Doctors devote their careers to finding cures for dreadful diseases.",
+   "words": [
+    "Doctors",
+    "devote",
+    "their",
+    "careers",
+    "to",
+    "finding",
+    "cures",
+    "for",
+    "dreadful",
+    "diseases."
+   ],
+   "hl": [
+    [
+     8,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set6_m1.mp3",
+   "evidence": "a/set6_s1.mp3",
+   "evidence_span": [
+    17.65,
+    30.52
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "dreadful__adj"
+   ],
+   "check": {"words":["Doctors","devote","their","careers","to","finding","cures","for","dreadful","diseases."],"ids":[28274,24103,511,16179,284,4917,50019,329,35483,10040,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9,10]],"ok":-2.5,"rv":[{"i":8,"ids":[28274,24103,511,16179,284,4917,50019,329,15157,10040,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9,10]]},{"i":8,"ids":[28274,24103,511,16179,284,4917,50019,329,8161,10040,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9,10]]},{"i":8,"ids":[28274,24103,511,16179,284,4917,50019,329,27309,10040,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9,10]]}]}
+  },
+  {
+   "label": "cranes",
+   "text": "Scientists and their helpers are saving the whooping cranes.",
+   "words": [
+    "Scientists",
+    "and",
+    "their",
+    "helpers",
+    "are",
+    "saving",
+    "the",
+    "whooping",
+    "cranes."
+   ],
+   "hl": [
+    [
+     8,
+     0,
+     2
+    ]
+   ],
+   "audio": "a/set6_m2.mp3",
+   "evidence": "a/set6_s2.mp3",
+   "evidence_span": [
+    33.83,
+    39.08
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "cranes__noun"
+   ],
+   "check": {"words":["Scientists","and","their","helpers","are","saving","the","whooping","cranes."],"ids":[23782,290,511,49385,389,8914,262,508,15816,1067,7305,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7,8],[9,10,11]],"ok":-2.5,"rv":[{"i":8,"ids":[23782,290,511,49385,389,8914,262,508,15816,13404,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7,8],[9,10]]},{"i":8,"ids":[23782,290,511,49385,389,8914,262,508,15816,14290,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7,8],[9,10]]},{"i":8,"ids":[23782,290,511,49385,389,8914,262,508,15816,41175,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7,8],[9,10]]}]}
+  },
+  {
+   "label": "whoopers · flock",
+   "text": "They couldn't just grab some whoopers from the first flock to start a new one.",
+   "words": [
+    "They",
+    "couldn't",
+    "just",
+    "grab",
+    "some",
+    "whoopers",
+    "from",
+    "the",
+    "first",
+    "flock",
+    "to",
+    "start",
+    "a",
+    "new",
+    "one."
+   ],
+   "hl": [
+    [
+     5,
+     0,
+     2
+    ],
+    [
+     9,
+     3,
+     5
+    ]
+   ],
+   "audio": "a/set6_m3.mp3",
+   "evidence": "a/set6_s3.mp3",
+   "evidence_span": [
+    213.65,
+    224.36
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "whoopers__noun",
+    "flock__noun"
+   ],
+   "check": {"words":["They","couldn't","just","grab","some","whoopers","from","the","first","flock","to","start","a","new","one."],"ids":[1119,3521,470,655,5552,617,508,20618,422,262,717,29556,284,923,257,649,530,13],"wm":[[0],[1,2],[3],[4],[5],[6,7],[8],[9],[10],[11],[12],[13],[14],[15],[16,17]],"alt":{"ids":[1119,3521,470,655,5552,617,6941,20618,422,262,717,29556,284,923,257,649,530,13],"wm":[[0],[1,2],[3],[4],[5],[6,7],[8],[9],[10],[11],[12],[13],[14],[15],[16,17]]},"ok":-2.5,"rv":[{"i":5,"ids":[1119,3521,470,655,5552,617,508,3575,422,262,717,29556,284,923,257,649,530,13],"wm":[[0],[1,2],[3],[4],[5],[6,7],[8],[9],[10],[11],[12],[13],[14],[15],[16,17]]},{"i":9,"ids":[1119,3521,470,655,5552,617,508,20618,422,262,717,781,3320,284,923,257,649,530,13],"wm":[[0],[1,2],[3],[4],[5],[6,7],[8],[9],[10],[11,12],[13],[14],[15],[16],[17,18]]},{"i":9,"ids":[1119,3521,470,655,5552,617,508,20618,422,262,717,2512,284,923,257,649,530,13],"wm":[[0],[1,2],[3],[4],[5],[6,7],[8],[9],[10],[11],[12],[13],[14],[15],[16,17]]},{"i":9,"ids":[1119,3521,470,655,5552,617,508,20618,422,262,717,5793,284,923,257,649,530,13],"wm":[[0],[1,2],[3],[4],[5],[6,7],[8],[9],[10],[11],[12],[13],[14],[15],[16,17]]}]}
+  },
+  {
+   "label": "puppets",
+   "text": "They wore puppets on their arms to deal with the chicks.",
+   "words": [
+    "They",
+    "wore",
+    "puppets",
+    "on",
+    "their",
+    "arms",
+    "to",
+    "deal",
+    "with",
+    "the",
+    "chicks."
+   ],
+   "hl": [
+    [
+     2,
+     5,
+     7
+    ]
+   ],
+   "audio": "a/set6_m4.mp3",
+   "evidence": "a/set6_s4.mp3",
+   "evidence_span": [
+    327.47,
+    333.44
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "puppets__noun"
+   ],
+   "check": {"words":["They","wore","puppets","on","their","arms","to","deal","with","the","chicks."],"ids":[1119,12408,13595,1039,319,511,5101,284,1730,351,262,43803,13],"wm":[[0],[1],[2,3],[4],[5],[6],[7],[8],[9],[10],[11,12]],"ok":-2.5,"rv":[{"i":2,"ids":[1119,12408,30095,319,511,5101,284,1730,351,262,43803,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9],[10,11]]},{"i":2,"ids":[1119,12408,285,7211,1039,319,511,5101,284,1730,351,262,43803,13],"wm":[[0],[1],[2,3,4],[5],[6],[7],[8],[9],[10],[11],[12,13]]},{"i":2,"ids":[1119,12408,4007,319,511,5101,284,1730,351,262,43803,13],"wm":[[0],[1],[2],[3],[4],[5],[6],[7],[8],[9],[10,11]]}]}
+  },
+  {
+   "label": "ultralight",
+   "text": "Pilots of ultralight planes could do the job.",
+   "words": [
+    "Pilots",
+    "of",
+    "ultralight",
+    "planes",
+    "could",
+    "do",
+    "the",
+    "job."
+   ],
+   "hl": [
+    [
+     2,
+     0,
+     5
+    ]
+   ],
+   "audio": "a/set6_m5.mp3",
+   "evidence": "a/set6_s5.mp3",
+   "evidence_span": [
+    448.13,
+    454.37
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "ultralight__noun"
+   ],
+   "check": {"words":["Pilots","of","ultralight","planes","could","do","the","job."],"ids":[12693,1747,286,3789,1373,432,13016,714,466,262,1693,13],"wm":[[0,1],[2],[3,4,5],[6],[7],[8],[9],[10,11]],"ok":-2.94,"rv":[{"i":2,"ids":[12693,1747,286,3789,1373,2337,13016,714,466,262,1693,13],"wm":[[0,1],[2],[3,4,5],[6],[7],[8],[9],[10,11]]}]}
+  },
+  {
+   "label": "treats",
+   "text": "Of course, the treats given out by the pilot's puppet helped a lot!",
+   "words": [
+    "Of",
+    "course,",
+    "the",
+    "treats",
+    "given",
+    "out",
+    "by",
+    "the",
+    "pilot's",
+    "puppet",
+    "helped",
+    "a",
+    "lot!"
+   ],
+   "hl": [
+    [
+     3,
+     4,
+     6
+    ]
+   ],
+   "audio": "a/set6_m6.mp3",
+   "evidence": "a/set6_s6.mp3",
+   "evidence_span": [
+    475.43,
+    484.36
+   ],
+   "note": "Listen, then read it. Say the red part clearly.",
+   "keys": [
+    "treats__noun"
+   ],
+   "check": {"words":["Of","course,","the","treats","given","out","by","the","pilot's","puppet","helped","a","lot!"],"ids":[3226,1781,11,262,18432,1813,503,416,262,8022,338,30095,4193,257,1256,0],"wm":[[0],[1,2],[3],[4],[5],[6],[7],[8],[9,10],[11],[12],[13],[14,15]],"alt":{"ids":[3226,1781,11,262,18432,1813,503,416,262,8022,338,30095,4193,257,1256,13],"wm":[[0],[1,2],[3],[4],[5],[6],[7],[8],[9,10],[11],[12],[13],[14,15]]},"ok":-2.61,"rv":[{"i":3,"ids":[3226,1781,11,262,2190,1813,503,416,262,8022,338,30095,4193,257,1256,0],"wm":[[0],[1,2],[3],[4],[5],[6],[7],[8],[9,10],[11],[12],[13],[14,15]]},{"i":3,"ids":[3226,1781,11,262,6483,1813,503,416,262,8022,338,30095,4193,257,1256,0],"wm":[[0],[1,2],[3],[4],[5],[6],[7],[8],[9,10],[11],[12],[13],[14,15]]},{"i":3,"ids":[3226,1781,11,262,15775,1813,503,416,262,8022,338,30095,4193,257,1256,0],"wm":[[0],[1,2],[3],[4],[5],[6],[7],[8],[9,10],[11],[12],[13],[14,15]]}]}
+  }
+ ],
+ "proof": {
+  "rule": "Omar Dec 20, 2026: if in doubt, it's in (3/3, 2/3, restart, pause, parent help; up to 8 words + 1 sound + 4-6 sentences)",
+  "candidates": 186,
+  "sentence_only": [],
+  "check_page": "check-set6.html",
+  "old_words": []
+ }
+}
