@@ -4,6 +4,13 @@
  "note": "One line per practice set (the page sorts by date, newest first). file = sets/<id>.json",
  "sets": [
   {
+   "id": "2026-12-31-whooping-cranes",
+   "title": "Reading 10 · Whooping Cranes in Danger",
+   "book": "Wonders G3 Anthology",
+   "date": "2026-12-31",
+   "file": "sets/set6.json"
+  },
+  {
    "id": "2026-11-27-mountain-of-history",
    "title": "Reading 5 · A Mountain of History",
    "book": "Wonders G3 Anthology",
