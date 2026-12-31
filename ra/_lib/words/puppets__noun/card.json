@@ -1,0 +1,36 @@
+{
+ "key": "puppets__noun",
+ "word": "puppets",
+ "exact_form": "puppets",
+ "headword": "puppets",
+ "part_of_speech": "noun (more than one)",
+ "definition": "toy animals or people that you move with your hand",
+ "example": "We made sock puppets.",
+ "sense_note": "Meaning: toy animals or people that you move with your hand",
+ "tier": "content",
+ "frequency": {
+  "sites": 1,
+  "tokens": 1
+ },
+ "source_sites": [
+  "whoopingcranes-c9e9c8"
+ ],
+ "other_definitions": [],
+ "picture": {
+  "file": "picture.jpg",
+  "source_url": "https://coursecraftenglish.com/ra/whoopingcranes-c9e9c8/pics/puppets__noun.jpg",
+  "source_site": "whoopingcranes-c9e9c8",
+  "checked": "checked when its site was built (Dec 19, 2026)"
+ },
+ "clip": {
+  "file": "clip.mp3",
+  "source_url": "https://coursecraftenglish.com/ra/whoopingcranes-c9e9c8/w/puppets__noun.mp3",
+  "source_site": "whoopingcranes-c9e9c8",
+  "voice": "Remy"
+ },
+ "say": {
+  "file": "say.json",
+  "source": "build_say.py Dec 31, 2026 (Remy+Mark refs + library clip)"
+ },
+ "added": "2026-12-31 (Ethan set6, harvested from the Whooping Cranes read-along)"
+}
