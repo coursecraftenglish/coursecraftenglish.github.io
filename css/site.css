@@ -294,3 +294,11 @@ dialog.lb a.full{display:block}
 .sep{font-size:13px;font-weight:600;color:var(--muted)}
 /* 7d (2027-01-01): inline text links in page paragraphs get the same invisible 11 px tap padding as list and FAQ links (qa.py tap) */
 main p a{padding:11px 0}
+/* 7e (2027-01-01, REVIEW_KW1 #1, #21): find tables fit their box on phones (the need/grade column wraps, the price never does); no text under 13 px */
+.findtest tbody th{white-space:normal}
+.findtest td:last-child{white-space:nowrap}
+.findtest thead th{font-size:13px;letter-spacing:.02em}
+.chip{font-size:13px}
+.badge{font-size:13px}
+.tag{font-size:13px}
+@media (max-width:480px){.findtest th,.findtest td{font-size:13.5px;padding:6px 2px}.findtest thead th{letter-spacing:0}.findtest td:last-child s{display:block}}
