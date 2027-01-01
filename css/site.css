@@ -302,3 +302,10 @@ main p a{padding:11px 0}
 .badge{font-size:13px}
 .tag{font-size:13px}
 @media (max-width:480px){.findtest th,.findtest td{font-size:13.5px;padding:6px 2px}.findtest thead th{letter-spacing:0}.findtest td:last-child s{display:block}}
+/* 7f (2027-01-01, REVIEW_KW2): sticker text 13 px on phones (#10); product bands centre their cards instead of leaving empty columns (#12);
+   footer links in an even grid, 5 per row on desktop and 2 on phones, so no link sits alone on a row (#11); the how-made audio line (#16) */
+@media (max-width:560px){.sticker{font-size:13px}}
+@media (min-width:561px){.products{grid-template-columns:repeat(auto-fit,minmax(240px,262px));justify-content:center}}
+footer.site .links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 14px}
+@media (max-width:700px){footer.site .links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.step p.tts{margin-top:10px;font-size:15px;color:var(--muted)}
