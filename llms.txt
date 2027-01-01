@@ -1,11 +1,15 @@
 # CourseCraft English
-> Practice tests and classroom resources for English learners, by ESL teacher Teacher Omar. TELPAS (Texas) grades 2-5 and ELPAC (California) grades 3-8 practice tests in the published test formats, free full practice tests, K-5 ELA printables, Cambridge B2 First (FCE) Speaking lessons and a talking picture dictionary. Products are sold on Teachers Pay Teachers; this site explains the tests and shows real preview pages.
+> Practice tests and classroom resources for English learners, by ESL teacher Teacher Omar. TELPAS (Texas) grades 2-5, ELPAC (California) grades 3-8 and ELPA21 grades 4-5 practice tests in the published test formats, free full practice tests, K-5 ELA printables, Cambridge B2 First (FCE) Speaking lessons and a talking picture dictionary. Products are sold on Teachers Pay Teachers; this site explains the tests and shows real preview pages.
 
 ## Test guides
 - [TELPAS practice tests and spring 2027 facts](https://coursecraftenglish.com/telpas/): window Feb 15-Mar 26, 2027; how speaking and writing are scored; free tests; packs by grade
 - [ELPAC practice tests](https://coursecraftenglish.com/elpac/): summative window Feb 1-May 31; task types for grades 3-5 and 6-8; how speaking is scored
+  - [ELPAC practice tests, grades 3-5](https://coursecraftenglish.com/elpac/grades-3-5/): all four domains; 4 free full tests; task types by domain
+  - [ELPAC practice tests, grades 6-8](https://coursecraftenglish.com/elpac/grades-6-8/): speaking with audio; free full test; 6-8 task types
+- [ELPA21 practice tests, grades 4-5](https://coursecraftenglish.com/elpa21/): member states, grade bands, domains, grade band 4-5 item counts, proficiency levels; free Test 1 with audio and answer key
 
 ## Teaching resources
+- [Subject-verb agreement worksheets, grades 3-5](https://coursecraftenglish.com/ela/subject-verb-agreement/): three levels (3rd, 4th, 5th grade), CCSS L.3.1f; free anchor charts
 - [K-5 ELA worksheets](https://coursecraftenglish.com/ela/): subject-verb agreement (grades 3-5, three levels), context clues and main idea (grade 3), MLK Day, hibernation and Groundhog Day, snow day units; 4 free
 - [FCE Speaking practice](https://coursecraftenglish.com/fce/): Cambridge B2 First Speaking facts (4 parts, 14 minutes per pair) and weekly ready-to-teach units for Parts 1-4; mock tests
 - [Talking picture dictionary for ESL newcomers](https://coursecraftenglish.com/picture-dictionaries/): 24 topics, 395 words, audio for every picture; free sampler

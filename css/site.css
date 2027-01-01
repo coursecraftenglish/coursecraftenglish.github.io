@@ -292,3 +292,5 @@ dialog.lb a.full{display:block}
 @media (max-width:420px){.keyfacts{padding:14px 12px}.facts th,.facts td{padding-left:8px;padding-right:8px}.stats b{font-size:20px}}
 @media (max-width:480px){.findtest{padding:4px 8px 10px}.findtest table{min-width:0;font-size:14px}.findtest th,.findtest td{padding:6px 3px}.findtest thead th{font-size:10.5px;letter-spacing:.03em}.findtest caption{font-size:13px}}
 .sep{font-size:13px;font-weight:600;color:var(--muted)}
+/* 7d (2027-01-01): inline text links in page paragraphs get the same invisible 11 px tap padding as list and FAQ links (qa.py tap) */
+main p a{padding:11px 0}
