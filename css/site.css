@@ -317,3 +317,9 @@ footer.site .links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));ga
 @media (min-width:701px){.compare.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-left:auto;margin-right:auto}}
 @media (max-width:480px){.findtest th,.findtest td{padding-right:8px}}
 @media (max-width:560px){.band p>.btn{width:100%;margin-right:0}}
+/* 7h (2027-01-01, REVIEW_KW4): centred button text (#19); one card width per page: every band uses the 4-up card width on desktop
+   and the 3-up width at 701-900 px, and c3 / m2 bands narrow their row instead of widening cards, so no row holds a single card (#20, #21) */
+.btn{text-align:center}
+@media (min-width:901px){.products.c3{max-width:calc((100% - 54px) * 3 / 4 + 36px);margin-left:auto;margin-right:auto}}
+@media (min-width:701px) and (max-width:900px){.products>*,.products.c3>*{flex-basis:calc((100% - 36px)/3)}.products.m2{max-width:calc((100% - 36px) * 2 / 3 + 18px);margin-left:auto;margin-right:auto}.products.m2>*{flex-basis:calc((100% - 18px)/2)}}
+@media (min-width:561px) and (max-width:700px){.products>*,.products.c3>*{flex-basis:calc((100% - 18px)/2)}}
