@@ -323,3 +323,6 @@ footer.site .links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));ga
 @media (min-width:901px){.products.c3{max-width:calc((100% - 54px) * 3 / 4 + 36px);margin-left:auto;margin-right:auto}}
 @media (min-width:701px) and (max-width:900px){.products>*,.products.c3>*{flex-basis:calc((100% - 36px)/3)}.products.m2{max-width:calc((100% - 36px) * 2 / 3 + 18px);margin-left:auto;margin-right:auto}.products.m2>*{flex-basis:calc((100% - 18px)/2)}}
 @media (min-width:561px) and (max-width:700px){.products>*,.products.c3>*{flex-basis:calc((100% - 18px)/2)}}
+/* 7i (2027-01-01, REVIEW_KW5 M6): 561-900 px bands are 3 per row with one card width; m2 bands narrow to 2 per row and m4 bands (7 cards) go 4 per row from 701 px */
+@media (min-width:561px) and (max-width:900px){.products>*,.products.c3>*{flex-basis:calc((100% - 36px)/3)}.products.m2{max-width:calc((100% - 36px) * 2 / 3 + 18px);margin-left:auto;margin-right:auto}.products.m2>*{flex-basis:calc((100% - 18px)/2)}}
+@media (min-width:701px) and (max-width:900px){.products.m4>*{flex-basis:calc((100% - 54px)/4)}}
