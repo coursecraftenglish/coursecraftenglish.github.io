@@ -309,3 +309,11 @@ main p a{padding:11px 0}
 footer.site .links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 14px}
 @media (max-width:700px){footer.site .links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .step p.tts{margin-top:10px;font-size:15px;color:var(--muted)}
+/* 7g (2027-01-01, REVIEW_KW3): product bands wrap as centred flex rows with 3 or 4 cards per row (build.py adds c3/c4 so no row holds a single card) (#17);
+   free-card buttons stay on one centred line (#18); two-plan compare is two columns (#19); find tables breathe on phones (#20); phone buttons full width (#21) */
+@media (min-width:561px){.products{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}.products>*{flex:0 0 calc((100% - 54px)/4);min-width:0}.products.c3>*{flex-basis:calc((100% - 36px)/3)}}
+@media (min-width:561px) and (max-width:900px){.products>*,.products.c3>*{flex-basis:calc((100% - 18px)/2)}}
+.prod .btn{text-align:center;white-space:nowrap;padding-left:14px;padding-right:14px}
+@media (min-width:701px){.compare.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-left:auto;margin-right:auto}}
+@media (max-width:480px){.findtest th,.findtest td{padding-right:8px}}
+@media (max-width:560px){.band p>.btn{width:100%;margin-right:0}}

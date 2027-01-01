@@ -3,7 +3,7 @@
 
 ## Test guides
 - [TELPAS practice tests and spring 2027 facts](https://coursecraftenglish.com/telpas/): window Feb 15-Mar 26, 2027; how speaking and writing are scored; free tests; packs by grade
-- [ELPAC practice tests](https://coursecraftenglish.com/elpac/): summative window Feb 1-May 31; task types for grades 3-5 and 6-8; how speaking is scored
+- [ELPAC practice tests](https://coursecraftenglish.com/elpac/): summative window Feb 1-May 31; task types by grade span (linked to the span pages); how speaking is scored
   - [ELPAC practice tests, grades 3-5](https://coursecraftenglish.com/elpac/grades-3-5/): all four domains; 4 free full tests; task types by domain
   - [ELPAC practice tests, grades 6-8](https://coursecraftenglish.com/elpac/grades-6-8/): speaking with audio; free full test; 6-8 task types
 - [ELPA21 practice tests, grades 4-5](https://coursecraftenglish.com/elpa21/): member states, grade bands, domains, grade band 4-5 item counts, proficiency levels; free Test 1 with audio and answer key
